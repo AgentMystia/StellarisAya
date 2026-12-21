@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 424" role="img" aria-labelledby="title desc">
+<title id="title">StellarisAya frame intervals in milliseconds</title>
+<desc id="desc">Median of five runs per build. Shorter bars indicate faster window updates.</desc>
+<rect width="1000" height="424" fill="#0d1926" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#e9f2fa">
+<text x="34" y="49" font-size="26" font-weight="bold">Frame interval</text>
+<text x="34" y="78" fill="#b6c5d5" font-size="16">Linux 4.6.2  /  median of five runs  /  lower is better</text>
+<g font-size="16" font-weight="bold" text-anchor="end">
+<text x="835" y="77" fill="#ffbf76">Original</text>
+<text x="960" y="77" fill="#60dbcc">Aya</text>
+</g>
+<g stroke="#314255" stroke-width="1">
+<path d="M284 101 V366"/>
+<path d="M384 101 V366"/>
+<path d="M484 101 V366"/>
+<path d="M584 101 V366"/>
+<path d="M684 101 V366"/>
+</g>
+<text x="284" y="394" font-size="14" fill="#a5bbcf" text-anchor="middle">0 ms</text>
+<text x="384" y="394" font-size="14" fill="#a5bbcf" text-anchor="middle">50 ms</text>
+<text x="484" y="394" font-size="14" fill="#a5bbcf" text-anchor="middle">100 ms</text>
+<text x="584" y="394" font-size="14" fill="#a5bbcf" text-anchor="middle">150 ms</text>
+<text x="684" y="394" font-size="14" fill="#a5bbcf" text-anchor="middle">200 ms</text>
+<text x="34" y="135" font-size="19">Galaxy · no selection</text>
+<rect x="284" y="113" width="22.272" height="13" rx="2" fill="#ffbf76"/>
+<text x="835" y="135" font-size="19" font-weight="bold" text-anchor="end" fill="#ffbf76">11.14</text>
+<rect x="284" y="132" width="22.222" height="13" rx="2" fill="#60dbcc"/>
+<text x="960" y="135" font-size="19" font-weight="bold" text-anchor="end" fill="#60dbcc">11.11</text>
+<text x="34" y="205" font-size="19">Galaxy · 65 selected</text>
+<rect x="284" y="183" width="402.828" height="13" rx="2" fill="#ffbf76"/>
+<text x="835" y="205" font-size="19" font-weight="bold" text-anchor="end" fill="#ffbf76">201.41</text>
+<rect x="284" y="202" width="108.608" height="13" rx="2" fill="#60dbcc"/>
+<text x="960" y="205" font-size="19" font-weight="bold" text-anchor="end" fill="#60dbcc">54.30</text>
+<text x="34" y="275" font-size="19">System · 51 fleets</text>
+<rect x="284" y="253" width="411.044" height="13" rx="2" fill="#ffbf76"/>
+<text x="835" y="275" font-size="19" font-weight="bold" text-anchor="end" fill="#ffbf76">205.52</text>
+<rect x="284" y="272" width="115.534" height="13" rx="2" fill="#60dbcc"/>
+<text x="960" y="275" font-size="19" font-weight="bold" text-anchor="end" fill="#60dbcc">57.77</text>
+<text x="34" y="345" font-size="19">65 selected · fastest</text>
+<rect x="284" y="323" width="428.836" height="13" rx="2" fill="#ffbf76"/>
+<text x="835" y="345" font-size="19" font-weight="bold" text-anchor="end" fill="#ffbf76">214.42</text>
+<rect x="284" y="342" width="133.414" height="13" rx="2" fill="#60dbcc"/>
+<text x="960" y="345" font-size="19" font-weight="bold" text-anchor="end" fill="#60dbcc">66.71</text>
+</g></svg>
