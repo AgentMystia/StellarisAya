@@ -65,9 +65,14 @@ class Chain(sim.Events):
         self.group_kind = "vector"
         if entry:
             if paths.decode(image,entry).op_str == "rcx, 8":
-                self.group_kind = "serial_group"
-                self.group = next(i.address for i in rng.DIS.disasm(image[entry:entry+48],entry)
-                                  if i.mnemonic=="cmp" and i.op_str=="word ptr [rdx + rax*2], bx")
+                # Observe the first load of each eight-key group. The SIMD
+                # probe and the final scalar recompare are not group visits.
+                loads = {("cmp", "word ptr [rdx + rax*2], bx"): "serial_group",
+                         ("movdqu", "xmm1, xmmword ptr [rdx + rax*2]"): "simd_group"}
+                self.group, self.group_kind = next(
+                    (i.address, loads[i.mnemonic, i.op_str])
+                    for i in rng.DIS.disasm(image[entry:entry+96],entry)
+                    if (i.mnemonic, i.op_str) in loads)
             else:
                 self.group = entry + 0x13
             self.watch(self.group,self.record)

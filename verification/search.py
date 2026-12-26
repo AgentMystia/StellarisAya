@@ -70,6 +70,7 @@ class Loop:
     miss: int
     scale: int = 1
     size: int = 4
+    simd: bool = False
 
     @property
     def word(self):
@@ -277,6 +278,7 @@ def serial_simd_body(r, loop, tail, width):
     CMP flags. The scalar tail is the verified stock loop.
     """
     key = loop.key
+    require("r10" not in (loop.base, loop.limit, loop.offset, register(key)), "SIMD scratch alias")
     last = f"{loop.limit}*{loop.scale}" if loop.scale != 1 else loop.limit
     r.take("lea", f"r10, [{loop.base} + {last}]")
     r.take("lea", "r10, [r10 - 1]")
@@ -329,7 +331,7 @@ def serial_simd_body(r, loop, tail, width):
     r.take("cmp", loop.comparison)
     r.take("lea", f"{loop.limit}, [{loop.limit} + {width}]")
     r.target("jmp", loop.hit)
-    return loop
+    return replace(loop, simd=True)
 
 
 def verify(dis, raw, image, site, *, precise=False):

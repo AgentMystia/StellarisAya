@@ -2,7 +2,9 @@
 
 [中文测量报告](docs/v17.zh-CN.md) · [中文开发方法](docs/methodology.zh-CN.md) · [English results](docs/v17.md) · [English method](docs/methodology.md)
 
-The latest research image is v17. Keep v9 as the default. For a source-only review run `python -B -m unittest discover` and `python -B -m benchmarks.v17`. To check the actual ELF, run `python -B aya.py verify "$GAME" --v17` with an original Linux build 27144646. See [setup](README.md#build-and-verify). This repository contains checks and measurement summaries. Supply your own executable and saves.
+The latest research image is v17. Keep v9 as the default. For a source-only review run `python -B -m unittest discover` and `python -B -m benchmarks.v17`. With the original Linux build 27144646, run `python -B aya.py verify "$GAME" --v17 --native-unwind` or reproduce the [offline receipt](evidence/proof-receipt-v17.json) with `python -B -m verification.v17_evidence "$GAME"`. See [setup](README.md#build-and-verify). Supply your own executable and saves.
+
+v17 现在用实际映像复核全部 51 处改写、九组共享调用链、原生展开和历史反例。[查找证明](docs/v17.zh-CN.md#对任意长度的归纳)依赖普通映射、对象存活和读取稳定。下一步优先核实真实调用者在任务调度、回调和对象释放期间如何保证这些前提。实机计时前先核对 DLC 集、游戏校验码和加载后快照。
 
 ## 下一轮从哪里开始
 

@@ -91,11 +91,11 @@ def run_site(blocks,images,site,stride,stop,live):
 def verify(stock,stack,candidate):
     if not __debug__:
         raise RuntimeError("Use a Python interpreter with assertions enabled")
-    from patcher import ORIGINAL,V11S,V12,V12U,V13
+    from patcher import ORIGINAL,V11S,V12,V12U,V13,V17
     from verification import blocks,year
     images = dict(original=stock,v11s=stack,candidate=candidate)
     digests = {tag:sha256(data).hexdigest() for tag,data in images.items()}
-    assert digests["original"]==ORIGINAL and digests["v11s"]==V11S and digests["candidate"] in (V12,V12U,V13)
+    assert digests["original"]==ORIGINAL and digests["v11s"]==V11S and digests["candidate"] in (V12,V12U,V13,V17)
     sites = [run_site(blocks,images,*case) for case in CASES]
     loops = {}
     for fn in (year.hint_vectors,year.retain_vectors,year.retain_chain,year.update_vectors):

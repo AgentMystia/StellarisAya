@@ -7,7 +7,7 @@ their actual entry with the original receiver and return continuation.
 from hashlib import sha256
 import unicorn as uc
 
-from patcher import ORIGINAL, V12U, V13
+from patcher import ORIGINAL, V12U, V13, V17
 from . import fixed_predicates, observer_flow
 from .blocks import B, END, HEAP, REG, SP, Guest, q
 
@@ -80,8 +80,9 @@ class Receiver(Guest):
         return pc,self.uc.reg_read(REG["rax"]),depth,tuple(self.faults)
 
 
-def verify(stock, previous, new):
-    assert [sha256(x).hexdigest() for x in (stock,previous,new)]==[ORIGINAL,V12U,V13]
+def verify(stock, previous, new, *, candidate=V13):
+    assert candidate in (V13, V17)
+    assert [sha256(x).hexdigest() for x in (stock,previous,new)]==[ORIGINAL,V12U,candidate]
     # Includes all normal successor edges and scratch liveness up to reload.
     structure = observer_flow.verify(stock,new,strict=True,current=True,precise=True)
     original, old, patch = map(Receiver,(stock,previous,new))

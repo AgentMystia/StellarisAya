@@ -85,7 +85,8 @@ def capture(u,accesses):
 
 
 class Schedule(obs.Formatter):
-    def __init__(self,data):
+    def __init__(self,data,*,prefix=0):
+        self.prefix = prefix
         self.accesses = []
         self.stop = None
         super().__init__(data)
@@ -154,13 +155,21 @@ class Schedule(obs.Formatter):
         u.mem_write(obs.OPTIONS+0x30,obs.q(obs.OPTIONS+0x40,0))
         for obj,k,r,count in ((obs.SOURCE,obs.KEY,obs.ROW,1),
                               (obs.RESULT,obs.KEY_OUT,obs.ROW_OUT,int(mode=='existing_key'))):
+            prefix = self.prefix if obj == obs.RESULT else 0
+            descriptor = (1 + prefix) + ((prefix + count) << 32)
             u.mem_write(obj,obs.q(obs.BASE+obs.VT))
-            u.mem_write(obj+0x10,obs.q(k,1+(count<<32)))
-            u.mem_write(obj+0x38,obs.q(r,1+(count<<32)))
+            u.mem_write(obj+0x10,obs.q(k,descriptor))
+            u.mem_write(obj+0x38,obs.q(r,descriptor))
             u.mem_write(obj+0xAC,struct.pack('<I',1))
+            # Hidden, nonmatching rows make the merge search nontrivial
+            # while keeping the text observation about a single key.
+            for j in range(prefix):
+                u.mem_write(k+4*j,struct.pack('<I',j))
+                u.mem_write(r+16*j,struct.pack('<qII',100000,j,0))
+                u.mem_write(word(j),struct.pack('<I',obs.INITIAL))
             if count:
-                u.mem_write(k,struct.pack('<I',index))
-                u.mem_write(r,struct.pack('<qII',100000 if obj==obs.SOURCE else 0,index,0))
+                u.mem_write(k+4*prefix,struct.pack('<I',index))
+                u.mem_write(r+16*prefix,struct.pack('<qII',100000 if obj==obs.SOURCE else 0,index,0))
         if mode=='already_clear':
             self.clear()
         self.accesses.clear()
@@ -199,8 +208,10 @@ class Schedule(obs.Formatter):
         check(u.reg_read(X.UC_X86_REG_RIP)==obs.RETURN and
               u.reg_read(X.UC_X86_REG_RSP)==obs.STACK+8 and not self.accesses,
               'merge tail changed the flags')
-        check(u.mem_read(obs.ROW_OUT,16)==struct.pack('<qII',scale,index,0) and
-              u.mem_read(obs.KEY_OUT,4)==struct.pack('<I',index),'different modifier input')
+        check(u.mem_read(obs.ROW_OUT+16*self.prefix,16)==struct.pack('<qII',scale,index,0) and
+              u.mem_read(obs.KEY_OUT+4*self.prefix,4)==struct.pack('<I',index),'different modifier input')
+        for offset in (0x1c,0x44):
+            check(number(u.mem_read(obs.RESULT+offset,4))==self.prefix+1,'wrong output length')
         # Include the merged object, both backing arrays, the other flags,
         # the auxiliary stack and the TLS fixture. Exclude only the target
         # word and scratch space used by the main call stack.

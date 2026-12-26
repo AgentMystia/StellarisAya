@@ -59,6 +59,10 @@ def collect_tests():
                 lab=[test_count(LAB, pattern) for pattern in ("test_*.py","*_test.py")])
 
 
+def serial_matches(row):
+    return bool(row["pairs"]) and all(pair["observations_equal"] is True for pair in row["pairs"])
+
+
 def release_checks(live, *, candidate='v11'):
     """Do not turn a successful evidence refresh into release approval."""
     dates = {"2200.01.01", "2274.03.07", "2310.03.25", "2320.03.25"}
@@ -69,7 +73,7 @@ def release_checks(live, *, candidate='v11'):
     decade = live["decade"]
     left, right = (decade[k] for k in ("origDec10",candidate+"Dec10"))
     checks = {
-        "serial_ai": all(row["pairs"][0]["observations_equal"] is True for row in serial.values()),
+        "serial_ai": all(map(serial_matches, serial.values())),
         "late_histories": live["histories"]["current_only"]["same_observed_set"],
         "default_decade": (left["trial"]["inputs"] == right["trial"]["inputs"] and
                            all(left[k] == right[k] for k in ("checkpoints","retained_autosaves","decisions_sha256",
@@ -106,7 +110,7 @@ def main(original, v9, v10, v11):
         files[path.name] = digest(payload)
     ordered = sum(site[0] != "mark" for site in SITES.values())
     gates = live["bench"]["gates"]
-    serial = {date:row["pairs"][0]["observations_equal"] for date,row in live["serial"].items()}
+    serial = {date:serial_matches(row) for date,row in live["serial"].items()}
     receipt = dict(zip(("stock","v9","v10","v11"), suite["images"], strict=True))
     checks = release_checks(live)
     failures = [key for key,ok in checks.items() if ok is not True]

@@ -70,7 +70,7 @@ def boundaries(image, paths):
     return totals
 
 
-def verify(stock, previous, new):
+def verify(stock, previous, new, *, version="v11s"):
     paths = v11_filter.instructions(stock,new)
     witness = {}
     for n in (1,7,8):
@@ -97,9 +97,8 @@ def verify(stock, previous, new):
     fault = s.merge_witness(stock,0xa381d6,stack_key=True)
     check(fault == s.merge_witness(new,0xa381d6,stack_key=True),"merge stack fault prefix")
     s.merge_witness(previous,None,stack_key=True)
-    name = "v13" if "source_range" in paths["guards"]["copy"] else "v11s"
     return dict(control=s.V11,proof=distance_proof(),boundaries=boundaries(new,paths),
                 rejected_row=rejected,merge_spill=s.prefix(*fault),
                 key_over_snapshot=witness,
-                scope=f"Amounts ordered stock, v11, {name}. Stable descriptors outside the active "
+                scope=f"Amounts ordered stock, v11, {version}. Stable descriptors outside the active "
                       "frame. No claim that live game allocations can alias the frame.")

@@ -1,0 +1,187 @@
+{
+ "future_amounts": {
+  "append": 94266124840543,
+  "merge": 94266124893521
+ },
+ "prefixes": {
+  "append": {
+   "key": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa2b2cb",
+     "0x382972f"
+    ],
+    "stores": 0
+   },
+   "key_count": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa2b2d3",
+     "0x3829734"
+    ],
+    "stores": 1
+   },
+   "return": {
+    "fault_bytes": null,
+    "pcs": [
+     "0xa2afa8",
+     "0xa2afa8"
+    ],
+    "stores": 4
+   },
+   "row": {
+    "fault_bytes": 16,
+    "pcs": [
+     "0xa2b47b",
+     "0x3829742"
+    ],
+    "stores": 2
+   },
+   "row_count": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa2b487",
+     "0x3829748"
+    ],
+    "stores": 3
+   }
+  },
+  "filter": {
+   "flags": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa2ae2b",
+     "0x59102a6"
+    ],
+    "stores": 4
+   },
+   "key": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa2b2cb",
+     "0x59102b6"
+    ],
+    "stores": 0
+   },
+   "key_count": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa2b2d3",
+     "0x59102bc"
+    ],
+    "stores": 1
+   },
+   "return": {
+    "fault_bytes": null,
+    "pcs": [
+     "0xa2afa8",
+     "0xa2afa8"
+    ],
+    "stores": 8
+   },
+   "row": {
+    "fault_bytes": 16,
+    "pcs": [
+     "0xa2b47b",
+     "0x59102bf"
+    ],
+    "stores": 2
+   },
+   "row_count": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa2b487",
+     "0x59102c7"
+    ],
+    "stores": 3
+   },
+   "source": {
+    "fault_bytes": 16,
+    "pcs": [
+     "0xa2ae11",
+     "0x5910290"
+    ],
+    "stores": 4
+   }
+  },
+  "merge": {
+   "key": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa2b2cb",
+     "0x59104d3"
+    ],
+    "stores": 0
+   },
+   "key_count": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa2b2d3",
+     "0x59104d8"
+    ],
+    "stores": 1
+   },
+   "padding": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa382b5",
+     "0x59104f4"
+    ],
+    "stores": 4
+   },
+   "return": {
+    "fault_bytes": null,
+    "pcs": [
+     "0xa37d51",
+     "0xa37d51"
+    ],
+    "stores": 6
+   },
+   "row": {
+    "fault_bytes": 8,
+    "pcs": [
+     "0xa382ad",
+     "0x59104ec"
+    ],
+    "stores": 2
+   },
+   "row_count": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa382c6",
+     "0x59104fe"
+    ],
+    "stores": 5
+   },
+   "row_id": {
+    "fault_bytes": 4,
+    "pcs": [
+     "0xa382b1",
+     "0x59104f0"
+    ],
+    "stores": 3
+   },
+   "source": {
+    "fault_bytes": 8,
+    "pcs": [
+     "0xa37d32",
+     "0x59104e2"
+    ],
+    "stores": 2
+   }
+  }
+ },
+ "proofs": {
+  "append": "unsat",
+  "append_without_source": "sat",
+  "merge": "unsat",
+  "merge_first_row_only": "sat",
+  "tail_16": "unsat",
+  "tail_4": "unsat"
+ },
+ "scope": "Stable readable descriptors and private frames. Page protections and return-address aliases are machine fixtures. Fault widths come from the faulting instructions. No hardware partial-store or concurrency claim.",
+ "v12u_control": {
+  "append": 102,
+  "merge": 110
+ }
+}

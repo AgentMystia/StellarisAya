@@ -347,21 +347,24 @@ def shared_contracts(stock, v9, new, version=True):
     return results
 
 
-def verify(stock, v9, v10, new, *, previous=None, current=False, serial=False, precise=False):
+def verify(stock, v9, v10, new, *, previous=None, current=False, serial=False, precise=False, simd=False):
     version = True if previous is None else "v11s"
     if current or serial:
         check(previous is not None, "missing v11 control")
         version = "v12u" if serial else "v12"
-    if precise:
-        check(current and serial,"v13 requires current rows and serial searches")
-        version = "v13"
+    if precise or simd:
+        check(current and serial and precise, "precise searches require current rows and serial loops")
+        version = "v17" if simd else "v13"
     images = [blocks.patch.digest(x) for x in (stock, v9, v10, new)]
     check(images == [ORIGINAL, RELEASE, ORDERED, ordered_suite.ordered_delta.candidate_hash(version)], "input versions")
     extra = {}
+    if simd:
+        from verification import v17_markers
+        extra["marker_schedules"] = v17_markers.verify(stock, v9, new)
     if previous is not None:
         check(blocks.patch.digest(previous)==V11, "v11 stack control")
         from verification import stack_alias
-        extra["stack"] = stack_alias.verify(stock, previous, new)
+        extra["stack"] = stack_alias.verify(stock, previous, new, version=version)
     copy = ordered_copy.verify(stock, v9, new, v11=version)
     structure = copy["loop"]
     if precise:

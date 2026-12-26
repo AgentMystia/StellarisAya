@@ -33,7 +33,10 @@ V9 = "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
 
 
 def candidate_hash(v11):
-    if v11 in ("v13","v17"):
+    if v11 == "v17":
+        from patcher import V17
+        return V17
+    if v11 == "v13":
         from patcher import V13
         return V13
     if v11 == "v12u":

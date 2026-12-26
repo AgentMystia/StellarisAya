@@ -107,7 +107,7 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
             install.checked(v9dir / "stellaris", RELEASE)
             install.checked(v10dir / "stellaris", ORDERED)
             previous = None
-            current = is_v11 in ("v12","v12u","v13")
+            current = is_v11 in ("v12","v12u","v13","v17")
             if is_v11 == "v11s" or current:
                 control = folder / "v11"
                 control.mkdir()
@@ -121,18 +121,14 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
                 stack.mkdir()
                 build.make(stack,raw,v11="v11s")
                 stack_data = (stack / "stellaris").read_bytes()
-            if is_v11=="v13":
+            if is_v11 in ("v13", "v17"):
                 from verification import v13
                 prior = folder / "v12u"
                 prior.mkdir()
                 build.make(prior,raw,v11="v12u")
-                result = v13.verify(raw,v9,ordered,previous,stack_data,(prior/"stellaris").read_bytes(),data)
-                print("Offline v13 verification passed.")
-                return result
-            if is_v11=="v17":
-                from verification import v17
-                result = v17.verify(raw,data)
-                print("Offline v17 verification passed.")
+                result = v13.verify(raw, v9, ordered, previous, stack_data,
+                                    (prior / "stellaris").read_bytes(), data, version=is_v11)
+                print("Offline", is_v11, "verification passed.")
                 return result
             v11_suite.verify(raw, v9, ordered, data, previous=previous,
                              current=current, serial=is_v11=="v12u")

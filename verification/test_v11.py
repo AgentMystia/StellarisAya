@@ -49,6 +49,11 @@ class StackAndRelease(unittest.TestCase):
                     histories=dict(current_only=dict(same_observed_set=True)),
                     decade=dict(origDec10=run,v11Dec10=run.copy()))
         self.assertTrue(all(release_checks(live).values()))
+        serial[dates[0]]["pairs"].append(dict(observations_equal=False))
+        self.assertFalse(release_checks(live)["serial_ai"])
+        serial[dates[0]]["pairs"].clear()
+        self.assertFalse(release_checks(live)["serial_ai"])
+        serial[dates[0]]["pairs"].append(dict(observations_equal=True))
         gates[dates[1]]["matched_not_worse_than_v9"] = None
         self.assertIsNone(release_checks(live)["matched_nonregression_vs_v9"])
         gates[dates[2]]["not_worse_than_v9"] = False

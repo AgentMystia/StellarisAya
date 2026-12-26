@@ -80,7 +80,6 @@ def verify(folder, raw, *, ordered=False, v11=False):
     sites = {k:v for k,v in build.SITES.items() if not (ordered or v11) or v[0] != "mark"}
     current = v11 in ("v12", "v12u", "v13", "v17")
     precise = v11 in ("v13", "v17")
-    contracts.SERIAL_SCRATCH = "r10 xmm0 xmm1 xmm2" if v11 == "v17" else ""
     if v11 == "v11s" or current:
         del sites["extract"]
     if current:
@@ -162,8 +161,10 @@ def verify(folder, raw, *, ordered=False, v11=False):
             if ins.group(CS_GRP_JUMP) and ins.operands[0].type == X86_OP_IMM:
                 target = ins.operands[0].imm
                 assert not (a < target < b and not a <= ins.address < b), (name, hex(ins.address))
+        simd = v11 == "v17" and name in contracts.SERIAL_SIMD
         if name not in contracts.PER_SITE and kind not in contracts.SCRATCH:
             loop = search.verify(dis, raw, actual, sites[name], precise=precise)
+            assert loop.simd == simd, name
             search.verify_entry(dis.disasm(raw[lo:hi], lo), a, loop)
         site = ("serial_scans", *sites[name][1:]) if precise and name in build.PRECISE_SCANS else sites[name]
-        contracts.verify(dis, raw, actual, name, site)
+        contracts.verify(dis, raw, actual, name, site, simd=simd)

@@ -334,7 +334,7 @@ def chance(data):
 def trigger_table(data):
     # v11 and v11s shift the same 256 entries by 64 and 96 bytes.
     # layout.verify independently regenerates every slot.
-    for address in (0x3829b00, 0x3829b40, 0x3829b60, 0x3829bc0):
+    for address in (0x3829b00, 0x3829b40, 0x3829b60, 0x3829ba0, 0x3829bc0):
         if digest(data[address:address+1024]) == "7829a100da820a7d8b9678eaf98166428830490c16e33d190d47a59ec58aa926":
             return address
     raise ValueError("unexpected trigger table")
@@ -609,7 +609,7 @@ def execute(g):
 
 
 def verify(stock,v9,candidate):
-    from patcher import V12U,V13
+    from patcher import V12U,V13,V17
     images = dict(stock=stock,v9=v9,candidate=candidate)
     sha = {k:digest(v) for k,v in images.items()}
     check(sha["stock"]==patch.SHA and sha["v9"]==V9,"wrong stock or baseline")
@@ -619,8 +619,8 @@ def verify(stock,v9,candidate):
     for key,image in images.items():
         if key!="stock":
             check(core(stock,image)==rng and chance(image)==comparison,"changed RNG interface")
-            coverage[key] = replacements(stock,image,key=="candidate",serial=sha[key] in (V12U,V13),
-                                         precise=sha[key]==V13)
+            coverage[key] = replacements(stock,image,key=="candidate",serial=sha[key] in (V12U,V13,V17),
+                                         precise=sha[key] in (V13,V17))
         with sim.Guest(image) as g:
             logical = logic(image,g,key!="stock")
             boundary = exercise_core(g)

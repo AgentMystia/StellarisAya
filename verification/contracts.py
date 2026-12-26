@@ -13,7 +13,7 @@ CALLER = f'{VOLATILE} {VECTORS}'
 NAME_SCRATCH = f'{CALLER} rbp r12 r13 r15'
 # The scalar serial searches touch only the stock registers and flags.
 # A SIMD serial build also dirties these scratch registers.
-SERIAL_SCRATCH = ''
+SERIAL_SCRATCH = 'r10 xmm0 xmm1 xmm2'
 # Serial searches that use the full-block SSE2 composition in a SIMD build.
 SERIAL_SIMD = {
     "flag", "econ_category", "econ_resource", "combine", "scale", "ship_a",
@@ -223,12 +223,12 @@ def inspect(dis, raw, pc, names, label, flags=True):
     return len(seen)
 
 
-def verify(dis, raw, actual, name, site):
+def verify(dis, raw, actual, name, site, *, simd=False):
     kind, _, _, hit, miss = site
     if name in PER_SITE:
         first, second = PER_SITE[name]
     elif kind == "serial_scans":
-        first = second = SERIAL_SCRATCH if name in SERIAL_SIMD else ""
+        first = second = SERIAL_SCRATCH if simd else ""
     elif kind in SCRATCH:
         first, second = SCRATCH[kind]
     else:

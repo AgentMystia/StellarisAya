@@ -12,6 +12,8 @@ python aya.py verify "$GAME" --v17
 python aya.py build "$GAME" --v17
 ```
 
+v17 核验覆盖全部 51 处改写。加上 `--native-unwind` 可检查系统异常展开。[离线回执](evidence/proof-receipt-v17.json)汇总了查找证明、原版差分、调用链和历史反例。[技术报告](docs/v17.zh-CN.md#对任意长度的归纳)说明这些结论对并发读取和对象存活的要求。
+
 早期工作见[有序写入](docs/ordered.zh-CN.md)、[重叠检查](docs/v11.zh-CN.md)、[栈别名](docs/v11s.zh-CN.md)和 [v13 函数契约](docs/v13.zh-CN.md)。下面的性能图表、成品摘要和无版本参数的命令均对应 v9。
 
 ## 默认版本 v9

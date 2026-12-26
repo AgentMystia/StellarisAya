@@ -9,96 +9,45 @@ and caller checks run first through aya.py verify --v17.
 """
 from __future__ import annotations
 
-import io
 import json
 import random
-import struct
 from pathlib import Path
 
 import unicorn as uc
 from capstone.x86_const import X86_OP_REG
-from elftools.elf.elffile import ELFFile
 
 from patcher import ORIGINAL, V17, build
 from . import blocks, contracts, search, serial_vectors
+from .simd_proof import SHAPES, induction as block_proof
 
 SIMD = frozenset(contracts.SERIAL_SIMD)
 SCALAR = frozenset(build.PRECISE_SCANS) - SIMD
-SCRATCH = frozenset({"r10", "xmm0", "xmm1", "xmm2"})
-SHAPES = {(2, 1, 2), (4, 1, 4), (4, 4, 1)}
+SCRATCH = frozenset(contracts.SERIAL_SCRATCH.split())
 
 
-def block_proof(width, step, scale):
-    """Exhaustive lane arithmetic plus a solver check of the block bound.
+def read_trace(base, width, n, hit):
+    """Predict every Unicorn memory event independently of the candidate.
 
-    Every one of the 256 eight-lane comparison patterns is packed exactly as
-    pcmpeqw/pcmpeqd + packssdw + pmovmskb produce it: two adjacent bits per
-    lane. BSF of that mask is twice the first matching lane, and the shipped
-    SHR/ADD or LEA turns it into the stock element offset. The solver part
-    covers arbitrary 64-bit counts: a full block ends at or before the
-    declared end, and a non-full remainder is shorter than eight elements.
+    Unicorn 2.1.0 reports a MOVDQU as two consecutive eight-byte reads.
+    The first scalar probe is repeated in block zero on a probe miss.
     """
-    for pattern in range(256):
-        equal = [(pattern >> lane) & 1 for lane in range(8)]
-        mask = 0
-        for lane, hit in enumerate(equal):
-            if hit:
-                mask |= 3 << (2 * lane)
-        if not mask:
-            continue
-        first = min(lane for lane, hit in enumerate(equal) if hit)
-        bsf = (mask & -mask).bit_length() - 1
-        assert bsf == 2 * first, (pattern, bsf, first)
-        assert step * (bsf // 2) == step * first
-        for start in range(0, 4096, 7):
-            assert start * step + (bsf // 2) * step == (start + first) * step
-    from .fixed_predicates import Solver
-    solver = Solver()
-    domain = f"""
-    (reset) (set-logic QF_BV)
-    (declare-const n (_ BitVec 64))
-    (declare-const i (_ BitVec 64))
-    (assert (bvugt n (_ bv0 64)))
-    (assert (bvule n (_ bv2147483647 64)))
-    (assert (bvule i n))
-    (define-fun stride () (_ BitVec 64) (_ bv{step} 64))
-    (define-fun width () (_ BitVec 64) (_ bv{width} 64))
-    (define-fun end () (_ BitVec 64) (bvmul n stride))
-    (define-fun off () (_ BitVec 64) (bvmul i stride))
-    (define-fun block () (_ BitVec 64) (_ bv{8*step} 64))
-    """
-    claims = {
-        "full_block_inside": f"""
-        (assert (bvule (bvadd i (_ bv8 64)) n))
-        (assert (bvugt (bvmul (bvadd i (_ bv8 64)) width)
-                       (bvmul n width)))""",
-        "tail_shorter_than_block": f"""
-        (assert (bvult i n))
-        (assert (bvugt (bvadd i (_ bv8 64)) n))
-        (assert (bvuge (bvsub end off) block))""",
-        "block_start_inside": f"""
-        (assert (bvule (bvadd i (_ bv8 64)) n))
-        (assert (bvugt off end))""",
-    }
-    try:
-        result = {name: solver.run(solver.ctx, (domain + expr + " (check-sat)").encode())
-                  .decode().strip() for name, expr in claims.items()}
-    finally:
-        solver.close()
-    assert set(result.values()) == {"unsat"}, result
-    return dict(lanes=256, **result)
-
-
-def _footprint(trace):
-    return [(addr, addr + size) for kind, addr, size in trace if kind == uc.UC_MEM_READ]
-
-
-def _covered(ranges, lo, hi):
-    marks = bytearray(hi - lo)
-    for start, end in ranges:
-        for pos in range(max(start, lo), min(end, hi)):
-            marks[pos - lo] = 1
-    return all(marks)
+    last = base + n * width - 1
+    stop = hit + 1 if hit >= 0 else n
+    def scalar(i):
+        return (uc.UC_MEM_READ, base + i * width, width)
+    reads = []
+    cursor = 0
+    if n >= 8 and base >> 12 == last >> 12:
+        reads.append(scalar(0))
+        if hit == 0:
+            return reads
+        while cursor + 8 <= n:
+            start = base + cursor * width
+            reads.extend((uc.UC_MEM_READ, start + j, 8) for j in range(0, 8 * width, 8))
+            cursor += 8
+            if 0 <= hit < cursor:
+                return reads + [scalar(hit)]
+    return reads + [scalar(i) for i in range(cursor, stop)]
 
 
 def simd_cases():
@@ -123,87 +72,88 @@ def simd_cases():
                 yield n, readable, hit
 
 
-def simd_verify(stock, new, name, site, loop, reference, trial, rng):
+def simd_verify(stock, name, site, loop, reference, trial, rng, controls):
     _, entry, _, found, absent = site
-    for g in (reference, trial):
+    for g in (reference, trial, *controls.values()):
         g.enter = blocks.B + entry
         g.exits = [blocks.B + found, blocks.B + absent]
         g.uc.ctl_set_exits(g.exits)
     cmp = next(serial_vectors.dis.disasm(stock[entry:entry + 15], entry))
     src, needle = cmp.operands
     width = src.size
-    normal = faulted = 0
-    for n, readable, hit in simd_cases():
-        inside = width * (n - readable) + 3
-        for pad in (0, 1, 2, 3, inside):
-            state = blocks.registers(rng)
-            state["eflags"] |= rng.getrandbits(12) & 0x8D5
-            if needle.type == X86_OP_REG:
-                key = state[contracts.register(loop.key)] & ((1 << (width * 8)) - 1)
-            else:
-                key = needle.imm
-            base = blocks.END - pad - readable * width
-            state.update({loop.base: base, loop.limit: n * loop.step, loop.offset: 0})
-            # A range that stays inside the page is fully mapped, so fill
-            # the whole declared array. A crossing range fills only the
-            # readable prefix; the rest must fault before it is read.
-            count = n if pad >= width * (n - readable) else readable
-            values = b"".join((key if hit >= 0 and i in (hit, count - 1) else key ^ 1)
-                              .to_bytes(width, "little") for i in range(count))
-            expected = serial_vectors.run(reference, state, base, values)
-            actual = serial_vectors.run(trial, state, base, values)
-            if expected[0] is None:
-                assert actual == expected, (name, n, readable, hit, pad, "fault", actual, expected)
-                faulted += 1
-                continue
-            assert actual[0] == expected[0], (name, n, readable, hit, pad, "exit")
-            left = {k: v for k, v in expected[2].items() if k not in SCRATCH}
-            right = {k: v for k, v in actual[2].items() if k not in SCRATCH}
-            assert left == right, (name, n, readable, hit, pad,
-                                   {k: (left.get(k), right.get(k))
-                                    for k in set(left) | set(right) if left.get(k) != right.get(k)})
-            ranges = _footprint(actual[1])
-            lo, hi = base, base + n * width
-            assert all(lo <= start and end <= hi for start, end in ranges), (name, n, readable, hit, pad, ranges)
-            need = (hit + 1) * width if hit >= 0 else n * width
-            assert _covered(ranges, lo, lo + need), (name, n, readable, hit, pad, ranges)
-            normal += 1
-    return dict(width=width, step=loop.step, scale=loop.scale, normal=normal, faults=faulted)
 
-
-def scalar_verify(stock, new, name, site, loop, reference, trial, rng):
-    _, entry, _, found, absent = site
-    for g in (reference, trial):
-        g.enter = blocks.B + entry
-        g.exits = [blocks.B + found, blocks.B + absent]
-        g.uc.ctl_set_exits(g.exits)
-    cmp = next(serial_vectors.dis.disasm(stock[entry:entry + 15], entry))
-    src, needle = cmp.operands
-    width = src.size
-    completed = faulted = 0
-    for n, readable, hit, pad in serial_vectors.cases():
+    def compare(n, count, hits, pad, control=None):
         state = blocks.registers(rng)
         state["eflags"] |= rng.getrandbits(12) & 0x8D5
         if needle.type == X86_OP_REG:
             key = state[contracts.register(loop.key)] & ((1 << (width * 8)) - 1)
         else:
             key = needle.imm
-        base = blocks.END - pad - readable * width
+        base = blocks.END - pad - count * width
         state.update({loop.base: base, loop.limit: n * loop.step, loop.offset: 0})
-        values = b"".join((key if hit >= 0 and i in (hit, readable - 1) else key ^ 1)
-                          .to_bytes(width, "little") for i in range(readable))
+        values = b"".join((key if i in hits else key ^ 1).to_bytes(width, "little")
+                          for i in range(count))
         expected = serial_vectors.run(reference, state, base, values)
         actual = serial_vectors.run(trial, state, base, values)
-        assert expected == actual, (name, n, readable, hit, pad)
-        if expected[0] is None:
-            faulted += 1
+        detail = name, n, count, hits, pad
+        hit = min(hits, default=-1)
+        if count < n and hit < 0:
+            assert expected[0] is None and actual == expected, detail
+            return False
+        assert actual[0] == expected[0] == (found if hit >= 0 else absent), detail
+        assert {k: v for k, v in expected[2].items() if k not in SCRATCH} == {
+            k: v for k, v in actual[2].items() if k not in SCRATCH}, detail
+        if n < 8 or base >> 12 != (base + n * width - 1) >> 12:
+            # Unicorn reports two extra aligned reads for an unaligned
+            # operand spanning pages. Use the stock trace, including both.
+            assert actual[1] == expected[1], detail
         else:
-            completed += 1
-    return dict(width=width, step=loop.step, scale=loop.scale,
-                normal=completed, faults=faulted)
+            assert actual[1] == read_trace(base, width, n, hit), detail
+        if control:
+            wrong = serial_vectors.run(controls[control], state, base, values)
+            if control == "page":
+                assert wrong[0] is None and wrong[1][-1][0] == uc.UC_MEM_READ_UNMAPPED, detail
+            elif control == "order":
+                assert wrong[0] == found and wrong[2][loop.offset] != hit * loop.step, detail
+            else:
+                assert control == "flags" and wrong[:2] == actual[:2], detail
+                assert {k for k in actual[2] if actual[2][k] != wrong[2][k]} == {"eflags"}, detail
+        return True
+
+    normal = faulted = 0
+    for n, readable, hit in simd_cases():
+        missing = width * (n - readable)
+        for pad in (0, 1, 2, 3, missing + 3):
+            # Preserve the base as more of the declared range becomes mapped.
+            count = n if pad >= missing else readable
+            hits = {hit, count - 1} if hit >= 0 else set()
+            if compare(n, count, hits, pad - (count - readable) * width):
+                normal += 1
+            else:
+                faulted += 1
+
+    # Put every mask in block two, so bit zero cannot hit the scalar probe.
+    for pattern in range(256):
+        hits = {8 + j for j in range(8) if pattern & (1 << j)}
+        assert compare(16, 16, hits, 0)
+    # The page edge belongs to the last byte, not the exclusive end.
+    # Move a full page by one byte and the entire search must be scalar.
+    page = 4096 // width
+    for pad in (0, 1):
+        for hits in (set(), {1, page-1}, {page-1}):
+            assert compare(page, page, hits, pad)
+    for n in (8, 0x7fffffff):
+        assert not compare(n, 0, set(), 0)
+    assert compare(0x7fffffff, 8, {7}, 0)
+    assert compare(8, 2, {1}, 0, "page")
+    assert compare(8, 8, {2, 5}, 0, "order")
+    assert compare(8, 8, {3}, 0, "flags")
+    return dict(width=width, step=loop.step, scale=loop.scale, normal=normal, faults=faulted,
+                block_masks=256, page_edges=6, unreadable_first=2, maximum_count_hit=1,
+                dynamic_controls=sorted(controls))
 
 
-def simd_negatives(stock, new, name, site):
+def simd_negatives(stock, new, name, site, damaged, controls):
     """Damage each SIMD loop and require the shape verifier to reject it."""
     start = search.Reader(serial_vectors.dis, new, site[1]).target("jmp")
     seq = list(serial_vectors.dis.disasm(new[start:start + 256], start))
@@ -218,14 +168,27 @@ def simd_negatives(stock, new, name, site):
             changes[ins.address + ins.size - 1] = b"\x02"
         if ins.mnemonic == "cmp" and "ptr [" in ins.op_str:
             changes[ins.address + ins.modrm_offset - 1] = bytes([new[ins.address + ins.modrm_offset - 1] ^ 1])
-    assert changes, name
+    # Three independent guests. Only alter the current site's private code
+    # before its first execution. No mutant is ever written to disk.
+    page = next(i for i in code if i.mnemonic == "jne")
+    bsf = next(i for i in code if i.mnemonic == "bsf")
+    assert page.imm_size == 1 and bsf.bytes == bytes.fromhex("450fbcd2")
+    dynamic = {
+        "page": (page.address + page.imm_offset, b"\x00"),  # fall through on page change
+        "order": (bsf.address + 2, b"\xbd"),              # BSF -> BSR
+        "flags": (code[-1].address, serial_vectors.clobber_flags(code[-1])),
+    }
+    for kind, (pc, change) in dynamic.items():
+        controls[kind].uc.mem_write(blocks.B + pc, change)
+        changes[pc] = change
     for pc, change in changes.items():
-        damaged = bytearray(new)
         damaged[pc:pc + len(change)] = change
         try:
-            search.verify(serial_vectors.dis, stock, bytes(damaged), site, precise=True)
+            search.verify(serial_vectors.dis, stock, damaged, site, precise=True)
         except search.InvalidSearch:
             continue
+        finally:
+            damaged[pc:pc + len(change)] = new[pc:pc + len(change)]
         raise AssertionError((name, hex(pc), "accepted damaged SIMD loop"))
     return [hex(pc) for pc in changes]
 
@@ -235,37 +198,35 @@ def verify(stock, new):
     if not __debug__:
         raise RuntimeError("Assertions are required")
     assert build.digest(stock) == ORIGINAL and build.digest(new) == V17
-    assert contracts.SERIAL_SCRATCH == "r10 xmm0 xmm1 xmm2"
     scans = build.PRECISE_SCANS
     assert len(scans) == 36 and SIMD | SCALAR == set(scans) and not SIMD & SCALAR
     loops = {site[1]: search.verify(serial_vectors.dis, stock, new, site, precise=True)
              for site in scans.values()}
+    assert {name for name, site in scans.items() if loops[site[1]].simd} == SIMD
+    scalar = {name: site for name, site in scans.items() if name in SCALAR}
+    report, scalar_proofs = serial_vectors.scalar_sites(stock, new, scalar, loops, precise=True)
     reference, trial = serial_vectors.guest(stock, scans), serial_vectors.guest(new, scans)
+    controls = {k: serial_vectors.guest(new, scans) for k in ("page", "order", "flags")}
+    damaged = bytearray(new)
     rng = random.Random(27144646)
-    report, proofs, negatives = {}, {}, {}
+    proofs, negatives = {}, {}
     for name, site in scans.items():
+        if name not in SIMD:
+            continue
         loop = loops[site[1]]
-        if name in SIMD:
-            report[name] = simd_verify(stock, new, name, site, loop, reference, trial, rng)
-            shape = (loop.size, loop.step, loop.scale)
-            if shape not in proofs:
-                proofs[shape] = block_proof(*shape)
-            negatives[name] = simd_negatives(stock, new, name, site)
-        else:
-            report[name] = scalar_verify(stock, new, name, site, loop, reference, trial, rng)
-    assert set(proofs) == SHAPES, set(proofs)
-    edges = serial_vectors.incoming(stock, scans, loops)
-    updated = serial_vectors.incoming(new, scans)
-    # The cap_179 CMP immediate looks like a short branch in the original
-    # and disappears when the CMP is replaced by the redirect.
-    embedded = updated.pop("embedded")
-    assert updated == {k: v for k, v in edges.items() if k != "embedded"}
-    for pc in set(embedded) ^ set(edges["embedded"]):
-        assert any(a <= int(pc, 16) < b for _, a, b, _, _ in scans.values()), pc
-    edges["candidate_embedded"] = embedded
+        for image in (stock, new):
+            for pc in (loop.hit, loop.miss):
+                contracts.inspect(serial_vectors.dis, image, pc, contracts.SERIAL_SCRATCH, name)
+        negatives[name] = simd_negatives(stock, new, name, site, damaged, controls)
+        report[name] = simd_verify(stock, name, site, loop, reference, trial, rng, controls)
+        shape = (loop.size, loop.step, loop.scale)
+        if shape not in proofs:
+            proofs[shape] = block_proof(*shape)
+    assert set(proofs) == SHAPES and report.keys() == scans.keys()
+    edges = serial_vectors.entries(stock, new, scans, loops, precise=True)
     return dict(stock=ORIGINAL, candidate=V17, simd=sorted(SIMD), scalar=sorted(SCALAR),
                 sites=report, proofs={str(k): v for k, v in proofs.items()},
-                negative_sites=negatives, direct_entries=edges, scope=__doc__.strip())
+                scalar_proofs=scalar_proofs, negative_sites=negatives, direct_entries=edges, scope=__doc__.strip())
 
 
 if __name__ == "__main__":

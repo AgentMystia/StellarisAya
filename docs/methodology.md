@@ -35,7 +35,7 @@ Previous small-change trials capped sampling at eight pairs. Changes with mixed 
 
 ## Decisions after v17
 
-Keep v17 as a candidate. [Offline checks](../evidence/v17-scans.json) cover 35,266 normal and 1,724 fault cases at SIMD sites, 7,038 normal and 612 fault cases at scalar sites, and 129 negative controls.
+Keep v17 as a candidate. The [offline receipt](../evidence/proof-receipt-v17.json) covers a base matrix of 35,266 normal and 1,724 fault cases at SIMD sites and 7,038 normal and 612 fault cases at scalar sites. Additional tests include 4,608 block masks and page boundaries. The decoder rejected 327 mutations, with 90 differences also demonstrated in emulation.
 
 Using **all main-thread samples in the annual window**, libc accounts for 8,316 of 250,120 samples (3.32%) in the first save. Its largest symbol, memmove, has 1,092 (0.44%). In the second save, 337,813 samples include 59,997 in patch code (17.76%), 7,393 in the trigger loop (2.19%), 5,411 in scope dispatch (1.60%) and 10,265 in libc (3.04%).
 

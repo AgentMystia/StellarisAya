@@ -12,6 +12,8 @@ python aya.py verify "$GAME" --v17
 python aya.py build "$GAME" --v17
 ```
 
+Verification covers all 51 v17 edits. Add `--native-unwind` to the verify command to test the system unwinder. The [offline receipt](evidence/proof-receipt-v17.json) summarizes search proofs, comparisons with stock, caller checks and historical counterexamples. The [technical report](docs/v17.md#induction-for-arbitrary-lengths) explains the memory and lifetime assumptions.
+
 Earlier work covers [ordered writes](docs/ordered.md), [overlap checks](docs/v11.md), [stack aliasing](docs/v11s.md) and [v13 function contracts](docs/v13.zh-CN.md). The following charts, output digest and default commands describe v9.
 
 ## Default version (v9)

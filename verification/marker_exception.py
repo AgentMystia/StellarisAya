@@ -675,7 +675,7 @@ def native(stock,product):
                 trial.seek(offset)
                 trial.write(b"\x80\0")
             check(subprocess.run(["./runner"],cwd=path).returncode==5,"unnoticed missing cleanup")
-    return {"original":21,{"ordered":"v10","v11":"v11","v11s":"v11s"}.get(label,"v9"):21,
+    return {"original":21,{"ordered":"v10","release":"v9"}.get(label,label):21,
             "omitted_pad_detected":2}
 
 

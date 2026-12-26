@@ -1,0 +1,54 @@
+{
+ "build": 27144646,
+ "candidate": "8e2d16ff1b72945fb75221fda0e12a5b9ee439e89b80c49810fffe710930d244",
+ "count": 8192,
+ "coverage": {
+  "block_masks": 4608,
+  "copies": 571,
+  "dynamic_controls": 90,
+  "faults": 2336,
+  "getter_prefixes": 386,
+  "marker_schedules": {
+   "blocks": 180,
+   "pairs": 168,
+   "v9_text_differences": 42
+  },
+  "maximum_count_hit": 18,
+  "normal": 42304,
+  "other": 15,
+  "page_edges": 108,
+  "protected_stores_and_loads": 17,
+  "search_mutations": 327,
+  "search_obligations": {
+   "sat": 13,
+   "unsat": 43
+  },
+  "searches": 36,
+  "shared": [
+   "country_prefix",
+   "country_rolls",
+   "coupled_flags",
+   "decision_effects",
+   "hint_reads",
+   "negated_logic",
+   "random_contract",
+   "vector_lifetime",
+   "weight_cases"
+  ],
+  "unreadable_first": 36,
+  "v12u_first_match": 16
+ },
+ "evidence": {
+  "v17-first_match.json": "9189df28e66f1e3befcb96e7f18cb75ce60f768c941838610997ad2db1643944",
+  "v17-future.json": "c962fca460a7f5e7656bee446ea904d860d7495357e7b24abb8055ea8791811b",
+  "v17-scans.json": "d807475b992368fba34575aa98d80f98f97930e0df2cc1322b082779001ccef0",
+  "v17-stores.json": "029c20eec2693d63ac3987ae298fba34199399bbe03fe29411a8bf2e9a9edc0d",
+  "v17-suite.json": "deba4bcec6f41e46b940406aed5fabc46ceb2278b784f0daa14f26ca11e39938",
+  "v17-visibility.json": "2ea2057fc83301eec6727944639b0a340fe34b17363c50144f96468bdf17b136"
+ },
+ "native_unwind": true,
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "scope": "Offline checks on the linked ELF under the documented function contracts. Normal and fault counts exclude the separately reported SIMD extensions. No live release decision or universal scheduling claim.",
+ "seed": 462202612,
+ "sites": 51
+}

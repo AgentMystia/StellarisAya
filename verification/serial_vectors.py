@@ -229,6 +229,13 @@ def cases():
                 yield n,readable,readable-1,0
 
 
+def clobber_flags(restore):
+    """Replace LEA by an equal-size ADD, preserving the limit but losing CMP flags."""
+    assert restore.mnemonic=="lea" and restore.size==4
+    assert restore.bytes[0] in (0x48,0x4d) and restore.bytes[1]==0x8d
+    return bytes([restore.bytes[0]&0x49,0x83,0xc0|(restore.bytes[2]&7),restore.bytes[3]])
+
+
 def negatives(stock,new,scans,*,precise=False):
     changed = bytearray(new)
     mutations = {}
@@ -242,11 +249,8 @@ def negatives(stock,new,scans,*,precise=False):
         back = next(i for i in code if i.mnemonic=="jbe")
         backstop = next(i for i in code if i.mnemonic=="jb")
         restore = code[-1]
-        assert restore.mnemonic=="lea" and restore.size==4 and len(checks)==9
-        # A same-size ADD restores the same limit, but destroys CMP flags.
-        # Keep REX.B on the ship sites whose limit is R9 or R11.
-        assert restore.bytes[0] in (0x48,0x4d) and restore.bytes[1]==0x8d
-        wrong = bytes([restore.bytes[0]&0x49,0x83,0xc0|(restore.bytes[2]&7),restore.bytes[3]])
+        assert len(checks)==9
+        wrong = clobber_flags(restore)
         # Replace a word/dword CMP by a byte CMP in the same addressing mode.
         byte_op = checks[2].address + checks[2].modrm_offset - 1
         narrow = {0x39:0x38,0x81:0x80,0x83:0x80}[new[byte_op]]
@@ -287,10 +291,19 @@ def verify(stock,new,*,precise=False):
     assert len(scans)==(36 if precise else 20)
     if precise:
         assert scans==build.SERIAL_SCANS | {name:build.SITES[name] for name in blocks.ARG}
-        elf = ELFFile(io.BytesIO(new))
-        sections = [elf.get_section_by_name(name) for name in (".text.sre",".text.aya")]
     loops = {site[1]:search.verify(dis,stock,new,site,precise=precise) for site in scans.values()}
     assert len(loops)==len(scans)
+    report, proofs = scalar_sites(stock, new, scans, loops, precise=precise)
+    assert set(proofs)=={"2/1","4/1","4/4"} and report.keys()==scans.keys()
+    edges = entries(stock, new, scans, loops, precise=precise)
+    return dict(stock=ORIGINAL,candidate=digest,sites=report,bounds=proofs,direct_entries=edges,scope=__doc__.strip())
+
+
+def scalar_sites(stock, new, scans, loops, *, precise):
+    """Exercise just the decoded scalar sites, including both dynamic controls."""
+    if precise:
+        elf = ELFFile(io.BytesIO(new))
+        sections = [elf.get_section_by_name(name) for name in (".text.sre",".text.aya")]
     reference,trial = guest(stock,scans),guest(new,scans)
     altered,mutations = negatives(stock,new,scans,precise=precise)
     rng = random.Random(27144646)
@@ -354,7 +367,11 @@ def verify(stock,new,*,precise=False):
             section, = (s.name for s in sections if s["sh_addr"]<=body<s["sh_addr"]+s.data_size)
             report[name].update(body=hex(body),section=section)
             report[name]["early_read"] = early
-    assert set(proofs)=={"2/1","4/1","4/4"} and report.keys()==scans.keys()
+    return report, proofs
+
+
+def entries(stock, new, scans, loops, *, precise):
+    """Check entries of the entire image, including the other fifteen edits."""
     others = None
     if precise:
         others = {k:s for k,s in build.SITES.items()
@@ -374,7 +391,7 @@ def verify(stock,new,*,precise=False):
         edges["candidate_embedded"] = embedded
     else:
         assert edges==updated
-    return dict(stock=ORIGINAL,candidate=digest,sites=report,bounds=proofs,direct_entries=edges,scope=__doc__.strip())
+    return edges
 
 
 if __name__=="__main__":
