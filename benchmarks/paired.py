@@ -6,17 +6,22 @@ import re
 from statistics import median
 from zipfile import ZipFile
 
-from .annual import IMAGES, PROFILE, timings
+from .annual import IMAGES, LOGS, PROFILE, timings
 from .snapshots import digest, read_save
 
 STAMP = re.compile(rb"^\[\d\d:\d\d:\d\d\]")
 
 
-def logs(profile):
+def logs(profile, *, interval=None):
     """Retain ordering and every byte except the wall-clock prefix and EOL."""
     reports = {}
-    for name in ("game", "error", "event_data", "ai"):
+    for name in LOGS:
         raw = (profile / "logs" / f"{name}.log").read_bytes()
+        if interval is not None:
+            before, after = ((interval / t / f"{name}.log").read_bytes() for t in ("before", "after"))
+            if not raw.startswith(after) or not after.startswith(before):
+                raise ValueError(f"{name}.log is not append-only in {interval.name}")
+            raw = after[len(before):]
         lines = [STAMP.sub(b"", line) for line in raw.splitlines()
                  if b"Performance run took" not in line]
         reports[name] = dict(lines=len(lines), sha256=digest(b"\n".join(lines)))
@@ -67,8 +72,11 @@ def observation(run, version):
     system = (profile / "logs/system.log").read_bytes()
     renderer, = re.findall(rb"^OpenGL Renderer: (.+?)[\r]*$", system, re.M)
     settings["renderer"] = renderer.decode()
-    return dict(id=run.name, image=image, inputs=settings, seconds=seconds(line),
-                cgroup=cgroup(run), start=start, end=end, autosaves=auto, logs=logs(profile))
+    row = dict(id=run.name, image=image, inputs=settings, seconds=seconds(line),
+               cgroup=cgroup(run), start=start, end=end, autosaves=auto, logs=logs(profile))
+    if (run / "before").exists() or (run / "after").exists():
+        row["annual_logs"] = logs(profile, interval=run)
+    return row
 
 
 def pairs(rows):
@@ -79,9 +87,13 @@ def pairs(rows):
     if rows[0]["image"] != rows[3]["image"] or rows[1]["image"] != rows[2]["image"]:
         raise ValueError("unexpected order")
     out = []
+    fields = ["inputs", "start", "autosaves", "end", "logs"]
+    if any("annual_logs" in row for row in rows):
+        if not all("annual_logs" in row for row in rows):
+            raise ValueError("missing annual log interval")
+        fields.append("annual_logs")
     for baseline, trial in ((rows[0], rows[1]), (rows[3], rows[2])):
-        different = [k for k in ("inputs", "start", "autosaves", "end", "logs")
-                     if baseline[k] != trial[k]]
+        different = [k for k in fields if baseline[k] != trial[k]]
         change = None
         if "inputs" not in different:
             change = 100 * (trial["seconds"] / baseline["seconds"] - 1)

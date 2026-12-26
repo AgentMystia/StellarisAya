@@ -103,8 +103,10 @@ def verify(folder, raw, *, ordered=False, v11=False):
             options.add("simd_scans")
         if v11 in patcher.SINGLE_PASS_BUILDS:
             options.add("single_pass")
-        if v11 == "v19":
+        if v11 in ("v19", "v20"):
             options.add("ordered_flag")
+        if v11 == "v20":
+            options.add("quad_scans")
         assert set(man["options"]) == options
     elif ordered:
         assert set(man["options"]) == build.ORDERED
@@ -170,6 +172,8 @@ def verify(folder, raw, *, ordered=False, v11=False):
         if name not in contracts.PER_SITE and kind not in contracts.SCRATCH:
             loop = search.verify(dis, raw, actual, sites[name], precise=precise)
             assert loop.simd == simd, name
+            quad = v11 == "v20" and name in contracts.simd_sites("v19")
+            assert loop.lanes == (4 if quad else 8), name
             assert loop.single_pass == (simd and v11 in patcher.SINGLE_PASS_BUILDS), name
             search.verify_entry(dis.disasm(raw[lo:hi], lo), a, loop)
         site = ("serial_scans", *sites[name][1:]) if precise and name in build.PRECISE_SCANS else sites[name]

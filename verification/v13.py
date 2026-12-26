@@ -2,7 +2,7 @@
 from random import Random
 import unicorn as uc
 
-from patcher import ORIGINAL, V12U, RESEARCH, SIMD_BUILDS, build
+from patcher import ORIGINAL, V12U, RESEARCH, V17_BUILDS, build
 from . import blocks, future_rows, serial_vectors, store_contract, visibility_contract, v11_suite
 
 
@@ -48,7 +48,7 @@ def verify(stock, baseline, ordered, previous, stack, prior, new, *, version="v1
     assert [build.digest(x) for x in (stock,prior,new)]==[ORIGINAL,V12U,candidate]
     suite = v11_suite.verify(stock,baseline,ordered,new,previous=previous,
                              current=True,serial=True,precise_version=version)
-    if version in SIMD_BUILDS:
+    if version in V17_BUILDS:
         from . import v17
         scans = v17.verify(stock, new, version=version)
     else:

@@ -2,17 +2,17 @@
 
 [简体中文](README.zh-CN.md) · [v17 results](docs/v17.md) · [Development method](docs/methodology.md) · [v9 engineering](docs/engineering.md) · [v9 benchmarks](benchmarks/README.md)
 
-**v19 is the latest research build. The installer still defaults to v9.** [v19](docs/v19.zh-CN.md) restores ordered reads in the global flag predicate after a move-and-append counterexample in [v18](docs/v18.zh-CN.md). The other 17 SIMD searches consume the initial probe once. The [v17 results](docs/v17.md) apply only to that earlier image. Performance under normal scheduling and long-run equivalence for every DLC configuration remain open.
+**v20 is the current research build. The installer still defaults to v9.** [v20](docs/v20.zh-CN.md) restores original-width, ordered reads at all 36 search sites. It replaces the last 17 wide searches in [v19](docs/v19.zh-CN.md) with four-way scalar loops. New tests exercise intervening writes. The [v17 timing data](docs/v17.md) and [v18 cloud observations](benchmarks/live.zh-CN.md) apply only to those images. Equivalence across whole games and all DLC sets remains open.
 
 After [setup](#build-and-verify), run these commands from the directory containing `aya.py`. The first recomputes the published measurements. The others use your own Linux executable without installing or launching it.
 
 ```bash
 python -m benchmarks.v17
-python aya.py verify "$GAME" --v19
-python aya.py build "$GAME" --v19
+python aya.py verify "$GAME" --v20
+python aya.py build "$GAME" --v20
 ```
 
-Verification covers all 51 v19 edits. Add `--native-unwind` to the verify command to test the system unwinder. The [offline receipt](evidence/proof-receipt-v19.json) summarizes search proofs, comparisons with stock, caller checks and historical counterexamples. The [technical report](docs/v17.md#induction-for-arbitrary-lengths) explains the original memory and lifetime assumptions.
+Verification covers all 51 v20 edits. Add `--native-unwind` to the verify command to test the system unwinder. The [offline receipt](evidence/proof-receipt-v20.json) summarizes search proofs, comparisons with stock, caller checks and historical counterexamples. The [technical report](docs/v17.md#induction-for-arbitrary-lengths) explains the original memory and lifetime assumptions.
 
 Earlier work covers [ordered writes](docs/ordered.md), [overlap checks](docs/v11.md), [stack aliasing](docs/v11s.md) and [v13 function contracts](docs/v13.zh-CN.md). The following charts, output digest and default commands describe v9.
 

@@ -359,7 +359,7 @@ lookup_flag:
 
 #ifdef SERIAL_SCANS
 /* Current row only. After the initial bound check, end holds the last
-   start offset with eight complete elements available. Every compare
+   start offset with a complete group available. Each scalar compare
    branches immediately on a match, including in the partial tail.
    Restore both original cursors with LEA, preserving the successful
    CMP's flags. A miss retains the native CMP end,off flags. */
@@ -480,19 +480,29 @@ lookup_\site:
     jmp \site\()_hit
 .else
 #endif
-    cmp \end, 8*\step
+    /* Four ordered comparisons replace each previously wide site in
+       v20. The existing ordered sites retain their eight-way unroll. */
+    .set .Llanes_\site, 8
+#ifdef QUAD_SCANS
+    .if \simd
+        .set .Llanes_\site, 4
+    .endif
+#endif
+    cmp \end, .Llanes_\site*\step
     jb 7f
-    sub \end, 8*\step
+    sub \end, .Llanes_\site*\step
     .p2align 4
 6:
     .irp lane,0,1,2,3,4,5,6,7
+    .if \lane < .Llanes_\site
         cmp \size ptr [\base + \off*\scale + \lane*\scale*\step], \key
         je .Lfound_\site\()_\lane
+    .endif
     .endr
-    add \off, 8*\step
+    add \off, .Llanes_\site*\step
     cmp \off, \end
     jbe 6b
-    lea \end, [\end+8*\step]
+    lea \end, [\end+.Llanes_\site*\step]
     cmp \end, \off
     je \site\()_miss
 7:
@@ -503,13 +513,15 @@ lookup_\site:
     jne 7b
     jmp \site\()_miss
     .irp lane,7,6,5,4,3,2,1
+    .if \lane < .Llanes_\site
 .Lfound_\site\()_\lane:
         lea \off, [\off+\lane*\step]
         jmp 8f
+    .endif
     .endr
 .Lfound_\site\()_0:
 8:
-    lea \end, [\end+8*\step]
+    lea \end, [\end+.Llanes_\site*\step]
     jmp \site\()_hit
 #ifdef SIMD_SCANS
 .endif

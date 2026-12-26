@@ -10,7 +10,7 @@ import json
 
 import unicorn as uc
 
-from patcher import ORIGINAL, RELEASE, V17, V18, V19, build
+from patcher import ORIGINAL, RELEASE, V17, V18, V19, V20, build
 from . import marker_visibility as marker, ordered_delta, search, serial_vectors
 
 PREFIXES = (0, 7, 8, 9, 15, 16, 17)
@@ -18,22 +18,26 @@ MERGES = {100000: "combine", 200000: "scale"}
 
 
 def block_entries(stock, new):
-    """Identify the first wide load of each decoded eight-key block."""
+    """Identify the first data load of each decoded complete block."""
     dis = serial_vectors.dis
     for scale, name in MERGES.items():
         site = build.SITES[name]
-        assert search.verify(dis, stock, new, site, precise=True).simd
+        loop = search.verify(dis, stock, new, site, precise=True)
         entry = search.Reader(dis, new, site[1]).target("jmp")
-        load = next(i for i in dis.disasm(new[entry:entry+128], entry) if i.mnemonic == "movdqu")
-        assert load.op_str.startswith("xmm1, ")
-        yield scale, marker.obs.BASE + load.address
+        body = dis.disasm(new[entry:entry+128], entry)
+        if loop.simd:
+            load = next(i for i in body if i.mnemonic == "movdqu")
+            assert load.op_str.startswith("xmm1, ")
+        else:
+            load = next(i for i in body if i.mnemonic == "cmp" and i.op_str == loop.comparison)
+        yield scale, marker.obs.BASE + load.address, loop
 
 
 def verify(stock, v9, new):
     images = (stock, v9, new)
     assert list(map(build.digest, images[:2])) == [ORIGINAL, RELEASE]
     candidate = build.digest(new)
-    assert candidate in (V17, V18, V19)
+    assert candidate in (V17, V18, V19, V20)
     ordered_delta.markers(*images)
     machines = [marker.Schedule(image) for image in images]
     visited = []
@@ -41,7 +45,9 @@ def verify(stock, v9, new):
     def visit(vm, pc, size, scale):
         visited.append(scale)
 
-    for scale, pc in block_entries(stock, new):
+    loops = {}
+    for scale, pc, loop in block_entries(stock, new):
+        loops[scale] = loop
         machines[-1].u.hook_add(uc.UC_HOOK_CODE, visit, scale, begin=pc, end=pc)
 
     rows = []
@@ -59,7 +65,8 @@ def verify(stock, v9, new):
                     marker.validate(ref, old, mode)
                     assert actual == ref, (prefix, scale, index, mode)
                     count = prefix + int(mode == "existing_key")
-                    blocks_expected = max(0, count - int(candidate != V17)) // 8
+                    loop = loops[scale]
+                    blocks_expected = max(0, count - int(loop.single_pass)) // loop.lanes
                     assert visited == [scale] * blocks_expected, (prefix, scale, mode, visited)
                     blocks += len(visited)
                     differences += old["late"]["text"] != ref["late"]["text"]

@@ -72,6 +72,7 @@ class Loop:
     size: int = 4
     simd: bool = False
     single_pass: bool = False
+    lanes: int = 8
 
     @property
     def word(self):
@@ -196,14 +197,14 @@ def block(reader, loop, count, packed, scalar):
 
 
 def serial_loop(dis, raw, image, site):
-    """Match the eight scalar comparisons and every exit to the stock loop.
+    """Match the scalar comparisons and every exit to the stock loop.
 
     verify_entry establishes offset zero and a positive 32-bit element count
     (scaled by four for byte cursors). Subtraction after JB cannot wrap. At
-    each block start off <= end - 8*step, so each of the eight comparisons
+    each block start off <= end - lanes*step, so each comparison
     reads one in-range element. Taken JE edges stop before the next load.
     LEA restores both cursor values without changing CMP flags. The only
-    paths out after eight misses compare the restored limit with the new
+    paths out after a block of misses compare the restored limit with the new
     offset or resume the original one-at-a-time suffix.
     """
     _, entry, end_site, hit, miss = site
@@ -232,18 +233,20 @@ def serial_loop(dis, raw, image, site):
     r = Reader(dis, image, start)
     def val(i):
         return str(i) if i < 10 else hex(i)
-    width = val(step * 8)
+    lanes = 4 if r.peek().op_str == f"{end}, {val(step * 4)}" else 8
+    width = val(step * lanes)
     single_pass = r.peek().op_str == f"{end}, {val(step * 9)}"
-    r.take("cmp", f"{end}, {val(step * (9 if single_pass else 8))}")
+    r.take("cmp", f"{end}, {val(step * (9 if single_pass else lanes))}")
     tail = r.target("jb")
     if r.peek().mnemonic == "lea" and r.peek().op_str.split(",")[0].strip() == "r10":
+        require(lanes == 8, "unexpected vector width")
         return serial_simd_body(r, replace(loop, single_pass=single_pass), tail, width)
     require(not single_pass, "unexpected scalar threshold")
     r.take("sub", f"{end}, {width}")
     r.align()
     top = r.pc
     found = []
-    for lane in range(8):
+    for lane in range(lanes):
         extra = f" + {val(src.size * lane)}" if lane else ""
         op = r.take("cmp", first.op_str.replace("]", extra + "]"))
         require(op.addr_size == 8 and op.operands[0].size == src.size
@@ -258,14 +261,14 @@ def serial_loop(dis, raw, image, site):
     r.target("je", miss)
     require(tail == r.pc, "serial tail")
     loop.scalar(r)
-    for lane in range(7, 0, -1):
+    for lane in range(lanes-1, 0, -1):
         require(found[lane] == r.pc, "serial hit", lane)
         r.take("lea", f"{off}, [{off} + {val(lane * step)}]")
         r.target("jmp", found[0])
     require(found[0] == r.pc, "serial first hit")
     r.take("lea", restore)
     r.target("jmp", hit)
-    return loop
+    return replace(loop, lanes=lanes)
 
 
 def serial_simd_body(r, loop, tail, width):

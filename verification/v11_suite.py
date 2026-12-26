@@ -15,7 +15,7 @@ import unicorn as uc
 
 if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from patcher import ORDERED, ORIGINAL, RELEASE, V11, V11S, PRECISE_BUILDS, SIMD_BUILDS
+from patcher import ORDERED, ORIGINAL, RELEASE, V11, V11S, PRECISE_BUILDS, V17_BUILDS
 from verification import (blocks, header_exclusion, ordered_copy, ordered_suite,
                           stream_overlay, v11_filter)
 from verification.blocks import B, END, HEAP, SP, q, Guest
@@ -359,7 +359,7 @@ def verify(stock, v9, v10, new, *, previous=None, current=False, serial=False,
     images = [blocks.patch.digest(x) for x in (stock, v9, v10, new)]
     check(images == [ORIGINAL, RELEASE, ORDERED, ordered_suite.ordered_delta.candidate_hash(version)], "input versions")
     extra = {}
-    if version in SIMD_BUILDS:
+    if version in V17_BUILDS:
         from verification import v17_markers
         extra["marker_schedules"] = v17_markers.verify(stock, v9, new)
     if previous is not None:

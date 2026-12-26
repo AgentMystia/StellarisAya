@@ -1,4 +1,4 @@
-"""Rebuild a SIMD image and write the offline reports and receipt under build/VERSION."""
+"""Rebuild a v17-family image and write the offline reports under build/VERSION."""
 
 import argparse
 from hashlib import sha256
@@ -6,12 +6,12 @@ import json
 from pathlib import Path
 
 import aya
-from patcher import ORIGINAL, RESEARCH, SINGLE_PASS_BUILDS, SIMD_BUILDS
+from patcher import ORIGINAL, RESEARCH, V17_BUILDS
 from .contracts import SERIAL_SIMD
 
 COUNT, SEED = 8192, 462202612
 PARTS = ("suite", "scans", "first_match", "future", "stores", "visibility")
-IMAGES = {v: RESEARCH[v] for v in sorted(SIMD_BUILDS)}
+IMAGES = {v: RESEARCH[v] for v in sorted(V17_BUILDS)}
 
 
 def coverage(result, version="v17"):
@@ -47,12 +47,12 @@ def coverage(result, version="v17"):
         protected_stores_and_loads=sum(len(rows) - 1 for rows in result["stores"]["prefixes"].values()),
         v12u_first_match=len(result["first_match"]),
     )
-    if version in SINGLE_PASS_BUILDS:
+    if version != "v17":
         cases = result["interference"]
         assert set(cases) == SERIAL_SIMD
         counts["v17_interference"] = {key: sum(row[key] for row in cases.values())
                                      for key in ("controls", "changed_exit", "changed_flags")}
-    if version == "v19":
+    if version in ("v19", "v20"):
         groups = list(scans["ordered_reads"].values())
         assert sorted(site for group in groups for site in group["sites"]) == scans["scalar"]
         counts["ordered_reads"] = {
@@ -67,7 +67,7 @@ def encode(data):
 
 def write(result, folder, version="v17"):
     counts = coverage(result, version)
-    parts = PARTS + ("interference",) if version in SINGLE_PASS_BUILDS else PARTS
+    parts = PARTS + ("interference",) if version != "v17" else PARTS
     files = {f"{version}-{part}.json": encode(result[part]) for part in parts}
     receipt = dict(
         build=27144646, original=ORIGINAL, candidate=IMAGES[version], count=COUNT, seed=SEED,

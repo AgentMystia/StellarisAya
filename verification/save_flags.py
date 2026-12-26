@@ -12,7 +12,7 @@ import struct
 from unicorn import x86_const as reg
 
 from benchmarks.snapshots import digest, indexed, read_save
-from patcher import ORIGINAL, RELEASE, V17, V18, V19
+from patcher import ORIGINAL, RELEASE, V17, V18, V19, V20
 from . import decision_effects_paths as paths, random_event_fixture as sim
 
 
@@ -64,12 +64,14 @@ def run(stock, image, tables, queries):
         return traces
 
 
-def replay(stock, products, rows, *, v19=False):
+def replay(stock, products, rows):
     images = dict(stock=stock, **products)
     identities = {k: digest(v) for k, v in images.items()}
     expected = dict(stock=ORIGINAL, v9=RELEASE, v17=V17, v18=V18)
-    if v19:
+    if "v19" in products:
         expected["v19"] = V19
+    if "v20" in products:
+        expected["v20"] = V20
     if identities != expected:
         raise ValueError("unexpected input images")
     tables, queries = encode(rows)
@@ -91,11 +93,14 @@ if __name__ == "__main__":
     parser.add_argument("saves", type=Path)
     parser.add_argument("--extra", type=Path, action="append", default=[])
     parser.add_argument("--v19", action="store_true", help="include the ordered flag reader")
+    parser.add_argument("--v20", action="store_true", help="include v19 and the four-way candidate")
     args = parser.parse_args()
     folder = Path(__file__).resolve().parents[1] / "build"
     versions = ["v9", "v17", "v18"]
-    if args.v19:
+    if args.v19 or args.v20:
         versions.append("v19")
+    if args.v20:
+        versions.append("v20")
     products = {v: (folder / v / "stellaris").read_bytes() for v in versions}
     rows = [*indexed(args.saves), *map(read_save, args.extra)]
-    print(json.dumps(replay(args.game.read_bytes(), products, rows, v19=args.v19), indent=1, sort_keys=True))
+    print(json.dumps(replay(args.game.read_bytes(), products, rows), indent=1, sort_keys=True))

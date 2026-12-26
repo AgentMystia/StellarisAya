@@ -9,22 +9,24 @@ from random import Random
 
 import unicorn as uc
 
-from patcher import ORIGINAL, V17, V18, V19, build
+from patcher import ORIGINAL, V17, V18, V19, V20, build
 from . import blocks, contracts, search, serial_vectors
 
 
-def observe(machine, site, state, base, values, lane, replacement):
+def observe(machine, site, state, base, values, cut, replacement, *, destination=None):
+    """Publish replacement after the first read containing byte offset cut."""
     _, entry, _, hit, miss = site
     machine.enter = blocks.B + entry
     machine.exits = [blocks.B + pc for pc in (hit, miss)]
     machine.uc.ctl_set_exits(machine.exits)
-    target = base + lane * len(replacement)
+    target = base + cut
+    address = target if destination is None else base + destination
     written = False
 
     def after_read(vm, pc, size, _):
         nonlocal written
         if not written and any(addr <= target < addr + n for _, addr, n in machine.trace):
-            vm.mem_write(target, replacement)
+            vm.mem_write(address, replacement)
             written = True
 
     hook = machine.uc.hook_add(uc.UC_HOOK_CODE, after_read)
@@ -41,7 +43,7 @@ def observe(machine, site, state, base, values, lane, replacement):
 def compare(stock, previous, candidate=None):
     """Insert at the missed probe, or erase a hit before a possible re-read."""
     assert (build.digest(stock), build.digest(previous)) == (ORIGINAL, V17)
-    assert candidate is None or build.digest(candidate) in (V18, V19)
+    assert candidate is None or build.digest(candidate) in (V18, V19, V20)
     images = (stock, previous) if candidate is None else (stock, previous, candidate)
     scans = {name: build.PRECISE_SCANS[name] for name in sorted(contracts.SERIAL_SIMD)}
     machines = [serial_vectors.guest(image, scans) for image in images]
@@ -64,7 +66,7 @@ def compare(stock, previous, candidate=None):
                 for change in (False, True):
                     replacement = (other if erase else key) if change else values[lane]
                     ref, old, *actual = [
-                        observe(g, site, state, base, b"".join(values), lane, replacement)
+                        observe(g, site, state, base, b"".join(values), lane * loop.size, replacement)
                         for g in machines
                     ]
                     assert ref[0] == (loop.hit if erase else loop.miss)

@@ -81,7 +81,8 @@ class TestSwap(unittest.TestCase):
                                   ("v12", (aya.V12_OUTPUT, aya.V12)),
                                   ("v12u", (aya.V12U_OUTPUT, aya.V12U)),
                                   ("v18", (aya.V18_OUTPUT, aya.patcher.V18)),
-                                  ("v19", (aya.V19_OUTPUT, aya.patcher.V19))):
+                                  ("v19", (aya.V19_OUTPUT, aya.patcher.V19)),
+                                  ("v20", (aya.V20_OUTPUT, aya.patcher.V20))):
             self.assertEqual(aya._variant(False, variant)[:2], expected)
             with self.assertRaisesRegex(ValueError,"isolated"):
                 aya.switch("install", self.installed, v11=variant)

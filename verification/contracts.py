@@ -23,6 +23,8 @@ SERIAL_SIMD = {
 
 
 def simd_sites(version):
+    if version == "v20":
+        return set()
     return SERIAL_SIMD - {"flag"} if version == "v19" else SERIAL_SIMD
 
 

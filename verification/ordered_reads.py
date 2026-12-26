@@ -9,10 +9,10 @@ is inferred from this model.
 from .fixed_predicates import Solver
 
 
-def induction(size, step):
+def induction(size, step, lanes=8):
     """Relate a stock element index to the candidate's register and lane."""
-    if (size, step) not in {(2, 1), (4, 1), (4, 4)}:
-        raise ValueError((size, step))
+    if (size, step) not in {(2, 1), (4, 1), (4, 4)} or lanes not in (4, 8):
+        raise ValueError((size, step, lanes))
     bits = 8 * size
     model = f"""
     (reset) (set-logic QF_AUFBV)
@@ -31,14 +31,14 @@ def induction(size, step):
     (define-fun stride () U (_ bv{step} 64))
     (define-fun width () U (_ bv{size} 64))
     (define-fun scale () U (_ bv{size//step} 64))
-    (define-fun block () U (_ bv{8*step} 64))
+    (define-fun block () U (_ bv{lanes*step} 64))
     (define-fun end () U (bvmul n stride))
     (define-fun last () U (bvsub end block))
     (assert (and (bvugt n zero) (bvule n (_ bv2147483647 64))))
     (define-fun related ((k U) (p U) (j U) (g Bool)) Bool
         (and (bvult k n)
              (= (bvmul k stride) (bvadd p (bvmul j stride)))
-             (ite g (and (bvuge end block) (bvule p last) (bvult j (_ bv8 64)))
+             (ite g (and (bvuge end block) (bvule p last) (bvult j (_ bv{lanes} 64)))
                     (and (= j zero) (bvult (bvsub end p) block)))))
     (define-fun inv () Bool (related i off lane group))
     (define-fun a () U (bvadd base (bvmul i width)))
@@ -49,7 +49,7 @@ def induction(size, step):
     (define-fun limit () U (ite group last end))
     (define-fun restored () U (ite group (bvadd limit block) limit))
     (define-fun next () U (bvadd i one))
-    (define-fun inside () Bool (and group (bvult lane (_ bv7 64))))
+    (define-fun inside () Bool (and group (bvult lane (_ bv{lanes-1} 64))))
     (define-fun off2 () U (ite inside off (bvadd off (ite group block stride))))
     (define-fun lane2 () U (ite inside (bvadd lane one) zero))
     (define-fun group2 () Bool (or inside (and group (bvule off2 limit))))
@@ -91,6 +91,7 @@ def verify(loops):
     shapes = {}
     for name, loop in loops.items():
         if not loop.simd:
-            shapes.setdefault((loop.size, loop.step), []).append(name)
-    return {f"{width}/{step}": dict(sites=sorted(names), obligations=induction(width, step))
-            for (width, step), names in sorted(shapes.items())}
+            shape = (loop.size, loop.step) if loop.lanes == 8 else (loop.size, loop.step, loop.lanes)
+            shapes.setdefault(shape, []).append(name)
+    return {"/".join(map(str, shape)): dict(sites=sorted(names), obligations=induction(*shape))
+            for shape, names in sorted(shapes.items())}

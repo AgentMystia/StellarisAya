@@ -1,0 +1,393 @@
+{
+ "all_median_pct": -13.55618970258654,
+ "all_pairs": 2,
+ "baseline": {
+  "median_seconds": 674.9685,
+  "range_pct": 10.408337574271993,
+  "slowest_seconds": 710.095
+ },
+ "matched_median_pct": null,
+ "matched_pairs": 0,
+ "pairs": [
+  {
+   "baseline": "stock1",
+   "differences": [
+    "logs"
+   ],
+   "time_change_pct": -13.812377217132921,
+   "trial": "v18a"
+  },
+  {
+   "baseline": "stock2",
+   "differences": [
+    "logs"
+   ],
+   "time_change_pct": -13.30000218804016,
+   "trial": "v18b"
+  }
+ ],
+ "runs": [
+  {
+   "autosaves": {
+    "autosave_2200.07.01": {
+     "date": "2200.07.01",
+     "flag_count": 7,
+     "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+     "gamestate": "8aa53673cb82c81ccb7e76ee771850bdb18e0dee24092af9d5c5a0a6582a9d7c",
+     "meta": "89807d414e6c5d18dbeb4f416e05dc5fec2cba745b72c0ec8cc09792cb66f416",
+     "random_count": 5670221,
+     "required_dlcs": [],
+     "tick": 4
+    },
+    "autosave_2201.01.01": {
+     "date": "2201.01.01",
+     "flag_count": 7,
+     "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+     "gamestate": "6612e211bb693198f5546398ee0171282aa9ea913c83c17725e565e921d91a4d",
+     "meta": "20be9275192cd3d17212f1b75388b98c8df56f10a8eb2f6e5ea9600e871803f7",
+     "random_count": 8845625,
+     "required_dlcs": [],
+     "tick": 0
+    }
+   },
+   "cgroup": {
+    "nr_periods": 7111,
+    "nr_throttled": 20,
+    "throttled_usec": 801920,
+    "usage_usec": 1495937256
+   },
+   "end": {
+    "date": "2201.01.01",
+    "flag_count": 7,
+    "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+    "gamestate": "6612e211bb693198f5546398ee0171282aa9ea913c83c17725e565e921d91a4d",
+    "meta": "20be9275192cd3d17212f1b75388b98c8df56f10a8eb2f6e5ea9600e871803f7",
+    "random_count": 8845625,
+    "required_dlcs": [],
+    "tick": 0
+   },
+   "id": "stock1",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "inputs": {
+    "content": {
+     "disabled_dlcs": [],
+     "enabled_mods": []
+    },
+    "options": [
+     "-loadrandomseed",
+     "-nointro",
+     "-nosound",
+     "-debug_mode",
+     "-continuelastsave"
+    ],
+    "platform": false,
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "save": "2d8dfda842b158b63d943119ce81feca8dbccc559af384386544d9c580c19c68",
+    "settings": "7197944b02b90d21c246e4cd7030f75ddec4017a74c9793a637b326b56abf861",
+    "version": "4.6.2 (9281)"
+   },
+   "logs": {
+    "ai": {
+     "lines": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "error": {
+     "lines": 95,
+     "sha256": "7b6e00cebed9cb95fac76ce821b9c6963cdfd4fbdfc885d4dc2f261bfe05b140"
+    },
+    "event_data": {
+     "lines": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "game": {
+     "lines": 3,
+     "sha256": "286c1513e562b759191abb5eaa871aee45f298c3002b08b38b4f1ca363564ebc"
+    }
+   },
+   "seconds": 710.095,
+   "start": {
+    "date": "2200.01.01",
+    "flag_count": 7,
+    "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+    "gamestate": "4d1a97605c8f3cd568515cbfea303a21004fcf9470e8bbd05bf38c0e720364dc",
+    "meta": "50e5324ea6f4fbe03d620446d9e58edd6600c26e1b03e153d427e4fa3da987b9",
+    "random_count": 2524738,
+    "required_dlcs": [],
+    "tick": 0
+   }
+  },
+  {
+   "autosaves": {
+    "autosave_2200.07.01": {
+     "date": "2200.07.01",
+     "flag_count": 7,
+     "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+     "gamestate": "8aa53673cb82c81ccb7e76ee771850bdb18e0dee24092af9d5c5a0a6582a9d7c",
+     "meta": "89807d414e6c5d18dbeb4f416e05dc5fec2cba745b72c0ec8cc09792cb66f416",
+     "random_count": 5670221,
+     "required_dlcs": [],
+     "tick": 4
+    },
+    "autosave_2201.01.01": {
+     "date": "2201.01.01",
+     "flag_count": 7,
+     "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+     "gamestate": "6612e211bb693198f5546398ee0171282aa9ea913c83c17725e565e921d91a4d",
+     "meta": "20be9275192cd3d17212f1b75388b98c8df56f10a8eb2f6e5ea9600e871803f7",
+     "random_count": 8845625,
+     "required_dlcs": [],
+     "tick": 0
+    }
+   },
+   "cgroup": {
+    "nr_periods": 6126,
+    "nr_throttled": 11,
+    "throttled_usec": 586804,
+    "usage_usec": 1293624024
+   },
+   "end": {
+    "date": "2201.01.01",
+    "flag_count": 7,
+    "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+    "gamestate": "6612e211bb693198f5546398ee0171282aa9ea913c83c17725e565e921d91a4d",
+    "meta": "20be9275192cd3d17212f1b75388b98c8df56f10a8eb2f6e5ea9600e871803f7",
+    "random_count": 8845625,
+    "required_dlcs": [],
+    "tick": 0
+   },
+   "id": "v18a",
+   "image": "bbce49f15164a9fd79f33c149738c597af97423f22e2839bc19113868ced98cf",
+   "inputs": {
+    "content": {
+     "disabled_dlcs": [],
+     "enabled_mods": []
+    },
+    "options": [
+     "-loadrandomseed",
+     "-nointro",
+     "-nosound",
+     "-debug_mode",
+     "-continuelastsave"
+    ],
+    "platform": false,
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "save": "2d8dfda842b158b63d943119ce81feca8dbccc559af384386544d9c580c19c68",
+    "settings": "7197944b02b90d21c246e4cd7030f75ddec4017a74c9793a637b326b56abf861",
+    "version": "4.6.2 (9281)"
+   },
+   "logs": {
+    "ai": {
+     "lines": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "error": {
+     "lines": 95,
+     "sha256": "b7ae8485d80f3b8c11059b71527769b3f705c1504193eb3f82866e95642c374b"
+    },
+    "event_data": {
+     "lines": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "game": {
+     "lines": 3,
+     "sha256": "286c1513e562b759191abb5eaa871aee45f298c3002b08b38b4f1ca363564ebc"
+    }
+   },
+   "seconds": 612.014,
+   "start": {
+    "date": "2200.01.01",
+    "flag_count": 7,
+    "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+    "gamestate": "4d1a97605c8f3cd568515cbfea303a21004fcf9470e8bbd05bf38c0e720364dc",
+    "meta": "50e5324ea6f4fbe03d620446d9e58edd6600c26e1b03e153d427e4fa3da987b9",
+    "random_count": 2524738,
+    "required_dlcs": [],
+    "tick": 0
+   }
+  },
+  {
+   "autosaves": {
+    "autosave_2200.07.01": {
+     "date": "2200.07.01",
+     "flag_count": 7,
+     "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+     "gamestate": "8aa53673cb82c81ccb7e76ee771850bdb18e0dee24092af9d5c5a0a6582a9d7c",
+     "meta": "89807d414e6c5d18dbeb4f416e05dc5fec2cba745b72c0ec8cc09792cb66f416",
+     "random_count": 5670221,
+     "required_dlcs": [],
+     "tick": 4
+    },
+    "autosave_2201.01.01": {
+     "date": "2201.01.01",
+     "flag_count": 7,
+     "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+     "gamestate": "6612e211bb693198f5546398ee0171282aa9ea913c83c17725e565e921d91a4d",
+     "meta": "20be9275192cd3d17212f1b75388b98c8df56f10a8eb2f6e5ea9600e871803f7",
+     "random_count": 8845625,
+     "required_dlcs": [],
+     "tick": 0
+    }
+   },
+   "cgroup": {
+    "nr_periods": 5556,
+    "nr_throttled": 13,
+    "throttled_usec": 844330,
+    "usage_usec": 1167214752
+   },
+   "end": {
+    "date": "2201.01.01",
+    "flag_count": 7,
+    "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+    "gamestate": "6612e211bb693198f5546398ee0171282aa9ea913c83c17725e565e921d91a4d",
+    "meta": "20be9275192cd3d17212f1b75388b98c8df56f10a8eb2f6e5ea9600e871803f7",
+    "random_count": 8845625,
+    "required_dlcs": [],
+    "tick": 0
+   },
+   "id": "v18b",
+   "image": "bbce49f15164a9fd79f33c149738c597af97423f22e2839bc19113868ced98cf",
+   "inputs": {
+    "content": {
+     "disabled_dlcs": [],
+     "enabled_mods": []
+    },
+    "options": [
+     "-loadrandomseed",
+     "-nointro",
+     "-nosound",
+     "-debug_mode",
+     "-continuelastsave"
+    ],
+    "platform": false,
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "save": "2d8dfda842b158b63d943119ce81feca8dbccc559af384386544d9c580c19c68",
+    "settings": "7197944b02b90d21c246e4cd7030f75ddec4017a74c9793a637b326b56abf861",
+    "version": "4.6.2 (9281)"
+   },
+   "logs": {
+    "ai": {
+     "lines": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "error": {
+     "lines": 95,
+     "sha256": "e5dc2859de79578054139456a9727893afaee900dfaeed894f9380a610b084c2"
+    },
+    "event_data": {
+     "lines": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "game": {
+     "lines": 3,
+     "sha256": "286c1513e562b759191abb5eaa871aee45f298c3002b08b38b4f1ca363564ebc"
+    }
+   },
+   "seconds": 554.743,
+   "start": {
+    "date": "2200.01.01",
+    "flag_count": 7,
+    "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+    "gamestate": "4d1a97605c8f3cd568515cbfea303a21004fcf9470e8bbd05bf38c0e720364dc",
+    "meta": "50e5324ea6f4fbe03d620446d9e58edd6600c26e1b03e153d427e4fa3da987b9",
+    "random_count": 2524738,
+    "required_dlcs": [],
+    "tick": 0
+   }
+  },
+  {
+   "autosaves": {
+    "autosave_2200.07.01": {
+     "date": "2200.07.01",
+     "flag_count": 7,
+     "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+     "gamestate": "8aa53673cb82c81ccb7e76ee771850bdb18e0dee24092af9d5c5a0a6582a9d7c",
+     "meta": "89807d414e6c5d18dbeb4f416e05dc5fec2cba745b72c0ec8cc09792cb66f416",
+     "random_count": 5670221,
+     "required_dlcs": [],
+     "tick": 4
+    },
+    "autosave_2201.01.01": {
+     "date": "2201.01.01",
+     "flag_count": 7,
+     "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+     "gamestate": "6612e211bb693198f5546398ee0171282aa9ea913c83c17725e565e921d91a4d",
+     "meta": "20be9275192cd3d17212f1b75388b98c8df56f10a8eb2f6e5ea9600e871803f7",
+     "random_count": 8845625,
+     "required_dlcs": [],
+     "tick": 0
+    }
+   },
+   "cgroup": {
+    "nr_periods": 6410,
+    "nr_throttled": 11,
+    "throttled_usec": 529615,
+    "usage_usec": 1345052424
+   },
+   "end": {
+    "date": "2201.01.01",
+    "flag_count": 7,
+    "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+    "gamestate": "6612e211bb693198f5546398ee0171282aa9ea913c83c17725e565e921d91a4d",
+    "meta": "20be9275192cd3d17212f1b75388b98c8df56f10a8eb2f6e5ea9600e871803f7",
+    "random_count": 8845625,
+    "required_dlcs": [],
+    "tick": 0
+   },
+   "id": "stock2",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "inputs": {
+    "content": {
+     "disabled_dlcs": [],
+     "enabled_mods": []
+    },
+    "options": [
+     "-loadrandomseed",
+     "-nointro",
+     "-nosound",
+     "-debug_mode",
+     "-continuelastsave"
+    ],
+    "platform": false,
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "save": "2d8dfda842b158b63d943119ce81feca8dbccc559af384386544d9c580c19c68",
+    "settings": "7197944b02b90d21c246e4cd7030f75ddec4017a74c9793a637b326b56abf861",
+    "version": "4.6.2 (9281)"
+   },
+   "logs": {
+    "ai": {
+     "lines": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "error": {
+     "lines": 95,
+     "sha256": "1c53b4fe09e6a28a496b479e29aaabdc63a575683588dd4c233168118acfeeeb"
+    },
+    "event_data": {
+     "lines": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "game": {
+     "lines": 3,
+     "sha256": "286c1513e562b759191abb5eaa871aee45f298c3002b08b38b4f1ca363564ebc"
+    }
+   },
+   "seconds": 639.842,
+   "start": {
+    "date": "2200.01.01",
+    "flag_count": 7,
+    "galaxy": "ccb59335f6a9442cad520531d55489d83d6e999fa982477e2403c3ab5093997f",
+    "gamestate": "4d1a97605c8f3cd568515cbfea303a21004fcf9470e8bbd05bf38c0e720364dc",
+    "meta": "50e5324ea6f4fbe03d620446d9e58edd6600c26e1b03e153d427e4fa3da987b9",
+    "random_count": 2524738,
+    "required_dlcs": [],
+    "tick": 0
+   }
+  }
+ ],
+ "scope": "Matched means equal recorded inputs, checkpoints and normalized logs. The logs do not provide a complete history of decisions and effects. Two pairs describe this host only.",
+ "trial": {
+  "median_seconds": 583.3785,
+  "range_pct": 9.817125588275871,
+  "slowest_seconds": 612.014
+ }
+}

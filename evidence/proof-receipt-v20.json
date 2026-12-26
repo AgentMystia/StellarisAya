@@ -1,0 +1,64 @@
+{
+ "build": 27144646,
+ "candidate": "98694bdda95f42d21c86b64f93d5ae5988fedfe2de1c470f5ff0cad9efd48c45",
+ "count": 8192,
+ "coverage": {
+  "block_masks": 0,
+  "copies": 571,
+  "dynamic_controls": 72,
+  "faults": 1224,
+  "getter_prefixes": 386,
+  "marker_schedules": {
+   "blocks": 396,
+   "pairs": 168,
+   "v9_text_differences": 42
+  },
+  "maximum_count_hit": 0,
+  "normal": 14076,
+  "ordered_reads": {
+   "sat": 18,
+   "unsat": 48
+  },
+  "other": 15,
+  "page_edges": 0,
+  "protected_stores_and_loads": 17,
+  "search_mutations": 288,
+  "search_obligations": {
+   "sat": 12,
+   "unsat": 48
+  },
+  "searches": 36,
+  "shared": [
+   "country_prefix",
+   "country_rolls",
+   "coupled_flags",
+   "decision_effects",
+   "hint_reads",
+   "negated_logic",
+   "random_contract",
+   "vector_lifetime",
+   "weight_cases"
+  ],
+  "unreadable_first": 0,
+  "v12u_first_match": 16,
+  "v17_interference": {
+   "changed_exit": 72,
+   "changed_flags": 72,
+   "controls": 216
+  }
+ },
+ "evidence": {
+  "v20-first_match.json": "ed63bea2627d6094953b73420ca321b615ea608e0790026da704a3b905d44515",
+  "v20-future.json": "f513b9aedd9554505d4a278351fd5eb52b7fb261cbb143d24946011159d7d54d",
+  "v20-interference.json": "ebab090d47dc8f9b028306bc2c28170bbfeee0bbcbab0459677d4cab09fc8248",
+  "v20-scans.json": "2889fdc71fbca14d4ad21b59c369fd45a7da8d8f4f64d341cc77b617d920cb2a",
+  "v20-stores.json": "029c20eec2693d63ac3987ae298fba34199399bbe03fe29411a8bf2e9a9edc0d",
+  "v20-suite.json": "95a245965fd070b93060d3619995cc53c8f53bca65f840492a87971d531bd6c5",
+  "v20-visibility.json": "2ea2057fc83301eec6727944639b0a340fe34b17363c50144f96468bdf17b136"
+ },
+ "native_unwind": true,
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "scope": "Offline checks on the linked ELF under the documented function contracts. Normal and fault counts exclude the separately reported SIMD extensions. No live release decision or universal scheduling claim.",
+ "seed": 462202612,
+ "sites": 51
+}

@@ -103,9 +103,10 @@ def incoming(raw,sites,loops=None,other=None):
     return report
 
 
-def bounds(width,step,*,precise=False):
+def bounds(width,step,*,precise=False,lanes=8):
     """Check the decoded lane and cursor arithmetic at 64-bit width."""
     from verification.fixed_predicates import Solver
+    assert lanes in (4, 8)
     # n and i count elements. An unrolled iteration compares at offset
     # off*scale + lane*width; on a hit it restores off + lane*step.
     domain = f"""
@@ -113,13 +114,14 @@ def bounds(width,step,*,precise=False):
     (declare-const n (_ BitVec 64))
     (declare-const i (_ BitVec 64))
     (declare-const lane (_ BitVec 64))
+    (define-fun lanes () (_ BitVec 64) (_ bv{lanes} 64))
     (assert (and (bvugt n (_ bv0 64)) (bvule n (_ bv2147483647 64))
-                 (bvule i n) (bvult lane (_ bv8 64))))
+                 (bvule i n) (bvult lane lanes)))
     (define-fun stride () (_ BitVec 64) (_ bv{step} 64))
     (define-fun bytes () (_ BitVec 64) (_ bv{width} 64))
     (define-fun off () (_ BitVec 64) (bvmul i stride))
     (define-fun end () (_ BitVec 64) (bvmul n stride))
-    (define-fun block () (_ BitVec 64) (_ bv{8*step} 64))
+    (define-fun block () (_ BitVec 64) (_ bv{lanes*step} 64))
     (define-fun last () (_ BitVec 64) (bvsub end block))
     (define-fun full () Bool (and (bvuge end block) (bvule off last)))
     (define-fun pos () (_ BitVec 64) (bvadd i lane))
@@ -128,49 +130,51 @@ def bounds(width,step,*,precise=False):
     (define-fun next () (_ BitVec 64) (bvadd off block))
     """
     # The equivalence holds for every i, including the first and the
-    # post-increment i+8. Omitting the first JB must admit an unsafe block.
+    # post-increment i+lanes. Omitting the first JB must admit an unsafe block.
     claims = {
-        "block": "(xor full (bvule (bvadd i (_ bv8 64)) n))",
+        "block": "(xor full (bvule (bvadd i lanes) n))",
         "lane": """(and full (or (bvuge pos n)
                     (distinct addr (bvmul pos bytes))
                     (distinct (bvadd off (bvmul lane stride)) (bvmul pos stride))
                     (distinct (bvadd last block) end)))""",
         "advance": """(and full (or (bvule next off) (bvugt next end)
-                       (xor (bvule next last) (bvule (bvadd i (_ bv16 64)) n))))""",
+                       (xor (bvule next last) (bvule (bvadd i (bvadd lanes lanes)) n))))""",
         "tail": """(and (bvult i n) (not full)
                     (or (bvuge (bvsub end off) block) (bvugt (bvadd off stride) end)
                         (bvule (bvadd off stride) off)))""",
-        "without_first_bound": "(and (= i (_ bv0 64)) (bvult n (_ bv8 64)) (bvule off last))",
+        "without_first_bound": "(and (= i (_ bv0 64)) (bvult n lanes) (bvule off last))",
     }
     if precise:
         # Invariant at a block boundary: the first i comparisons missed.
-        # stop is the first match or fault in this block, 8 for eight
+        # stop is the first match or fault in this block, lanes for all
         # misses. This covers a global first stop p >= i by taking
-        # min(p-i,8), including p=n. Leave later outcomes unconstrained.
-        domain += """
+        # min(p-i,lanes), including p=n. Leave later outcomes unconstrained.
+        domain += f"""
         (declare-const stop (_ BitVec 8))
         (declare-const bits (_ BitVec 8))
-        (assert (bvule stop #x08))
+        (define-fun count () (_ BitVec 8) ((_ extract 7 0) lanes))
+        (assert (bvule stop count))
+        (assert (bvule bits (_ bv{(1<<lanes)-1} 8)))
         (define-fun j () (_ BitVec 8) ((_ extract 7 0) lane))
         (define-fun bit () (_ BitVec 8) (bvshl #x01 j))
         (define-fun reaches ((mask (_ BitVec 8))) Bool
             (= (bvand mask (bvsub bit #x01)) #x00))
         (define-fun taken () Bool (and (reaches bits) (distinct (bvand bit bits) #x00)))
         """
-        for k in range(8):
+        for k in range(lanes):
             domain += f"""
             (assert (=> (bvule (_ bv{k} 8) stop)
                     (= (= ((_ extract {k} {k}) bits) #b1) (= (_ bv{k} 8) stop))))
             """
         # serial_loop binds immediate JE after each same-width CMP. Lane
-        # k is read iff all lower bits are clear. Eight misses re-establish
-        # the invariant at i+8, or enter the identical scalar suffix.
+        # k is read iff all lower bits are clear. A full miss re-establishes
+        # the invariant at i+lanes, or enters the identical scalar suffix.
         claims.update(
             read_prefix="(and full (xor (reaches bits) (bvule j stop)))",
             first_exit="(and full (xor taken (= j stop)))",
-            continue_block="(and full (xor (= bits #x00) (= stop #x08)))",
+            continue_block="(and full (xor (= bits #x00) (= stop count)))",
             exhaustion="""(and full (= bits #x00)
-                              (xor (= next (bvadd last block)) (= (bvadd i (_ bv8 64)) n)))""",
+                              (xor (= next (bvadd last block)) (= (bvadd i lanes) n)))""",
             without_first_branch="""(and full (= stop #x00) (= j #x01)
                                           (reaches (bvand bits #xfe)))""")
     solver = Solver()
@@ -249,12 +253,12 @@ def negatives(stock,new,scans,*,precise=False):
         back = next(i for i in code if i.mnemonic=="jbe")
         backstop = next(i for i in code if i.mnemonic=="jb")
         restore = code[-1]
-        assert len(checks)==9
+        assert len(checks) in (5, 9)
         wrong = clobber_flags(restore)
         # Replace a word/dword CMP by a byte CMP in the same addressing mode.
         byte_op = checks[2].address + checks[2].modrm_offset - 1
         narrow = {0x39:0x38,0x81:0x80,0x83:0x80}[new[byte_op]]
-        flips = [back.address,backstop.address,checks[6].address+checks[6].disp_offset,
+        flips = [back.address,backstop.address,checks[-3].address+checks[-3].disp_offset,
                  checks[1].address+checks[1].size-1,code[-3].address+code[-3].size-1]
         damage = {pc:bytes([new[pc]^1]) for pc in flips}
         damage[byte_op] = bytes([narrow])
@@ -319,8 +323,10 @@ def scalar_sites(stock, new, scans, loops, *, precise):
         src,needle = cmp.operands
         width = src.size
         shape = f"{width}/{loop.step}"
+        if loop.lanes != 8:
+            shape += f"/{loop.lanes}"
         if shape not in proofs:
-            proofs[shape] = bounds(width,loop.step,precise=precise)
+            proofs[shape] = bounds(width,loop.step,precise=precise,lanes=loop.lanes)
         completed = faulted = flags = early = 0
         for n,readable,hit,pad in cases():
             state = blocks.registers(rng)

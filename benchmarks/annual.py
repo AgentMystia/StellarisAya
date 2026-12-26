@@ -14,14 +14,23 @@ import shutil
 import subprocess
 import time
 
-from patcher import ORIGINAL, RELEASE, V17, V18, V19, install
+from patcher import ORIGINAL, RELEASE, V17, V18, V19, V20, install
 from . import content
 from .snapshots import digest, read_save
 
-IMAGES = {"stock": ORIGINAL, "v9": RELEASE, "v17": V17, "v18": V18, "v19": V19}
+IMAGES = {"stock": ORIGINAL, "v9": RELEASE, "v17": V17, "v18": V18, "v19": V19, "v20": V20}
 OPTIONS = ("-loadrandomseed", "-nointro", "-nosound", "-debug_mode", "-continuelastsave")
 PROFILE = Path("home/.local/share/Paradox Interactive/Stellaris")
 CPU_STAT = Path("/sys/fs/cgroup/cpu.stat")
+LOGS = ("game", "error", "event_data", "ai")
+
+
+def capture_logs(profile, run, boundary):
+    """Preserve full prefixes privately so every interval can be audited."""
+    target = run / boundary
+    target.mkdir()
+    for name in LOGS:
+        shutil.copyfile(profile / "logs" / (name + ".log"), target / (name + ".log"))
 
 
 def timings(profile):
@@ -152,12 +161,14 @@ class Window:
         self.press("grave")
         time.sleep(2)
         self.type_text("one_year")
+        capture_logs(profile, run, "before")
         # The cgroup deltas bracket command dispatch through log detection.
         # Only the engine's unique performance line measures the year.
         (run / "before.txt").write_bytes(CPU_STAT.read_bytes())
         self.press("Return")
         lines = wait(self.process, lambda: timings(profile), "one_year time", timeout=7200)
         (run / "after.txt").write_bytes(CPU_STAT.read_bytes())
+        capture_logs(profile, run, "after")
         line, = lines
         print(line.decode(), flush=True)
         time.sleep(3)

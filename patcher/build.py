@@ -201,8 +201,10 @@ def make(folder, raw, *, ordered=False, v11=False, merge_prefetch=False, ui_pref
         options = options | {"simd_scans"}
     if v11 in SINGLE_PASS_BUILDS:
         options = options | {"single_pass"}
-    if v11 == "v19":
+    if v11 in ("v19", "v20"):
         options = options | {"ordered_flag"}
+    if v11 == "v20":
+        options = options | {"quad_scans"}
     if merge_prefetch:
         options = options | {"MERGE_PREFETCH"}
     if ui_prefetch:

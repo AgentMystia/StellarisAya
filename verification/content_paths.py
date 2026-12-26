@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 
 from benchmarks.snapshots import digest, indexed
-from patcher import ORIGINAL, V19
+from patcher import ORIGINAL, RESEARCH
 from . import decision_effects as effects, decision_effects_paths as paths
 from . import random_contract as rng, random_event_fixture as sim
 
@@ -61,8 +61,8 @@ def exercise(guest, n):
     return records
 
 
-def compare(stock, candidate, n):
-    if (digest(stock), digest(candidate)) != (ORIGINAL, V19):
+def compare(stock, candidate, n, *, version="v19"):
+    if (digest(stock), digest(candidate)) != (ORIGINAL, RESEARCH[version]):
         raise ValueError("unexpected executable images")
     with effects.Chain(stock) as original, effects.Chain(candidate) as trial:
         for image, guest, modified in ((stock, original, False), (candidate, trial, True)):
@@ -72,7 +72,7 @@ def compare(stock, candidate, n):
         result = exercise(trial, n)
         sim.check(reference == result, "event traces differ")
     traces = json.dumps(reference, separators=(",", ":"), sort_keys=True).encode()
-    return dict(original=ORIGINAL, candidate=V19, bits=n, assignments_per_operator=2**n,
+    return dict(original=ORIGINAL, candidate=RESEARCH[version], bits=n, assignments_per_operator=2**n,
                 classes_per_operator=n+1, operators=["and", "or"],
                 event_pairs_per_image=len(reference), trace_sha256=digest(traces),
                 scope=__doc__.strip())
@@ -82,8 +82,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("game", type=Path)
     parser.add_argument("saves", type=Path)
+    parser.add_argument("--version", choices=("v19", "v20"), default="v19")
     args = parser.parse_args()
     required, = {s.dlcs for s in indexed(args.saves)}
-    path = Path(__file__).resolve().parents[1] / "build/v19/stellaris"
-    print(json.dumps(compare(args.game.read_bytes(), path.read_bytes(), len(required)),
-                     indent=1, sort_keys=True))
+    path = Path(__file__).resolve().parents[1] / "build" / args.version / "stellaris"
+    report = compare(args.game.read_bytes(), path.read_bytes(), len(required), version=args.version)
+    print(json.dumps(report, indent=1, sort_keys=True))

@@ -16,7 +16,7 @@ from pathlib import Path
 import unicorn as uc
 from capstone.x86_const import X86_OP_REG
 
-from patcher import ORIGINAL, RESEARCH, SIMD_BUILDS, SINGLE_PASS_BUILDS, build
+from patcher import ORIGINAL, RESEARCH, V17_BUILDS, SINGLE_PASS_BUILDS, build
 from . import blocks, contracts, search, serial_vectors
 from .simd_proof import SHAPES, induction as block_proof
 
@@ -206,23 +206,10 @@ def simd_negatives(stock, new, name, site, damaged, controls, loop):
     return [hex(pc) for pc in changes]
 
 
-def verify(stock, new, *, version="v17"):
-    """Use the original image as the oracle and report the measured digest."""
-    if not __debug__:
-        raise RuntimeError("Assertions are required")
-    assert version in SIMD_BUILDS
-    candidate = RESEARCH[version]
-    single_pass = version in SINGLE_PASS_BUILDS
-    simd = contracts.simd_sites(version)
-    assert build.digest(stock) == ORIGINAL and build.digest(new) == candidate
-    scans = build.PRECISE_SCANS
-    assert len(scans) == 36 and simd <= scans.keys()
-    loops = {site[1]: search.verify(serial_vectors.dis, stock, new, site, precise=True)
-             for site in scans.values()}
-    assert {name for name, site in scans.items() if loops[site[1]].simd} == simd
-    assert all(loop.single_pass == (single_pass and loop.simd) for loop in loops.values())
-    scalar = {name: site for name, site in scans.items() if name not in simd}
-    report, scalar_proofs = serial_vectors.scalar_sites(stock, new, scalar, loops, precise=True)
+def simd_sites(stock, new, scans, loops, simd, single_pass, report):
+    """Exercise wide sites only when the linked image actually has them."""
+    if not simd:
+        return {}, {}
     reference, trial = serial_vectors.guest(stock, scans), serial_vectors.guest(new, scans)
     controls = {k: serial_vectors.guest(new, scans) for k in ("page", "order", "flags")}
     damaged = bytearray(new)
@@ -240,7 +227,31 @@ def verify(stock, new, *, version="v17"):
         shape = (loop.size, loop.step, loop.scale)
         if shape not in proofs:
             proofs[shape] = block_proof(*shape, single_pass=single_pass)
-    assert set(proofs) == SHAPES and report.keys() == scans.keys()
+    assert set(proofs) == SHAPES
+    return proofs, negatives
+
+
+def verify(stock, new, *, version="v17"):
+    """Use the original image as the oracle and report the measured digest."""
+    if not __debug__:
+        raise RuntimeError("Assertions are required")
+    assert version in V17_BUILDS
+    candidate = RESEARCH[version]
+    single_pass = version in SINGLE_PASS_BUILDS
+    simd = contracts.simd_sites(version)
+    assert build.digest(stock) == ORIGINAL and build.digest(new) == candidate
+    scans = build.PRECISE_SCANS
+    assert len(scans) == 36 and simd <= scans.keys()
+    loops = {site[1]: search.verify(serial_vectors.dis, stock, new, site, precise=True)
+             for site in scans.values()}
+    assert {name for name, site in scans.items() if loops[site[1]].simd} == simd
+    assert all(loop.single_pass == (single_pass and loop.simd) for loop in loops.values())
+    quads = {name for name, site in scans.items() if loops[site[1]].lanes == 4}
+    assert quads == (contracts.simd_sites("v19") if version == "v20" else set())
+    scalar = {name: site for name, site in scans.items() if name not in simd}
+    report, scalar_proofs = serial_vectors.scalar_sites(stock, new, scalar, loops, precise=True)
+    proofs, negatives = simd_sites(stock, new, scans, loops, simd, single_pass, report)
+    assert report.keys() == scans.keys()
     edges = serial_vectors.entries(stock, new, scans, loops, precise=True)
     scope = __doc__.strip()
     if single_pass:
@@ -248,7 +259,12 @@ def verify(stock, new, *, version="v17"):
                  "flags and never rereads a key. The proof assumes live, ordinary mapped "
                  "memory, corresponding lane observations and dead scratch registers.")
     extra = {}
-    if version == "v19":
+    if version == "v20":
+        scope = ("Four- or eight-way unrolled original-width reads. The memory-step relation "
+                 "pairs responses at each address and allows writes between successive reads. "
+                 "It does not establish the game's scheduler or object lifetime contracts.")
+        extra["quad"] = sorted(quads)
+    if version in ("v19", "v20"):
         from . import ordered_reads
         by_name = {name: loops[site[1]] for name, site in scans.items()}
         extra["ordered_reads"] = ordered_reads.verify(by_name)

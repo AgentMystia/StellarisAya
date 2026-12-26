@@ -1,0 +1,14 @@
+{
+ "assignments_per_operator": 536870912,
+ "bits": 29,
+ "candidate": "98694bdda95f42d21c86b64f93d5ae5988fedfe2de1c470f5ff0cad9efd48c45",
+ "classes_per_operator": 30,
+ "event_pairs_per_image": 232,
+ "operators": [
+  "and",
+  "or"
+ ],
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "scope": "Exhaust short-circuit prefixes for two synthetic event conditions.\n\nEach input bit is the already computed answer to an external Boolean\ncondition. The game executes real constant leaves, logical parents, flag\noperations and random draws in an isolated CPU guest. This neither queries\nthe platform nor executes any particular DLC's scripts.",
+ "trace_sha256": "c5b139cc1a5ebff1b4c63eee7e1b07c34b5b979eea72f2b2ae2a6badcdb0f3bb"
+}
