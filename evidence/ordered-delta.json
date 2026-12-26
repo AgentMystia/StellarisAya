@@ -1,0 +1,350 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  ],
+  "code": {
+    "original_rmw": [
+      "0xa37d66",
+      "0xa380f9"
+    ],
+    "direct": [
+      "0x59101ed",
+      "0x5910241",
+      "0x591026f"
+    ],
+    "insertion": "0x5910c60",
+    "ordered_stores": [
+      4,
+      4,
+      8,
+      4,
+      4,
+      4
+    ],
+    "fast_bytes": 3828
+  },
+  "paired": {
+    "forward": {
+      "15CStarbaseModule": {
+        "0x12546a0": [
+          {
+            "writes": 1,
+            "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "writes": 1,
+            "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "writes": 1,
+            "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "0x1254ad0": [
+          {
+            "writes": 1,
+            "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "writes": 1,
+            "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "writes": 1,
+            "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "17CStarbaseBuilding": {
+        "0x12546a0": [
+          {
+            "writes": 1,
+            "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "writes": 1,
+            "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "writes": 1,
+            "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "0x1254ad0": [
+          {
+            "writes": 1,
+            "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "writes": 1,
+            "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "writes": 1,
+            "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+            "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      }
+    },
+    "reverse": {
+      "0x12546a0": [
+        {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+        },
+        {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+        },
+        {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+        }
+      ],
+      "0x1254ad0": [
+        {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+        },
+        {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+        },
+        {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+        }
+      ]
+    },
+    "script": {
+      "writes": 1,
+      "before": {
+        "word": "0x20000102",
+        "diagnostic": "0x27447e1",
+        "leaf": 0
+      },
+      "after": {
+        "word": "0x20000002",
+        "diagnostic": "0x27446dd",
+        "leaf": 2
+      }
+    },
+    "short": "native dispatch"
+  },
+  "v9_control": {
+    "forward": "f11b5ceb509025e8c9a8e35fa89c554c706511350a4baf1fb93f0e3b878da8c5",
+    "reverse": "b637067f797e742e2906a8ff9dea96e414908721b066f28210213fc35f6d4f4c",
+    "script": "fa4521d7da50b17041dedab7f7c07724f5cfec7ed46727caddab2e4c8cc270c9",
+    "short": "20913cca9d5402097a3ab046c1a0cb628ca6f24855958c25d2a21a1cf4c55deb"
+  },
+  "exceptions": {
+    "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "v9": "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf",
+    "thunks": {
+      "0xa37d20": {
+        "entry": "0x5910c60",
+        "positions": 21,
+        "exits": [
+          "0xa37d25",
+          "0xa37d51"
+        ],
+        "cfa": 144
+      },
+      "0xa37dd0": {
+        "entry": "0x5910180",
+        "positions": 60,
+        "exits": [
+          "0xa37de3",
+          "0x5910c60"
+        ],
+        "cfa": 144
+      },
+      "0xa38010": {
+        "entry": "0x5910280",
+        "positions": 31,
+        "exits": [
+          "0xa38022",
+          "0xa38109"
+        ],
+        "cfa": 48
+      }
+    },
+    "inner_landings": {
+      "0xa37cb8": [
+        null,
+        0
+      ],
+      "0xa37d2d": [
+        null,
+        0
+      ],
+      "0xa37d4c": [
+        null,
+        0
+      ],
+      "0xa37e30": [
+        null,
+        0
+      ],
+      "0xa37e7d": [
+        null,
+        0
+      ],
+      "0xa37ea1": [
+        "0xa37f95",
+        0
+      ],
+      "0xa37ed1": [
+        "0xa37f95",
+        0
+      ],
+      "0xa37eea": [
+        "0xa37f71",
+        1
+      ],
+      "0xa37f16": [
+        "0xa37f79",
+        0
+      ],
+      "0xa37f46": [
+        "0xa37f79",
+        0
+      ],
+      "0xa37f58": [
+        "0xa37f69",
+        1
+      ],
+      "0xa37f89": [
+        "0xa37f8d",
+        1
+      ],
+      "0xa37fac": [
+        "0xa37fb6",
+        1
+      ],
+      "0xa37fb1": [
+        null,
+        0
+      ],
+      "0xa37fb9": [
+        null,
+        0
+      ],
+      "0xa3802b": [
+        null,
+        0
+      ],
+      "0xa380e2": [
+        null,
+        0
+      ],
+      "0xa2b25a": [
+        null,
+        0
+      ],
+      "0xa2b27d": [
+        null,
+        0
+      ],
+      "0xa2b295": [
+        null,
+        0
+      ],
+      "0xa2b2a9": [
+        null,
+        0
+      ],
+      "0xa3820d": [
+        null,
+        0
+      ],
+      "0xa3824b": [
+        null,
+        0
+      ],
+      "0xa38269": [
+        null,
+        0
+      ],
+      "0xa3827e": [
+        null,
+        0
+      ],
+      "0xa2b5b6": [
+        null,
+        0
+      ],
+      "0xa2b67d": [
+        "0xa2b83d",
+        1
+      ],
+      "0xa2b7dd": [
+        "0xa2b835",
+        1
+      ],
+      "0xa2b802": [
+        null,
+        0
+      ],
+      "0xa2b838": [
+        null,
+        0
+      ],
+      "0xa2b840": [
+        null,
+        0
+      ],
+      "0xa285dd": [
+        null,
+        0
+      ]
+    },
+    "outer_landings": {
+      "0x1c7485e": "0x1c75599",
+      "0x1c74954": "0x1c7559b",
+      "0x14c76af": "0x14c7bce"
+    },
+    "name": {
+      "clone_failure": "no name cleanup",
+      "before_transfer": "0xa2b5b6",
+      "after_transfer": "0xa2b802",
+      "sentinel": "0x47c75f0",
+      "temporary": "rsp+0x18",
+      "cleanup": [
+        "0xa37f95",
+        "0xa37f79"
+      ]
+    },
+    "pool": {
+      "dispose": "0xa285dd",
+      "splice": "0xa285b2",
+      "worker_destructor": "0x14c7c47"
+    },
+    "assumptions": [
+      "Synchronous ordinary C++ exceptions, matching observable state and callback/allocator behavior at each corresponding call. Live valid objects.",
+      "SysV private stack, intact spills and TLS. Unwinding restores nonvolatile registers. Finite pool links, nonthrowing caller cleanup and valid outputs.",
+      "No claim of rollback after an exception. No concurrent observer, fault, signal, cancellation or foreign exception is covered."
+    ]
+  },
+  "scope": "Paired execution with matching pre-state and incoming memory events. The three lookup edges skip only a JMP. Native OR event sequences are identical, including stale stores and faults with matching mappings. Trace schedules and the short receiver are constructed local controls. They establish neither live scheduling nor wall-clock determinism."
+}

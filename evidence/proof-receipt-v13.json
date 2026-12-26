@@ -1,0 +1,47 @@
+{
+ "build": 27144646,
+ "candidate": "0bbae4c52cdc34c4b0643a8c0bff0b3e274d17eb360606c12ce2579f61cc7984",
+ "count": 8192,
+ "coverage": {
+  "copies": 571,
+  "faults": 1224,
+  "getter_prefixes": 386,
+  "normal": 14076,
+  "other": 15,
+  "protected_stores_and_loads": 17,
+  "search_mutations": 288,
+  "searches": 36,
+  "shared": [
+   "country_prefix",
+   "country_rolls",
+   "coupled_flags",
+   "decision_effects",
+   "hint_reads",
+   "negated_logic",
+   "random_contract",
+   "vector_lifetime",
+   "weight_cases"
+  ]
+ },
+ "evidence": {
+  "v13-first_match.json": "8f17dd655d50122e933ba152c120f8acb74ab952712cfae77ca7de763354f36c",
+  "v13-future.json": "04f34b2547c07d77bee65f68e95672d52c48ad012d8e1d29d1ea9ed81e27d9d1",
+  "v13-scans.json": "0fa9859c2dbeb81e6b9cb1af0d74e7012768c61963f83afcf3897f4d5a0af6b3",
+  "v13-stores.json": "029c20eec2693d63ac3987ae298fba34199399bbe03fe29411a8bf2e9a9edc0d",
+  "v13-suite.json": "695018b21482231bf58dcbd88ac3cd83e55e118f8fff99f32e85d6e988f2b3f8",
+  "v13-visibility.json": "2ea2057fc83301eec6727944639b0a340fe34b17363c50144f96468bdf17b136"
+ },
+ "function_verified": true,
+ "native_unwind": true,
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "scope": "Function contracts, caller checks and isolated differential tests only. No live games or performance measurements. No universal claim about schedules.",
+ "seed": 462202612,
+ "sites": 51,
+ "tests": {
+  "lab": [
+   452,
+   27
+  ],
+  "package": 186
+ }
+}

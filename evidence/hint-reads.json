@@ -1,0 +1,42 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  ],
+  "sites": {
+    "0x360da39": "0x3829730",
+    "0xe9d770": "0x5910c20",
+    "0x3613730": "0x5910cc0",
+    "retain": "0x5910d80"
+  },
+  "bounds": {
+    "ordinary_getter": "unsat",
+    "return_to_child_test": "unsat",
+    "same_alignment": "unsat",
+    "extra_page_exact": "unsat",
+    "short_object": "sat",
+    "two_page_limit": "unsat",
+    "stride_8_offset_guard": "unsat",
+    "stride_8_offset_fits": "unsat",
+    "stride_8_next": "unsat",
+    "stride_8_slot_bytes": "unsat",
+    "stride_8_first_extra": "unsat",
+    "stride_8_equal_limit_is_not_inside": "sat",
+    "stride_32_offset_guard": "unsat",
+    "stride_32_offset_fits": "unsat",
+    "stride_32_next": "unsat",
+    "stride_32_slot_bytes": "unsat",
+    "stride_32_first_extra": "unsat",
+    "stride_32_equal_limit_is_not_inside": "sat",
+    "stride_32_retain_absolute": "unsat",
+    "stride_32_need_no_wrap": "sat",
+    "later_access_without_grant": "unsat"
+  },
+  "short_receiver": [
+    "native dispatch",
+    "read +120",
+    "native dispatch"
+  ],
+  "scope": "Ordinary private loads. Whole-page mapping and access permissions, no loss of readability of the receiver's first page between its two loads, no new grant before the cited later read, adequate live call stack, no object remapping or racing mutations. Cache hints are treated as non-observable. The absolute pointer guard requires nonwrapping speculative pointer arithmetic. Abrupt exit needs independent storage proof."
+}

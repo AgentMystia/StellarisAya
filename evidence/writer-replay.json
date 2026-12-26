@@ -1,0 +1,298 @@
+[
+  {
+    "name": "OpenO",
+    "snapshot": "registryOpen1O",
+    "rows": 47443,
+    "events": 87419,
+    "order_sha256": "1279fb0775970ead7ba137022723f43e6d843518c8480187b141455b732576ec",
+    "flags_sha256": "febd850dd64957c15025d1eece2cbe72041fce3f089f65c2f83c6c97c972f2d7",
+    "groups": {
+      "0": 83919,
+      "1": 964,
+      "2": 186,
+      "3": 2345,
+      "4": 3,
+      "6": 2
+    },
+    "later_idempotent": {},
+    "older_scan_disconnected": [
+      {
+        "row": 34,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 41,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 51,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 234,
+        "expected": "0x2",
+        "observed": "0x42"
+      },
+      {
+        "row": 604,
+        "expected": "0x2",
+        "observed": "0x42"
+      }
+    ],
+    "older_scan_other_mismatches": []
+  },
+  {
+    "name": "OpenV",
+    "snapshot": "registryOpen1V",
+    "rows": 47443,
+    "events": 87419,
+    "order_sha256": "1279fb0775970ead7ba137022723f43e6d843518c8480187b141455b732576ec",
+    "flags_sha256": "febd850dd64957c15025d1eece2cbe72041fce3f089f65c2f83c6c97c972f2d7",
+    "groups": {
+      "0": 83919,
+      "1": 964,
+      "2": 186,
+      "3": 2345,
+      "4": 3,
+      "6": 2
+    },
+    "later_idempotent": {},
+    "older_scan_disconnected": [
+      {
+        "row": 34,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 41,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 51,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 234,
+        "expected": "0x2",
+        "observed": "0x42"
+      },
+      {
+        "row": 604,
+        "expected": "0x2",
+        "observed": "0x42"
+      }
+    ],
+    "older_scan_other_mismatches": []
+  },
+  {
+    "name": "LatestO",
+    "snapshot": "registryLatest1O",
+    "rows": 47443,
+    "events": 88094,
+    "order_sha256": "ee80d92fe30383c5787300161e2503e37fd2f6663b9185c1658f61a5a3e9f8bf",
+    "flags_sha256": "2137053fadbbc0a017d198d17c999d2239c77b3ad582121be0552984471d7bd3",
+    "groups": {
+      "0": 84561,
+      "1": 964,
+      "2": 186,
+      "3": 2345,
+      "4": 3,
+      "5": 33,
+      "6": 2
+    },
+    "later_idempotent": {},
+    "older_scan_disconnected": [
+      {
+        "row": 34,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 41,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 51,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 234,
+        "expected": "0x2",
+        "observed": "0x42"
+      },
+      {
+        "row": 604,
+        "expected": "0x2",
+        "observed": "0x42"
+      }
+    ],
+    "older_scan_other_mismatches": [
+      597,
+      598,
+      599
+    ]
+  },
+  {
+    "name": "LatestV",
+    "snapshot": "registryLatest1V",
+    "rows": 47443,
+    "events": 88094,
+    "order_sha256": "ee80d92fe30383c5787300161e2503e37fd2f6663b9185c1658f61a5a3e9f8bf",
+    "flags_sha256": "2137053fadbbc0a017d198d17c999d2239c77b3ad582121be0552984471d7bd3",
+    "groups": {
+      "0": 84561,
+      "1": 964,
+      "2": 186,
+      "3": 2345,
+      "4": 3,
+      "5": 33,
+      "6": 2
+    },
+    "later_idempotent": {},
+    "older_scan_disconnected": [
+      {
+        "row": 34,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 41,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 51,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 234,
+        "expected": "0x2",
+        "observed": "0x42"
+      },
+      {
+        "row": 604,
+        "expected": "0x2",
+        "observed": "0x42"
+      }
+    ],
+    "older_scan_other_mismatches": [
+      597,
+      598,
+      599
+    ]
+  },
+  {
+    "name": "MidO",
+    "snapshot": "registryMid1O",
+    "rows": 47443,
+    "events": 90328,
+    "order_sha256": "2db686800a0f3bf76cf56e99442df72433f3cbbca6bf37a307430a863e49c048",
+    "flags_sha256": "2137053fadbbc0a017d198d17c999d2239c77b3ad582121be0552984471d7bd3",
+    "groups": {
+      "0": 86777,
+      "1": 964,
+      "2": 186,
+      "3": 2345,
+      "4": 3,
+      "5": 51,
+      "6": 2
+    },
+    "later_idempotent": {
+      "0xd4f4f6": 3,
+      "0xd50580": 6
+    },
+    "older_scan_disconnected": [
+      {
+        "row": 34,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 41,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 51,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 234,
+        "expected": "0x2",
+        "observed": "0x42"
+      },
+      {
+        "row": 604,
+        "expected": "0x2",
+        "observed": "0x42"
+      }
+    ],
+    "older_scan_other_mismatches": [
+      597,
+      598,
+      599
+    ]
+  },
+  {
+    "name": "MidV",
+    "snapshot": "registryMid1V",
+    "rows": 47443,
+    "events": 90328,
+    "order_sha256": "2db686800a0f3bf76cf56e99442df72433f3cbbca6bf37a307430a863e49c048",
+    "flags_sha256": "2137053fadbbc0a017d198d17c999d2239c77b3ad582121be0552984471d7bd3",
+    "groups": {
+      "0": 86777,
+      "1": 964,
+      "2": 186,
+      "3": 2345,
+      "4": 3,
+      "5": 51,
+      "6": 2
+    },
+    "later_idempotent": {
+      "0xd4f4f6": 3,
+      "0xd50580": 6
+    },
+    "older_scan_disconnected": [
+      {
+        "row": 34,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 41,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 51,
+        "expected": "0x2",
+        "observed": "0x402"
+      },
+      {
+        "row": 234,
+        "expected": "0x2",
+        "observed": "0x42"
+      },
+      {
+        "row": 604,
+        "expected": "0x2",
+        "observed": "0x42"
+      }
+    ],
+    "older_scan_other_mismatches": [
+      597,
+      598,
+      599
+    ]
+  }
+]

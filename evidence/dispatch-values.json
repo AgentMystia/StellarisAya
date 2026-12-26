@@ -1,0 +1,241 @@
+{
+  "roots": {
+    "0x1b5b4a0": [
+      "0x1b5b9c6",
+      "0x1b5b9de"
+    ],
+    "0x1b5c130": [
+      "0x1b5c667"
+    ],
+    "0x1b61c00": [
+      "0x1b620d7"
+    ],
+    "0x1b69140": [
+      "0x1b69140"
+    ],
+    "0x1b66c90": [
+      "0x1b66c90"
+    ],
+    "0x1b69860": [
+      "0x1b69860"
+    ],
+    "0x1b66d30": [
+      "0x1b66d30"
+    ],
+    "0x1b685e0": [
+      "0x1b685e0"
+    ],
+    "0x1b677d0": [
+      "0x1b677d0"
+    ],
+    "0x1b68f00": [
+      "0x1b68f00"
+    ],
+    "0x1b69c90": [
+      "0x1b69c90"
+    ],
+    "0x1b5d950": [
+      "0x1b5d950"
+    ],
+    "0x1b5cee0": [
+      "0x1b5d237",
+      "0x1b5d497"
+    ],
+    "0x1b5f0a0": [
+      "0x1b5f687"
+    ],
+    "0x1b5f9c0": [
+      "0x1b5ffa7"
+    ],
+    "0x1b623d0": [
+      "0x1b628b7"
+    ],
+    "0x1b60c40": [
+      "0x1b61127"
+    ],
+    "0x1b62c70": [
+      "0x1b63177"
+    ],
+    "0x1b64c60": [
+      "0x1b65157"
+    ],
+    "0x1b65c50": [
+      "0x1b66127"
+    ],
+    "0x1b61420": [
+      "0x1b618f7"
+    ],
+    "0x1b63470": [
+      "0x1b63977"
+    ],
+    "0x1b65450": [
+      "0x1b65947"
+    ],
+    "0x1b66460": [
+      "0x1b66947"
+    ]
+  },
+  "registry": "0x4ac2270",
+  "sentinel": "0x4ac2278",
+  "lookups": 16,
+  "transfers": {
+    "0x1b5bc52": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b5bd16": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b5c917": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b5ca27": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b620e9": [
+      "0x1b69140",
+      "rsi"
+    ],
+    "0x1b691ac": [
+      "0x1b69860",
+      "rdi"
+    ],
+    "0x1b692a5": [
+      "0x1b69860",
+      "rdi"
+    ],
+    "0x1b66d0a": [
+      "0x14f4b90",
+      "rsi"
+    ],
+    "0x1b66d20": [
+      "0x14f4a90",
+      "rsi"
+    ],
+    "0x1b698da": [
+      "0x14f4b90",
+      "rsi"
+    ],
+    "0x1b698f0": [
+      "0x14f4a90",
+      "rsi"
+    ],
+    "0x1b66d97": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b66e81": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b68647": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b68731": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b6787d": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b679ac": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b68fad": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b690dc": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b69d3d": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b69e6c": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b5da32": [
+      "0x1b66c90",
+      "rdi"
+    ],
+    "0x1b5d329": [
+      "0x1b5d950",
+      "rsi"
+    ],
+    "0x1b5d584": [
+      "0x1b5d950",
+      "rsi"
+    ],
+    "0x1b5f694": [
+      "0x1b66d30",
+      "rsi"
+    ],
+    "0x1b5ffb8": [
+      "0x1b677d0",
+      "rsi"
+    ],
+    "0x1b628cd": [
+      "0x1b69c90",
+      "rsi"
+    ],
+    "0x1b61135": [
+      "0x1b685e0",
+      "rsi"
+    ],
+    "0x1b63185": [
+      "0x1b685e0",
+      "rsi"
+    ],
+    "0x1b65165": [
+      "0x1b685e0",
+      "rsi"
+    ],
+    "0x1b66135": [
+      "0x1b685e0",
+      "rsi"
+    ],
+    "0x1b61909": [
+      "0x1b68f00",
+      "rsi"
+    ],
+    "0x1b63989": [
+      "0x1b68f00",
+      "rsi"
+    ],
+    "0x1b65959": [
+      "0x1b68f00",
+      "rsi"
+    ],
+    "0x1b66959": [
+      "0x1b68f00",
+      "rsi"
+    ]
+  },
+  "dispatch": [
+    "0x14f4aa0",
+    "0x14f4ba0"
+  ],
+  "primary": {
+    "0x45b6d38": [
+      "CGalacticObject",
+      "0x1771340",
+      "AL=1, upper bits from vptr"
+    ],
+    "0x44f23d8": [
+      "TPdxNullObject<CGalacticObject>",
+      "0xa2f550",
+      "RAX=0"
+    ]
+  },
+  "conclusion": "No RCX input to either leaf. Incoming RAX is overwritten by the vptr before dispatch. All six ordinary exits discard the private padding without reading it.",
+  "scope": "Listed paths only. Assume stable typed registry with fully initialized primary pointers, valid lifetimes, ordinary frame entry, ABI calls and private nonaliased spills. No claim for other entries, aliased slots or EH."
+}

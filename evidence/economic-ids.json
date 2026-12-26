@@ -1,0 +1,69 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "rows": {
+    "280": {
+      "token": "0x2b8c",
+      "key": "tradition_cost_mult",
+      "register": "0xe908ea"
+    },
+    "284": {
+      "token": "0x3847",
+      "key": "megastructure_build_speed_add",
+      "register": "0xe90a19"
+    },
+    "597": {
+      "token": "0x471a",
+      "key": "ideological_push_mult",
+      "register": "0xe990df"
+    },
+    "598": {
+      "token": "0x471b",
+      "key": "foreign_ideological_push_mult",
+      "register": "0xe99149"
+    },
+    "599": {
+      "token": "0x471d",
+      "key": "ideological_resistance_mult",
+      "register": "0xe991b3"
+    }
+  },
+  "endings": [
+    "_cost_add",
+    "_cost_mult",
+    "_produces_add",
+    "_produces_mult",
+    "_upkeep_add",
+    "_upkeep_mult",
+    "_logistics_add",
+    "_logistics_mult"
+  ],
+  "assignment": {
+    "hit": "0xe9e778",
+    "miss": "0xe9e80f",
+    "hit_flags": "0xe9e7d4",
+    "registration": "0xe9e889"
+  },
+  "tests": [
+    "0x27446b7",
+    "0x2744840",
+    "0x27448bb",
+    "0x2744ae7",
+    "0x2744c65",
+    "0x2744cd7"
+  ],
+  "excluded": [
+    284,
+    597,
+    598,
+    599
+  ],
+  "conditional_example": "A category named tradition with mask 0x100 can generate tradition_cost_mult. With its fixed token present this selects 280. No claim of such a live category or diagnostic invocation.",
+  "premises": [
+    "Valid sentinel initialization or previously proved slots. Only the checked generation paths assign them, including after reuse and copying.",
+    "Normal complete string concatenation, no embedded NULs, valid inputs and intact temporaries. Table and operation indices stay in range.",
+    "Faithful case-folded token trie, no aliases, no token reuse. Every live row carries its own index, fixed rows retain their original tokens.",
+    "Registry count at least 607. A miss stores the old count, potentially 607."
+  ],
+  "scope": "Conditional suffix exclusion. Does not prove every valid category is created this way or every non-sentinel ID exceeds 607."
+}

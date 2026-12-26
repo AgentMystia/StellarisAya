@@ -7,78 +7,192 @@ import sys
 import tempfile
 from pathlib import Path
 
-from patcher import ORIGINAL, RELEASE, install
+from patcher import AUDIT, ORIGINAL, PREVIOUS, RELEASE, ORDERED, V11, V11S, V12, V12U, V13, V17, install
 
 ROOT = Path(__file__).resolve().parent
-OUTPUT = ROOT / "build" / "stellaris"
+PREVIOUS_OUTPUT = ROOT / "build" / "stellaris"
+OUTPUT = ROOT / "build" / "v9" / "stellaris"
+ORDERED_OUTPUT = ROOT / "build" / "v10" / "stellaris"
+V11_OUTPUT = ROOT / "build" / "v11" / "stellaris"
+STACK_OUTPUT = ROOT / "build" / "v11s" / "stellaris"
+V12_OUTPUT = ROOT / "build" / "v12" / "stellaris"
+V12U_OUTPUT = ROOT / "build" / "v12u" / "stellaris"
+V13_OUTPUT = ROOT / "build" / "v13" / "stellaris"
+V17_OUTPUT = ROOT / "build" / "v17" / "stellaris"
 BACKUP = Path.home() / ".local" / "state" / "StellarisAya" / ORIGINAL / "stellaris"
 
 
-def publish(candidate):
+def _variant(v10, v11):
+    if v10 and v11:
+        raise ValueError("Choose at most one version.")
+    if v11 == "v13":
+        return V13_OUTPUT, V13, v11, False
+    if v11 == "v17":
+        return V17_OUTPUT, V17, v11, False
+    if v11 == "v12u":
+        return V12U_OUTPUT, V12U, v11, False
+    if v11 == "v12":
+        return V12_OUTPUT, V12, v11, False
+    if v11 == "v11s":
+        return STACK_OUTPUT, V11S, v11, False
+    if v11:
+        return V11_OUTPUT, V11, True, False
+    if v10:
+        return ORDERED_OUTPUT, ORDERED, False, True
+    return OUTPUT, RELEASE, False, False
+
+
+def publish(candidate, *, v10=False, v11=False):
     """Never overwrite another file or publish unverified bytes."""
-    OUTPUT.parent.mkdir(mode=0o700, exist_ok=True)
-    if os.path.lexists(OUTPUT):
-        install.checked(OUTPUT, RELEASE)
-        print("Already built", OUTPUT)
+    output, expected, _, _ = _variant(v10, v11)
+    output.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    if os.path.lexists(output):
+        install.checked(output, expected)
+        print("Already built", output)
         return
-    with install.stage(OUTPUT.parent, candidate, RELEASE, 0o500) as tmp:
-        os.link(tmp, OUTPUT)
-    print("Verified build", OUTPUT)
+    with install.stage(output.parent, candidate, expected, 0o500) as tmp:
+        os.link(tmp, output)
+    print("Verified build", output)
 
 
-def compile_and_check(source, verify, count, seed):
+def original_source(source):
+    if install.identity(source)[0] in (PREVIOUS, RELEASE, ORDERED, V11, V13, V17):
+        install.verify_backup(source, BACKUP, ORIGINAL)
+        return BACKUP
+    install.checked(source, ORIGINAL)
+    return source
+
+
+def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=False, v11=False):
     from patcher import build
     from verification import layout
 
-    install.checked(source, ORIGINAL)
+    _, expected, is_v11, is_v10 = _variant(v10, v11)
+    source = original_source(source)
     raw = source.read_bytes()
     with tempfile.TemporaryDirectory(prefix="aya-") as scratch:
         folder = Path(scratch)
-        build.make(folder, raw)
+        build.make(folder, raw, ordered=is_v10, v11=is_v11)
         candidate = folder / "stellaris"
-        if install.identity(candidate)[0] != RELEASE:
+        if install.identity(candidate)[0] != expected:
             raise ValueError(
                 "Output differs from the tested build. Check GCC and binutils versions."
             )
-        layout.verify(folder, raw)
+        layout.verify(folder, raw, ordered=is_v10, v11=is_v11)
         if not verify:
-            publish(candidate)
+            publish(candidate, v10=is_v10, v11=is_v11)
             return
         from verification import blocks, negative, shadow
+
+        if native_unwind:
+            subprocess.run(
+                [sys.executable, "-I", "-B", ROOT / "verification" / "native_frames.py",
+                 source, candidate], check=True
+            )
 
         subprocess.run(
             [sys.executable, "-I", "-B", ROOT / "verification" / "proofs.py"], check=True
         )
         blocks.compare(folder, raw, seed, count)
+        if is_v11:
+            # Rebuild both historical controls in separate temporary trees.
+            # Neither control nor candidate enters the installation.
+            from verification import v11_suite
+            v9dir = folder / "v9"
+            v10dir = folder / "v10"
+            v9dir.mkdir()
+            v10dir.mkdir()
+            build.make(v9dir, raw)
+            build.make(v10dir, raw, ordered=True)
+            install.checked(v9dir / "stellaris", RELEASE)
+            install.checked(v10dir / "stellaris", ORDERED)
+            previous = None
+            current = is_v11 in ("v12","v12u","v13")
+            if is_v11 == "v11s" or current:
+                control = folder / "v11"
+                control.mkdir()
+                build.make(control, raw, v11=True)
+                previous = (control / "stellaris").read_bytes()
+            data = candidate.read_bytes()
+            v9 = (v9dir / "stellaris").read_bytes()
+            ordered = (v10dir / "stellaris").read_bytes()
+            if current:
+                stack = folder / "v11s"
+                stack.mkdir()
+                build.make(stack,raw,v11="v11s")
+                stack_data = (stack / "stellaris").read_bytes()
+            if is_v11=="v13":
+                from verification import v13
+                prior = folder / "v12u"
+                prior.mkdir()
+                build.make(prior,raw,v11="v12u")
+                result = v13.verify(raw,v9,ordered,previous,stack_data,(prior/"stellaris").read_bytes(),data)
+                print("Offline v13 verification passed.")
+                return result
+            if is_v11=="v17":
+                from verification import v17
+                result = v17.verify(raw,data)
+                print("Offline v17 verification passed.")
+                return result
+            v11_suite.verify(raw, v9, ordered, data, previous=previous,
+                             current=current, serial=is_v11=="v12u")
+            if current:
+                from verification import future_rows
+                future_rows.verify(raw,stack_data,data)
+            if is_v11 == "v12u":
+                from verification import serial_vectors
+                serial_vectors.verify(raw,data)
+            print("Offline", is_v11 if previous else "v11", "verification passed.")
+            return
+        if is_v10:
+            # Build the historical control in a separate temporary tree.
+            # Neither the control nor the candidate enters the installation.
+            from verification import ordered_suite
+            baseline = folder / "baseline"
+            baseline.mkdir()
+            build.make(baseline, raw)
+            install.checked(baseline / "stellaris", RELEASE)
+            ordered_suite.verify(raw, (baseline / "stellaris").read_bytes(), candidate.read_bytes())
+            print("Offline v10 verification passed.")
+            return
         audit = folder / "audit"
         shadow.make(folder, audit, raw)
-        negative.verify(folder, audit)
+        # The live comparison totals only apply to the exact tested image.
+        install.checked(audit / "stellaris", AUDIT)
+        negative.verify(folder, audit, raw)
         blocks.compare(folder, raw, 27144646, min(count, 2048), audit)
         print("Offline verification passed.")
 
 
-def switch(action, target):
+def switch(action, target, *, v10=False, v11=False):
+    if v11 in ("v11s","v12","v12u"):
+        raise ValueError(f"{v11} is for isolated trials only.")
+    output, expected, _, _ = _variant(v10, v11)
     digest, st = install.identity(target)
     if action == "status":
-        kind = {ORIGINAL: "original", RELEASE: "patched"}.get(digest, "unknown")
+        kind = {ORIGINAL: "original", PREVIOUS: "previous patch", RELEASE: "patched",
+                ORDERED: "ordered patch", V11: "v11 patch", V13: "v13 patch",
+                V17: "v17 patch"}.get(digest, "unknown")
         print(kind, digest, oct(st.st_mode & 0o777), target)
         if os.path.lexists(BACKUP):
             install.verify_backup(target, BACKUP, ORIGINAL)
             print("Verified backup", BACKUP)
         return
-    if digest not in (ORIGINAL, RELEASE):
+    if digest not in (ORIGINAL, PREVIOUS, RELEASE, ORDERED, V11, V13, V17):
         raise ValueError("Unrecognized installed file. No changes made.")
-    if target.resolve() in (BACKUP.resolve(), OUTPUT.resolve()):
+    if target.resolve() in (BACKUP.resolve(), OUTPUT.resolve(), ORDERED_OUTPUT.resolve(),
+                            V11_OUTPUT.resolve(), V13_OUTPUT.resolve(), V17_OUTPUT.resolve(),
+                            PREVIOUS_OUTPUT.resolve()):
         raise ValueError("Specify the installed game executable.")
     if action == "install":
-        install.checked(OUTPUT, RELEASE)
+        install.checked(output, expected)
         install.backup(target, BACKUP, ORIGINAL)
         print("Verified backup", BACKUP)
-        changed = install.replace(target, BACKUP, OUTPUT, ORIGINAL, ORIGINAL, RELEASE)
+        changed = install.replace(target, BACKUP, output, ORIGINAL, digest, expected)
     elif digest == ORIGINAL:
         changed = False
     else:
-        changed = install.replace(target, BACKUP, BACKUP, ORIGINAL, RELEASE, ORIGINAL)
+        changed = install.replace(target, BACKUP, BACKUP, ORIGINAL, digest, ORIGINAL)
     print("Replaced" if changed else "Already in requested state", target)
 
 
@@ -88,7 +202,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     for action, help_text in (
-        ("build", "Build the exact release in build/ without changing the input"),
+        ("build", "Build the selected patch without changing the input"),
         ("verify", "Rebuild in temporary storage and test against the original"),
         ("status", "Check the installed executable and existing backup"),
         ("install", "Back up and atomically replace an original installation"),
@@ -96,7 +210,26 @@ def main():
     ):
         sub = commands.add_parser(action, help=help_text)
         sub.add_argument("executable", type=Path, help="Path to the Linux stellaris executable")
+        if action in ("build", "verify", "install"):
+            choice = sub.add_mutually_exclusive_group()
+            choice.add_argument("--v10", action="store_true", help="Select v10 in build/v10/.")
+            choice.add_argument("--v11", action="store_true", help="Select v11 in build/v11/.")
+            choice.add_argument("--v13", dest="v11", action="store_const", const="v13",
+                                help="Select the function-verified v13 in build/v13/.")
+            choice.add_argument("--v17", dest="v11", action="store_const", const="v17",
+                                help="Select the serial SIMD v17 in build/v17/.")
+            if action != "install":
+                choice.add_argument("--v11s", dest="v11", action="store_const", const="v11s",
+                                    help="Select the experimental stack guards in build/v11s/.")
+                choice.add_argument("--v12", dest="v11", action="store_const", const="v12",
+                                    help="Use only current rows in build/v12/.")
+                choice.add_argument("--v12u", dest="v11", action="store_const", const="v12u",
+                                    help="Use unrolled serial searches in build/v12u/.")
         if action == "verify":
+            sub.add_argument(
+                "--native-unwind", action="store_true",
+                help="Also test the system unwinder with temporary C++ and signal fixtures",
+            )
             sub.add_argument("--seed", type=int, default=462202612)
             sub.add_argument(
                 "--count", type=int, default=8192, help="Additional randomized cases per group"
@@ -107,10 +240,13 @@ def main():
         if getattr(args, "count", 0) < 0:
             parser.error("--count must be nonnegative")
         compile_and_check(
-            target, args.command == "verify", getattr(args, "count", 0), getattr(args, "seed", 0)
+            target, args.command == "verify", getattr(args, "count", 0), getattr(args, "seed", 0),
+            native_unwind=getattr(args, "native_unwind", False),
+            v10=args.v10, v11=args.v11,
         )
     else:
-        switch(args.command, target)
+        switch(args.command, target, v10=getattr(args, "v10", False),
+               v11=getattr(args, "v11", False))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,377 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "release": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "calls": 146,
+  "post_search_calls": 87,
+  "regions": 63,
+  "categories": {
+    "no_local_handler": 82,
+    "terminate": 3,
+    "resume": 49,
+    "deallocator_gap": 12
+  },
+  "pads": 46,
+  "landing_by_call": {
+    "0x14e72e8": null,
+    "0x14e738d": null,
+    "0x14e73c6": null,
+    "0x14e73dd": null,
+    "0x14e73ed": [
+      "0x14e8f86",
+      1,
+      1
+    ],
+    "0x14e744b": [
+      "0x14e8f27",
+      0,
+      4
+    ],
+    "0x14e745d": [
+      "0x14e8f00",
+      0,
+      8
+    ],
+    "0x14e7481": "deallocator_gap",
+    "0x14e7494": [
+      "0x14e8efe",
+      0,
+      4
+    ],
+    "0x14e74b5": [
+      "0x14e8efc",
+      0,
+      4
+    ],
+    "0x14e74c7": [
+      "0x14e8ee5",
+      0,
+      8
+    ],
+    "0x14e74e4": "deallocator_gap",
+    "0x14e7509": [
+      "0x14e8e9f",
+      0,
+      4
+    ],
+    "0x14e7516": [
+      "0x14e8e74",
+      0,
+      8
+    ],
+    "0x14e7538": null,
+    "0x14e755e": null,
+    "0x14e758c": null,
+    "0x14e7683": null,
+    "0x14e76b6": null,
+    "0x14e76ce": null,
+    "0x14e76de": [
+      "0x14e8ef4",
+      1,
+      1
+    ],
+    "0x14e773d": [
+      "0x14e8ecb",
+      0,
+      4
+    ],
+    "0x14e774f": [
+      "0x14e8ea4",
+      0,
+      8
+    ],
+    "0x14e7774": "deallocator_gap",
+    "0x14e7787": [
+      "0x14e8e9d",
+      0,
+      4
+    ],
+    "0x14e77a8": [
+      "0x14e8e72",
+      0,
+      4
+    ],
+    "0x14e77ba": [
+      "0x14e8e63",
+      0,
+      8
+    ],
+    "0x14e77d7": "deallocator_gap",
+    "0x14e77fc": [
+      "0x14e8e61",
+      0,
+      4
+    ],
+    "0x14e7809": [
+      "0x14e8e3f",
+      0,
+      8
+    ],
+    "0x14e782b": null,
+    "0x14e7859": null,
+    "0x14e7887": null,
+    "0x14e7938": null,
+    "0x14e7966": null,
+    "0x14e7995": null,
+    "0x14e79a0": [
+      "0x14e8f90",
+      0,
+      2
+    ],
+    "0x14e79c2": null,
+    "0x14e79e4": null,
+    "0x14e79ec": null,
+    "0x14e7a26": null,
+    "0x14e7a55": null,
+    "0x14e7a60": [
+      "0x14e8e08",
+      0,
+      2
+    ],
+    "0x14e7a7d": null,
+    "0x14e7a9d": null,
+    "0x14e7c7f": null,
+    "0x14e7d4c": null,
+    "0x14e7d86": null,
+    "0x14e7da2": null,
+    "0x14e7dc2": [
+      "0x14e8c6d",
+      0,
+      2
+    ],
+    "0x14e7dcf": [
+      "0x14e8c46",
+      0,
+      4
+    ],
+    "0x14e7df1": null,
+    "0x14e7e13": null,
+    "0x14e7e78": null,
+    "0x14e7ec9": [
+      "0x14e8e03",
+      0,
+      2
+    ],
+    "0x14e8048": [
+      "0x14e8e1e",
+      0,
+      2
+    ],
+    "0x14e8053": [
+      "0x14e8e1e",
+      0,
+      2
+    ],
+    "0x14e8086": [
+      "0x14e8fbd",
+      0,
+      2
+    ],
+    "0x14e80b0": [
+      "0x14e8c41",
+      0,
+      2
+    ],
+    "0x14e80bd": [
+      "0x14e8c13",
+      0,
+      4
+    ],
+    "0x14e80df": "deallocator_gap",
+    "0x14e8101": [
+      "0x14e8e1e",
+      0,
+      2
+    ],
+    "0x14e8136": [
+      "0x14e8f8e",
+      0,
+      2
+    ],
+    "0x14e8153": [
+      "0x14e8b0c",
+      0,
+      2
+    ],
+    "0x14e8160": [
+      "0x14e8af6",
+      0,
+      4
+    ],
+    "0x14e817d": "deallocator_gap",
+    "0x14e818c": [
+      "0x14e8e1e",
+      0,
+      2
+    ],
+    "0x14e819b": [
+      "0x14e8e1e",
+      0,
+      2
+    ],
+    "0x14e81b8": null,
+    "0x14e82ac": null,
+    "0x14e82e6": null,
+    "0x14e82fb": null,
+    "0x14e830f": [
+      "0x14e8dc6",
+      0,
+      2
+    ],
+    "0x14e8324": [
+      "0x14e8da8",
+      0,
+      4
+    ],
+    "0x14e8339": [
+      "0x14e8da0",
+      1,
+      1
+    ],
+    "0x14e8391": [
+      "0x14e8cfc",
+      0,
+      8
+    ],
+    "0x14e83a3": [
+      "0x14e8cd5",
+      0,
+      16
+    ],
+    "0x14e83c7": "deallocator_gap",
+    "0x14e83da": [
+      "0x14e8cd3",
+      0,
+      8
+    ],
+    "0x14e83f5": [
+      "0x14e8cd1",
+      0,
+      8
+    ],
+    "0x14e8407": [
+      "0x14e8cc2",
+      0,
+      16
+    ],
+    "0x14e8424": "deallocator_gap",
+    "0x14e8449": [
+      "0x14e8cc0",
+      0,
+      8
+    ],
+    "0x14e8456": [
+      "0x14e8c9e",
+      0,
+      16
+    ],
+    "0x14e8478": null,
+    "0x14e849e": null,
+    "0x14e84d6": null,
+    "0x14e8504": null,
+    "0x14e853c": null,
+    "0x14e8576": null,
+    "0x14e85be": null,
+    "0x14e85c9": [
+      "0x14e8e3a",
+      0,
+      2
+    ],
+    "0x14e85eb": null,
+    "0x14e85f3": null,
+    "0x14e8626": null,
+    "0x14e8646": null,
+    "0x14e8686": [
+      "0x14e8e28",
+      0,
+      1
+    ],
+    "0x14e86ba": null,
+    "0x14e86d2": null,
+    "0x14e86df": [
+      "0x14e8e23",
+      0,
+      2
+    ],
+    "0x14e86fc": null,
+    "0x14e872a": null,
+    "0x14e8738": null,
+    "0x14e8743": null,
+    "0x14e8765": null,
+    "0x14e8796": null,
+    "0x14e87b9": null,
+    "0x14e8813": [
+      "0x14e8c03",
+      0,
+      1
+    ],
+    "0x14e8847": null,
+    "0x14e8868": null,
+    "0x14e88e2": [
+      "0x14e8bb1",
+      0,
+      4
+    ],
+    "0x14e88fa": [
+      "0x14e8ba2",
+      0,
+      4
+    ],
+    "0x14e895f": [
+      "0x14e8b13",
+      0,
+      16
+    ],
+    "0x14e896c": [
+      "0x14e8b11",
+      0,
+      16
+    ],
+    "0x14e8989": "deallocator_gap",
+    "0x14e89b7": "deallocator_gap",
+    "0x14e89d4": "deallocator_gap",
+    "0x14e89fa": "deallocator_gap",
+    "0x14e8ae5": [
+      "0x14e8e28",
+      0,
+      1
+    ],
+    "0x14e8af1": [
+      "0x14e8c03",
+      0,
+      1
+    ],
+    "0x14e8b63": null,
+    "0x14e8b91": null,
+    "0x14e8bcc": null,
+    "0x14e8bf6": null,
+    "0x14e8bfe": null,
+    "0x14e8c37": null,
+    "0x14e8c66": null,
+    "0x14e8c91": null,
+    "0x14e8c99": null,
+    "0x14e8cf5": null,
+    "0x14e8d53": null,
+    "0x14e8d81": null,
+    "0x14e8da3": null,
+    "0x14e8df6": null,
+    "0x14e8dfe": null,
+    "0x14e8e30": null,
+    "0x14e8ec4": null,
+    "0x14e8ef7": null,
+    "0x14e8f20": null,
+    "0x14e8f4b": null,
+    "0x14e8f79": null,
+    "0x14e8f81": null,
+    "0x14e8f89": null,
+    "0x14e8fb0": null,
+    "0x14e8fb8": null,
+    "0x14e8fcd": null
+  },
+  "failure_owner": {
+    "0x14e8686": "0x50",
+    "0x14e8ae5": "0x50",
+    "0x14e8813": "0xc0",
+    "0x14e8af1": "0xc0"
+  },
+  "scope": "Synchronous C++ throws. Stable caller locals and ABI. Cleanup calls return normally. No new allocation result is owned on a failed operator new. No claim a negative length occurs in the game."
+}

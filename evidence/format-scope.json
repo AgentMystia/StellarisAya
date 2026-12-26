@@ -1,0 +1,713 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "release": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "slots": {
+    "0xe9fab0": 19,
+    "0x1457fa0": 3
+  },
+  "skip_states": 33,
+  "sites": {
+    "0xdd24e6": {
+      "function": "0xdd1fd0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0xe559cd": {
+      "function": "0xe54e30",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0xf4fc0f": {
+      "function": "0xf4f640",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x1055efb": {
+      "function": "0x1055d20",
+      "options": {
+        "mask": "0x407c",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [],
+      "helpers": [
+        "0x34b0220",
+        "0x34b1da0",
+        "0x34b2420"
+      ]
+    },
+    "0x1055f82": {
+      "function": "0x1055d20",
+      "options": {
+        "mask": "0x407c",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [],
+      "helpers": [
+        "0xe9f530",
+        "0x34a1470",
+        "0x34b0220",
+        "0x34b1c80",
+        "0x34b1da0",
+        "0x34b2420"
+      ]
+    },
+    "0x109128e": {
+      "function": "0x1090db0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x10913fd": {
+      "function": "0x1090db0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x109af6b": {
+      "function": "0x109ac00",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x109b458": {
+      "function": "0x109ac00",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x1218bc0": {
+      "function": "0x1218990",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x122ec9d": {
+      "function": "0x122ccd0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x129484e": {
+      "function": "0x1293de0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x1295428": {
+      "function": "0x1293de0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220",
+        "0x34b1c80"
+      ]
+    },
+    "0x13701d1": {
+      "function": "0x136e4b0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x13bfc63": {
+      "function": "0x13bfb80",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x1434a30": {
+      "function": "0x1434130",
+      "options": {
+        "mask": "0x407c",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x14c7882": {
+      "function": "0x14c75b0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x2",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x1595a84": {
+      "function": "0x1595810",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x15de2e4": {
+      "function": "0x15dde30",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x15de60f": {
+      "function": "0x15dde30",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x163c003": {
+      "function": "0x163b790",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x163c29c": {
+      "function": "0x163b790",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x1686cdf": {
+      "function": "0x1686170",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x16887bb": {
+      "function": "0x1688220",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x168923c": {
+      "function": "0x1688dc0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x16894ec": {
+      "function": "0x1688dc0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x16eb29d": {
+      "function": "0x16ea9b0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x16f1ef1": {
+      "function": "0x16f1d80",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x16f2266": {
+      "function": "0x16f1d80",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x16f2574": {
+      "function": "0x16f1d80",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x175e6bc": {
+      "function": "0x175aba0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x1c3f1ee": {
+      "function": "0x1c3a320",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x1c611fd": {
+      "function": "0x1c60e20",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x1fb5fe1": {
+      "function": "0x1fb54c0",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x21df931": {
+      "function": "0x21df480",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x2233ccd": {
+      "function": "0x2231880",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0xf09180"
+      ]
+    },
+    "0x2233e0b": {
+      "function": "0x2231880",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0xf09180"
+      ]
+    },
+    "0x22348e9": {
+      "function": "0x2231880",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": "conditional"
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0xf09180"
+      ]
+    },
+    "0x247ffd6": {
+      "function": "0x247d640",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": "conditional"
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0xf09180"
+      ]
+    },
+    "0x248d837": {
+      "function": "0x248d090",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": 100000
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    },
+    "0x24bf13d": {
+      "function": "0x24bed40",
+      "options": {
+        "mask": "0xffffffff",
+        "mode": 0,
+        "sign": "0x0",
+        "scale": "conditional"
+      },
+      "category_eligible": [
+        597,
+        598,
+        599
+      ],
+      "helpers": [
+        "0x34b0220"
+      ]
+    }
+  },
+  "empty_payload": {
+    "source": "empire_size",
+    "merge": "0x14c76af",
+    "format": "0x14c7882",
+    "row_count": 0,
+    "private_string_writes": 2,
+    "ordinary_helpers": 9
+  },
+  "scope": "Indexed direct calls only. Category eligibility is not reachability or equality of upstream callbacks. Requires intact private frame storage, preserved arguments and string helpers confined to their own destinations. A classified row is silent only for a nonzero disjoint category mask with the checked unchanged option bytes and stable definitions. The worker additionally depends on the checked empty empire_size binding."
+}

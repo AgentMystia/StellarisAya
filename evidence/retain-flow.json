@@ -1,0 +1,96 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "release": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "fallback": {
+    "name": "0xa2b0e8",
+    "modifier": "0xa2b0e8",
+    "full": "0xa2b0e8",
+    "after_callbacks": "0xa2b11c"
+  },
+  "commit": [
+    "row+0:8",
+    "row+8:8",
+    "row+16:8",
+    "sentinel:8",
+    "row+24:4",
+    "row+28:1",
+    "length:4"
+  ],
+  "refcount": {
+    "method": "0xa2b1c0",
+    "offset": 180,
+    "width": 4,
+    "atomic": true
+  },
+  "cleanup": "0xa2b174",
+  "landing_by_call": {
+    "0xa2b012": [
+      null,
+      0
+    ],
+    "0xa2b094": [
+      "0xa2b164",
+      1
+    ],
+    "0xa2b0a5": [
+      null,
+      0
+    ],
+    "0xa2b0eb": [
+      null,
+      0
+    ],
+    "0xa2b110": [
+      "0xa2b174",
+      0
+    ],
+    "0xa2b135": [
+      "0xa2b174",
+      0
+    ],
+    "0xa2b14e": [
+      "0xa2b16c",
+      1
+    ],
+    "0xa2b167": [],
+    "0xa2b16f": [],
+    "0xa2b18b": [
+      "0xa2b195",
+      1
+    ],
+    "0xa2b190": [
+      null,
+      0
+    ],
+    "0xa2b198": [
+      null,
+      0
+    ],
+    "0xa2b5b6": [
+      null,
+      0
+    ],
+    "0xa2b67d": [
+      "0xa2b83d",
+      1
+    ],
+    "0xa2b710": [],
+    "0xa2b747": [],
+    "0xa2b7dd": [
+      "0xa2b835",
+      1
+    ],
+    "0xa2b802": [
+      null,
+      0
+    ],
+    "0xa2b838": [
+      null,
+      0
+    ],
+    "0xa2b840": [
+      null,
+      0
+    ]
+  }
+}

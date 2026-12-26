@@ -1,0 +1,306 @@
+[
+  {
+    "initial": "0x0",
+    "competing_byte": false,
+    "fence": false,
+    "buffered": false,
+    "common": 3,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x0",
+    "competing_byte": false,
+    "fence": false,
+    "buffered": true,
+    "common": 4,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x0",
+    "competing_byte": false,
+    "fence": true,
+    "buffered": false,
+    "common": 3,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x0",
+    "competing_byte": false,
+    "fence": true,
+    "buffered": true,
+    "common": 4,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x0",
+    "competing_byte": true,
+    "fence": false,
+    "buffered": false,
+    "common": 3,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x0",
+    "competing_byte": true,
+    "fence": false,
+    "buffered": true,
+    "common": 8,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x0",
+    "competing_byte": true,
+    "fence": true,
+    "buffered": false,
+    "common": 3,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x0",
+    "competing_byte": true,
+    "fence": true,
+    "buffered": true,
+    "common": 7,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x20000000",
+    "competing_byte": false,
+    "fence": false,
+    "buffered": false,
+    "common": 3,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x20000000",
+    "competing_byte": false,
+    "fence": false,
+    "buffered": true,
+    "common": 4,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x20000000",
+    "competing_byte": false,
+    "fence": true,
+    "buffered": false,
+    "common": 3,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x20000000",
+    "competing_byte": false,
+    "fence": true,
+    "buffered": true,
+    "common": 4,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x20000000",
+    "competing_byte": true,
+    "fence": false,
+    "buffered": false,
+    "common": 3,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x20000000",
+    "competing_byte": true,
+    "fence": false,
+    "buffered": true,
+    "common": 4,
+    "original_only": [
+      {
+        "read_y": 0,
+        "read_x": 0,
+        "flags": "0x20000000",
+        "trace": [
+          "A store",
+          "A or",
+          "A load",
+          "B store",
+          "B publish y",
+          "B or",
+          "B publish flags",
+          "B load",
+          "A publish x",
+          "A publish flags"
+        ]
+      },
+      {
+        "read_y": 0,
+        "read_x": 1,
+        "flags": "0x20000000",
+        "trace": [
+          "A store",
+          "A publish x",
+          "A or",
+          "A load",
+          "B store",
+          "B publish y",
+          "B or",
+          "B publish flags",
+          "A publish flags",
+          "B load"
+        ]
+      },
+      {
+        "read_y": 1,
+        "read_x": 0,
+        "flags": "0x20000000",
+        "trace": [
+          "A store",
+          "A or",
+          "B store",
+          "B publish y",
+          "A load",
+          "B or",
+          "B publish flags",
+          "B load",
+          "A publish x",
+          "A publish flags"
+        ]
+      },
+      {
+        "read_y": 1,
+        "read_x": 1,
+        "flags": "0x20000000",
+        "trace": [
+          "A store",
+          "A publish x",
+          "A or",
+          "B store",
+          "B publish y",
+          "A load",
+          "B or",
+          "B publish flags",
+          "A publish flags",
+          "B load"
+        ]
+      }
+    ],
+    "release_only": []
+  },
+  {
+    "initial": "0x20000000",
+    "competing_byte": true,
+    "fence": true,
+    "buffered": false,
+    "common": 3,
+    "original_only": [],
+    "release_only": []
+  },
+  {
+    "initial": "0x20000000",
+    "competing_byte": true,
+    "fence": true,
+    "buffered": true,
+    "common": 3,
+    "original_only": [
+      {
+        "read_y": 0,
+        "read_x": 0,
+        "flags": "0x20000000",
+        "trace": [
+          "A store",
+          "A or",
+          "A load",
+          "B store",
+          "B publish y",
+          "B or",
+          "B publish flags",
+          "B fence",
+          "B load",
+          "A publish x",
+          "A publish flags"
+        ]
+      },
+      {
+        "read_y": 0,
+        "read_x": 1,
+        "flags": "0x20000000",
+        "trace": [
+          "A store",
+          "A publish x",
+          "A or",
+          "A load",
+          "B store",
+          "B publish y",
+          "B or",
+          "B publish flags",
+          "A publish flags",
+          "B fence",
+          "B load"
+        ]
+      },
+      {
+        "read_y": 1,
+        "read_x": 0,
+        "flags": "0x20000000",
+        "trace": [
+          "A store",
+          "A or",
+          "B store",
+          "B publish y",
+          "A load",
+          "B or",
+          "B publish flags",
+          "B fence",
+          "B load",
+          "A publish x",
+          "A publish flags"
+        ]
+      },
+      {
+        "read_y": 1,
+        "read_x": 1,
+        "flags": "0x20000000",
+        "trace": [
+          "A store",
+          "A publish x",
+          "A or",
+          "B store",
+          "B publish y",
+          "A load",
+          "B or",
+          "B publish flags",
+          "A publish flags",
+          "B fence",
+          "B load"
+        ]
+      }
+    ],
+    "release_only": [
+      {
+        "read_y": 0,
+        "read_x": 0,
+        "flags": "0x20000040",
+        "trace": [
+          "A store",
+          "A test",
+          "A load",
+          "B store",
+          "B publish y",
+          "B or",
+          "B publish flags",
+          "B fence",
+          "B load",
+          "A publish x"
+        ]
+      }
+    ]
+  }
+]

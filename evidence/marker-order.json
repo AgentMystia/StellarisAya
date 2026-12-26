@@ -1,0 +1,429 @@
+{
+  "initial": "0x20000107",
+  "mask": "0x4",
+  "cases": {
+    "remote_before_drain": {
+      "threads": [
+        "h",
+        "b",
+        "r"
+      ],
+      "constraints": [
+        "h b+ r h+"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": true,
+      "distinguishable": false,
+      "sample": [
+        "h",
+        "b",
+        "b+",
+        "r",
+        "h+"
+      ],
+      "stock": [
+        0
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "own_before_drain": {
+      "threads": [
+        "h r",
+        "b"
+      ],
+      "constraints": [
+        "h b+ r h+"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": true,
+      "distinguishable": true,
+      "sample": [
+        "h",
+        "b",
+        "b+",
+        "r",
+        "h+"
+      ],
+      "stock": [
+        4
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "own_clear_shields": {
+      "threads": [
+        "h",
+        "b",
+        "w r"
+      ],
+      "constraints": [
+        "h b+ h+ r w+"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": true,
+      "distinguishable": false,
+      "sample": [
+        "h",
+        "b",
+        "w",
+        "b+",
+        "h+",
+        "r",
+        "w+"
+      ],
+      "stock": [
+        0
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "peer_clear_cannot_shield": {
+      "threads": [
+        "h",
+        "b",
+        "w",
+        "r"
+      ],
+      "constraints": [
+        "h b+ h+ r w+"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": true,
+      "distinguishable": true,
+      "sample": [
+        "h",
+        "b",
+        "w",
+        "b+",
+        "h+",
+        "r",
+        "w+"
+      ],
+      "stock": [
+        4
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "intermediate_only": {
+      "threads": [
+        "h",
+        "b w",
+        "r r2"
+      ],
+      "constraints": [
+        "h b+ h+ r w+ r2"
+      ],
+      "observers": [
+        "r",
+        "r2"
+      ],
+      "graph_criterion": true,
+      "distinguishable": true,
+      "sample": [
+        "h",
+        "b",
+        "b+",
+        "w",
+        "h+",
+        "r",
+        "w+",
+        "r2"
+      ],
+      "stock": [
+        4,
+        0
+      ],
+      "v9": [
+        0,
+        0
+      ]
+    },
+    "fence_before_clear": {
+      "threads": [
+        "h f",
+        "w",
+        "r"
+      ],
+      "constraints": [
+        "f w",
+        "w+ r"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": true,
+      "distinguishable": false,
+      "sample": [
+        "h",
+        "h+",
+        "f",
+        "w",
+        "w+",
+        "r"
+      ],
+      "stock": [
+        0
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "forced_later_clear": {
+      "threads": [
+        "h",
+        "b w",
+        "r"
+      ],
+      "constraints": [
+        "h b+",
+        "h+ w+ r"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": true,
+      "distinguishable": false,
+      "sample": [
+        "h",
+        "b",
+        "h+",
+        "b+",
+        "w",
+        "w+",
+        "r"
+      ],
+      "stock": [
+        0
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "relay": {
+      "threads": [
+        "h1",
+        "h2",
+        "b w",
+        "r"
+      ],
+      "constraints": [
+        "h1 b+ h1+ h2 w+ h2+ r"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": false,
+      "distinguishable": true,
+      "sample": [
+        "h1",
+        "b",
+        "b+",
+        "w",
+        "h1+",
+        "h2",
+        "w+",
+        "h2+",
+        "r"
+      ],
+      "stock": [
+        4
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "retained_forwarding": {
+      "threads": [
+        "h k",
+        "b w",
+        "r"
+      ],
+      "constraints": [
+        "h b+ k h+ w+ k+ r"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": false,
+      "distinguishable": true,
+      "sample": [
+        "h",
+        "b",
+        "b+",
+        "w",
+        "k",
+        "h+",
+        "w+",
+        "k+",
+        "r"
+      ],
+      "stock": [
+        4
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "reverse": {
+      "threads": [
+        "k",
+        "b",
+        "h",
+        "r"
+      ],
+      "constraints": [
+        "k b+ h k+ h+ r"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": false,
+      "distinguishable": true,
+      "sample": [
+        "k",
+        "b",
+        "b+",
+        "h",
+        "k+",
+        "h+",
+        "r"
+      ],
+      "stock": [
+        0
+      ],
+      "v9": [
+        4
+      ]
+    },
+    "joined_before_clear": {
+      "threads": [
+        "k h f",
+        "h2 k2 f2",
+        "b",
+        "r"
+      ],
+      "constraints": [
+        "f b",
+        "f2 b",
+        "b+ r"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": false,
+      "distinguishable": false,
+      "sample": [
+        "k",
+        "h2",
+        "h",
+        "k+",
+        "h2+",
+        "k2",
+        "h+",
+        "k2+",
+        "f",
+        "f2",
+        "b",
+        "b+",
+        "r"
+      ],
+      "stock": [
+        0
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "reader_gap": {
+      "threads": [
+        "fq0 h xretry xsample fq1 r",
+        "xopen w fexchange xclose xfinish"
+      ],
+      "constraints": [
+        "fq0 xopen",
+        "xclose fq1",
+        "xretry xfinish",
+        "fexchange xsample"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": false,
+      "distinguishable": true,
+      "sample": [
+        "fq0",
+        "xopen",
+        "h",
+        "w",
+        "w+",
+        "h+",
+        "fexchange",
+        "xretry",
+        "xsample",
+        "xclose",
+        "fq1",
+        "r",
+        "xfinish"
+      ],
+      "stock": [
+        4
+      ],
+      "v9": [
+        0
+      ]
+    },
+    "reader_prefix": {
+      "threads": [
+        "h fq0 xretry xsample fq1 r",
+        "xopen w fexchange xclose xfinish"
+      ],
+      "constraints": [
+        "fq0 xopen",
+        "xclose fq1",
+        "xretry xfinish",
+        "fexchange xsample"
+      ],
+      "observers": [
+        "r"
+      ],
+      "graph_criterion": true,
+      "distinguishable": false,
+      "sample": [
+        "h",
+        "h+",
+        "fq0",
+        "xopen",
+        "xretry",
+        "w",
+        "w+",
+        "fexchange",
+        "xclose",
+        "xsample",
+        "xfinish",
+        "fq1",
+        "r"
+      ],
+      "stock": [
+        0
+      ],
+      "v9": [
+        0
+      ]
+    }
+  },
+  "scope": "Finite common event graphs, one already marked word, empty local queues at entry. H and K copy bit 2, B and W clear it. Unbounded per-thread FIFO publication and byte forwarding. H publication is a v9 ghost. The model does not establish live reachability, control-flow feasibility, timing or game-visible consumers."
+}

@@ -1,0 +1,238 @@
+{
+  "routines": 1014,
+  "ranges_sha256": "8e174493dd83eed9bb1926e061ab2ab9962dedfafb502c27bb011a9f5605971d",
+  "copy_sources": {
+    "immediates": {
+      "0xdd7371": 26,
+      "0xdd73cd": 27,
+      "0xdd7429": 28,
+      "0xdd7485": 29,
+      "0xdd74eb": 171,
+      "0xf84a9c": 27,
+      "0x1196aba": 202,
+      "0x1196c94": 312,
+      "0x1196d94": 313,
+      "0x1196fc4": 314,
+      "0x11970c4": 316,
+      "0x11971c4": 317,
+      "0x161de7c": 134,
+      "0x161ded4": 135
+    },
+    "ship": {
+      "entries": 99,
+      "lowest": 32,
+      "highest": 578,
+      "sha256": "380961888ec43f4c8da00fbd68360d0b1ca249722aeea74814c1333981d27384"
+    }
+  },
+  "images": {
+    "stock": {
+      "sha256": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+      "read_sites": 1657,
+      "test_masks": {
+        "0x20": 1576,
+        "0x1": 1,
+        "0x40": 1,
+        "0x80": 1,
+        "0x10": 2,
+        "0x2": 1
+      },
+      "marker_flags_dead": 49,
+      "clears": 12,
+      "independent": {
+        "0xa25fa2": {
+          "positions": 40,
+          "calls": {
+            "0xa26041": "0x352a1c0"
+          },
+          "masked_at": {
+            "0xa25fb3": "0x8",
+            "0xa25fbc": "0x2",
+            "0xa25ff9": "0x8",
+            "0xa25ffe": "0x2"
+          }
+        },
+        "0xc784c4": {
+          "positions": 94,
+          "calls": {
+            "0xc784e1": "0x34b1190",
+            "0xc78502": "0x34b1190",
+            "0xc78557": "0x34b1190",
+            "0x34b11d2": "0x34b0c50"
+          },
+          "masked_at": {
+            "0xc784cb": "0x1",
+            "0xc784cf": "0x400"
+          }
+        },
+        "0xc78594": {
+          "positions": 17,
+          "calls": {
+            "0xc785d6": "0x34b2420"
+          },
+          "masked_at": {
+            "0xc7859d": "0x8",
+            "0xc785a1": "0x2"
+          }
+        },
+        "0xd4173b": {
+          "positions": 41,
+          "calls": {
+            "0xd417e0": "0xd41c50"
+          },
+          "masked_at": {
+            "0xd41743": "0x1",
+            "0xd41748": "0x2",
+            "0xd4174d": "0x8"
+          }
+        },
+        "0xe9da05": {
+          "positions": 37,
+          "calls": {
+            "0xe9da22": "0x34b1190",
+            "0x34b11d2": "0x34b0c50"
+          },
+          "masked_at": {
+            "0xe9da0c": "0x1",
+            "0xe9da10": "0x400"
+          }
+        },
+        "0xe9dc0d": {
+          "positions": 17,
+          "calls": {
+            "0xe9dc53": "0x34b2420"
+          },
+          "masked_at": {
+            "0xe9dc17": "0x8",
+            "0xe9dc1b": "0x2"
+          }
+        },
+        "0xe9e77f": {
+          "discarded_mask": "0xbf"
+        },
+        "0x2744ec2": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        },
+        "0x2744f78": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "bit2_branch": [
+        "0xa25dc7"
+      ],
+      "separate_writers": [
+        "0xa25bef",
+        "0xe24a21"
+      ]
+    },
+    "v9": {
+      "sha256": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+      "read_sites": 1659,
+      "test_masks": {
+        "0x20": 1576,
+        "0x1": 1,
+        "0x40": 1,
+        "0x80": 1,
+        "0x10": 2,
+        "0x2": 1,
+        "0x20000000": 2
+      },
+      "marker_flags_dead": 49,
+      "clears": 12,
+      "independent": {
+        "0xa25fa2": {
+          "positions": 40,
+          "calls": {
+            "0xa26041": "0x352a1c0"
+          },
+          "masked_at": {
+            "0xa25fb3": "0x8",
+            "0xa25fbc": "0x2",
+            "0xa25ff9": "0x8",
+            "0xa25ffe": "0x2"
+          }
+        },
+        "0xc784c4": {
+          "positions": 94,
+          "calls": {
+            "0xc784e1": "0x34b1190",
+            "0xc78502": "0x34b1190",
+            "0xc78557": "0x34b1190",
+            "0x34b11d2": "0x34b0c50"
+          },
+          "masked_at": {
+            "0xc784cb": "0x1",
+            "0xc784cf": "0x400"
+          }
+        },
+        "0xc78594": {
+          "positions": 17,
+          "calls": {
+            "0xc785d6": "0x34b2420"
+          },
+          "masked_at": {
+            "0xc7859d": "0x8",
+            "0xc785a1": "0x2"
+          }
+        },
+        "0xd4173b": {
+          "positions": 41,
+          "calls": {
+            "0xd417e0": "0xd41c50"
+          },
+          "masked_at": {
+            "0xd41743": "0x1",
+            "0xd41748": "0x2",
+            "0xd4174d": "0x8"
+          }
+        },
+        "0xe9da05": {
+          "positions": 37,
+          "calls": {
+            "0xe9da22": "0x34b1190",
+            "0x34b11d2": "0x34b0c50"
+          },
+          "masked_at": {
+            "0xe9da0c": "0x1",
+            "0xe9da10": "0x400"
+          }
+        },
+        "0xe9dc0d": {
+          "positions": 17,
+          "calls": {
+            "0xe9dc53": "0x34b2420"
+          },
+          "masked_at": {
+            "0xe9dc17": "0x8",
+            "0xe9dc1b": "0x2"
+          }
+        },
+        "0xe9e77f": {
+          "discarded_mask": "0xbf"
+        },
+        "0x2744ec2": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        },
+        "0x2744f78": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "bit2_branch": [
+        "0xa25dc7"
+      ],
+      "separate_writers": [
+        "0xa25bef",
+        "0xe24a21"
+      ]
+    }
+  },
+  "scope": "Explicit indexed flag operands and three fixed offsets. Assumes valid normal entries, stable row layout and private caller scratch. Unknown rebasing, implicit accesses and indirect entry are outside the census."
+}

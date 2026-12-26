@@ -1,0 +1,273 @@
+{
+  "routines": 1014,
+  "origins": {
+    "outside block": 3,
+    "table": 17,
+    "branch": 6,
+    "other definition": 6
+  },
+  "confirmed": [
+    {
+      "function": "0xd4d3b0",
+      "pc": "0xd4d42c",
+      "operation": "and dword ptr [rax + 0x19b18], 0xfffffffb",
+      "load": "0xd4d425",
+      "row": 597,
+      "offset": 168,
+      "width": 4,
+      "base": "rax"
+    },
+    {
+      "function": "0xd4d3b0",
+      "pc": "0xd4d433",
+      "operation": "and byte ptr [rax + 0x19bc8], 0xfb",
+      "load": "0xd4d425",
+      "row": 598,
+      "offset": 168,
+      "width": 1,
+      "base": "rax"
+    },
+    {
+      "function": "0xd4d3b0",
+      "pc": "0xd4d43a",
+      "operation": "and byte ptr [rax + 0x19c78], 0xfb",
+      "load": "0xd4d425",
+      "row": 599,
+      "offset": 168,
+      "width": 1,
+      "base": "rax"
+    },
+    {
+      "function": "0xd4d450",
+      "pc": "0xd4d457",
+      "operation": "and dword ptr [rax + 0x19b18], 0xfffffffb",
+      "load": "0xd4d450",
+      "row": 597,
+      "offset": 168,
+      "width": 4,
+      "base": "rax"
+    },
+    {
+      "function": "0xd4d450",
+      "pc": "0xd4d45e",
+      "operation": "and byte ptr [rax + 0x19bc8], 0xfb",
+      "load": "0xd4d450",
+      "row": 598,
+      "offset": 168,
+      "width": 1,
+      "base": "rax"
+    },
+    {
+      "function": "0xd4d450",
+      "pc": "0xd4d465",
+      "operation": "and byte ptr [rax + 0x19c78], 0xfb",
+      "load": "0xd4d450",
+      "row": 599,
+      "offset": 168,
+      "width": 1,
+      "base": "rax"
+    },
+    {
+      "function": "0xd4f320",
+      "pc": "0xd4f4f6",
+      "operation": "and dword ptr [rax + 0x19b18], 0xfffffffb",
+      "load": "0xd4f4ef",
+      "row": 597,
+      "offset": 168,
+      "width": 4,
+      "base": "rax"
+    },
+    {
+      "function": "0xd4f320",
+      "pc": "0xd4f4fd",
+      "operation": "and byte ptr [rax + 0x19bc8], 0xfb",
+      "load": "0xd4f4ef",
+      "row": 598,
+      "offset": 168,
+      "width": 1,
+      "base": "rax"
+    },
+    {
+      "function": "0xd4f320",
+      "pc": "0xd4f504",
+      "operation": "and byte ptr [rax + 0x19c78], 0xfb",
+      "load": "0xd4f4ef",
+      "row": 599,
+      "offset": 168,
+      "width": 1,
+      "base": "rax"
+    },
+    {
+      "function": "0xd50390",
+      "pc": "0xd50580",
+      "operation": "and dword ptr [rax + 0x19b18], 0xfffffffb",
+      "load": "0xd50579",
+      "row": 597,
+      "offset": 168,
+      "width": 4,
+      "base": "rax"
+    },
+    {
+      "function": "0xd50390",
+      "pc": "0xd50587",
+      "operation": "and byte ptr [rax + 0x19bc8], 0xfb",
+      "load": "0xd50579",
+      "row": 598,
+      "offset": 168,
+      "width": 1,
+      "base": "rax"
+    },
+    {
+      "function": "0xd50390",
+      "pc": "0xd5058e",
+      "operation": "and byte ptr [rax + 0x19c78], 0xfb",
+      "load": "0xd50579",
+      "row": 599,
+      "offset": 168,
+      "width": 1,
+      "base": "rax"
+    },
+    {
+      "function": "0xe89e70",
+      "pc": "0xe993b2",
+      "operation": "or byte ptr [rbp + 0xa188], 0x40",
+      "load": "0xe9936c",
+      "row": 234,
+      "offset": 168,
+      "width": 1,
+      "base": "rbp"
+    },
+    {
+      "function": "0xe89e70",
+      "pc": "0xe9941c",
+      "operation": "or byte ptr [rbp + 0x19fe8], 0x40",
+      "load": "0xe993d6",
+      "row": 604,
+      "offset": 168,
+      "width": 1,
+      "base": "rbp"
+    },
+    {
+      "function": "0xe89e70",
+      "pc": "0xe99447",
+      "operation": "or dword ptr [rax + 0x1808], 0x400",
+      "load": "0xe99440",
+      "row": 34,
+      "offset": 168,
+      "width": 4,
+      "base": "rax"
+    },
+    {
+      "function": "0xe89e70",
+      "pc": "0xe99451",
+      "operation": "or byte ptr [rax + 0x1cd9], 4",
+      "load": "0xe99440",
+      "row": 41,
+      "offset": 169,
+      "width": 1,
+      "base": "rax"
+    },
+    {
+      "function": "0xe89e70",
+      "pc": "0xe99458",
+      "operation": "or byte ptr [rax + 0x23b9], 4",
+      "load": "0xe99440",
+      "row": 51,
+      "offset": 169,
+      "width": 1,
+      "base": "rax"
+    }
+  ],
+  "unresolved": [
+    {
+      "function": "0xa2acb0",
+      "pc": "0xa2ace1",
+      "operation": "mov dword ptr [rdi + 0xa8], eax",
+      "reason": "outside block"
+    },
+    {
+      "function": "0xdf4f10",
+      "pc": "0xdf539b",
+      "operation": "mov dword ptr [rbx + 0x8e8], esi",
+      "reason": "branch"
+    },
+    {
+      "function": "0xfe0f10",
+      "pc": "0xfe10db",
+      "operation": "mov qword ptr [rcx + 0xa8], rax",
+      "reason": "other definition"
+    },
+    {
+      "function": "0x115f9d0",
+      "pc": "0x115fb97",
+      "operation": "mov qword ptr [r12 + 0x838], rbp",
+      "reason": "branch"
+    },
+    {
+      "function": "0x11678f0",
+      "pc": "0x1167ab7",
+      "operation": "mov qword ptr [r12 + 0x838], rbp",
+      "reason": "branch"
+    },
+    {
+      "function": "0x117d700",
+      "pc": "0x117d755",
+      "operation": "mov dword ptr [rbp + 0x158], eax",
+      "reason": "other definition"
+    },
+    {
+      "function": "0x19a9080",
+      "pc": "0x19a91d4",
+      "operation": "mov dword ptr [r15 + 0x418], 0",
+      "reason": "branch"
+    },
+    {
+      "function": "0x19aa2c0",
+      "pc": "0x19aa2ef",
+      "operation": "mov dword ptr [rbx + 0x418], 0",
+      "reason": "other definition"
+    },
+    {
+      "function": "0x19ccda0",
+      "pc": "0x19cd18b",
+      "operation": "mov qword ptr [r12 + 0x1128], rax",
+      "reason": "branch"
+    },
+    {
+      "function": "0x1b29ab0",
+      "pc": "0x1b29b29",
+      "operation": "mov qword ptr [rdi + 0xa8], rax",
+      "reason": "outside block"
+    },
+    {
+      "function": "0x1be3c20",
+      "pc": "0x1be3e3c",
+      "operation": "mov qword ptr [rbp + 0x578], r15",
+      "reason": "other definition"
+    },
+    {
+      "function": "0x1c76b80",
+      "pc": "0x1c76bfd",
+      "operation": "mov qword ptr [rdi + 0xa8], rax",
+      "reason": "outside block"
+    },
+    {
+      "function": "0x1d09c00",
+      "pc": "0x1d09cb6",
+      "operation": "mov qword ptr [r13 + 0x208], rax",
+      "reason": "branch"
+    },
+    {
+      "function": "0x222c1b0",
+      "pc": "0x222c6da",
+      "operation": "mov qword ptr [rbx + 0x208], 0",
+      "reason": "other definition"
+    },
+    {
+      "function": "0x222c1b0",
+      "pc": "0x222ccb1",
+      "operation": "mov qword ptr [rbx + 0x208], 0",
+      "reason": "other definition"
+    }
+  ]
+}

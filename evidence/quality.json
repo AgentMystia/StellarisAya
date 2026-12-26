@@ -1,0 +1,5252 @@
+{
+  "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+  "interrupted": [
+    {
+      "name": "qualityLatestA",
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+      "mode": "serial",
+      "completed_saves": 1
+    },
+    {
+      "name": "qualityLatestB",
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+      "mode": "serial",
+      "completed_saves": 1
+    },
+    {
+      "name": "qualityLatestV",
+      "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+      "mode": "serial",
+      "completed_saves": 1
+    },
+    {
+      "name": "qualityLatestD",
+      "image": "6bf5cb19171c5d96176c773305deacd57806f7b3e14fea5a82806e6d472504d7",
+      "mode": "serial",
+      "completed_saves": 1
+    },
+    {
+      "name": "qualityQuietA",
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+      "mode": "quiet",
+      "completed_saves": 1
+    },
+    {
+      "name": "qualityQuietV",
+      "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+      "mode": "quiet",
+      "completed_saves": 1
+    },
+    {
+      "name": "qualityNaturalV",
+      "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+      "mode": "default",
+      "completed_saves": 1
+    },
+    {
+      "name": "qualityNaturalD",
+      "image": "6bf5cb19171c5d96176c773305deacd57806f7b3e14fea5a82806e6d472504d7",
+      "mode": "default",
+      "completed_saves": 6
+    },
+    {
+      "name": "qualityTwoG",
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+      "mode": "serial",
+      "completed_saves": 0
+    }
+  ],
+  "serial": {
+    "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+    "start": "2274.03.07",
+    "start_tick": 6,
+    "ai": true,
+    "workers": false,
+    "ticks": 10794,
+    "runs": [
+      {
+        "name": "qualityPlayA",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 655074,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1108515420,
+            "state": "dcacd5093eb8e47d834da74b01b356ca78d00f365c6509799236f17e82b3eb7d",
+            "archive": {
+              "gamestate": {
+                "bytes": 44517905,
+                "sha256": "aa8b6090c9567425e6492abac46864088ce607f59d1783a0719eb3645f3b7e53"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "b5ce6d1a0e33b935d1cc3f205ab17e5abf1f0dc887b1b39b980f17ca351b4ee9",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "0ab5ac1ff9945259810a7e3ada48a8c49bf95e6c92d0fdd281042073d3951fb0",
+        "events_sha256": "0041fe79296f7360160ff225918e3cee4f6276ba1c2a9deaa5424c90a6b2485a",
+        "decisions_sha256": "9655582b8b5d3fc7196d95a2ae28c454e5b13cc299743c6281169f23260adfdc",
+        "autosaves": {
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "autosave_2276.07.01": {
+            "gamestate": {
+              "bytes": 44561018,
+              "sha256": "063fe8a9d02d5f95efcc9bc76d5d03b09d58a219c8044a8a39aa3b6abbb12b79"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "autosave_2277.01.01": {
+            "gamestate": {
+              "bytes": 44342400,
+              "sha256": "c00fc7c63a17206fde160a2e0fa617faae71d8befbcca671d7125dedbcf073b8"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityPlayB",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 655074,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1108515420,
+            "state": "dcacd5093eb8e47d834da74b01b356ca78d00f365c6509799236f17e82b3eb7d",
+            "archive": {
+              "gamestate": {
+                "bytes": 44517905,
+                "sha256": "aa8b6090c9567425e6492abac46864088ce607f59d1783a0719eb3645f3b7e53"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "b5ce6d1a0e33b935d1cc3f205ab17e5abf1f0dc887b1b39b980f17ca351b4ee9",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "0ab5ac1ff9945259810a7e3ada48a8c49bf95e6c92d0fdd281042073d3951fb0",
+        "events_sha256": "0041fe79296f7360160ff225918e3cee4f6276ba1c2a9deaa5424c90a6b2485a",
+        "decisions_sha256": "9655582b8b5d3fc7196d95a2ae28c454e5b13cc299743c6281169f23260adfdc",
+        "autosaves": {
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "autosave_2276.07.01": {
+            "gamestate": {
+              "bytes": 44561018,
+              "sha256": "063fe8a9d02d5f95efcc9bc76d5d03b09d58a219c8044a8a39aa3b6abbb12b79"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "autosave_2277.01.01": {
+            "gamestate": {
+              "bytes": 44342400,
+              "sha256": "c00fc7c63a17206fde160a2e0fa617faae71d8befbcca671d7125dedbcf073b8"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityPlayC",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 655074,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1108515420,
+            "state": "dcacd5093eb8e47d834da74b01b356ca78d00f365c6509799236f17e82b3eb7d",
+            "archive": {
+              "gamestate": {
+                "bytes": 44517905,
+                "sha256": "aa8b6090c9567425e6492abac46864088ce607f59d1783a0719eb3645f3b7e53"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "b5ce6d1a0e33b935d1cc3f205ab17e5abf1f0dc887b1b39b980f17ca351b4ee9",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "0ab5ac1ff9945259810a7e3ada48a8c49bf95e6c92d0fdd281042073d3951fb0",
+        "events_sha256": "0041fe79296f7360160ff225918e3cee4f6276ba1c2a9deaa5424c90a6b2485a",
+        "decisions_sha256": "9655582b8b5d3fc7196d95a2ae28c454e5b13cc299743c6281169f23260adfdc",
+        "autosaves": {
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935195,
+              "sha256": "cc31fbd0a8f852aa2f01ebbdd8ba3a336e5fd58907f690c1f5cdb05c6714bf90"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "autosave_2276.07.01": {
+            "gamestate": {
+              "bytes": 44561052,
+              "sha256": "591dd8d92ea785e6bfdab03a25a1e7044946aeded9b95356f559a3134166a939"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "autosave_2277.01.01": {
+            "gamestate": {
+              "bytes": 44342390,
+              "sha256": "76177e85acc9f40553f241611c08c385ddaaf7658c2354dce20828d9646f976c"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityPlayE",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 655074,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1108515420,
+            "state": "dcacd5093eb8e47d834da74b01b356ca78d00f365c6509799236f17e82b3eb7d",
+            "archive": {
+              "gamestate": {
+                "bytes": 44517905,
+                "sha256": "aa8b6090c9567425e6492abac46864088ce607f59d1783a0719eb3645f3b7e53"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "b5ce6d1a0e33b935d1cc3f205ab17e5abf1f0dc887b1b39b980f17ca351b4ee9",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "0ab5ac1ff9945259810a7e3ada48a8c49bf95e6c92d0fdd281042073d3951fb0",
+        "events_sha256": "0041fe79296f7360160ff225918e3cee4f6276ba1c2a9deaa5424c90a6b2485a",
+        "decisions_sha256": "9655582b8b5d3fc7196d95a2ae28c454e5b13cc299743c6281169f23260adfdc",
+        "autosaves": {
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "autosave_2276.07.01": {
+            "gamestate": {
+              "bytes": 44561018,
+              "sha256": "063fe8a9d02d5f95efcc9bc76d5d03b09d58a219c8044a8a39aa3b6abbb12b79"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "autosave_2277.01.01": {
+            "gamestate": {
+              "bytes": 44342400,
+              "sha256": "c00fc7c63a17206fde160a2e0fa617faae71d8befbcca671d7125dedbcf073b8"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityPlayF",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 655074,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257251,
+                "sha256": "765c0412b52a2adfaf22f7b46e0649b8e9d5610448364b7713deb5280ccf46be"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1108515420,
+            "state": "dcacd5093eb8e47d834da74b01b356ca78d00f365c6509799236f17e82b3eb7d",
+            "archive": {
+              "gamestate": {
+                "bytes": 44517965,
+                "sha256": "76765594fd643e8451b045393f6735ed06e4dd7284d9ea33bbed5ede6ecb0086"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "b5ce6d1a0e33b935d1cc3f205ab17e5abf1f0dc887b1b39b980f17ca351b4ee9",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "0ab5ac1ff9945259810a7e3ada48a8c49bf95e6c92d0fdd281042073d3951fb0",
+        "events_sha256": "0041fe79296f7360160ff225918e3cee4f6276ba1c2a9deaa5424c90a6b2485a",
+        "decisions_sha256": "9655582b8b5d3fc7196d95a2ae28c454e5b13cc299743c6281169f23260adfdc",
+        "autosaves": {
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935195,
+              "sha256": "cc31fbd0a8f852aa2f01ebbdd8ba3a336e5fd58907f690c1f5cdb05c6714bf90"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891890,
+              "sha256": "a8e1ce654171a42cd63fb915b8f921cd58f42db281638c3f239b88bb94bcf85b"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "autosave_2276.07.01": {
+            "gamestate": {
+              "bytes": 44561078,
+              "sha256": "730814acbaa303c94c814944a2478935e79444c6e416460e46ed0ec0c61b0f7d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "autosave_2277.01.01": {
+            "gamestate": {
+              "bytes": 44342460,
+              "sha256": "62bf28b1a37a30520468d160bfd7fc7fbc0c06b681b4aaa8b8b2c4fa9a983185"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityPlayV",
+        "role": "release",
+        "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "controllers": 655074,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257251,
+                "sha256": "765c0412b52a2adfaf22f7b46e0649b8e9d5610448364b7713deb5280ccf46be"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1108515420,
+            "state": "dcacd5093eb8e47d834da74b01b356ca78d00f365c6509799236f17e82b3eb7d",
+            "archive": {
+              "gamestate": {
+                "bytes": 44517965,
+                "sha256": "76765594fd643e8451b045393f6735ed06e4dd7284d9ea33bbed5ede6ecb0086"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "b5ce6d1a0e33b935d1cc3f205ab17e5abf1f0dc887b1b39b980f17ca351b4ee9",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "0ab5ac1ff9945259810a7e3ada48a8c49bf95e6c92d0fdd281042073d3951fb0",
+        "events_sha256": "0041fe79296f7360160ff225918e3cee4f6276ba1c2a9deaa5424c90a6b2485a",
+        "decisions_sha256": "9655582b8b5d3fc7196d95a2ae28c454e5b13cc299743c6281169f23260adfdc",
+        "autosaves": {
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44310286,
+              "sha256": "91d4359f790b6832b3d4d1705e21c6b691659c7fb7905e20ceae40770d8806e6"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891890,
+              "sha256": "a8e1ce654171a42cd63fb915b8f921cd58f42db281638c3f239b88bb94bcf85b"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "autosave_2276.07.01": {
+            "gamestate": {
+              "bytes": 44561078,
+              "sha256": "730814acbaa303c94c814944a2478935e79444c6e416460e46ed0ec0c61b0f7d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "autosave_2277.01.01": {
+            "gamestate": {
+              "bytes": 44342460,
+              "sha256": "62bf28b1a37a30520468d160bfd7fc7fbc0c06b681b4aaa8b8b2c4fa9a983185"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityPlayX",
+        "role": "release",
+        "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "controllers": 655074,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1108515420,
+            "state": "dcacd5093eb8e47d834da74b01b356ca78d00f365c6509799236f17e82b3eb7d",
+            "archive": {
+              "gamestate": {
+                "bytes": 44517905,
+                "sha256": "aa8b6090c9567425e6492abac46864088ce607f59d1783a0719eb3645f3b7e53"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "b5ce6d1a0e33b935d1cc3f205ab17e5abf1f0dc887b1b39b980f17ca351b4ee9",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "0ab5ac1ff9945259810a7e3ada48a8c49bf95e6c92d0fdd281042073d3951fb0",
+        "events_sha256": "0041fe79296f7360160ff225918e3cee4f6276ba1c2a9deaa5424c90a6b2485a",
+        "decisions_sha256": "9655582b8b5d3fc7196d95a2ae28c454e5b13cc299743c6281169f23260adfdc",
+        "autosaves": {
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "autosave_2276.07.01": {
+            "gamestate": {
+              "bytes": 44561018,
+              "sha256": "063fe8a9d02d5f95efcc9bc76d5d03b09d58a219c8044a8a39aa3b6abbb12b79"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "autosave_2277.01.01": {
+            "gamestate": {
+              "bytes": 44342400,
+              "sha256": "c00fc7c63a17206fde160a2e0fa617faae71d8befbcca671d7125dedbcf073b8"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityPlayD",
+        "role": "audit",
+        "image": "6bf5cb19171c5d96176c773305deacd57806f7b3e14fea5a82806e6d472504d7",
+        "controllers": 655074,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1108515420,
+            "state": "dcacd5093eb8e47d834da74b01b356ca78d00f365c6509799236f17e82b3eb7d",
+            "archive": {
+              "gamestate": {
+                "bytes": 44517905,
+                "sha256": "aa8b6090c9567425e6492abac46864088ce607f59d1783a0719eb3645f3b7e53"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "b5ce6d1a0e33b935d1cc3f205ab17e5abf1f0dc887b1b39b980f17ca351b4ee9",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "0ab5ac1ff9945259810a7e3ada48a8c49bf95e6c92d0fdd281042073d3951fb0",
+        "events_sha256": "0041fe79296f7360160ff225918e3cee4f6276ba1c2a9deaa5424c90a6b2485a",
+        "decisions_sha256": "9655582b8b5d3fc7196d95a2ae28c454e5b13cc299743c6281169f23260adfdc",
+        "site_counts": {
+          "rarity": [
+            1798,
+            4836,
+            0
+          ],
+          "econ_category": [
+            65550,
+            104623140,
+            0
+          ],
+          "econ_resource": [
+            7305108,
+            52644041,
+            0
+          ],
+          "combine": [
+            12763938,
+            143911682,
+            0
+          ],
+          "scale": [
+            5224249,
+            7339121,
+            0
+          ],
+          "ship_a": [
+            14650651,
+            113521622,
+            0
+          ],
+          "ship_b": [
+            242216,
+            127930057,
+            0
+          ],
+          "flag": [
+            996749,
+            29407926,
+            0
+          ],
+          "cap_dd": [
+            10080,
+            148150,
+            0
+          ],
+          "cap_de": [
+            0,
+            8605,
+            0
+          ],
+          "cap_fc": [
+            153490,
+            4740,
+            0
+          ],
+          "cap_179": [
+            0,
+            108560,
+            0
+          ],
+          "cost_1": [
+            0,
+            756507,
+            0
+          ],
+          "cost_2": [
+            14898,
+            136775,
+            0
+          ],
+          "cost_3": [
+            1039,
+            1105892,
+            0
+          ],
+          "cost_4": [
+            0,
+            935888,
+            0
+          ],
+          "cost_5": [
+            0,
+            108017,
+            0
+          ],
+          "append": [
+            9104722,
+            0,
+            0
+          ],
+          "extract": [
+            9104722,
+            0,
+            0
+          ],
+          "filter": [
+            14657689,
+            5790495,
+            0
+          ],
+          "link": [
+            102030856,
+            0,
+            0
+          ],
+          "mark_merge": [
+            147639651,
+            0,
+            0
+          ],
+          "mark_scale": [
+            8549657,
+            0,
+            0
+          ],
+          "root_a": [
+            49473925,
+            0,
+            0
+          ],
+          "root_b": [
+            6733292,
+            0,
+            0
+          ],
+          "root_c": [
+            6733292,
+            0,
+            0
+          ],
+          "retain": [
+            11339457,
+            102030856,
+            0
+          ],
+          "validate": [
+            647821853,
+            996160294,
+            0
+          ],
+          "visibility": [
+            344185035,
+            56579304,
+            0
+          ],
+          "merge_append": [
+            145611346,
+            2028305,
+            0
+          ],
+          "release_hint": [
+            4770377,
+            55658312,
+            0
+          ],
+          "update_hint": [
+            276,
+            1753293681,
+            0
+          ],
+          "and_child": [
+            532020906,
+            571034300,
+            0
+          ],
+          "or_head": [
+            27711867,
+            119209471,
+            0
+          ],
+          "or_next": [
+            56821888,
+            193618611,
+            0
+          ]
+        },
+        "checks": 6603839765,
+        "autosaves": {
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935195,
+              "sha256": "cc31fbd0a8f852aa2f01ebbdd8ba3a336e5fd58907f690c1f5cdb05c6714bf90"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "autosave_2276.07.01": {
+            "gamestate": {
+              "bytes": 44561018,
+              "sha256": "063fe8a9d02d5f95efcc9bc76d5d03b09d58a219c8044a8a39aa3b6abbb12b79"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "autosave_2277.01.01": {
+            "gamestate": {
+              "bytes": 44342400,
+              "sha256": "c00fc7c63a17206fde160a2e0fa617faae71d8befbcca671d7125dedbcf073b8"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          }
+        }
+      }
+    ],
+    "pairs": [
+      {
+        "runs": [
+          "qualityPlayA",
+          "qualityPlayB"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayA",
+          "qualityPlayC"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayA",
+          "qualityPlayE"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayA",
+          "qualityPlayF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayA",
+          "qualityPlayV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayA",
+          "qualityPlayX"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayA",
+          "qualityPlayD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayB",
+          "qualityPlayC"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayB",
+          "qualityPlayE"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayB",
+          "qualityPlayF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayB",
+          "qualityPlayV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayB",
+          "qualityPlayX"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayB",
+          "qualityPlayD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayC",
+          "qualityPlayE"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayC",
+          "qualityPlayF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayC",
+          "qualityPlayV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": []
+      },
+      {
+        "runs": [
+          "qualityPlayC",
+          "qualityPlayX"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayC",
+          "qualityPlayD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayE",
+          "qualityPlayF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayE",
+          "qualityPlayV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayE",
+          "qualityPlayX"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayE",
+          "qualityPlayD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayF",
+          "qualityPlayV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayF",
+          "qualityPlayX"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayF",
+          "qualityPlayD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayV",
+          "qualityPlayX"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityPlayV",
+          "qualityPlayD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": []
+      },
+      {
+        "runs": [
+          "qualityPlayX",
+          "qualityPlayD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2275.07.01",
+          "autosave_2276.01.01",
+          "autosave_2276.07.01",
+          "autosave_2277.01.01"
+        ]
+      }
+    ],
+    "strict_classes": [
+      [
+        "qualityPlayA",
+        "qualityPlayB",
+        "qualityPlayE",
+        "qualityPlayX"
+      ],
+      [
+        "qualityPlayC"
+      ],
+      [
+        "qualityPlayF"
+      ],
+      [
+        "qualityPlayV"
+      ],
+      [
+        "qualityPlayD"
+      ]
+    ],
+    "common_trace": {
+      "ticks": 10794,
+      "controllers": 655074,
+      "sha256": "b5ce6d1a0e33b935d1cc3f205ab17e5abf1f0dc887b1b39b980f17ca351b4ee9"
+    },
+    "actions_equal": true,
+    "decisions_equal": true,
+    "events_equal": true,
+    "errors_equal": true,
+    "annual_classes": [
+      [
+        [
+          "qualityPlayA",
+          "qualityPlayB",
+          "qualityPlayC",
+          "qualityPlayE",
+          "qualityPlayF",
+          "qualityPlayV",
+          "qualityPlayX",
+          "qualityPlayD"
+        ]
+      ],
+      [
+        [
+          "qualityPlayA",
+          "qualityPlayB",
+          "qualityPlayC",
+          "qualityPlayE",
+          "qualityPlayX",
+          "qualityPlayD"
+        ],
+        [
+          "qualityPlayF",
+          "qualityPlayV"
+        ]
+      ],
+      [
+        [
+          "qualityPlayA",
+          "qualityPlayB",
+          "qualityPlayC",
+          "qualityPlayE",
+          "qualityPlayX",
+          "qualityPlayD"
+        ],
+        [
+          "qualityPlayF",
+          "qualityPlayV"
+        ]
+      ]
+    ],
+    "annual_diagnostics": [
+      {
+        "date": "2276.03.07",
+        "runs": [
+          "qualityPlayA",
+          "qualityPlayF"
+        ],
+        "movement": {
+          "fields": {
+            "x": 57,
+            "y": 57,
+            "time_since_last_path_update": 1,
+            "date": 1
+          },
+          "fleets": 1,
+          "ships": 28,
+          "lines": 116,
+          "first_line": 1705907
+        }
+      },
+      {
+        "date": "2277.03.07",
+        "runs": [
+          "qualityPlayA",
+          "qualityPlayF"
+        ],
+        "movement": {
+          "fields": {
+            "x": 57,
+            "y": 57,
+            "time_since_last_path_update": 1,
+            "date": 1
+          },
+          "fleets": 1,
+          "ships": 28,
+          "lines": 116,
+          "first_line": 1712210
+        }
+      }
+    ]
+  },
+  "replication": {
+    "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+    "start": "2274.03.07",
+    "start_tick": 6,
+    "ai": true,
+    "workers": false,
+    "ticks": 7194,
+    "runs": [
+      {
+        "name": "qualityTwoA",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 435474,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "b937c89c13ad6c48cf6fb22559ec4fb72dd434b4e1eac304602eec0ac8de9ee9",
+        "events_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+        "decisions_sha256": "19d27149c6e29bdd3fe49f974e7f98baeb1412cfba76836ee81f5e7bed2abeb2",
+        "autosaves": {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935195,
+              "sha256": "cc31fbd0a8f852aa2f01ebbdd8ba3a336e5fd58907f690c1f5cdb05c6714bf90"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityTwoB",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 435474,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257250,
+                "sha256": "c5e93cc9181265f3644232dc4773795d17e7315519ed4c0f379d91766712cb9a"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "b937c89c13ad6c48cf6fb22559ec4fb72dd434b4e1eac304602eec0ac8de9ee9",
+        "events_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+        "decisions_sha256": "19d27149c6e29bdd3fe49f974e7f98baeb1412cfba76836ee81f5e7bed2abeb2",
+        "autosaves": {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891889,
+              "sha256": "51ba6898e248e5a9b95c13e232aaff0f15a0282d3f009fce1a956e9588ac4f81"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityTwoC",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 435474,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "b937c89c13ad6c48cf6fb22559ec4fb72dd434b4e1eac304602eec0ac8de9ee9",
+        "events_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+        "decisions_sha256": "19d27149c6e29bdd3fe49f974e7f98baeb1412cfba76836ee81f5e7bed2abeb2",
+        "autosaves": {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityTwoD",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 435474,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "b937c89c13ad6c48cf6fb22559ec4fb72dd434b4e1eac304602eec0ac8de9ee9",
+        "events_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+        "decisions_sha256": "19d27149c6e29bdd3fe49f974e7f98baeb1412cfba76836ee81f5e7bed2abeb2",
+        "autosaves": {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityTwoV",
+        "role": "release",
+        "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "controllers": 435474,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257251,
+                "sha256": "765c0412b52a2adfaf22f7b46e0649b8e9d5610448364b7713deb5280ccf46be"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "b937c89c13ad6c48cf6fb22559ec4fb72dd434b4e1eac304602eec0ac8de9ee9",
+        "events_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+        "decisions_sha256": "19d27149c6e29bdd3fe49f974e7f98baeb1412cfba76836ee81f5e7bed2abeb2",
+        "autosaves": {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891890,
+              "sha256": "a8e1ce654171a42cd63fb915b8f921cd58f42db281638c3f239b88bb94bcf85b"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityTwoE",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 435474,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "b937c89c13ad6c48cf6fb22559ec4fb72dd434b4e1eac304602eec0ac8de9ee9",
+        "events_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+        "decisions_sha256": "19d27149c6e29bdd3fe49f974e7f98baeb1412cfba76836ee81f5e7bed2abeb2",
+        "autosaves": {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityTwoF",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 435474,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "b937c89c13ad6c48cf6fb22559ec4fb72dd434b4e1eac304602eec0ac8de9ee9",
+        "events_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+        "decisions_sha256": "19d27149c6e29bdd3fe49f974e7f98baeb1412cfba76836ee81f5e7bed2abeb2",
+        "autosaves": {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityTwoH",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 435474,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257191,
+                "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "b937c89c13ad6c48cf6fb22559ec4fb72dd434b4e1eac304602eec0ac8de9ee9",
+        "events_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+        "decisions_sha256": "19d27149c6e29bdd3fe49f974e7f98baeb1412cfba76836ee81f5e7bed2abeb2",
+        "autosaves": {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityTwoI",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 435474,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069321608,
+            "state": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44056247,
+                "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088803858,
+            "state": "0aa95b3f47ee1710d231fa8dd82e6daede67aaf2748224c31792af783937e3d6",
+            "archive": {
+              "gamestate": {
+                "bytes": 44257251,
+                "sha256": "765c0412b52a2adfaf22f7b46e0649b8e9d5610448364b7713deb5280ccf46be"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0",
+        "errors_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62",
+        "actions_sha256": "b937c89c13ad6c48cf6fb22559ec4fb72dd434b4e1eac304602eec0ac8de9ee9",
+        "events_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+        "decisions_sha256": "19d27149c6e29bdd3fe49f974e7f98baeb1412cfba76836ee81f5e7bed2abeb2",
+        "autosaves": {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "autosave_2275.07.01": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "autosave_2276.01.01": {
+            "gamestate": {
+              "bytes": 43891890,
+              "sha256": "a8e1ce654171a42cd63fb915b8f921cd58f42db281638c3f239b88bb94bcf85b"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          }
+        }
+      }
+    ],
+    "pairs": [
+      {
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoB"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoC"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoE"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoH"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoI"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoB",
+          "qualityTwoC"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoB",
+          "qualityTwoD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoB",
+          "qualityTwoV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoB",
+          "qualityTwoE"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoB",
+          "qualityTwoF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoB",
+          "qualityTwoH"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoB",
+          "qualityTwoI"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoC",
+          "qualityTwoD"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoC",
+          "qualityTwoV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoC",
+          "qualityTwoE"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoC",
+          "qualityTwoF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoC",
+          "qualityTwoH"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoC",
+          "qualityTwoI"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoD",
+          "qualityTwoV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoD",
+          "qualityTwoE"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoD",
+          "qualityTwoF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoD",
+          "qualityTwoH"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoD",
+          "qualityTwoI"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoV",
+          "qualityTwoE"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoV",
+          "qualityTwoF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoV",
+          "qualityTwoH"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoV",
+          "qualityTwoI"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoE",
+          "qualityTwoF"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoE",
+          "qualityTwoH"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoE",
+          "qualityTwoI"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoF",
+          "qualityTwoH"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01",
+          "autosave_2276.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoF",
+          "qualityTwoI"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "qualityTwoH",
+          "qualityTwoI"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2274.07.01",
+          "autosave_2275.01.01",
+          "autosave_2275.07.01"
+        ]
+      }
+    ],
+    "strict_classes": [
+      [
+        "qualityTwoA"
+      ],
+      [
+        "qualityTwoB"
+      ],
+      [
+        "qualityTwoC",
+        "qualityTwoD",
+        "qualityTwoE",
+        "qualityTwoF",
+        "qualityTwoH"
+      ],
+      [
+        "qualityTwoV",
+        "qualityTwoI"
+      ]
+    ],
+    "common_trace": {
+      "ticks": 7194,
+      "controllers": 435474,
+      "sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0"
+    },
+    "actions_equal": true,
+    "decisions_equal": true,
+    "events_equal": true,
+    "errors_equal": true,
+    "annual_classes": [
+      [
+        [
+          "qualityTwoA",
+          "qualityTwoB",
+          "qualityTwoC",
+          "qualityTwoD",
+          "qualityTwoV",
+          "qualityTwoE",
+          "qualityTwoF",
+          "qualityTwoH",
+          "qualityTwoI"
+        ]
+      ],
+      [
+        [
+          "qualityTwoA",
+          "qualityTwoC",
+          "qualityTwoD",
+          "qualityTwoE",
+          "qualityTwoF",
+          "qualityTwoH"
+        ],
+        [
+          "qualityTwoB"
+        ],
+        [
+          "qualityTwoV",
+          "qualityTwoI"
+        ]
+      ]
+    ],
+    "annual_diagnostics": [
+      {
+        "date": "2276.03.07",
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoB"
+        ],
+        "movement": {
+          "fields": {
+            "x": 57,
+            "y": 57,
+            "time_since_last_path_update": 1,
+            "date": 1,
+            "order_id": 1
+          },
+          "fleets": 1,
+          "ships": 28,
+          "lines": 117,
+          "first_line": 1705907
+        }
+      },
+      {
+        "date": "2276.03.07",
+        "runs": [
+          "qualityTwoA",
+          "qualityTwoV"
+        ],
+        "movement": {
+          "fields": {
+            "x": 57,
+            "y": 57,
+            "time_since_last_path_update": 1,
+            "date": 1
+          },
+          "fleets": 1,
+          "ships": 28,
+          "lines": 116,
+          "first_line": 1705907
+        }
+      }
+    ]
+  },
+  "quiet": {
+    "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+    "start": "2274.03.07",
+    "start_tick": 6,
+    "ai": false,
+    "workers": false,
+    "ticks": 35994,
+    "runs": [
+      {
+        "name": "qualityTenA",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 2219514,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069197293,
+            "state": "28af7b6db02a0753f7d1de05b1a05268abbe35d994f7be5a2583439b4cd26f20",
+            "archive": {
+              "gamestate": {
+                "bytes": 43714118,
+                "sha256": "83e94209009f2127053af3dea2c6c707945a5db18d15f58d7c4b6c5287d944e7"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088300127,
+            "state": "123396e472d1d610126aba8a599f908618b3f99168fc05573fe10760e3827f23",
+            "archive": {
+              "gamestate": {
+                "bytes": 43564038,
+                "sha256": "fc91335b5b2a2e298e67faf03f9260cb6f7fbea9240d110e9299ebac4ff8ffa7"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1107384855,
+            "state": "f10a61db9f4c557a6c87dcf2cf4b7f54d01914552bcda421bef1b5189bd525cc",
+            "archive": {
+              "gamestate": {
+                "bytes": 43458307,
+                "sha256": "877054406fd978e8699f993a9a80777582e153caf91d60a1f45795050b1051ae"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          },
+          {
+            "date": "2278.03.07",
+            "global_count": 1126379158,
+            "state": "83aab9e6086315e6f54fd0984cde4ec2e3be979ca3b87f502bc02406eb3082ef",
+            "archive": {
+              "gamestate": {
+                "bytes": 43384790,
+                "sha256": "a00dd7c3131c847f3a8dc153f74417dbf28b90148707d32a5176df3329da5f99"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ae43f46d609d3c21a4e72dcbda7c14811c1fdd74184305c5195a3f9361bff27e"
+              }
+            }
+          },
+          {
+            "date": "2279.03.07",
+            "global_count": 1145319914,
+            "state": "86ff80287d38fb52db6c36d3a6d9c208b654b7d90a87bfe614297e28796aa194",
+            "archive": {
+              "gamestate": {
+                "bytes": 43340894,
+                "sha256": "31d2a88adf6604bbfd3bebf89d342592536b6434565e8f110ff4e10f769f8de9"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a3ab96a0f69e47e45b1573b3f7fbb88f3b2b6a70c5841c66e8e65fa7ffe88af2"
+              }
+            }
+          },
+          {
+            "date": "2280.03.07",
+            "global_count": 1164566260,
+            "state": "4e7e603a1e5a62dab87154705f9e2910f70d840522488b0b029b439afb999afa",
+            "archive": {
+              "gamestate": {
+                "bytes": 43843971,
+                "sha256": "2f3ab019040e01bb574206fff8c035a9e13a791a6574efb634818ad38549f499"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "d133925c18bae1d7ac3881f20ca95b75cbc36dd5f485e1b0209406b9249ed297"
+              }
+            }
+          },
+          {
+            "date": "2281.03.07",
+            "global_count": 1184130516,
+            "state": "464eb86925fc88a720a4ccabcbaa76c035fae1d66db3d6fe90f26d6ee19f27b7",
+            "archive": {
+              "gamestate": {
+                "bytes": 43851615,
+                "sha256": "44c69e52257a9210bb8c7b58f2d4325f1fd3b23132518a0d858f46e9b511415a"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a342cdab7b11d3284c560cf7dd570bf1d28d2664fe77e2cfe2abab241928272c"
+              }
+            }
+          },
+          {
+            "date": "2282.03.07",
+            "global_count": 1203895410,
+            "state": "cd5ce78ccbcca8181f41ea50c475b4aea2776a58b62981998063012b5f74194c",
+            "archive": {
+              "gamestate": {
+                "bytes": 44009597,
+                "sha256": "74e6c658422cb4eb8434f899c92a8c0fc1f1a2bbd17e3c79c2ea4cd15a9f825d"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "71936d6bd56465b9463c32412ba0b08a5489332ca4103bf45b121dbf8a6c5d77"
+              }
+            }
+          },
+          {
+            "date": "2283.03.07",
+            "global_count": 1223546563,
+            "state": "7e6f19acfbdaaf918ba0f0579230492c7ae5268257ede2c012bc0ada0d5c6c4b",
+            "archive": {
+              "gamestate": {
+                "bytes": 44016701,
+                "sha256": "1862e9179640266d0b481b77cd0ace136814b37c43e733ff4fd923cacd4f452f"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "b2e882d7635a2ef50bc77a37d2c90033c637d7a24e269f7c28f5ce9099839ffd"
+              }
+            }
+          },
+          {
+            "date": "2284.03.07",
+            "global_count": 1243289621,
+            "state": "091d06a3b8807c9508a97ec9c184fa4709a6299e40c2206b9025a3ce51b9fcb0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44296103,
+                "sha256": "ec83eaa937055816977645cee92ba7ff68e68c96654449f26468c1139593230c"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "f867bfa77a4bee994e86de09a0e8c3cd793f6ae6011558cf5ec85b4d50c7ff29"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "e9c819b57cfc5a7d62dc9bff492f6c52bc7cf1a8f0a4d8b51db4d9e4a5da4792",
+        "errors_sha256": "c8a5af3ae34a38df3880de60b06edc69327cc9fefb1e694d66ba5c61f3a7a353",
+        "actions_sha256": "067fa09c094e7c422dba54e435df7a4013df41f17fadc360d09a180806c935d8",
+        "events_sha256": "1a81e0997ffba35e332865fcc206f55d0ae9571f368d16209ad3a62cc820461b",
+        "decisions_sha256": "c83ea82f32a9009203ff8f3a1335bb0b5aeb16443e07ab414b570578b967e1b3",
+        "autosaves": {
+          "autosave_2282.01.01": {
+            "gamestate": {
+              "bytes": 44003885,
+              "sha256": "d760f5563f02f81006b355279d097f4d9672aa08ff0aea32605045e7ca3e94d1"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "083fc3fbd0abe4eb59fe29f002a5f7a50715433fde3a6436d2a9c40955dc5bba"
+            }
+          },
+          "autosave_2282.07.01": {
+            "gamestate": {
+              "bytes": 44151976,
+              "sha256": "dd4afdaae6882b5122c806cd498293a0963e84d22cbe962a6ec5b5562f0e175d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "fec91bf0d6bffe76cff35527eb7e5d152504fa869da935dbe8ff10ef780e63f1"
+            }
+          },
+          "autosave_2283.01.01": {
+            "gamestate": {
+              "bytes": 44120842,
+              "sha256": "67ba23c96401f60eb95981626aa92c0bfe672d7fc0051490fee834deaaeff916"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "642c50accafa232caa2682f2124b74c6c426bddf16f60fd5d23f3998735eb843"
+            }
+          },
+          "autosave_2283.07.01": {
+            "gamestate": {
+              "bytes": 44141899,
+              "sha256": "ac23ae83c038ba19c77c09ee5240eac5d21f29804cc68c43a0c7ab22267f9b27"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a185e38263607dbfa5505b67bc888f39ac5e7c8d9ce56fc4abfc8ca9f44ee593"
+            }
+          },
+          "autosave_2284.01.01": {
+            "gamestate": {
+              "bytes": 44396134,
+              "sha256": "e84618b4704ef7022c31f86a2fc34b01d0d4ba54601007a9431b9105d011e77d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "81dc065d61e21f4d4c3fdd4fdda7be134f8cd388e9d1f82d52564f8cef562936"
+            }
+          }
+        }
+      },
+      {
+        "name": "qualityTenV",
+        "role": "release",
+        "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "controllers": 2219514,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "global_count": 1069197293,
+            "state": "28af7b6db02a0753f7d1de05b1a05268abbe35d994f7be5a2583439b4cd26f20",
+            "archive": {
+              "gamestate": {
+                "bytes": 43714118,
+                "sha256": "83e94209009f2127053af3dea2c6c707945a5db18d15f58d7c4b6c5287d944e7"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "global_count": 1088300127,
+            "state": "123396e472d1d610126aba8a599f908618b3f99168fc05573fe10760e3827f23",
+            "archive": {
+              "gamestate": {
+                "bytes": 43564038,
+                "sha256": "fc91335b5b2a2e298e67faf03f9260cb6f7fbea9240d110e9299ebac4ff8ffa7"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "global_count": 1107384855,
+            "state": "f10a61db9f4c557a6c87dcf2cf4b7f54d01914552bcda421bef1b5189bd525cc",
+            "archive": {
+              "gamestate": {
+                "bytes": 43458307,
+                "sha256": "877054406fd978e8699f993a9a80777582e153caf91d60a1f45795050b1051ae"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          },
+          {
+            "date": "2278.03.07",
+            "global_count": 1126379158,
+            "state": "83aab9e6086315e6f54fd0984cde4ec2e3be979ca3b87f502bc02406eb3082ef",
+            "archive": {
+              "gamestate": {
+                "bytes": 43384790,
+                "sha256": "a00dd7c3131c847f3a8dc153f74417dbf28b90148707d32a5176df3329da5f99"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ae43f46d609d3c21a4e72dcbda7c14811c1fdd74184305c5195a3f9361bff27e"
+              }
+            }
+          },
+          {
+            "date": "2279.03.07",
+            "global_count": 1145319914,
+            "state": "86ff80287d38fb52db6c36d3a6d9c208b654b7d90a87bfe614297e28796aa194",
+            "archive": {
+              "gamestate": {
+                "bytes": 43340894,
+                "sha256": "31d2a88adf6604bbfd3bebf89d342592536b6434565e8f110ff4e10f769f8de9"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a3ab96a0f69e47e45b1573b3f7fbb88f3b2b6a70c5841c66e8e65fa7ffe88af2"
+              }
+            }
+          },
+          {
+            "date": "2280.03.07",
+            "global_count": 1164566260,
+            "state": "4e7e603a1e5a62dab87154705f9e2910f70d840522488b0b029b439afb999afa",
+            "archive": {
+              "gamestate": {
+                "bytes": 43843971,
+                "sha256": "2f3ab019040e01bb574206fff8c035a9e13a791a6574efb634818ad38549f499"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "d133925c18bae1d7ac3881f20ca95b75cbc36dd5f485e1b0209406b9249ed297"
+              }
+            }
+          },
+          {
+            "date": "2281.03.07",
+            "global_count": 1184130516,
+            "state": "464eb86925fc88a720a4ccabcbaa76c035fae1d66db3d6fe90f26d6ee19f27b7",
+            "archive": {
+              "gamestate": {
+                "bytes": 43851615,
+                "sha256": "44c69e52257a9210bb8c7b58f2d4325f1fd3b23132518a0d858f46e9b511415a"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a342cdab7b11d3284c560cf7dd570bf1d28d2664fe77e2cfe2abab241928272c"
+              }
+            }
+          },
+          {
+            "date": "2282.03.07",
+            "global_count": 1203895410,
+            "state": "cd5ce78ccbcca8181f41ea50c475b4aea2776a58b62981998063012b5f74194c",
+            "archive": {
+              "gamestate": {
+                "bytes": 44009597,
+                "sha256": "74e6c658422cb4eb8434f899c92a8c0fc1f1a2bbd17e3c79c2ea4cd15a9f825d"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "71936d6bd56465b9463c32412ba0b08a5489332ca4103bf45b121dbf8a6c5d77"
+              }
+            }
+          },
+          {
+            "date": "2283.03.07",
+            "global_count": 1223546563,
+            "state": "7e6f19acfbdaaf918ba0f0579230492c7ae5268257ede2c012bc0ada0d5c6c4b",
+            "archive": {
+              "gamestate": {
+                "bytes": 44016701,
+                "sha256": "1862e9179640266d0b481b77cd0ace136814b37c43e733ff4fd923cacd4f452f"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "b2e882d7635a2ef50bc77a37d2c90033c637d7a24e269f7c28f5ce9099839ffd"
+              }
+            }
+          },
+          {
+            "date": "2284.03.07",
+            "global_count": 1243289621,
+            "state": "091d06a3b8807c9508a97ec9c184fa4709a6299e40c2206b9025a3ce51b9fcb0",
+            "archive": {
+              "gamestate": {
+                "bytes": 44296103,
+                "sha256": "ec83eaa937055816977645cee92ba7ff68e68c96654449f26468c1139593230c"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "f867bfa77a4bee994e86de09a0e8c3cd793f6ae6011558cf5ec85b4d50c7ff29"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "e9c819b57cfc5a7d62dc9bff492f6c52bc7cf1a8f0a4d8b51db4d9e4a5da4792",
+        "errors_sha256": "c8a5af3ae34a38df3880de60b06edc69327cc9fefb1e694d66ba5c61f3a7a353",
+        "actions_sha256": "067fa09c094e7c422dba54e435df7a4013df41f17fadc360d09a180806c935d8",
+        "events_sha256": "1a81e0997ffba35e332865fcc206f55d0ae9571f368d16209ad3a62cc820461b",
+        "decisions_sha256": "c83ea82f32a9009203ff8f3a1335bb0b5aeb16443e07ab414b570578b967e1b3",
+        "autosaves": {
+          "autosave_2282.01.01": {
+            "gamestate": {
+              "bytes": 44003885,
+              "sha256": "d760f5563f02f81006b355279d097f4d9672aa08ff0aea32605045e7ca3e94d1"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "083fc3fbd0abe4eb59fe29f002a5f7a50715433fde3a6436d2a9c40955dc5bba"
+            }
+          },
+          "autosave_2282.07.01": {
+            "gamestate": {
+              "bytes": 44151976,
+              "sha256": "dd4afdaae6882b5122c806cd498293a0963e84d22cbe962a6ec5b5562f0e175d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "fec91bf0d6bffe76cff35527eb7e5d152504fa869da935dbe8ff10ef780e63f1"
+            }
+          },
+          "autosave_2283.01.01": {
+            "gamestate": {
+              "bytes": 44120842,
+              "sha256": "67ba23c96401f60eb95981626aa92c0bfe672d7fc0051490fee834deaaeff916"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "642c50accafa232caa2682f2124b74c6c426bddf16f60fd5d23f3998735eb843"
+            }
+          },
+          "autosave_2283.07.01": {
+            "gamestate": {
+              "bytes": 44141812,
+              "sha256": "5d397713f9d5394bd3c912605acf30248e80d285494d32a0b07e69ba91caa574"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a185e38263607dbfa5505b67bc888f39ac5e7c8d9ce56fc4abfc8ca9f44ee593"
+            }
+          },
+          "autosave_2284.01.01": {
+            "gamestate": {
+              "bytes": 44396140,
+              "sha256": "7aa243407821c8d8e04ebcc9a868a159e68707215eca312feb03ab5f58c85013"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "81dc065d61e21f4d4c3fdd4fdda7be134f8cd388e9d1f82d52564f8cef562936"
+            }
+          }
+        }
+      }
+    ],
+    "pairs": [
+      {
+        "runs": [
+          "qualityTenA",
+          "qualityTenV"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2275.03.07",
+          "2276.03.07",
+          "2277.03.07",
+          "2278.03.07",
+          "2279.03.07",
+          "2280.03.07",
+          "2281.03.07",
+          "2282.03.07",
+          "2283.03.07",
+          "2284.03.07"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2282.01.01",
+          "autosave_2282.07.01",
+          "autosave_2283.01.01"
+        ]
+      }
+    ],
+    "strict_classes": [
+      [
+        "qualityTenA"
+      ],
+      [
+        "qualityTenV"
+      ]
+    ],
+    "common_trace": {
+      "ticks": 35994,
+      "controllers": 2219514,
+      "sha256": "e9c819b57cfc5a7d62dc9bff492f6c52bc7cf1a8f0a4d8b51db4d9e4a5da4792"
+    },
+    "actions_equal": true,
+    "decisions_equal": true,
+    "events_equal": true,
+    "errors_equal": true,
+    "annual_classes": [
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ],
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ],
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ],
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ],
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ],
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ],
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ],
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ],
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ],
+      [
+        [
+          "qualityTenA",
+          "qualityTenV"
+        ]
+      ]
+    ],
+    "annual_diagnostics": []
+  },
+  "default": {
+    "start": "2274.03.07",
+    "start_tick": 6,
+    "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+    "ai": true,
+    "workers": true,
+    "runs": [
+      {
+        "name": "qualityNaturalA",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "tick": 0,
+            "count": 1069325235,
+            "controllers": 60,
+            "archive": {
+              "gamestate": {
+                "bytes": 43883976,
+                "sha256": "5d0fecd70f850aa681e02202b463e0d2e4f21aa77c6c82b7afebfdd2398ece56"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "tick": 0,
+            "count": 1088875506,
+            "controllers": 60,
+            "archive": {
+              "gamestate": {
+                "bytes": 44058689,
+                "sha256": "c0be795644de431824d9642e9a614217376e1a03c99889680cbdd8d527a18e03"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "tick": 0,
+            "count": 1108704306,
+            "controllers": 62,
+            "archive": {
+              "gamestate": {
+                "bytes": 44473310,
+                "sha256": "0a4771e327f2233dafd8921edf9fcdc24c0d408dcc48ed1fb687d2cd9460a8b8"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          },
+          {
+            "date": "2278.03.07",
+            "tick": 0,
+            "count": 1129012300,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 44810548,
+                "sha256": "bd130dff3e886ef350f2c460792352484e635e7b3ad372887aa1a146f4960a4f"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ae43f46d609d3c21a4e72dcbda7c14811c1fdd74184305c5195a3f9361bff27e"
+              }
+            }
+          },
+          {
+            "date": "2279.03.07",
+            "tick": 0,
+            "count": 1149070936,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 43354201,
+                "sha256": "d5a5d4ecdbcb9e79044eb2f483074682e08a2c3270b160486accba8a973e14e0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a3ab96a0f69e47e45b1573b3f7fbb88f3b2b6a70c5841c66e8e65fa7ffe88af2"
+              }
+            }
+          },
+          {
+            "date": "2280.03.07",
+            "tick": 0,
+            "count": 1169276533,
+            "controllers": 62,
+            "archive": {
+              "gamestate": {
+                "bytes": 44240174,
+                "sha256": "a3cb9a4a256fc9c533b086a02c5cbb5b8d9226c52ba34eb3c28cae0ff00eb0ee"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "d133925c18bae1d7ac3881f20ca95b75cbc36dd5f485e1b0209406b9249ed297"
+              }
+            }
+          },
+          {
+            "date": "2281.03.07",
+            "tick": 0,
+            "count": 1189624284,
+            "controllers": 62,
+            "archive": {
+              "gamestate": {
+                "bytes": 44393156,
+                "sha256": "36a88116a17ed3138eb3a2e03c89147f842c42c584f6f2cc98a92d1665003e2d"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a342cdab7b11d3284c560cf7dd570bf1d28d2664fe77e2cfe2abab241928272c"
+              }
+            }
+          },
+          {
+            "date": "2282.03.07",
+            "tick": 0,
+            "count": 1209910186,
+            "controllers": 64,
+            "archive": {
+              "gamestate": {
+                "bytes": 44628167,
+                "sha256": "baec5de9ee9e1a3782344753997fced1d07573685dce75c48ef13295073dbb5b"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "71936d6bd56465b9463c32412ba0b08a5489332ca4103bf45b121dbf8a6c5d77"
+              }
+            }
+          },
+          {
+            "date": "2283.03.07",
+            "tick": 0,
+            "count": 1230277539,
+            "controllers": 63,
+            "archive": {
+              "gamestate": {
+                "bytes": 45003950,
+                "sha256": "27b3a5d6e2d8b5f9bea82e7f4e1ed2d45fcda1a9b1850a91ae861b1df9fd60fc"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "b2e882d7635a2ef50bc77a37d2c90033c637d7a24e269f7c28f5ce9099839ffd"
+              }
+            }
+          },
+          {
+            "date": "2284.03.07",
+            "tick": 0,
+            "count": 1250774734,
+            "controllers": 63,
+            "archive": {
+              "gamestate": {
+                "bytes": 45395021,
+                "sha256": "4b34598b27c040b8e572b01dc8694aa31e7f5ff7a5c625bad75e92f02221e09a"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "f867bfa77a4bee994e86de09a0e8c3cd793f6ae6011558cf5ec85b4d50c7ff29"
+              }
+            }
+          }
+        ],
+        "decisions": 23,
+        "events": 8,
+        "errors_sha256": "d4b5313e5fb15bafe7da245d45546ac2e5ed7e6b8b52c8da321f8a2ae2552fd8"
+      },
+      {
+        "name": "qualityNaturalW",
+        "role": "release",
+        "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "tick": 0,
+            "count": 1069308582,
+            "controllers": 60,
+            "archive": {
+              "gamestate": {
+                "bytes": 43631866,
+                "sha256": "aa0aaf39a2645cbe433b3606506288fbadb01da883a9c71f57e777e01ecf0c5e"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "tick": 0,
+            "count": 1088847761,
+            "controllers": 60,
+            "archive": {
+              "gamestate": {
+                "bytes": 43826244,
+                "sha256": "d939bee032e2ab91d4e5981c1277143b062314ddd3b76dd7ce57ce76d0649256"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "tick": 0,
+            "count": 1108728026,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 44613840,
+                "sha256": "c94c37fec7ee1fd1bcf6ca0fa3b091159838ae29a8316159035ff2cea170f2d0"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          },
+          {
+            "date": "2278.03.07",
+            "tick": 0,
+            "count": 1128951475,
+            "controllers": 60,
+            "archive": {
+              "gamestate": {
+                "bytes": 44340556,
+                "sha256": "30e5c4c3a31db5785ede5facc0a6d4f114a9b848e0c261e43f93223a00e24adf"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ae43f46d609d3c21a4e72dcbda7c14811c1fdd74184305c5195a3f9361bff27e"
+              }
+            }
+          },
+          {
+            "date": "2279.03.07",
+            "tick": 0,
+            "count": 1149357297,
+            "controllers": 60,
+            "archive": {
+              "gamestate": {
+                "bytes": 44819886,
+                "sha256": "fe78b2ccddbfb92ba5bf137de0c51917e48d97e6979fbfb64b7b6fa3fc677ad6"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a3ab96a0f69e47e45b1573b3f7fbb88f3b2b6a70c5841c66e8e65fa7ffe88af2"
+              }
+            }
+          },
+          {
+            "date": "2280.03.07",
+            "tick": 0,
+            "count": 1170009208,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 45503363,
+                "sha256": "e267bbb8fb987b028090784b274f368f96bccfc9a73978e8c0fe0940c17faedd"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "d133925c18bae1d7ac3881f20ca95b75cbc36dd5f485e1b0209406b9249ed297"
+              }
+            }
+          },
+          {
+            "date": "2281.03.07",
+            "tick": 0,
+            "count": 1190948235,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 45747891,
+                "sha256": "795f3062bf0c14eb96c2a9fd9d6708d9ffda3b16ba2acc6fe01bd49ec7f78c89"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a342cdab7b11d3284c560cf7dd570bf1d28d2664fe77e2cfe2abab241928272c"
+              }
+            }
+          },
+          {
+            "date": "2282.03.07",
+            "tick": 0,
+            "count": 1211850184,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 44833262,
+                "sha256": "0d816f57ac4a0c54ccb2da444dbbdbebe5374f821332999287df54ee357a3a1a"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "71936d6bd56465b9463c32412ba0b08a5489332ca4103bf45b121dbf8a6c5d77"
+              }
+            }
+          },
+          {
+            "date": "2283.03.07",
+            "tick": 0,
+            "count": 1232734147,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 45055808,
+                "sha256": "e37f1ed40b040afe66e09f366fcf9a0589d875adc9a2a3f07b93a5ee44ba38ac"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "b2e882d7635a2ef50bc77a37d2c90033c637d7a24e269f7c28f5ce9099839ffd"
+              }
+            }
+          },
+          {
+            "date": "2284.03.07",
+            "tick": 0,
+            "count": 1253673144,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 45513736,
+                "sha256": "2a4904d4289338387264497d7ec11611b29e8f2e5b67626bb64dbc560ef4b6b8"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "f867bfa77a4bee994e86de09a0e8c3cd793f6ae6011558cf5ec85b4d50c7ff29"
+              }
+            }
+          }
+        ],
+        "decisions": 19,
+        "events": 6,
+        "errors_sha256": "c6efd875eee11de033c1a6c727b30e085f1509e49ecdbe4b284ed51839242b41"
+      },
+      {
+        "name": "qualityNaturalJ",
+        "role": "audit",
+        "image": "6bf5cb19171c5d96176c773305deacd57806f7b3e14fea5a82806e6d472504d7",
+        "annual": [
+          {
+            "date": "2275.03.07",
+            "tick": 0,
+            "count": 1069331776,
+            "controllers": 60,
+            "archive": {
+              "gamestate": {
+                "bytes": 43822710,
+                "sha256": "7bda8a8d2515dbf0cff6337313f0ce01276bdd95706813fdb924a3f3e16be42b"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+              }
+            }
+          },
+          {
+            "date": "2276.03.07",
+            "tick": 0,
+            "count": 1088833369,
+            "controllers": 60,
+            "archive": {
+              "gamestate": {
+                "bytes": 43909525,
+                "sha256": "b011eec8b182e7f2f245cbe57ecb8da439c7e883582d7addc3735fbeb1583693"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+              }
+            }
+          },
+          {
+            "date": "2277.03.07",
+            "tick": 0,
+            "count": 1108499499,
+            "controllers": 60,
+            "archive": {
+              "gamestate": {
+                "bytes": 44175808,
+                "sha256": "ef9bd0396abc338e7f9eee71a9740a42ebaaa076a5af50812e456f36850fc1bf"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+              }
+            }
+          },
+          {
+            "date": "2278.03.07",
+            "tick": 0,
+            "count": 1128441045,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 44738574,
+                "sha256": "9a5198c8f9a763e63f3def6f86c91ee41d030c7e63aca8d0b2a6fff8e6e169dc"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "ae43f46d609d3c21a4e72dcbda7c14811c1fdd74184305c5195a3f9361bff27e"
+              }
+            }
+          },
+          {
+            "date": "2279.03.07",
+            "tick": 0,
+            "count": 1148641530,
+            "controllers": 61,
+            "archive": {
+              "gamestate": {
+                "bytes": 45077093,
+                "sha256": "a3881af97a8e8151fbcb3691f8ca1d1aab808f69c82939ffd96b85ae378dbd4c"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a3ab96a0f69e47e45b1573b3f7fbb88f3b2b6a70c5841c66e8e65fa7ffe88af2"
+              }
+            }
+          },
+          {
+            "date": "2280.03.07",
+            "tick": 0,
+            "count": 1169300550,
+            "controllers": 63,
+            "archive": {
+              "gamestate": {
+                "bytes": 45916027,
+                "sha256": "915ce64635c604c3646763e7f1f94551f67660689ad18824edcc5874eeae0898"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "d133925c18bae1d7ac3881f20ca95b75cbc36dd5f485e1b0209406b9249ed297"
+              }
+            }
+          },
+          {
+            "date": "2281.03.07",
+            "tick": 0,
+            "count": 1190025312,
+            "controllers": 63,
+            "archive": {
+              "gamestate": {
+                "bytes": 44631548,
+                "sha256": "bb6e14d5c7a833471adde0889ab77bbfe4e95ab449fd1a67be06b13a499a676c"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "a342cdab7b11d3284c560cf7dd570bf1d28d2664fe77e2cfe2abab241928272c"
+              }
+            }
+          },
+          {
+            "date": "2282.03.07",
+            "tick": 0,
+            "count": 1210916642,
+            "controllers": 63,
+            "archive": {
+              "gamestate": {
+                "bytes": 45086500,
+                "sha256": "ed98b4eb8add42c109a50ef36b68ae3f369503629edb95779e97d19ee2e3556e"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "71936d6bd56465b9463c32412ba0b08a5489332ca4103bf45b121dbf8a6c5d77"
+              }
+            }
+          },
+          {
+            "date": "2283.03.07",
+            "tick": 0,
+            "count": 1231757878,
+            "controllers": 63,
+            "archive": {
+              "gamestate": {
+                "bytes": 44683275,
+                "sha256": "6913180eb5c404ec5ecc6915898cf8884794beddb123a37675ebbdd5b795cd27"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "b2e882d7635a2ef50bc77a37d2c90033c637d7a24e269f7c28f5ce9099839ffd"
+              }
+            }
+          },
+          {
+            "date": "2284.03.07",
+            "tick": 0,
+            "count": 1252169728,
+            "controllers": 63,
+            "archive": {
+              "gamestate": {
+                "bytes": 45094619,
+                "sha256": "d48686b376c2ff0af9d6b09f7aec33991725e150d3cc35a30ce47c3becaa95bf"
+              },
+              "meta": {
+                "bytes": 1059,
+                "sha256": "f867bfa77a4bee994e86de09a0e8c3cd793f6ae6011558cf5ec85b4d50c7ff29"
+              }
+            }
+          }
+        ],
+        "decisions": 22,
+        "events": 8,
+        "errors_sha256": "92604fb5e7df0c2bb359fdf44610862d3409ff6eb7145d019ebd823283891491",
+        "site_counts": {
+          "rarity": [
+            4362,
+            11658,
+            0
+          ],
+          "econ_category": [
+            269950,
+            282446683,
+            0
+          ],
+          "econ_resource": [
+            15119413,
+            112410400,
+            0
+          ],
+          "combine": [
+            53097331,
+            536283993,
+            0
+          ],
+          "scale": [
+            19584823,
+            25676334,
+            0
+          ],
+          "ship_a": [
+            52654443,
+            403179865,
+            0
+          ],
+          "ship_b": [
+            887826,
+            454946482,
+            0
+          ],
+          "flag": [
+            6563390,
+            137611480,
+            0
+          ],
+          "cap_dd": [
+            45326,
+            526608,
+            0
+          ],
+          "cap_de": [
+            0,
+            32623,
+            0
+          ],
+          "cap_fc": [
+            555790,
+            16144,
+            0
+          ],
+          "cap_179": [
+            0,
+            385423,
+            0
+          ],
+          "cost_1": [
+            0,
+            2267131,
+            0
+          ],
+          "cost_2": [
+            38882,
+            266222,
+            0
+          ],
+          "cost_3": [
+            1800,
+            3821509,
+            0
+          ],
+          "cost_4": [
+            0,
+            3203748,
+            0
+          ],
+          "cost_5": [
+            0,
+            271951,
+            0
+          ],
+          "append": [
+            31446844,
+            0,
+            0
+          ],
+          "extract": [
+            31446844,
+            0,
+            0
+          ],
+          "filter": [
+            52715247,
+            20516307,
+            0
+          ],
+          "link": [
+            380839735,
+            0,
+            0
+          ],
+          "mark_merge": [
+            550399816,
+            0,
+            0
+          ],
+          "mark_scale": [
+            30003292,
+            0,
+            0
+          ],
+          "root_a": [
+            171127054,
+            0,
+            0
+          ],
+          "root_b": [
+            22697539,
+            0,
+            0
+          ],
+          "root_c": [
+            22697539,
+            0,
+            0
+          ],
+          "retain": [
+            40966152,
+            380839735,
+            0
+          ],
+          "validate": [
+            3155903584,
+            4961257294,
+            0
+          ],
+          "visibility": [
+            775232437,
+            126974293,
+            0
+          ],
+          "merge_append": [
+            541280891,
+            9118925,
+            0
+          ],
+          "release_hint": [
+            17996756,
+            209410377,
+            0
+          ],
+          "update_hint": [
+            1523,
+            5567570326,
+            0
+          ],
+          "and_child": [
+            2320505347,
+            2776930098,
+            0
+          ],
+          "or_head": [
+            169449079,
+            466565973,
+            0
+          ],
+          "or_next": [
+            269224963,
+            903876933,
+            0
+          ]
+        },
+        "checks": 26119176493
+      }
+    ]
+  },
+  "autosaves": [
+    {
+      "mode": "quiet",
+      "date": "2274.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44781036,
+              "sha256": "f61bae6c8c7a98db7c06a38b50e6280afcfe8af524d60a926fd6587d22572782"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "names": [
+            "qualityQuietA",
+            "qualityQuietV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2275.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43807374,
+              "sha256": "926d483ccaa5e6ff6c51461487e7a85a587c91f283372e42a6e7330f9feea8c6"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "names": [
+            "qualityQuietA",
+            "qualityQuietV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2275.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43833740,
+              "sha256": "5d416ca9c7ac77865e9aea725e9fbb23a86729366325259fdb35d20eed1181d3"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "names": [
+            "qualityQuietA",
+            "qualityQuietV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2276.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43605216,
+              "sha256": "0a0db09118e95b6770fe530b6a91a04545f1d9acd907129730a03164bcdbe5fa"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "names": [
+            "qualityQuietA",
+            "qualityQuietV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2282.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44003885,
+              "sha256": "d760f5563f02f81006b355279d097f4d9672aa08ff0aea32605045e7ca3e94d1"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "083fc3fbd0abe4eb59fe29f002a5f7a50715433fde3a6436d2a9c40955dc5bba"
+            }
+          },
+          "names": [
+            "qualityTenA",
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2282.07.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44151976,
+              "sha256": "dd4afdaae6882b5122c806cd498293a0963e84d22cbe962a6ec5b5562f0e175d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "fec91bf0d6bffe76cff35527eb7e5d152504fa869da935dbe8ff10ef780e63f1"
+            }
+          },
+          "names": [
+            "qualityTenA",
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2283.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44120842,
+              "sha256": "67ba23c96401f60eb95981626aa92c0bfe672d7fc0051490fee834deaaeff916"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "642c50accafa232caa2682f2124b74c6c426bddf16f60fd5d23f3998735eb843"
+            }
+          },
+          "names": [
+            "qualityTenA",
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2283.07.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44141812,
+              "sha256": "5d397713f9d5394bd3c912605acf30248e80d285494d32a0b07e69ba91caa574"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a185e38263607dbfa5505b67bc888f39ac5e7c8d9ce56fc4abfc8ca9f44ee593"
+            }
+          },
+          "names": [
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2283.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44141899,
+              "sha256": "ac23ae83c038ba19c77c09ee5240eac5d21f29804cc68c43a0c7ab22267f9b27"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a185e38263607dbfa5505b67bc888f39ac5e7c8d9ce56fc4abfc8ca9f44ee593"
+            }
+          },
+          "names": [
+            "qualityTenA"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2284.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44396140,
+              "sha256": "7aa243407821c8d8e04ebcc9a868a159e68707215eca312feb03ab5f58c85013"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "81dc065d61e21f4d4c3fdd4fdda7be134f8cd388e9d1f82d52564f8cef562936"
+            }
+          },
+          "names": [
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2284.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44396134,
+              "sha256": "e84618b4704ef7022c31f86a2fc34b01d0d4ba54601007a9431b9105d011e77d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "81dc065d61e21f4d4c3fdd4fdda7be134f8cd388e9d1f82d52564f8cef562936"
+            }
+          },
+          "names": [
+            "qualityTenA"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2274.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "names": [
+            "qualityTwoA",
+            "qualityTwoB",
+            "qualityTwoC",
+            "qualityTwoD",
+            "qualityTwoV",
+            "qualityTwoE",
+            "qualityTwoF",
+            "qualityTwoH",
+            "qualityTwoI",
+            "qualityLatestA",
+            "qualityLatestB",
+            "qualityLatestV",
+            "qualityLatestD",
+            "qualityTwoG"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2275.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43935195,
+              "sha256": "cc31fbd0a8f852aa2f01ebbdd8ba3a336e5fd58907f690c1f5cdb05c6714bf90"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "names": [
+            "qualityPlayC",
+            "qualityPlayF",
+            "qualityPlayD",
+            "qualityTwoA",
+            "qualityLatestB",
+            "qualityLatestV",
+            "qualityLatestD"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2275.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "names": [
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayE",
+            "qualityPlayV",
+            "qualityPlayX",
+            "qualityTwoB",
+            "qualityTwoC",
+            "qualityTwoD",
+            "qualityTwoV",
+            "qualityTwoE",
+            "qualityTwoF",
+            "qualityTwoH",
+            "qualityTwoI",
+            "qualityLatestA"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2275.07.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44310286,
+              "sha256": "91d4359f790b6832b3d4d1705e21c6b691659c7fb7905e20ceae40770d8806e6"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "names": [
+            "qualityPlayV",
+            "qualityLatestD"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2275.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "names": [
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayC",
+            "qualityPlayE",
+            "qualityPlayF",
+            "qualityPlayX",
+            "qualityPlayD",
+            "qualityTwoA",
+            "qualityTwoB",
+            "qualityTwoC",
+            "qualityTwoD",
+            "qualityTwoV",
+            "qualityTwoE",
+            "qualityTwoF",
+            "qualityTwoH",
+            "qualityTwoI",
+            "qualityLatestA",
+            "qualityLatestB",
+            "qualityLatestV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2276.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "names": [
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayC",
+            "qualityPlayE",
+            "qualityPlayX",
+            "qualityPlayD",
+            "qualityTwoA",
+            "qualityTwoC",
+            "qualityTwoD",
+            "qualityTwoE",
+            "qualityTwoF",
+            "qualityTwoH",
+            "qualityLatestV"
+          ]
+        },
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43891890,
+              "sha256": "a8e1ce654171a42cd63fb915b8f921cd58f42db281638c3f239b88bb94bcf85b"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "names": [
+            "qualityPlayF",
+            "qualityPlayV",
+            "qualityTwoV",
+            "qualityTwoI",
+            "qualityLatestA",
+            "qualityLatestB"
+          ]
+        },
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43891889,
+              "sha256": "51ba6898e248e5a9b95c13e232aaff0f15a0282d3f009fce1a956e9588ac4f81"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "names": [
+            "qualityTwoB",
+            "qualityLatestD"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2276.07.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44561052,
+              "sha256": "591dd8d92ea785e6bfdab03a25a1e7044946aeded9b95356f559a3134166a939"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "names": [
+            "qualityPlayC"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2276.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44561018,
+              "sha256": "063fe8a9d02d5f95efcc9bc76d5d03b09d58a219c8044a8a39aa3b6abbb12b79"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "names": [
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayE",
+            "qualityPlayX",
+            "qualityPlayD"
+          ]
+        },
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44561078,
+              "sha256": "730814acbaa303c94c814944a2478935e79444c6e416460e46ed0ec0c61b0f7d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "names": [
+            "qualityPlayF",
+            "qualityPlayV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2277.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44342390,
+              "sha256": "76177e85acc9f40553f241611c08c385ddaaf7658c2354dce20828d9646f976c"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          },
+          "names": [
+            "qualityPlayC"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2277.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44342400,
+              "sha256": "c00fc7c63a17206fde160a2e0fa617faae71d8befbcca671d7125dedbcf073b8"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          },
+          "names": [
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayE",
+            "qualityPlayX",
+            "qualityPlayD"
+          ]
+        },
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44342460,
+              "sha256": "62bf28b1a37a30520468d160bfd7fc7fbc0c06b681b4aaa8b8b2c4fa9a983185"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          },
+          "names": [
+            "qualityPlayF",
+            "qualityPlayV"
+          ]
+        }
+      ]
+    }
+  ]
+}

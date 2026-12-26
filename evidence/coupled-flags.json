@@ -1,0 +1,307 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  ],
+  "model": {
+    "b": {
+      "text": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "script": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "together": [
+        [
+          0,
+          4,
+          256,
+          260
+        ],
+        [
+          0,
+          4,
+          256
+        ]
+      ],
+      "order": [
+        "h",
+        "b",
+        "b+",
+        "h+",
+        "p",
+        "p+",
+        "r"
+      ],
+      "final": [
+        "0x20000107",
+        "0x20000103"
+      ],
+      "backlog": [
+        [
+          0
+        ],
+        [
+          256
+        ]
+      ],
+      "backlog_order": [
+        "b",
+        "h",
+        "p",
+        "p+",
+        "r",
+        "b+",
+        "h+"
+      ]
+    },
+    "w": {
+      "text": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "script": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ]
+      ],
+      "together": [
+        [
+          0,
+          4,
+          256,
+          260
+        ],
+        [
+          0,
+          4,
+          256
+        ]
+      ],
+      "order": [
+        "h",
+        "w",
+        "w+",
+        "h+",
+        "p",
+        "p+",
+        "r"
+      ],
+      "final": [
+        "0x20000107",
+        "0x20000103"
+      ],
+      "backlog": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "backlog_order": [
+        "w",
+        "h",
+        "p",
+        "p+",
+        "r",
+        "w+",
+        "h+"
+      ]
+    }
+  },
+  "observed": {
+    "597": {
+      "original_and_v10": {
+        "first": {
+          "pc": "0xa37d66",
+          "width": 4,
+          "read": "0x7",
+          "write": "0x20000007"
+        },
+        "pending": [
+          {
+            "pc": "0xa37d66",
+            "width": 4,
+            "read": "0x20000007",
+            "write": "0x20000007"
+          }
+        ],
+        "clear": {
+          "pc": "0xd4d457",
+          "width": 4,
+          "read": "0x20000007",
+          "write": "0x20000003"
+        },
+        "parsed": {
+          "pc": "0xa25bef",
+          "width": 4,
+          "read": "0x20000007",
+          "write": "0x20000107"
+        },
+        "word": "0x20000107",
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "v9": {
+        "first": {
+          "pc": "0x5910f11",
+          "width": 4,
+          "read": "0x7",
+          "write": "0x20000007"
+        },
+        "pending": [],
+        "clear": {
+          "pc": "0xd4d457",
+          "width": 4,
+          "read": "0x20000007",
+          "write": "0x20000003"
+        },
+        "parsed": {
+          "pc": "0xa25bef",
+          "width": 4,
+          "read": "0x20000003",
+          "write": "0x20000103"
+        },
+        "word": "0x20000103",
+        "text_sha256": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+      }
+    },
+    "598": {
+      "original_and_v10": {
+        "first": {
+          "pc": "0xa37d66",
+          "width": 4,
+          "read": "0x7",
+          "write": "0x20000007"
+        },
+        "pending": [
+          {
+            "pc": "0xa37d66",
+            "width": 4,
+            "read": "0x20000007",
+            "write": "0x20000007"
+          }
+        ],
+        "clear": {
+          "pc": "0xd4d45e",
+          "width": 1,
+          "read": "0x7",
+          "write": "0x3"
+        },
+        "parsed": {
+          "pc": "0xa25bef",
+          "width": 4,
+          "read": "0x20000007",
+          "write": "0x20000107"
+        },
+        "word": "0x20000107",
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "v9": {
+        "first": {
+          "pc": "0x5910f11",
+          "width": 4,
+          "read": "0x7",
+          "write": "0x20000007"
+        },
+        "pending": [],
+        "clear": {
+          "pc": "0xd4d45e",
+          "width": 1,
+          "read": "0x7",
+          "write": "0x3"
+        },
+        "parsed": {
+          "pc": "0xa25bef",
+          "width": 4,
+          "read": "0x20000003",
+          "write": "0x20000103"
+        },
+        "word": "0x20000103",
+        "text_sha256": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+      }
+    },
+    "599": {
+      "original_and_v10": {
+        "first": {
+          "pc": "0xa37d66",
+          "width": 4,
+          "read": "0x7",
+          "write": "0x20000007"
+        },
+        "pending": [
+          {
+            "pc": "0xa37d66",
+            "width": 4,
+            "read": "0x20000007",
+            "write": "0x20000007"
+          }
+        ],
+        "clear": {
+          "pc": "0xd4d465",
+          "width": 1,
+          "read": "0x7",
+          "write": "0x3"
+        },
+        "parsed": {
+          "pc": "0xa25bef",
+          "width": 4,
+          "read": "0x20000007",
+          "write": "0x20000107"
+        },
+        "word": "0x20000107",
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "v9": {
+        "first": {
+          "pc": "0x5910f11",
+          "width": 4,
+          "read": "0x7",
+          "write": "0x20000007"
+        },
+        "pending": [],
+        "clear": {
+          "pc": "0xd4d465",
+          "width": 1,
+          "read": "0x7",
+          "write": "0x3"
+        },
+        "parsed": {
+          "pc": "0xa25bef",
+          "width": 4,
+          "read": "0x20000003",
+          "write": "0x20000103"
+        },
+        "word": "0x20000103",
+        "text_sha256": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+      }
+    }
+  },
+  "scope": "Native registration, prepopulated modifier input and real merge, clear, parser and formatting. Delay of the second merge store is modeled. The joint read is an additional observer of the final word. Mixed scheduling and caller reachability in a campaign remain unproved."
+}

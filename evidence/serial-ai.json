@@ -1,0 +1,2969 @@
+{
+  "batches": [
+    {
+      "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+      "start": "2200.01.01",
+      "start_tick": 0,
+      "ai": true,
+      "workers": false,
+      "ticks": 10800,
+      "runs": [
+        {
+          "name": "dec22OpenA",
+          "role": "stock",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "controllers": 660704,
+          "pending": 216,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "global_count": 8534975,
+              "state": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "global_count": 15284322,
+              "state": "9b823fe8ea0205acf2d9985067840bad307a23908607c07b6280e91914f66478",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "6256683c98ea523c42226bc4e74b364e5287424726372e310f52706c3fc05a7f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "global_count": 22276783,
+              "state": "d25aa464ccf17d70b8badc70e8674faba7e76f62bd91715d7b7798d572d8a39f",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "e67946003283e31639f40412132614aec2cf0aeb1d71c74c9f88378a1cff4f8b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "a12ba6ec7b25ef265fa9a243e7a66c562aeced6eafa5f14daaf87ed00ff3ff5d",
+          "errors_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "name": "dec22OpenB",
+          "role": "stock",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "controllers": 660704,
+          "pending": 216,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "global_count": 8534975,
+              "state": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "global_count": 15284322,
+              "state": "9b823fe8ea0205acf2d9985067840bad307a23908607c07b6280e91914f66478",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "6256683c98ea523c42226bc4e74b364e5287424726372e310f52706c3fc05a7f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "global_count": 22276783,
+              "state": "d25aa464ccf17d70b8badc70e8674faba7e76f62bd91715d7b7798d572d8a39f",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "e67946003283e31639f40412132614aec2cf0aeb1d71c74c9f88378a1cff4f8b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "a12ba6ec7b25ef265fa9a243e7a66c562aeced6eafa5f14daaf87ed00ff3ff5d",
+          "errors_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "name": "dec22OpenV",
+          "role": "release",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "controllers": 660704,
+          "pending": 216,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "global_count": 8534975,
+              "state": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "global_count": 15284322,
+              "state": "9b823fe8ea0205acf2d9985067840bad307a23908607c07b6280e91914f66478",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "6256683c98ea523c42226bc4e74b364e5287424726372e310f52706c3fc05a7f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "global_count": 22276783,
+              "state": "d25aa464ccf17d70b8badc70e8674faba7e76f62bd91715d7b7798d572d8a39f",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "e67946003283e31639f40412132614aec2cf0aeb1d71c74c9f88378a1cff4f8b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "a12ba6ec7b25ef265fa9a243e7a66c562aeced6eafa5f14daaf87ed00ff3ff5d",
+          "errors_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "pairs": [
+        {
+          "runs": [
+            "dec22OpenA",
+            "dec22OpenB"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2201.01.01",
+            "2202.01.01",
+            "2203.01.01"
+          ],
+          "equal": true
+        },
+        {
+          "runs": [
+            "dec22OpenA",
+            "dec22OpenV"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2201.01.01",
+            "2202.01.01",
+            "2203.01.01"
+          ],
+          "equal": true
+        },
+        {
+          "runs": [
+            "dec22OpenB",
+            "dec22OpenV"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2201.01.01",
+            "2202.01.01",
+            "2203.01.01"
+          ],
+          "equal": true
+        }
+      ],
+      "classes": [
+        [
+          "dec22OpenA",
+          "dec22OpenB",
+          "dec22OpenV"
+        ]
+      ],
+      "exact": [
+        {
+          "names": [
+            "dec22OpenA",
+            "dec22OpenB",
+            "dec22OpenV"
+          ],
+          "images": [
+            "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+            "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+            "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+          ],
+          "roles": [
+            "stock",
+            "stock",
+            "release"
+          ],
+          "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+          "start": "2200.01.01",
+          "start_tick": 0,
+          "ai": true,
+          "workers": false,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "tick": 0,
+              "global_count": 8534975,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "tick": 0,
+              "global_count": 15284322,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "6256683c98ea523c42226bc4e74b364e5287424726372e310f52706c3fc05a7f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "tick": 0,
+              "global_count": 22276783,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "e67946003283e31639f40412132614aec2cf0aeb1d71c74c9f88378a1cff4f8b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            }
+          ],
+          "synchronous": {
+            "ticks": 10800,
+            "controllers": 660704,
+            "sha256": "a12ba6ec7b25ef265fa9a243e7a66c562aeced6eafa5f14daaf87ed00ff3ff5d",
+            "country_ids_without_controller": 216
+          },
+          "actions": 0,
+          "decisions": 0,
+          "events": 0,
+          "errors_without_clock_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115"
+        }
+      ],
+      "unmatched_nonstock": []
+    },
+    {
+      "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+      "start": "2200.01.01",
+      "start_tick": 0,
+      "ai": true,
+      "workers": false,
+      "ticks": 36000,
+      "runs": [
+        {
+          "name": "dec22LongA",
+          "role": "stock",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "controllers": 2218144,
+          "pending": 216,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "global_count": 8534975,
+              "state": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "global_count": 15284322,
+              "state": "9b823fe8ea0205acf2d9985067840bad307a23908607c07b6280e91914f66478",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "a5d693129ac80c3ed889e2ab678094a29b96528bda5ab85286c2c351a8b9b212"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "global_count": 22276783,
+              "state": "d25aa464ccf17d70b8badc70e8674faba7e76f62bd91715d7b7798d572d8a39f",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "9219edb594ebfa3df9dace4a80809ffff06f5b68f588a5961912e6636009ee14"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            },
+            {
+              "date": "2204.01.01",
+              "global_count": 29511166,
+              "state": "e7584dd7698dc44e3c44a5bf54d3cb24fa9ab4d1f6e2a23502e0aa87d02e6076",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18979248,
+                  "sha256": "af6b60596a4bb7e753269b55851d6799e18c6a10ca2069139517e89712353c00"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "0206180fe4d7cca14ac5c4d2f39fb9929563e5a0b190e3756dde68a6d5f72227"
+                }
+              }
+            },
+            {
+              "date": "2205.01.01",
+              "global_count": 37211429,
+              "state": "668a67bfc57053c3cf5b18610f3c55989e80c801ffc6891a0ad6a3b3de91e09b",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19489872,
+                  "sha256": "b7c29b2e1ceacfd2e8c98e1eab00b0c6391d96b5cc6321165009d694d7723f29"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "f19963c0be34093ad33dcbd778f76f458ff46c65fffa3fe000782a7265658edb"
+                }
+              }
+            },
+            {
+              "date": "2206.01.01",
+              "global_count": 44930412,
+              "state": "bea4b8dfa630ff4664933a66524c9218461ff7ce807b39abe2679158c8035a77",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19753906,
+                  "sha256": "f238e27adfe5bcc00d4230c6c0784c39c6673324d872e53f8ef5fe858d3c8f5b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "79352479065f5a2cb1b22ed17eef1e713912b94f8685115a580a7c2d56fb952a"
+                }
+              }
+            },
+            {
+              "date": "2207.01.01",
+              "global_count": 52886794,
+              "state": "9be755438afe4774d4b3dfe9a3c18bf52851e213fee963998e05798893bb4923",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20022593,
+                  "sha256": "f0b6c2ceb6b8024e0afb14675db99fcb31c5603bd3dcc9a379f541d663850324"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "68d18a97a169662aa68f9020ce7bbb0755cfdc178d04243a52a7140b5ed1581a"
+                }
+              }
+            },
+            {
+              "date": "2208.01.01",
+              "global_count": 61081132,
+              "state": "becfbe923ffdf64a1a072de8414bb920533944e52db50280b1971b010393c194",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20260019,
+                  "sha256": "17cdaefde95635e8eec89cf0e2aded2abd975943fb80f6c70acf26531ca5f9d4"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+                }
+              }
+            },
+            {
+              "date": "2209.01.01",
+              "global_count": 69494326,
+              "state": "88ed8c77a89fd9c027bf5c408fce1d79f2c63f11445d7e4b093d46be7937819b",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20538465,
+                  "sha256": "98ddd1477cdb305e91f8a7cbf5470596b67620ee3e39189bcefd31197b34d10c"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+                }
+              }
+            },
+            {
+              "date": "2210.01.01",
+              "global_count": 78160582,
+              "state": "a210ed7af53429a0a125bc28b25367e10e3d8d235b0807cc8bf9c59b89c8e134",
+              "archive": {
+                "gamestate": {
+                  "bytes": 21058839,
+                  "sha256": "4226f146503317a9745e560b0b1b1546ad0ab49770c17cd43961e96e532b5ae4"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "e090205db5ce04decfabeea50da79d6a1330daf21d638098ff4466e5ee5c218c",
+          "errors_sha256": "3ad408291329e0610a351370c46a555fef38a4094d30690ca0d6424ed1925831",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "name": "dec22LongC",
+          "role": "stock",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "controllers": 2218144,
+          "pending": 216,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "global_count": 8534975,
+              "state": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "global_count": 15284322,
+              "state": "9b823fe8ea0205acf2d9985067840bad307a23908607c07b6280e91914f66478",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "a5d693129ac80c3ed889e2ab678094a29b96528bda5ab85286c2c351a8b9b212"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "global_count": 22276783,
+              "state": "d25aa464ccf17d70b8badc70e8674faba7e76f62bd91715d7b7798d572d8a39f",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "9219edb594ebfa3df9dace4a80809ffff06f5b68f588a5961912e6636009ee14"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            },
+            {
+              "date": "2204.01.01",
+              "global_count": 29511166,
+              "state": "e7584dd7698dc44e3c44a5bf54d3cb24fa9ab4d1f6e2a23502e0aa87d02e6076",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18979248,
+                  "sha256": "af6b60596a4bb7e753269b55851d6799e18c6a10ca2069139517e89712353c00"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "0206180fe4d7cca14ac5c4d2f39fb9929563e5a0b190e3756dde68a6d5f72227"
+                }
+              }
+            },
+            {
+              "date": "2205.01.01",
+              "global_count": 37211429,
+              "state": "668a67bfc57053c3cf5b18610f3c55989e80c801ffc6891a0ad6a3b3de91e09b",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19489872,
+                  "sha256": "b7c29b2e1ceacfd2e8c98e1eab00b0c6391d96b5cc6321165009d694d7723f29"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "f19963c0be34093ad33dcbd778f76f458ff46c65fffa3fe000782a7265658edb"
+                }
+              }
+            },
+            {
+              "date": "2206.01.01",
+              "global_count": 44930412,
+              "state": "bea4b8dfa630ff4664933a66524c9218461ff7ce807b39abe2679158c8035a77",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19753906,
+                  "sha256": "f238e27adfe5bcc00d4230c6c0784c39c6673324d872e53f8ef5fe858d3c8f5b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "79352479065f5a2cb1b22ed17eef1e713912b94f8685115a580a7c2d56fb952a"
+                }
+              }
+            },
+            {
+              "date": "2207.01.01",
+              "global_count": 52886794,
+              "state": "9be755438afe4774d4b3dfe9a3c18bf52851e213fee963998e05798893bb4923",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20022593,
+                  "sha256": "f0b6c2ceb6b8024e0afb14675db99fcb31c5603bd3dcc9a379f541d663850324"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "68d18a97a169662aa68f9020ce7bbb0755cfdc178d04243a52a7140b5ed1581a"
+                }
+              }
+            },
+            {
+              "date": "2208.01.01",
+              "global_count": 61081132,
+              "state": "becfbe923ffdf64a1a072de8414bb920533944e52db50280b1971b010393c194",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20260019,
+                  "sha256": "17cdaefde95635e8eec89cf0e2aded2abd975943fb80f6c70acf26531ca5f9d4"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+                }
+              }
+            },
+            {
+              "date": "2209.01.01",
+              "global_count": 69494326,
+              "state": "88ed8c77a89fd9c027bf5c408fce1d79f2c63f11445d7e4b093d46be7937819b",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20538465,
+                  "sha256": "98ddd1477cdb305e91f8a7cbf5470596b67620ee3e39189bcefd31197b34d10c"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+                }
+              }
+            },
+            {
+              "date": "2210.01.01",
+              "global_count": 78160582,
+              "state": "a210ed7af53429a0a125bc28b25367e10e3d8d235b0807cc8bf9c59b89c8e134",
+              "archive": {
+                "gamestate": {
+                  "bytes": 21058839,
+                  "sha256": "4226f146503317a9745e560b0b1b1546ad0ab49770c17cd43961e96e532b5ae4"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "e090205db5ce04decfabeea50da79d6a1330daf21d638098ff4466e5ee5c218c",
+          "errors_sha256": "3ad408291329e0610a351370c46a555fef38a4094d30690ca0d6424ed1925831",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "name": "dec22LongE",
+          "role": "stock",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "controllers": 2220994,
+          "pending": 216,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "global_count": 8534975,
+              "state": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "global_count": 15284322,
+              "state": "9b823fe8ea0205acf2d9985067840bad307a23908607c07b6280e91914f66478",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "6256683c98ea523c42226bc4e74b364e5287424726372e310f52706c3fc05a7f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "global_count": 22276783,
+              "state": "d25aa464ccf17d70b8badc70e8674faba7e76f62bd91715d7b7798d572d8a39f",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "e67946003283e31639f40412132614aec2cf0aeb1d71c74c9f88378a1cff4f8b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            },
+            {
+              "date": "2204.01.01",
+              "global_count": 29511166,
+              "state": "e7584dd7698dc44e3c44a5bf54d3cb24fa9ab4d1f6e2a23502e0aa87d02e6076",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18979248,
+                  "sha256": "6e98d632bb27425efa616bb2034585473c32624887ba584ae4b66a770da33331"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "0206180fe4d7cca14ac5c4d2f39fb9929563e5a0b190e3756dde68a6d5f72227"
+                }
+              }
+            },
+            {
+              "date": "2205.01.01",
+              "global_count": 37211429,
+              "state": "668a67bfc57053c3cf5b18610f3c55989e80c801ffc6891a0ad6a3b3de91e09b",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19489872,
+                  "sha256": "12193a4d4ef1579ceb055f182d857515e079b117dcc323217f2b962bc149c51b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "f19963c0be34093ad33dcbd778f76f458ff46c65fffa3fe000782a7265658edb"
+                }
+              }
+            },
+            {
+              "date": "2206.01.01",
+              "global_count": 44932106,
+              "state": "c781595acc151279bb93b4f4688dba646ed393957bbf129af6005cb61151f897",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19745831,
+                  "sha256": "eb5725850439320659b86dcdbfc0a5fe397d9f1277d1cc8658c7793a0d278b3f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "79352479065f5a2cb1b22ed17eef1e713912b94f8685115a580a7c2d56fb952a"
+                }
+              }
+            },
+            {
+              "date": "2207.01.01",
+              "global_count": 52863764,
+              "state": "96de50cf8eb74b280b6f93076518563b57bf389674f33a20d47babd12c345ec2",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20025153,
+                  "sha256": "7453e8e2a6d6ad994405fdacae0f19225b5c1d398ab18b1c535d5d2dc73c579f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "68d18a97a169662aa68f9020ce7bbb0755cfdc178d04243a52a7140b5ed1581a"
+                }
+              }
+            },
+            {
+              "date": "2208.01.01",
+              "global_count": 61054308,
+              "state": "510da3f4bfda80ab9a71667a3b7d15335c4f267d22850cecfd34285468710aa4",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20429624,
+                  "sha256": "0ff3ca2c8b6a7a9b6e1de510015f330df8ad54c4bbe7c3f1102d932345b5733f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+                }
+              }
+            },
+            {
+              "date": "2209.01.01",
+              "global_count": 69485156,
+              "state": "914e0991c2081e7387136435c8577848e28881a363e32d0532b0f2632b799dc6",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20536513,
+                  "sha256": "651ed4541f82878fecca759b5842d5608e07e6f234ead83524b2601ad90be8b5"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+                }
+              }
+            },
+            {
+              "date": "2210.01.01",
+              "global_count": 78170611,
+              "state": "0db64b35cfd8bc50198e82e2b7369f49b22bb997aaa1e6d8b7eb6fc317c681d6",
+              "archive": {
+                "gamestate": {
+                  "bytes": 21093427,
+                  "sha256": "a93216c3a53008bafb64daa797e9e4f824109ee9e0b09b9b49df5794f41f92fa"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "809723509bee657eb4e726aee4e4bfb7e04487db7dcbbaefe58a9c4e084c0bd2",
+          "errors_sha256": "b6d88d770c5a7a3a2fc61e80d924c1d80a5701e4bccd90c334116c674e9fd8d1",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "name": "dec22LongV",
+          "role": "release",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "controllers": 2220994,
+          "pending": 216,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "global_count": 8534975,
+              "state": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "global_count": 15284322,
+              "state": "9b823fe8ea0205acf2d9985067840bad307a23908607c07b6280e91914f66478",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "6256683c98ea523c42226bc4e74b364e5287424726372e310f52706c3fc05a7f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "global_count": 22276783,
+              "state": "d25aa464ccf17d70b8badc70e8674faba7e76f62bd91715d7b7798d572d8a39f",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "e67946003283e31639f40412132614aec2cf0aeb1d71c74c9f88378a1cff4f8b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            },
+            {
+              "date": "2204.01.01",
+              "global_count": 29511166,
+              "state": "e7584dd7698dc44e3c44a5bf54d3cb24fa9ab4d1f6e2a23502e0aa87d02e6076",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18979248,
+                  "sha256": "6e98d632bb27425efa616bb2034585473c32624887ba584ae4b66a770da33331"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "0206180fe4d7cca14ac5c4d2f39fb9929563e5a0b190e3756dde68a6d5f72227"
+                }
+              }
+            },
+            {
+              "date": "2205.01.01",
+              "global_count": 37211429,
+              "state": "668a67bfc57053c3cf5b18610f3c55989e80c801ffc6891a0ad6a3b3de91e09b",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19489872,
+                  "sha256": "12193a4d4ef1579ceb055f182d857515e079b117dcc323217f2b962bc149c51b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "f19963c0be34093ad33dcbd778f76f458ff46c65fffa3fe000782a7265658edb"
+                }
+              }
+            },
+            {
+              "date": "2206.01.01",
+              "global_count": 44932106,
+              "state": "c781595acc151279bb93b4f4688dba646ed393957bbf129af6005cb61151f897",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19745831,
+                  "sha256": "eb5725850439320659b86dcdbfc0a5fe397d9f1277d1cc8658c7793a0d278b3f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "79352479065f5a2cb1b22ed17eef1e713912b94f8685115a580a7c2d56fb952a"
+                }
+              }
+            },
+            {
+              "date": "2207.01.01",
+              "global_count": 52863764,
+              "state": "96de50cf8eb74b280b6f93076518563b57bf389674f33a20d47babd12c345ec2",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20025153,
+                  "sha256": "7453e8e2a6d6ad994405fdacae0f19225b5c1d398ab18b1c535d5d2dc73c579f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "68d18a97a169662aa68f9020ce7bbb0755cfdc178d04243a52a7140b5ed1581a"
+                }
+              }
+            },
+            {
+              "date": "2208.01.01",
+              "global_count": 61054308,
+              "state": "510da3f4bfda80ab9a71667a3b7d15335c4f267d22850cecfd34285468710aa4",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20429624,
+                  "sha256": "0ff3ca2c8b6a7a9b6e1de510015f330df8ad54c4bbe7c3f1102d932345b5733f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+                }
+              }
+            },
+            {
+              "date": "2209.01.01",
+              "global_count": 69485156,
+              "state": "914e0991c2081e7387136435c8577848e28881a363e32d0532b0f2632b799dc6",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20536513,
+                  "sha256": "651ed4541f82878fecca759b5842d5608e07e6f234ead83524b2601ad90be8b5"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+                }
+              }
+            },
+            {
+              "date": "2210.01.01",
+              "global_count": 78170611,
+              "state": "0db64b35cfd8bc50198e82e2b7369f49b22bb997aaa1e6d8b7eb6fc317c681d6",
+              "archive": {
+                "gamestate": {
+                  "bytes": 21093427,
+                  "sha256": "a93216c3a53008bafb64daa797e9e4f824109ee9e0b09b9b49df5794f41f92fa"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "809723509bee657eb4e726aee4e4bfb7e04487db7dcbbaefe58a9c4e084c0bd2",
+          "errors_sha256": "b6d88d770c5a7a3a2fc61e80d924c1d80a5701e4bccd90c334116c674e9fd8d1",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "name": "dec22LongX",
+          "role": "release",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "controllers": 2220994,
+          "pending": 216,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "global_count": 8534975,
+              "state": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "global_count": 15284322,
+              "state": "9b823fe8ea0205acf2d9985067840bad307a23908607c07b6280e91914f66478",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "6256683c98ea523c42226bc4e74b364e5287424726372e310f52706c3fc05a7f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "global_count": 22276783,
+              "state": "d25aa464ccf17d70b8badc70e8674faba7e76f62bd91715d7b7798d572d8a39f",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "e67946003283e31639f40412132614aec2cf0aeb1d71c74c9f88378a1cff4f8b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            },
+            {
+              "date": "2204.01.01",
+              "global_count": 29511166,
+              "state": "e7584dd7698dc44e3c44a5bf54d3cb24fa9ab4d1f6e2a23502e0aa87d02e6076",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18979248,
+                  "sha256": "6e98d632bb27425efa616bb2034585473c32624887ba584ae4b66a770da33331"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "0206180fe4d7cca14ac5c4d2f39fb9929563e5a0b190e3756dde68a6d5f72227"
+                }
+              }
+            },
+            {
+              "date": "2205.01.01",
+              "global_count": 37211429,
+              "state": "668a67bfc57053c3cf5b18610f3c55989e80c801ffc6891a0ad6a3b3de91e09b",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19489872,
+                  "sha256": "12193a4d4ef1579ceb055f182d857515e079b117dcc323217f2b962bc149c51b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "f19963c0be34093ad33dcbd778f76f458ff46c65fffa3fe000782a7265658edb"
+                }
+              }
+            },
+            {
+              "date": "2206.01.01",
+              "global_count": 44932106,
+              "state": "c781595acc151279bb93b4f4688dba646ed393957bbf129af6005cb61151f897",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19745831,
+                  "sha256": "eb5725850439320659b86dcdbfc0a5fe397d9f1277d1cc8658c7793a0d278b3f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "79352479065f5a2cb1b22ed17eef1e713912b94f8685115a580a7c2d56fb952a"
+                }
+              }
+            },
+            {
+              "date": "2207.01.01",
+              "global_count": 52863764,
+              "state": "96de50cf8eb74b280b6f93076518563b57bf389674f33a20d47babd12c345ec2",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20025153,
+                  "sha256": "7453e8e2a6d6ad994405fdacae0f19225b5c1d398ab18b1c535d5d2dc73c579f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "68d18a97a169662aa68f9020ce7bbb0755cfdc178d04243a52a7140b5ed1581a"
+                }
+              }
+            },
+            {
+              "date": "2208.01.01",
+              "global_count": 61054308,
+              "state": "510da3f4bfda80ab9a71667a3b7d15335c4f267d22850cecfd34285468710aa4",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20429624,
+                  "sha256": "0ff3ca2c8b6a7a9b6e1de510015f330df8ad54c4bbe7c3f1102d932345b5733f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+                }
+              }
+            },
+            {
+              "date": "2209.01.01",
+              "global_count": 69485156,
+              "state": "914e0991c2081e7387136435c8577848e28881a363e32d0532b0f2632b799dc6",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20536513,
+                  "sha256": "651ed4541f82878fecca759b5842d5608e07e6f234ead83524b2601ad90be8b5"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+                }
+              }
+            },
+            {
+              "date": "2210.01.01",
+              "global_count": 78170611,
+              "state": "0db64b35cfd8bc50198e82e2b7369f49b22bb997aaa1e6d8b7eb6fc317c681d6",
+              "archive": {
+                "gamestate": {
+                  "bytes": 21093427,
+                  "sha256": "a93216c3a53008bafb64daa797e9e4f824109ee9e0b09b9b49df5794f41f92fa"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "809723509bee657eb4e726aee4e4bfb7e04487db7dcbbaefe58a9c4e084c0bd2",
+          "errors_sha256": "b6d88d770c5a7a3a2fc61e80d924c1d80a5701e4bccd90c334116c674e9fd8d1",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "name": "dec22LongD",
+          "role": "audit",
+          "image": "6bf5cb19171c5d96176c773305deacd57806f7b3e14fea5a82806e6d472504d7",
+          "controllers": 2218144,
+          "pending": 216,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "global_count": 8534975,
+              "state": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "global_count": 15284322,
+              "state": "9b823fe8ea0205acf2d9985067840bad307a23908607c07b6280e91914f66478",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "a5d693129ac80c3ed889e2ab678094a29b96528bda5ab85286c2c351a8b9b212"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "global_count": 22276783,
+              "state": "d25aa464ccf17d70b8badc70e8674faba7e76f62bd91715d7b7798d572d8a39f",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "9219edb594ebfa3df9dace4a80809ffff06f5b68f588a5961912e6636009ee14"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            },
+            {
+              "date": "2204.01.01",
+              "global_count": 29511166,
+              "state": "e7584dd7698dc44e3c44a5bf54d3cb24fa9ab4d1f6e2a23502e0aa87d02e6076",
+              "archive": {
+                "gamestate": {
+                  "bytes": 18979248,
+                  "sha256": "af6b60596a4bb7e753269b55851d6799e18c6a10ca2069139517e89712353c00"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "0206180fe4d7cca14ac5c4d2f39fb9929563e5a0b190e3756dde68a6d5f72227"
+                }
+              }
+            },
+            {
+              "date": "2205.01.01",
+              "global_count": 37211429,
+              "state": "668a67bfc57053c3cf5b18610f3c55989e80c801ffc6891a0ad6a3b3de91e09b",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19489872,
+                  "sha256": "b7c29b2e1ceacfd2e8c98e1eab00b0c6391d96b5cc6321165009d694d7723f29"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "f19963c0be34093ad33dcbd778f76f458ff46c65fffa3fe000782a7265658edb"
+                }
+              }
+            },
+            {
+              "date": "2206.01.01",
+              "global_count": 44930412,
+              "state": "bea4b8dfa630ff4664933a66524c9218461ff7ce807b39abe2679158c8035a77",
+              "archive": {
+                "gamestate": {
+                  "bytes": 19753906,
+                  "sha256": "f238e27adfe5bcc00d4230c6c0784c39c6673324d872e53f8ef5fe858d3c8f5b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "79352479065f5a2cb1b22ed17eef1e713912b94f8685115a580a7c2d56fb952a"
+                }
+              }
+            },
+            {
+              "date": "2207.01.01",
+              "global_count": 52886794,
+              "state": "9be755438afe4774d4b3dfe9a3c18bf52851e213fee963998e05798893bb4923",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20022593,
+                  "sha256": "f0b6c2ceb6b8024e0afb14675db99fcb31c5603bd3dcc9a379f541d663850324"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "68d18a97a169662aa68f9020ce7bbb0755cfdc178d04243a52a7140b5ed1581a"
+                }
+              }
+            },
+            {
+              "date": "2208.01.01",
+              "global_count": 61081132,
+              "state": "becfbe923ffdf64a1a072de8414bb920533944e52db50280b1971b010393c194",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20260019,
+                  "sha256": "17cdaefde95635e8eec89cf0e2aded2abd975943fb80f6c70acf26531ca5f9d4"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+                }
+              }
+            },
+            {
+              "date": "2209.01.01",
+              "global_count": 69494326,
+              "state": "88ed8c77a89fd9c027bf5c408fce1d79f2c63f11445d7e4b093d46be7937819b",
+              "archive": {
+                "gamestate": {
+                  "bytes": 20538465,
+                  "sha256": "98ddd1477cdb305e91f8a7cbf5470596b67620ee3e39189bcefd31197b34d10c"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+                }
+              }
+            },
+            {
+              "date": "2210.01.01",
+              "global_count": 78160582,
+              "state": "a210ed7af53429a0a125bc28b25367e10e3d8d235b0807cc8bf9c59b89c8e134",
+              "archive": {
+                "gamestate": {
+                  "bytes": 21058839,
+                  "sha256": "4226f146503317a9745e560b0b1b1546ad0ab49770c17cd43961e96e532b5ae4"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "e090205db5ce04decfabeea50da79d6a1330daf21d638098ff4466e5ee5c218c",
+          "errors_sha256": "3ad408291329e0610a351370c46a555fef38a4094d30690ca0d6424ed1925831",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "site_counts": {
+            "rarity": [
+              0,
+              0,
+              0
+            ],
+            "econ_category": [
+              5016,
+              47950200,
+              0
+            ],
+            "econ_resource": [
+              422675,
+              12291047,
+              0
+            ],
+            "combine": [
+              1566767,
+              17859349,
+              0
+            ],
+            "scale": [
+              640974,
+              1092587,
+              0
+            ],
+            "ship_a": [
+              5372834,
+              91708541,
+              0
+            ],
+            "ship_b": [
+              808,
+              97080567,
+              0
+            ],
+            "flag": [
+              242789,
+              22241793,
+              0
+            ],
+            "cap_dd": [
+              0,
+              373745,
+              0
+            ],
+            "cap_de": [
+              0,
+              0,
+              0
+            ],
+            "cap_fc": [
+              82829,
+              290916,
+              0
+            ],
+            "cap_179": [
+              0,
+              0,
+              0
+            ],
+            "cost_1": [
+              0,
+              320753,
+              0
+            ],
+            "cost_2": [
+              7842,
+              80286,
+              0
+            ],
+            "cost_3": [
+              0,
+              565420,
+              0
+            ],
+            "cost_4": [
+              0,
+              478529,
+              0
+            ],
+            "cost_5": [
+              0,
+              116139,
+              0
+            ],
+            "append": [
+              1121396,
+              0,
+              0
+            ],
+            "extract": [
+              1121396,
+              0,
+              0
+            ],
+            "filter": [
+              1977909,
+              712011,
+              0
+            ],
+            "link": [
+              3759621,
+              0,
+              0
+            ],
+            "mark_merge": [
+              18797198,
+              0,
+              0
+            ],
+            "mark_scale": [
+              1633780,
+              0,
+              0
+            ],
+            "root_a": [
+              62847437,
+              0,
+              0
+            ],
+            "root_b": [
+              8483280,
+              0,
+              0
+            ],
+            "root_c": [
+              8483280,
+              0,
+              0
+            ],
+            "retain": [
+              1628529,
+              3759621,
+              0
+            ],
+            "validate": [
+              344235150,
+              424551473,
+              0
+            ],
+            "visibility": [
+              68386822,
+              30087984,
+              0
+            ],
+            "merge_append": [
+              17390374,
+              1406824,
+              0
+            ],
+            "release_hint": [
+              865813,
+              3521045,
+              0
+            ],
+            "update_hint": [
+              822,
+              2243253285,
+              0
+            ],
+            "and_child": [
+              175024450,
+              280215154,
+              0
+            ],
+            "or_head": [
+              10490934,
+              40164297,
+              0
+            ],
+            "or_next": [
+              19388602,
+              74942868,
+              0
+            ]
+          },
+          "checks": 4149043761
+        }
+      ],
+      "pairs": [
+        {
+          "runs": [
+            "dec22LongA",
+            "dec22LongC"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2201.01.01",
+            "2202.01.01",
+            "2203.01.01",
+            "2204.01.01",
+            "2205.01.01",
+            "2206.01.01",
+            "2207.01.01",
+            "2208.01.01",
+            "2209.01.01",
+            "2210.01.01"
+          ],
+          "equal": true
+        },
+        {
+          "runs": [
+            "dec22LongA",
+            "dec22LongE"
+          ],
+          "first": {
+            "index": 1984,
+            "day": 792198,
+            "tick": 4,
+            "counts": [
+              5593629,
+              5593631
+            ],
+            "same_controllers": true
+          },
+          "changes": 15745,
+          "rng_changes": 15744,
+          "controller_changes": 15586,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LongA",
+            "dec22LongV"
+          ],
+          "first": {
+            "index": 1984,
+            "day": 792198,
+            "tick": 4,
+            "counts": [
+              5593629,
+              5593631
+            ],
+            "same_controllers": true
+          },
+          "changes": 15745,
+          "rng_changes": 15744,
+          "controller_changes": 15586,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LongA",
+            "dec22LongX"
+          ],
+          "first": {
+            "index": 1984,
+            "day": 792198,
+            "tick": 4,
+            "counts": [
+              5593629,
+              5593631
+            ],
+            "same_controllers": true
+          },
+          "changes": 15745,
+          "rng_changes": 15744,
+          "controller_changes": 15586,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LongA",
+            "dec22LongD"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2201.01.01",
+            "2202.01.01",
+            "2203.01.01",
+            "2204.01.01",
+            "2205.01.01",
+            "2206.01.01",
+            "2207.01.01",
+            "2208.01.01",
+            "2209.01.01",
+            "2210.01.01"
+          ],
+          "equal": true
+        },
+        {
+          "runs": [
+            "dec22LongC",
+            "dec22LongE"
+          ],
+          "first": {
+            "index": 1984,
+            "day": 792198,
+            "tick": 4,
+            "counts": [
+              5593629,
+              5593631
+            ],
+            "same_controllers": true
+          },
+          "changes": 15745,
+          "rng_changes": 15744,
+          "controller_changes": 15586,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LongC",
+            "dec22LongV"
+          ],
+          "first": {
+            "index": 1984,
+            "day": 792198,
+            "tick": 4,
+            "counts": [
+              5593629,
+              5593631
+            ],
+            "same_controllers": true
+          },
+          "changes": 15745,
+          "rng_changes": 15744,
+          "controller_changes": 15586,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LongC",
+            "dec22LongX"
+          ],
+          "first": {
+            "index": 1984,
+            "day": 792198,
+            "tick": 4,
+            "counts": [
+              5593629,
+              5593631
+            ],
+            "same_controllers": true
+          },
+          "changes": 15745,
+          "rng_changes": 15744,
+          "controller_changes": 15586,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LongC",
+            "dec22LongD"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2201.01.01",
+            "2202.01.01",
+            "2203.01.01",
+            "2204.01.01",
+            "2205.01.01",
+            "2206.01.01",
+            "2207.01.01",
+            "2208.01.01",
+            "2209.01.01",
+            "2210.01.01"
+          ],
+          "equal": true
+        },
+        {
+          "runs": [
+            "dec22LongE",
+            "dec22LongV"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2201.01.01",
+            "2202.01.01",
+            "2203.01.01",
+            "2204.01.01",
+            "2205.01.01",
+            "2206.01.01",
+            "2207.01.01",
+            "2208.01.01",
+            "2209.01.01",
+            "2210.01.01"
+          ],
+          "equal": true
+        },
+        {
+          "runs": [
+            "dec22LongE",
+            "dec22LongX"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2201.01.01",
+            "2202.01.01",
+            "2203.01.01",
+            "2204.01.01",
+            "2205.01.01",
+            "2206.01.01",
+            "2207.01.01",
+            "2208.01.01",
+            "2209.01.01",
+            "2210.01.01"
+          ],
+          "equal": true
+        },
+        {
+          "runs": [
+            "dec22LongE",
+            "dec22LongD"
+          ],
+          "first": {
+            "index": 1984,
+            "day": 792198,
+            "tick": 4,
+            "counts": [
+              5593631,
+              5593629
+            ],
+            "same_controllers": true
+          },
+          "changes": 15745,
+          "rng_changes": 15744,
+          "controller_changes": 15586,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LongV",
+            "dec22LongX"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2201.01.01",
+            "2202.01.01",
+            "2203.01.01",
+            "2204.01.01",
+            "2205.01.01",
+            "2206.01.01",
+            "2207.01.01",
+            "2208.01.01",
+            "2209.01.01",
+            "2210.01.01"
+          ],
+          "equal": true
+        },
+        {
+          "runs": [
+            "dec22LongV",
+            "dec22LongD"
+          ],
+          "first": {
+            "index": 1984,
+            "day": 792198,
+            "tick": 4,
+            "counts": [
+              5593631,
+              5593629
+            ],
+            "same_controllers": true
+          },
+          "changes": 15745,
+          "rng_changes": 15744,
+          "controller_changes": 15586,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LongX",
+            "dec22LongD"
+          ],
+          "first": {
+            "index": 1984,
+            "day": 792198,
+            "tick": 4,
+            "counts": [
+              5593631,
+              5593629
+            ],
+            "same_controllers": true
+          },
+          "changes": 15745,
+          "rng_changes": 15744,
+          "controller_changes": 15586,
+          "matching_archives": [],
+          "equal": false
+        }
+      ],
+      "classes": [
+        [
+          "dec22LongA",
+          "dec22LongC",
+          "dec22LongD"
+        ],
+        [
+          "dec22LongE",
+          "dec22LongV",
+          "dec22LongX"
+        ]
+      ],
+      "exact": [
+        {
+          "names": [
+            "dec22LongA",
+            "dec22LongC",
+            "dec22LongD"
+          ],
+          "images": [
+            "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+            "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+            "6bf5cb19171c5d96176c773305deacd57806f7b3e14fea5a82806e6d472504d7"
+          ],
+          "roles": [
+            "stock",
+            "stock",
+            "audit"
+          ],
+          "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+          "start": "2200.01.01",
+          "start_tick": 0,
+          "ai": true,
+          "workers": false,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "tick": 0,
+              "global_count": 8534975,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "tick": 0,
+              "global_count": 15284322,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "a5d693129ac80c3ed889e2ab678094a29b96528bda5ab85286c2c351a8b9b212"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "tick": 0,
+              "global_count": 22276783,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "9219edb594ebfa3df9dace4a80809ffff06f5b68f588a5961912e6636009ee14"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            },
+            {
+              "date": "2204.01.01",
+              "tick": 0,
+              "global_count": 29511166,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18979248,
+                  "sha256": "af6b60596a4bb7e753269b55851d6799e18c6a10ca2069139517e89712353c00"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "0206180fe4d7cca14ac5c4d2f39fb9929563e5a0b190e3756dde68a6d5f72227"
+                }
+              }
+            },
+            {
+              "date": "2205.01.01",
+              "tick": 0,
+              "global_count": 37211429,
+              "controllers": 62,
+              "archive": {
+                "gamestate": {
+                  "bytes": 19489872,
+                  "sha256": "b7c29b2e1ceacfd2e8c98e1eab00b0c6391d96b5cc6321165009d694d7723f29"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "f19963c0be34093ad33dcbd778f76f458ff46c65fffa3fe000782a7265658edb"
+                }
+              }
+            },
+            {
+              "date": "2206.01.01",
+              "tick": 0,
+              "global_count": 44930412,
+              "controllers": 62,
+              "archive": {
+                "gamestate": {
+                  "bytes": 19753906,
+                  "sha256": "f238e27adfe5bcc00d4230c6c0784c39c6673324d872e53f8ef5fe858d3c8f5b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "79352479065f5a2cb1b22ed17eef1e713912b94f8685115a580a7c2d56fb952a"
+                }
+              }
+            },
+            {
+              "date": "2207.01.01",
+              "tick": 0,
+              "global_count": 52886794,
+              "controllers": 62,
+              "archive": {
+                "gamestate": {
+                  "bytes": 20022593,
+                  "sha256": "f0b6c2ceb6b8024e0afb14675db99fcb31c5603bd3dcc9a379f541d663850324"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "68d18a97a169662aa68f9020ce7bbb0755cfdc178d04243a52a7140b5ed1581a"
+                }
+              }
+            },
+            {
+              "date": "2208.01.01",
+              "tick": 0,
+              "global_count": 61081132,
+              "controllers": 62,
+              "archive": {
+                "gamestate": {
+                  "bytes": 20260019,
+                  "sha256": "17cdaefde95635e8eec89cf0e2aded2abd975943fb80f6c70acf26531ca5f9d4"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+                }
+              }
+            },
+            {
+              "date": "2209.01.01",
+              "tick": 0,
+              "global_count": 69494326,
+              "controllers": 62,
+              "archive": {
+                "gamestate": {
+                  "bytes": 20538465,
+                  "sha256": "98ddd1477cdb305e91f8a7cbf5470596b67620ee3e39189bcefd31197b34d10c"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+                }
+              }
+            },
+            {
+              "date": "2210.01.01",
+              "tick": 0,
+              "global_count": 78160582,
+              "controllers": 64,
+              "archive": {
+                "gamestate": {
+                  "bytes": 21058839,
+                  "sha256": "4226f146503317a9745e560b0b1b1546ad0ab49770c17cd43961e96e532b5ae4"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+                }
+              }
+            }
+          ],
+          "synchronous": {
+            "ticks": 36000,
+            "controllers": 2218144,
+            "sha256": "e090205db5ce04decfabeea50da79d6a1330daf21d638098ff4466e5ee5c218c",
+            "country_ids_without_controller": 216
+          },
+          "actions": 0,
+          "decisions": 0,
+          "events": 0,
+          "errors_without_clock_sha256": "3ad408291329e0610a351370c46a555fef38a4094d30690ca0d6424ed1925831",
+          "site_counts": {
+            "rarity": [
+              0,
+              0,
+              0
+            ],
+            "econ_category": [
+              5016,
+              47950200,
+              0
+            ],
+            "econ_resource": [
+              422675,
+              12291047,
+              0
+            ],
+            "combine": [
+              1566767,
+              17859349,
+              0
+            ],
+            "scale": [
+              640974,
+              1092587,
+              0
+            ],
+            "ship_a": [
+              5372834,
+              91708541,
+              0
+            ],
+            "ship_b": [
+              808,
+              97080567,
+              0
+            ],
+            "flag": [
+              242789,
+              22241793,
+              0
+            ],
+            "cap_dd": [
+              0,
+              373745,
+              0
+            ],
+            "cap_de": [
+              0,
+              0,
+              0
+            ],
+            "cap_fc": [
+              82829,
+              290916,
+              0
+            ],
+            "cap_179": [
+              0,
+              0,
+              0
+            ],
+            "cost_1": [
+              0,
+              320753,
+              0
+            ],
+            "cost_2": [
+              7842,
+              80286,
+              0
+            ],
+            "cost_3": [
+              0,
+              565420,
+              0
+            ],
+            "cost_4": [
+              0,
+              478529,
+              0
+            ],
+            "cost_5": [
+              0,
+              116139,
+              0
+            ],
+            "append": [
+              1121396,
+              0,
+              0
+            ],
+            "extract": [
+              1121396,
+              0,
+              0
+            ],
+            "filter": [
+              1977909,
+              712011,
+              0
+            ],
+            "link": [
+              3759621,
+              0,
+              0
+            ],
+            "mark_merge": [
+              18797198,
+              0,
+              0
+            ],
+            "mark_scale": [
+              1633780,
+              0,
+              0
+            ],
+            "root_a": [
+              62847437,
+              0,
+              0
+            ],
+            "root_b": [
+              8483280,
+              0,
+              0
+            ],
+            "root_c": [
+              8483280,
+              0,
+              0
+            ],
+            "retain": [
+              1628529,
+              3759621,
+              0
+            ],
+            "validate": [
+              344235150,
+              424551473,
+              0
+            ],
+            "visibility": [
+              68386822,
+              30087984,
+              0
+            ],
+            "merge_append": [
+              17390374,
+              1406824,
+              0
+            ],
+            "release_hint": [
+              865813,
+              3521045,
+              0
+            ],
+            "update_hint": [
+              822,
+              2243253285,
+              0
+            ],
+            "and_child": [
+              175024450,
+              280215154,
+              0
+            ],
+            "or_head": [
+              10490934,
+              40164297,
+              0
+            ],
+            "or_next": [
+              19388602,
+              74942868,
+              0
+            ]
+          },
+          "checks": 4149043761
+        },
+        {
+          "names": [
+            "dec22LongE",
+            "dec22LongV",
+            "dec22LongX"
+          ],
+          "images": [
+            "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+            "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+            "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+          ],
+          "roles": [
+            "stock",
+            "release",
+            "release"
+          ],
+          "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+          "start": "2200.01.01",
+          "start_tick": 0,
+          "ai": true,
+          "workers": false,
+          "annual": [
+            {
+              "date": "2201.01.01",
+              "tick": 0,
+              "global_count": 8534975,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18315616,
+                  "sha256": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              }
+            },
+            {
+              "date": "2202.01.01",
+              "tick": 0,
+              "global_count": 15284322,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18538387,
+                  "sha256": "6256683c98ea523c42226bc4e74b364e5287424726372e310f52706c3fc05a7f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+                }
+              }
+            },
+            {
+              "date": "2203.01.01",
+              "tick": 0,
+              "global_count": 22276783,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18683733,
+                  "sha256": "e67946003283e31639f40412132614aec2cf0aeb1d71c74c9f88378a1cff4f8b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+                }
+              }
+            },
+            {
+              "date": "2204.01.01",
+              "tick": 0,
+              "global_count": 29511166,
+              "controllers": 61,
+              "archive": {
+                "gamestate": {
+                  "bytes": 18979248,
+                  "sha256": "6e98d632bb27425efa616bb2034585473c32624887ba584ae4b66a770da33331"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "0206180fe4d7cca14ac5c4d2f39fb9929563e5a0b190e3756dde68a6d5f72227"
+                }
+              }
+            },
+            {
+              "date": "2205.01.01",
+              "tick": 0,
+              "global_count": 37211429,
+              "controllers": 62,
+              "archive": {
+                "gamestate": {
+                  "bytes": 19489872,
+                  "sha256": "12193a4d4ef1579ceb055f182d857515e079b117dcc323217f2b962bc149c51b"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "f19963c0be34093ad33dcbd778f76f458ff46c65fffa3fe000782a7265658edb"
+                }
+              }
+            },
+            {
+              "date": "2206.01.01",
+              "tick": 0,
+              "global_count": 44932106,
+              "controllers": 62,
+              "archive": {
+                "gamestate": {
+                  "bytes": 19745831,
+                  "sha256": "eb5725850439320659b86dcdbfc0a5fe397d9f1277d1cc8658c7793a0d278b3f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "79352479065f5a2cb1b22ed17eef1e713912b94f8685115a580a7c2d56fb952a"
+                }
+              }
+            },
+            {
+              "date": "2207.01.01",
+              "tick": 0,
+              "global_count": 52863764,
+              "controllers": 62,
+              "archive": {
+                "gamestate": {
+                  "bytes": 20025153,
+                  "sha256": "7453e8e2a6d6ad994405fdacae0f19225b5c1d398ab18b1c535d5d2dc73c579f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "68d18a97a169662aa68f9020ce7bbb0755cfdc178d04243a52a7140b5ed1581a"
+                }
+              }
+            },
+            {
+              "date": "2208.01.01",
+              "tick": 0,
+              "global_count": 61054308,
+              "controllers": 63,
+              "archive": {
+                "gamestate": {
+                  "bytes": 20429624,
+                  "sha256": "0ff3ca2c8b6a7a9b6e1de510015f330df8ad54c4bbe7c3f1102d932345b5733f"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+                }
+              }
+            },
+            {
+              "date": "2209.01.01",
+              "tick": 0,
+              "global_count": 69485156,
+              "controllers": 62,
+              "archive": {
+                "gamestate": {
+                  "bytes": 20536513,
+                  "sha256": "651ed4541f82878fecca759b5842d5608e07e6f234ead83524b2601ad90be8b5"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+                }
+              }
+            },
+            {
+              "date": "2210.01.01",
+              "tick": 0,
+              "global_count": 78170611,
+              "controllers": 64,
+              "archive": {
+                "gamestate": {
+                  "bytes": 21093427,
+                  "sha256": "a93216c3a53008bafb64daa797e9e4f824109ee9e0b09b9b49df5794f41f92fa"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+                }
+              }
+            }
+          ],
+          "synchronous": {
+            "ticks": 36000,
+            "controllers": 2220994,
+            "sha256": "809723509bee657eb4e726aee4e4bfb7e04487db7dcbbaefe58a9c4e084c0bd2",
+            "country_ids_without_controller": 216
+          },
+          "actions": 0,
+          "decisions": 0,
+          "events": 0,
+          "errors_without_clock_sha256": "b6d88d770c5a7a3a2fc61e80d924c1d80a5701e4bccd90c334116c674e9fd8d1"
+        }
+      ],
+      "unmatched_nonstock": []
+    },
+    {
+      "input_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+      "start": "2310.03.25",
+      "start_tick": 6,
+      "ai": true,
+      "workers": false,
+      "ticks": 10794,
+      "runs": [
+        {
+          "name": "dec22MidA",
+          "role": "stock",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "controllers": 723082,
+          "pending": 0,
+          "annual": [
+            {
+              "date": "2311.03.25",
+              "global_count": 670358565,
+              "state": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 67215865,
+                  "sha256": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+                }
+              }
+            },
+            {
+              "date": "2312.03.25",
+              "global_count": 698423826,
+              "state": "701a03a814a678486c37b58639af91d4956d5046b1e2d625d9c87b3b2daf1589",
+              "archive": {
+                "gamestate": {
+                  "bytes": 67858439,
+                  "sha256": "6bd1c7ea92ceec3fe608a2554b4dad11a0f85f32005551b8de7c3695a8d37353"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+                }
+              }
+            },
+            {
+              "date": "2313.03.25",
+              "global_count": 726863233,
+              "state": "7e89d2ec91614d25771a5869ac7968ae79e4aa20d9c035ee3c945c0e81c19ed9",
+              "archive": {
+                "gamestate": {
+                  "bytes": 68368398,
+                  "sha256": "438f2df9bc1f5727c27dc988817f8d4042db18186c6bc6d7bd0e0471b15444a9"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "f2660296438d0c1a938a73e41ffce52e0d8d6715dd894431b5e5ff100557bfa2"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "90ffdca6e34ecc9a0db31c6b9e30308530c0b5e4047dabe349f84913409569d1",
+          "errors_sha256": "c4100be5822aaa09a5bc3debd695bdcae0ba6d359dc61c7a846471fdd7fcb32c",
+          "actions_sha256": "e61d01fc56096151425a468b3ae803c86c71644f2a09d353699a74adca31b2a2",
+          "events_sha256": "0eee3161567d6bf15c2a084c5182a760845d4c8b3ad4920006d3ea003b3745ed",
+          "decisions_sha256": "17d434e70581099168d1e2de1755fc5644207de0f4b840366d2d419f85c8f4bf"
+        },
+        {
+          "name": "dec22MidB",
+          "role": "stock",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "controllers": 723092,
+          "pending": 0,
+          "annual": [
+            {
+              "date": "2311.03.25",
+              "global_count": 670358565,
+              "state": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 67215865,
+                  "sha256": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+                }
+              }
+            },
+            {
+              "date": "2312.03.25",
+              "global_count": 698423579,
+              "state": "353751a73ba17921896b20653dfeedbb4f9837237dbf4efcc74c7de787a84a15",
+              "archive": {
+                "gamestate": {
+                  "bytes": 67870054,
+                  "sha256": "7bf14c4d5c35653b6b58f7628238292f07b4b1bc17ca858eff0fa04b2b28cdbe"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+                }
+              }
+            },
+            {
+              "date": "2313.03.25",
+              "global_count": 727090585,
+              "state": "584db2f59966199c37f70ea64e0ed6ae610f77d715621baa3ccbf4ff480cf2e7",
+              "archive": {
+                "gamestate": {
+                  "bytes": 68646545,
+                  "sha256": "b226647fd2eecac0ef32d5743befe46e42024059d0f3cf168aa2d269a86cd715"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "f2660296438d0c1a938a73e41ffce52e0d8d6715dd894431b5e5ff100557bfa2"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "6ca3b2d885394d8a4b114e560b459e37d3931eae76e0c469b731a5c5ec611923",
+          "errors_sha256": "4423ead16171b0f21bab325838c378b22002845ee66b9f3d8271f373ad0df824",
+          "actions_sha256": "e61d01fc56096151425a468b3ae803c86c71644f2a09d353699a74adca31b2a2",
+          "events_sha256": "6b55f76d57597d63d42999398182d8833e7e509eb60769082df6d25e240cbff4",
+          "decisions_sha256": "17d434e70581099168d1e2de1755fc5644207de0f4b840366d2d419f85c8f4bf"
+        },
+        {
+          "name": "dec22MidV",
+          "role": "release",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "controllers": 723082,
+          "pending": 0,
+          "annual": [
+            {
+              "date": "2311.03.25",
+              "global_count": 670358565,
+              "state": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+              "archive": {
+                "gamestate": {
+                  "bytes": 67215865,
+                  "sha256": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+                }
+              }
+            },
+            {
+              "date": "2312.03.25",
+              "global_count": 698423826,
+              "state": "701a03a814a678486c37b58639af91d4956d5046b1e2d625d9c87b3b2daf1589",
+              "archive": {
+                "gamestate": {
+                  "bytes": 67858439,
+                  "sha256": "6bd1c7ea92ceec3fe608a2554b4dad11a0f85f32005551b8de7c3695a8d37353"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+                }
+              }
+            },
+            {
+              "date": "2313.03.25",
+              "global_count": 726863233,
+              "state": "7e89d2ec91614d25771a5869ac7968ae79e4aa20d9c035ee3c945c0e81c19ed9",
+              "archive": {
+                "gamestate": {
+                  "bytes": 68368398,
+                  "sha256": "438f2df9bc1f5727c27dc988817f8d4042db18186c6bc6d7bd0e0471b15444a9"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "f2660296438d0c1a938a73e41ffce52e0d8d6715dd894431b5e5ff100557bfa2"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "90ffdca6e34ecc9a0db31c6b9e30308530c0b5e4047dabe349f84913409569d1",
+          "errors_sha256": "c4100be5822aaa09a5bc3debd695bdcae0ba6d359dc61c7a846471fdd7fcb32c",
+          "actions_sha256": "e61d01fc56096151425a468b3ae803c86c71644f2a09d353699a74adca31b2a2",
+          "events_sha256": "0eee3161567d6bf15c2a084c5182a760845d4c8b3ad4920006d3ea003b3745ed",
+          "decisions_sha256": "17d434e70581099168d1e2de1755fc5644207de0f4b840366d2d419f85c8f4bf"
+        }
+      ],
+      "pairs": [
+        {
+          "runs": [
+            "dec22MidA",
+            "dec22MidB"
+          ],
+          "first": {
+            "index": 6830,
+            "day": 832367,
+            "tick": 6,
+            "counts": [
+              695583930,
+              695583929
+            ],
+            "same_controllers": true
+          },
+          "changes": 3963,
+          "rng_changes": 3963,
+          "controller_changes": 3766,
+          "matching_archives": [
+            "2311.03.25"
+          ],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22MidA",
+            "dec22MidV"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2311.03.25",
+            "2312.03.25",
+            "2313.03.25"
+          ],
+          "equal": true
+        },
+        {
+          "runs": [
+            "dec22MidB",
+            "dec22MidV"
+          ],
+          "first": {
+            "index": 6830,
+            "day": 832367,
+            "tick": 6,
+            "counts": [
+              695583929,
+              695583930
+            ],
+            "same_controllers": true
+          },
+          "changes": 3963,
+          "rng_changes": 3963,
+          "controller_changes": 3766,
+          "matching_archives": [
+            "2311.03.25"
+          ],
+          "equal": false
+        }
+      ],
+      "classes": [
+        [
+          "dec22MidA",
+          "dec22MidV"
+        ],
+        [
+          "dec22MidB"
+        ]
+      ],
+      "exact": [
+        {
+          "names": [
+            "dec22MidA",
+            "dec22MidV"
+          ],
+          "images": [
+            "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+            "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+          ],
+          "roles": [
+            "stock",
+            "release"
+          ],
+          "input_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+          "start": "2310.03.25",
+          "start_tick": 6,
+          "ai": true,
+          "workers": false,
+          "annual": [
+            {
+              "date": "2311.03.25",
+              "tick": 0,
+              "global_count": 670358565,
+              "controllers": 68,
+              "archive": {
+                "gamestate": {
+                  "bytes": 67215865,
+                  "sha256": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+                }
+              }
+            },
+            {
+              "date": "2312.03.25",
+              "tick": 0,
+              "global_count": 698423826,
+              "controllers": 66,
+              "archive": {
+                "gamestate": {
+                  "bytes": 67858439,
+                  "sha256": "6bd1c7ea92ceec3fe608a2554b4dad11a0f85f32005551b8de7c3695a8d37353"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+                }
+              }
+            },
+            {
+              "date": "2313.03.25",
+              "tick": 0,
+              "global_count": 726863233,
+              "controllers": 66,
+              "archive": {
+                "gamestate": {
+                  "bytes": 68368398,
+                  "sha256": "438f2df9bc1f5727c27dc988817f8d4042db18186c6bc6d7bd0e0471b15444a9"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "f2660296438d0c1a938a73e41ffce52e0d8d6715dd894431b5e5ff100557bfa2"
+                }
+              }
+            }
+          ],
+          "synchronous": {
+            "ticks": 10794,
+            "controllers": 723082,
+            "sha256": "90ffdca6e34ecc9a0db31c6b9e30308530c0b5e4047dabe349f84913409569d1"
+          },
+          "actions": 5,
+          "decisions": 3,
+          "events": 9,
+          "errors_without_clock_sha256": "c4100be5822aaa09a5bc3debd695bdcae0ba6d359dc61c7a846471fdd7fcb32c"
+        }
+      ],
+      "unmatched_nonstock": []
+    },
+    {
+      "input_sha256": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+      "start": "2320.03.25",
+      "start_tick": 6,
+      "ai": true,
+      "workers": false,
+      "ticks": 3594,
+      "runs": [
+        {
+          "name": "dec22LateA",
+          "role": "stock",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "controllers": 248560,
+          "pending": 0,
+          "annual": [
+            {
+              "date": "2321.03.25",
+              "global_count": 972239057,
+              "state": "ba842c7838cf505676ca7aeb0f2a599515b877f9c09a0dfe59b4f31924ae4516",
+              "archive": {
+                "gamestate": {
+                  "bytes": 73183150,
+                  "sha256": "c61dcb0f601c701ed095e00344dcf8a3be67996a61b84aeb98206e8d4f1b5ff3"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+          "errors_sha256": "8058717480094a2a991eb82f75c08571d9bcc9356c85c6b4bcdce3abd6810aae",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "59c5a654b86666f4c499f4eb6cb4795f60725d5dafc60ce2b66f426a30343458",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "name": "dec22LateB",
+          "role": "stock",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "controllers": 248560,
+          "pending": 0,
+          "annual": [
+            {
+              "date": "2321.03.25",
+              "global_count": 972219193,
+              "state": "1f49977772d1a6e96625195f21a6a7cd1c57e83160ed8efe1b3c4e82b1ea21e4",
+              "archive": {
+                "gamestate": {
+                  "bytes": 73216546,
+                  "sha256": "233afc76d8ebc021d7ceb37b82bf2e5a96a3bd1da539bcd7913ecb45515f55f9"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+          "errors_sha256": "8058717480094a2a991eb82f75c08571d9bcc9356c85c6b4bcdce3abd6810aae",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "name": "dec22LateV",
+          "role": "release",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "controllers": 248560,
+          "pending": 0,
+          "annual": [
+            {
+              "date": "2321.03.25",
+              "global_count": 972219193,
+              "state": "1f49977772d1a6e96625195f21a6a7cd1c57e83160ed8efe1b3c4e82b1ea21e4",
+              "archive": {
+                "gamestate": {
+                  "bytes": 73216546,
+                  "sha256": "233afc76d8ebc021d7ceb37b82bf2e5a96a3bd1da539bcd7913ecb45515f55f9"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+                }
+              }
+            }
+          ],
+          "tick_sha256": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+          "errors_sha256": "8058717480094a2a991eb82f75c08571d9bcc9356c85c6b4bcdce3abd6810aae",
+          "actions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "events_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "pairs": [
+        {
+          "runs": [
+            "dec22LateA",
+            "dec22LateB"
+          ],
+          "first": {
+            "index": 2398,
+            "day": 835524,
+            "tick": 4,
+            "counts": [
+              961365365,
+              961365363
+            ],
+            "same_controllers": true
+          },
+          "changes": 1196,
+          "rng_changes": 1196,
+          "controller_changes": 786,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LateA",
+            "dec22LateV"
+          ],
+          "first": {
+            "index": 2398,
+            "day": 835524,
+            "tick": 4,
+            "counts": [
+              961365365,
+              961365363
+            ],
+            "same_controllers": true
+          },
+          "changes": 1196,
+          "rng_changes": 1196,
+          "controller_changes": 786,
+          "matching_archives": [],
+          "equal": false
+        },
+        {
+          "runs": [
+            "dec22LateB",
+            "dec22LateV"
+          ],
+          "first": null,
+          "changes": 0,
+          "rng_changes": 0,
+          "controller_changes": 0,
+          "matching_archives": [
+            "2321.03.25"
+          ],
+          "equal": true
+        }
+      ],
+      "classes": [
+        [
+          "dec22LateA"
+        ],
+        [
+          "dec22LateB",
+          "dec22LateV"
+        ]
+      ],
+      "exact": [
+        {
+          "names": [
+            "dec22LateB",
+            "dec22LateV"
+          ],
+          "images": [
+            "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+            "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+          ],
+          "roles": [
+            "stock",
+            "release"
+          ],
+          "input_sha256": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+          "start": "2320.03.25",
+          "start_tick": 6,
+          "ai": true,
+          "workers": false,
+          "annual": [
+            {
+              "date": "2321.03.25",
+              "tick": 0,
+              "global_count": 972219193,
+              "controllers": 68,
+              "archive": {
+                "gamestate": {
+                  "bytes": 73216546,
+                  "sha256": "233afc76d8ebc021d7ceb37b82bf2e5a96a3bd1da539bcd7913ecb45515f55f9"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+                }
+              }
+            }
+          ],
+          "synchronous": {
+            "ticks": 3594,
+            "controllers": 248560,
+            "sha256": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30"
+          },
+          "actions": 0,
+          "decisions": 0,
+          "events": 0,
+          "errors_without_clock_sha256": "8058717480094a2a991eb82f75c08571d9bcc9356c85c6b4bcdce3abd6810aae"
+        }
+      ],
+      "unmatched_nonstock": []
+    }
+  ]
+}

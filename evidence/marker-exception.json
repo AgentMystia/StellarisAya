@@ -1,0 +1,205 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "thunks": {
+    "0xa37d20": {
+      "entry": "0x5910c60",
+      "positions": 20,
+      "exits": [
+        "0xa37d25",
+        "0xa37d51"
+      ],
+      "cfa": 144
+    },
+    "0xa37dd0": {
+      "entry": "0x5910180",
+      "positions": 60,
+      "exits": [
+        "0xa37d20",
+        "0xa37de3"
+      ],
+      "cfa": 144
+    },
+    "0xa37d66": {
+      "entry": "0x5910f00",
+      "positions": 4,
+      "exits": [
+        "0xa37d71"
+      ],
+      "cfa": 144
+    },
+    "0xa38010": {
+      "entry": "0x5910280",
+      "positions": 31,
+      "exits": [
+        "0xa38022",
+        "0xa38109"
+      ],
+      "cfa": 48
+    },
+    "0xa380f9": {
+      "entry": "0x5910f40",
+      "positions": 4,
+      "exits": [
+        "0xa38104"
+      ],
+      "cfa": 48
+    }
+  },
+  "inner_landings": {
+    "0xa37cb8": [
+      null,
+      0
+    ],
+    "0xa37d2d": [
+      null,
+      0
+    ],
+    "0xa37d4c": [
+      null,
+      0
+    ],
+    "0xa37e30": [
+      null,
+      0
+    ],
+    "0xa37e7d": [
+      null,
+      0
+    ],
+    "0xa37ea1": [
+      "0xa37f95",
+      0
+    ],
+    "0xa37ed1": [
+      "0xa37f95",
+      0
+    ],
+    "0xa37eea": [
+      "0xa37f71",
+      1
+    ],
+    "0xa37f16": [
+      "0xa37f79",
+      0
+    ],
+    "0xa37f46": [
+      "0xa37f79",
+      0
+    ],
+    "0xa37f58": [
+      "0xa37f69",
+      1
+    ],
+    "0xa37f89": [
+      "0xa37f8d",
+      1
+    ],
+    "0xa37fac": [
+      "0xa37fb6",
+      1
+    ],
+    "0xa37fb1": [
+      null,
+      0
+    ],
+    "0xa37fb9": [
+      null,
+      0
+    ],
+    "0xa3802b": [
+      null,
+      0
+    ],
+    "0xa380e2": [
+      null,
+      0
+    ],
+    "0xa2b25a": [
+      null,
+      0
+    ],
+    "0xa2b27d": [
+      null,
+      0
+    ],
+    "0xa2b295": [
+      null,
+      0
+    ],
+    "0xa2b2a9": [
+      null,
+      0
+    ],
+    "0xa3820d": [
+      null,
+      0
+    ],
+    "0xa3824b": [
+      null,
+      0
+    ],
+    "0xa38269": [
+      null,
+      0
+    ],
+    "0xa3827e": [
+      null,
+      0
+    ],
+    "0xa2b5b6": [
+      null,
+      0
+    ],
+    "0xa2b67d": [
+      "0xa2b83d",
+      1
+    ],
+    "0xa2b7dd": [
+      "0xa2b835",
+      1
+    ],
+    "0xa2b802": [
+      null,
+      0
+    ],
+    "0xa2b838": [
+      null,
+      0
+    ],
+    "0xa2b840": [
+      null,
+      0
+    ],
+    "0xa285dd": [
+      null,
+      0
+    ]
+  },
+  "outer_landings": {
+    "0x1c7485e": "0x1c75599",
+    "0x1c74954": "0x1c7559b",
+    "0x14c76af": "0x14c7bce"
+  },
+  "name": {
+    "clone_failure": "no name cleanup",
+    "before_transfer": "0xa2b5b6",
+    "after_transfer": "0xa2b802",
+    "sentinel": "0x47c75f0",
+    "temporary": "rsp+0x18",
+    "cleanup": [
+      "0xa37f95",
+      "0xa37f79"
+    ]
+  },
+  "pool": {
+    "dispose": "0xa285dd",
+    "splice": "0xa285b2",
+    "worker_destructor": "0x14c7c47"
+  },
+  "assumptions": [
+    "Synchronous ordinary C++ exceptions, matching observable state and callback/allocator behavior at each corresponding call. Live valid objects.",
+    "SysV private stack, intact spills and TLS. Unwinding restores nonvolatile registers. Finite pool links, nonthrowing caller cleanup and valid outputs.",
+    "No claim of rollback after an exception. No concurrent observer, fault, signal, cancellation or foreign exception is covered."
+  ]
+}

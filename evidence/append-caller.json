@@ -1,0 +1,195 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "frames": {
+    "0x187dd60": {
+      "frame": 952,
+      "positions": 386,
+      "events": [
+        {
+          "call": "0x187dda2",
+          "destination": [
+            584,
+            768
+          ],
+          "source": [
+            "entry_rdi",
+            0
+          ]
+        },
+        {
+          "call": "0x187de7d",
+          "destination": [
+            584,
+            768
+          ],
+          "source": null
+        },
+        {
+          "call": "0x187df3d",
+          "destination": [
+            400,
+            584
+          ],
+          "source": [
+            "entry_rdi",
+            0
+          ]
+        },
+        {
+          "call": "0x187e002",
+          "destination": [
+            400,
+            584
+          ],
+          "source": null
+        },
+        {
+          "call": "0x187e01e",
+          "destination": [
+            768,
+            952
+          ],
+          "source": [
+            "entry_rsi",
+            336
+          ]
+        },
+        {
+          "call": "0x187e04e",
+          "destination": [
+            216,
+            400
+          ],
+          "source": [
+            "stack",
+            768
+          ]
+        },
+        {
+          "call": "0x187e112",
+          "destination": [
+            216,
+            400
+          ],
+          "source": null
+        },
+        {
+          "call": "0x187e13b",
+          "destination": [
+            32,
+            216
+          ],
+          "source": [
+            "stack",
+            768
+          ]
+        },
+        {
+          "call": "0x187e20a",
+          "destination": [
+            32,
+            216
+          ],
+          "source": null
+        },
+        {
+          "call": "0x187e3ed",
+          "destination": [
+            768,
+            952
+          ],
+          "source": null
+        }
+      ]
+    },
+    "0x2352d30": {
+      "frame": 456,
+      "positions": 5,
+      "events": [
+        {
+          "call": "0x2352d56",
+          "destination": [
+            272,
+            456
+          ],
+          "source": [
+            "entry_rdi",
+            1152
+          ]
+        }
+      ]
+    }
+  },
+  "layout": {
+    "inline": [
+      [
+        32,
+        48
+      ],
+      [
+        72,
+        136
+      ]
+    ],
+    "delete_calls": [
+      "0xa25763",
+      "0xa257a8"
+    ],
+    "release_methods": [
+      "0xa27f10",
+      "0xa28160"
+    ]
+  },
+  "constructor": "0xa3e980",
+  "copy": "0xa2acb0",
+  "default_name": "0x47c75f0",
+  "virtual_name_calls": [
+    "0xa2acfa",
+    "0xa2ad0a"
+  ],
+  "scalar": {
+    "helpers": [
+      "0xa2b210",
+      "0xa2b3b0"
+    ],
+    "native_instructions": 82,
+    "v9_instructions": 19,
+    "native_stores": [
+      4,
+      4,
+      16,
+      4
+    ],
+    "v9_stores": [
+      4,
+      4,
+      16,
+      4
+    ],
+    "public_write_bytes": 28,
+    "amount_after_bytes": null
+  },
+  "allocation": {
+    "key_call": "0xa2ad5b",
+    "row_call": "0xa2adb5",
+    "max_count": 2147483647,
+    "max_key_bytes": 8589934588,
+    "max_row_bytes": 34359738352,
+    "inline_capacity": 4,
+    "grown_capacity": "max(n,6)"
+  },
+  "assumptions": [
+    "Live caller inputs and their backing storage precede the private stack frame.",
+    "Paired nonnegative signed lengths, valid extents and nonwrapping addresses.",
+    "Successful new[] allocations remain distinct while live. SysV callees and valid destructors.",
+    "Ordinary returns, valid independent lookup table, no racing accesses.",
+    "Name, supplemental link and registry operations preserve private vectors and spills."
+  ],
+  "no_link_exit": "0xa3eaaa",
+  "release_chain": [
+    "0xea1bc0",
+    "0xa25610"
+  ],
+  "scope": "Fresh destination headers and payloads in the six listed copy-constructor calls only. No claim for a pooled or arbitrary borrowed destination."
+}

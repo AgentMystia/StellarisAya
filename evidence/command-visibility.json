@@ -1,0 +1,196 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "submissions": {
+    "0xbf1090": {
+      "callback": "0xbf1820",
+      "capture": "0x270",
+      "save": "0xb9dab0",
+      "slot": "0x490"
+    },
+    "0xbf18a0": {
+      "callback": "0xbf2030",
+      "capture": "0x3b0",
+      "save": "0xb9dcd0",
+      "slot": "0x488"
+    },
+    "0xbf2130": {
+      "callback": "0xbf28c0",
+      "capture": "0xe0",
+      "save": "0xb9def0",
+      "slot": "0x480"
+    },
+    "0xbf29c0": {
+      "callback": "0xbf3150",
+      "capture": "0x108",
+      "save": "0xb9e110",
+      "slot": "0x478"
+    },
+    "0xbf3250": {
+      "callback": "0xbf39e0",
+      "capture": "0xb0",
+      "save": "0xb9e330",
+      "slot": "0x470"
+    },
+    "0xbf3ae0": {
+      "callback": "0xbf4270",
+      "capture": "0x78",
+      "save": "0xb9e550",
+      "slot": "0x468"
+    },
+    "0xbf4370": {
+      "callback": "0xbf4b00",
+      "capture": "0x88",
+      "save": "0xb9e770",
+      "slot": "0x460"
+    },
+    "0xbf4c00": {
+      "callback": "0xbf5390",
+      "capture": "0x60",
+      "save": "0xb9e990",
+      "slot": "0x458"
+    },
+    "0xbf5490": {
+      "callback": "0xbf5c20",
+      "capture": "0x90",
+      "save": "0xb9ebb0",
+      "slot": "0x450"
+    },
+    "0xbf5d20": {
+      "callback": "0xbf64b0",
+      "capture": "0x110",
+      "save": "0xb9edd0",
+      "slot": "0x448"
+    },
+    "0xbf65b0": {
+      "callback": "0xbf6d40",
+      "capture": "0x280",
+      "save": "0xb9eff0",
+      "slot": "0x440"
+    },
+    "0xbf6e10": {
+      "callback": "0xbf75a0",
+      "capture": "0x3c0",
+      "save": "0xb9f210",
+      "slot": "0x438"
+    },
+    "0xbf7670": {
+      "callback": "0xbf7e00",
+      "capture": "0x4e8",
+      "save": "0xb9f430",
+      "slot": "0x430"
+    },
+    "0xbf7ed0": {
+      "callback": "0xbf8660",
+      "capture": "0x498",
+      "save": "0xb9f650",
+      "slot": "0x428"
+    },
+    "0xbf8750": {
+      "callback": "0xbf8ee0",
+      "capture": "0x4e0",
+      "save": "0xb9f870",
+      "slot": "0x420"
+    },
+    "0xbf8fc0": {
+      "callback": "0xbf9750",
+      "capture": "0x4d8",
+      "save": "0xb9fa90",
+      "slot": "0x418"
+    },
+    "0xbf9830": {
+      "callback": "0xbf9fc0",
+      "capture": "0x4d0",
+      "save": "0xb9fcb0",
+      "slot": "0x410"
+    },
+    "0xbfa0a0": {
+      "callback": "0xbfa830",
+      "capture": "0x4c8",
+      "save": "0xb9fed0",
+      "slot": "0x408"
+    },
+    "0xbfa910": {
+      "callback": "0xbfb0a0",
+      "capture": "0x4c0",
+      "save": "0xba00f0",
+      "slot": "0x400"
+    },
+    "0xbfb180": {
+      "callback": "0xbfb910",
+      "capture": "0x4b8",
+      "save": "0xba0310",
+      "slot": "0x3f8"
+    },
+    "0xbfb9f0": {
+      "callback": "0xbfc180",
+      "capture": "0x4b0",
+      "save": "0xba0530",
+      "slot": "0x3f0"
+    },
+    "0xbfc260": {
+      "callback": "0xbfc9f0",
+      "capture": "0x4a8",
+      "save": "0xba0750",
+      "slot": "0x3e8"
+    },
+    "0xbfcab0": {
+      "callback": "0xbfd240",
+      "capture": "0x4a0",
+      "save": "0xba0970",
+      "slot": "0x3e0"
+    }
+  },
+  "vector_size": 1,
+  "handle_count": [
+    1,
+    2,
+    1
+  ],
+  "node_references_before_publication": {
+    "queued": 2,
+    "local": 1
+  },
+  "wait": "0xc8d120",
+  "wait_slots": [
+    "0x3e0",
+    "0x3e8",
+    "0x3f0",
+    "0x3f8",
+    "0x400",
+    "0x408",
+    "0x410",
+    "0x418",
+    "0x420",
+    "0x428",
+    "0x430",
+    "0x438",
+    "0x440",
+    "0x448",
+    "0x450",
+    "0x458",
+    "0x460",
+    "0x468",
+    "0x470",
+    "0x478",
+    "0x480",
+    "0x488",
+    "0x490"
+  ],
+  "protocol": {
+    "retained_frontend_handle": "unsat",
+    "separate_handle_drop_keeps_observer": "unsat",
+    "publish_one_queue_reference": "unsat",
+    "pop_owner_drop_keeps_node": "unsat",
+    "accepted_live_node_implies_callback_return": "unsat",
+    "initialized_node": "unsat",
+    "retained_node_step": "unsat",
+    "no_second_owner": "unsat",
+    "no_early_completion": "unsat",
+    "negative_publish_before_return": "sat",
+    "negative_lost_queue_reference": "sat",
+    "negative_reclaimed_node_passes_mask": "sat",
+    "negative_early_2_passes_mask": "sat"
+  },
+  "scope": "Ordinary SysV returns, private frame, fresh disjoint live allocations, valid queue ownership and no other task-field writers. All 23 callbacks have returned on successful join. Separate work submitted by them, later resource release and other day batches are outside this result."
+}

@@ -16,6 +16,7 @@ from elftools.elf.elffile import ELFFile
 from patcher import build as patch
 
 from .blocks import ARG
+from . import year_shadow
 
 CODE = 0x5900000
 COUNTERS = 0x5700000
@@ -213,17 +214,18 @@ def make(src, dst, raw):
     candidate = (src / "stellaris").read_bytes()
     manifest = json.loads((src / "manifest.json").read_text())
     assert patch.digest(candidate) == manifest["sha256"] and patch.digest(raw) == patch.SHA
-    # The extra PHDR is used for the comparison code in this image only.
-    # Take the complete production machine-code region, without its offline
-    # debug sections or supplemental unwind table, from the final ELF.
-    image = bytearray(raw)
+    # Keep the actual candidate code and its unwind table. The comparison
+    # image gets an additional test-only segment with the check code.
+    image = bytearray(candidate)
     for r in manifest["regions"]:
         lo, hi = r["start"], r["end"]
         assert patch.digest(candidate[lo:hi]) == r["new_sha"]
-        image[lo:hi] = candidate[lo:hi]
-    assert image[patch.RX_START : patch.LIMIT] == candidate[patch.RX_START : patch.LIMIT]
     elf = ELFFile(io.BytesIO(image))
+    fast = elf.get_section_by_name(".text.aya")
+    assert patch.digest(fast.data()) == manifest["fast"]["sha256"]
+    assert fast["sh_addr"] == patch.unwind.FAST
     symbols = {"insert_key": 0xA2B210, "insert_record": 0xA2B3B0, "end_rarity": 0x107627B}
+    symbols.update(year_shadow.SYMBOLS)
     asm = ".intel_syntax noprefix\n.text\n"
     sites = {k: v for k, v in patch.SITES.items() if v[0] in manifest["features"]}
     kernel = {}
@@ -234,7 +236,7 @@ def make(src, dst, raw):
             kernel[name] = symbols["kernel_" + name] = (
                 a + 5 + struct.unpack_from("<i", candidate, a + 1)[0]
             )
-        symbols["count_" + name] = counts[name] = COUNTERS + 128 * i
+        symbols["count_" + name] = counts[name] = COUNTERS + 64 * i
         symbols["yes_" + name] = h
         symbols["no_" + name] = m
         asm += f".p2align 4\nenter_{name}:\n"
@@ -254,8 +256,10 @@ def make(src, dst, raw):
     lock inc qword ptr [rip+count_extract]
     jmp yes_extract
 """
-        else:
+        elif name in ARG:
             asm += check_scan(name, raw)
+        else:
+            asm += year_shadow.check_site(name, raw)
         asm += f"fail_{name}:\n lock inc qword ptr [rip+count_{name}+16]\n ud2\n"
     (dst / "check.s").write_text(asm)
     script = "".join(f"{k} = {v:#x};\n" for k, v in symbols.items())
@@ -270,24 +274,27 @@ def make(src, dst, raw):
         if name in ("rarity", "extract"):
             continue
         k = kernel[name]
-        lim = min([v for v in kernel.values() if v > k] + [patch.LIMIT])
+        is_fast = k >= fast["sh_addr"]
+        last = fast["sh_addr"] + fast.data_size if is_fast else patch.LIMIT
+        lim = min([v for v in kernel.values() if v > k] + [last])
+        shift = fast["sh_offset"] - fast["sh_addr"] if is_fast else 0
         edges = set()
-        for ins in dis.disasm(candidate[k:lim], k):
+        for ins in dis.disasm(candidate[k + shift : lim + shift], k):
             if not ins.mnemonic.startswith("j") or ins.operands[0].type != X86_OP_IMM:
                 continue
             target = ins.operands[0].imm
             if target in (h, m):
                 assert ins.imm_size == 4
                 end = ins.address + ins.size
-                dst_addr = addresses[("hit_" if target == h else "miss_") + name]
-                image[end - 4 : end] = struct.pack("<i", dst_addr - end)
+                hit = ins.mnemonic == "jne" if name.startswith("mark_") else target == h
+                dst_addr = addresses[("hit_" if hit else "miss_") + name]
+                image[end + shift - 4 : end + shift] = struct.pack("<i", dst_addr - end)
                 edges.add(target)
-                if edges == {h, m} and ins.mnemonic == "jmp":
+                if not is_fast and edges == {h, m} and ins.mnemonic == "jmp":
                     break
         assert edges == {h, m}, (name, edges)
 
     # Test-only counters live after the original zero-fill, per-site and padded.
-    # Combine the contiguous notes into one NOTE header and add an RX segment.
     def ph(i):
         return elf["e_phoff"] + i * elf["e_phentsize"]
 
@@ -297,13 +304,19 @@ def make(src, dst, raw):
         if s["p_type"] == "PT_LOAD" and s["p_flags"] == 6
     ]
     seg = elf.get_segment(rw)
-    assert seg["p_vaddr"] + seg["p_memsz"] < COUNTERS
+    assert seg["p_vaddr"] + seg["p_memsz"] < COUNTERS and len(sites) <= 64
     struct.pack_into("<Q", image, ph(rw) + 40, COUNTERS + 0x1000 - seg["p_vaddr"])
-    u, v = [i for i, s in enumerate(elf.iter_segments()) if s["p_type"] == "PT_NOTE"]
-    first, second = elf.get_segment(u), elf.get_segment(v)
-    assert first["p_offset"] + first["p_filesz"] == second["p_offset"]
-    total = first["p_filesz"] + second["p_filesz"]
-    struct.pack_into("<QQQ", image, ph(u) + 32, total, total, 4)
+    # Insert the check segment before the last load in virtual address order.
+    n = elf.num_segments()
+    v = n - 1
+    assert elf.get_segment(v)["p_vaddr"] == patch.unwind.FAST
+    assert CODE + len(code) <= patch.unwind.FAST and ph(n + 1) < patch.RX_START
+    assert not any(image[ph(n) : ph(n + 1)])
+    image[ph(n) : ph(n + 1)] = image[ph(v) : ph(n)]
+    struct.pack_into("<H", image, 56, n + 1)
+    length = ph(n + 1) - ph(0)
+    struct.pack_into("<QQ", image, ph(0) + 32, length, length)
+    struct.pack_into("<QQ", image, ph(2) + 32, ph(n + 1), ph(n + 1))
     image += bytes((-len(image)) % 4096)
     struct.pack_into(
         "<II6Q", image, ph(v), 1, 5, len(image), CODE, CODE, len(code), len(code), 4096

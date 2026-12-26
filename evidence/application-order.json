@@ -1,0 +1,110 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "game": {
+    "constructor": "0x97056a",
+    "slot": "0x9707a1",
+    "target": "0x9f85c0",
+    "continuation": "0x9707a4",
+    "receiver": {
+      "instructions": 314,
+      "accesses": [
+        "0x970562",
+        "0x97058b",
+        "0x9705cb",
+        "0x970751",
+        "0x970792",
+        "0x9707bf",
+        "0x9707fe",
+        "0x97080f",
+        "0x972076",
+        "0x972080"
+      ]
+    }
+  },
+  "editor": {
+    "slot": "0x356c789",
+    "target": "0x356e210",
+    "loop_call": "0x356c95c"
+  },
+  "frames": {
+    "loop_call": "0x972085",
+    "tick": "0x2eb698d",
+    "idler": "0x2eb6205",
+    "frontend": "0xb822df",
+    "shutdown_settings_slot": "0x9f828c",
+    "shutdown_settings_target": "0x979140",
+    "load": "0x171c159",
+    "requires_zero": "idler + 0x218",
+    "requires_nonzero": "0x47eb30d",
+    "zero_flag_reaches_slot_in_cfg": true
+  },
+  "references": [
+    [
+      "0x968b79",
+      "0x968c50",
+      "lea"
+    ],
+    [
+      "0x968c82",
+      "0x96d780",
+      "e8"
+    ],
+    [
+      "0x96dab7",
+      "0x356a630",
+      "e8"
+    ],
+    [
+      "0x97056a",
+      "0x9f6c00",
+      "e8"
+    ],
+    [
+      "0x972085",
+      "0x2eb6960",
+      "e8"
+    ],
+    [
+      "0x9fea8f",
+      "0x2eb6090",
+      "e9"
+    ],
+    [
+      "0x9ffcbf",
+      "0x2eb6090",
+      "e9"
+    ],
+    [
+      "0xb86bc4",
+      "0x2eb6090",
+      "e8"
+    ],
+    [
+      "0x171c159",
+      "0x171c630",
+      "e8"
+    ],
+    [
+      "0x171e4d6",
+      "0x171c630",
+      "e8"
+    ],
+    [
+      "0x20d7812",
+      "0x171c630",
+      "e8"
+    ],
+    [
+      "0x2eb698d",
+      "0x2eb6090",
+      "e8"
+    ],
+    [
+      "0x356c95c",
+      "0x2eb6960",
+      "e8"
+    ]
+  ],
+  "scope": "One ordinary ELF entry, stable receiver tables, private stack and synchronous SysV returns. The outer game initializer site executes at most once and returns before this loop. No bound on other indirect dispatch, nested callbacks, tasks or earlier pumps, or on loads through other routes."
+}

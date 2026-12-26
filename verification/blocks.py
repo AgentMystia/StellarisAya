@@ -9,6 +9,7 @@ import json
 import random
 import struct
 
+import capstone
 import unicorn as U
 from unicorn import x86_const as R
 
@@ -50,6 +51,18 @@ def q(x):
 
 class Guest:
     def __init__(self, raw):
+        # The ordered variants thread the combine miss straight into the
+        # merge-insertion block. Read that block address from the actual
+        # image instead of pinning one variant's layout.
+        md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_64)
+        md.detail = True
+        a = next(md.disasm(raw[0x59101ED:0x59101F3], 0x59101ED), None)
+        b = next(md.disasm(raw[0xA37D20:0xA37D25], 0xA37D20), None)
+        self.merge = (b.operands[0].imm
+                      if b is not None and b.mnemonic == "jmp" and b.operands[0].type == 2
+                      else None)
+        self.threaded = (a is not None and a.mnemonic == "je" and self.merge is not None
+                         and a.operands[0].imm == self.merge)
         entry = patch.SITES["extract"][1]
         self.moved_store = raw[entry : entry + 2] != b"\x0f\x29"
         uc = self.uc = U.Uc(U.UC_ARCH_X86, U.UC_MODE_64)
@@ -59,6 +72,7 @@ class Guest:
         uc.mem_map(B + 0x4AC2000, 0x1000, U.UC_PROT_READ)
         uc.mem_write(B + 0x4AC2F70, q(DUMMY))
         areas = {
+            0xA28000, 0xA35000, 0xA75000, 0x1038000, 0x104C000, 0x1249000, 0x1E9B000, 0x2D80000,
             0x802000,
             0x3829000,
             0x1076000,
@@ -83,18 +97,23 @@ class Guest:
 
         uc.hook_add(U.UC_HOOK_CODE, bcmp, begin=B + 0x8023E0, end=B + 0x8023E0)
         uc.mem_map(END + 0x1000, 0xB000, U.UC_PROT_READ | U.UC_PROT_WRITE)
-        # The optional audit image has one more load segment and an isolated
-        # counter page. Load only this extra code region for the block tests.
+        # The new executable page and the optional check code have virtual
+        # addresses distinct from their file offsets.
         if len(raw) > 0x47EB000:
             elf = patch.ELFFile(patch.io.BytesIO(raw))
             for seg in elf.iter_segments():
-                if seg["p_type"] == "PT_LOAD" and seg["p_vaddr"] == 0x5900000:
-                    uc.mem_map(B + 0x5900000, 0x10000, U.UC_PROT_READ | U.UC_PROT_EXEC)
-                    uc.mem_write(B + 0x5900000, seg.data())
-                    uc.mem_map(B + 0x5700000, 4096)
+                va = seg["p_vaddr"]
+                if seg["p_type"] == "PT_LOAD" and seg["p_flags"] == 5 and va >= 0x5900000:
+                    length = (seg["p_memsz"] + 4095) & ~4095
+                    uc.mem_map(B + va, length, U.UC_PROT_READ | U.UC_PROT_EXEC)
+                    uc.mem_write(B + va, seg.data())
+                    if va == 0x5900000:
+                        uc.mem_map(B + 0x5700000, 4096)
 
     def configure(self, name):
-        _, a, b, yes, no = patch.SITES[name]
+        _, a, b, yes, no = patch.SITES.get(name) or patch.UI_PREFETCH[name]
+        if name == "combine" and self.threaded:
+            no = self.merge
         self.enter = B + a
         self.exits = [B + 0x107627B] if name == "rarity" else [B + yes, B + no]
         self.uc.ctl_set_exits(self.exits)
@@ -137,7 +156,9 @@ def test_append(guests, count, seed):
         record = rng.randbytes(16)
         value = record[8:12]
         regs = registers(rng)
-        regs["rbp"] = obj
+        # At the append site the caller holds a source descriptor, the
+        # byte length and this row's offset. Include non-final rows.
+        regs.update(rbp=obj, r14=HEAP+0x4000, r12=16*(1+i%8), r13=16*((i//8)%(1+i%8)))
         initial = bytearray(rng.randbytes(0xA000))
         struct.pack_into("<QII", initial, 0x10, ids_start, a, n)
         struct.pack_into("<QII", initial, 0x38, values_start, b, n)
@@ -156,6 +177,8 @@ def test_append(guests, count, seed):
                 g.exits = [B + limit]
                 uc.ctl_set_exits(g.exits)
             uc.mem_write(obj, bytes(initial))
+            uc.mem_write(regs["r14"]+0x38, q(END-regs["r12"]))
+            uc.mem_write(END-regs["r12"]+regs["r13"],record)
             uc.mem_write(SP + 12, value + (bytes(16) if g.moved_store else record))
             uc.mem_write(SP + 0x38, q(obj + 0x30) + q(obj + 8))
             uc.reg_write(R.UC_X86_REG_XMM0, int.from_bytes(record, "little"))
@@ -192,7 +215,8 @@ def test_chain(guests, count, seed):
         ][i % 5]
         take = bool(flags & mask) and not flags & exclude
         regs = registers(rng)
-        regs.update(rax=table, rbp=obj, rbx=exclude, rcx=END - 16, r13=0, r15=mask)
+        regs.update(rax=table, rbp=obj, rbx=exclude, rcx=END - 16, r12=16, r13=0,
+                    r14=HEAP+0x4000, r15=mask)
         initial = bytearray(rng.randbytes(0x800))
         struct.pack_into("<QII", initial, 0x10, obj + 0x80, n + 1, n)
         struct.pack_into("<QII", initial, 0x38, obj + 0x200, n + 1, n)
@@ -206,6 +230,7 @@ def test_chain(guests, count, seed):
             uc = g.uc
             uc.mem_write(obj, bytes(initial))
             uc.mem_write(END - 16, record)
+            uc.mem_write(regs["r14"]+0x38, q(END-16))
             uc.mem_write(table + key * 0xB0 + 0x9C, struct.pack("<I", flags))
             uc.mem_write(SP + 12, rng.randbytes(20))
             uc.mem_write(SP + 0x38, q(obj + 0x30) + q(obj + 8))
@@ -239,6 +264,12 @@ def vectors(rng, count):
     for length in range(1, 18):
         for mask in range(256):
             yield length, [i for i in range(length) if (mask >> (i % 8)) & 1]
+    # Sweep each lane on both sides of the block and overlap boundaries.
+    for n in range(8, 50):
+        for j in range(n):
+            yield n, [j]
+            if j + 8 < n:
+                yield n, [j, j + 8, n - 1]
     for n in [31, 32, 33, 63, 64, 65, 128, 255, 256, 257, 511, 512, 513, 1023, 1600, 3320, 8191]:
         for pos in ([], [0], [n - 1], [n // 2], [n // 2, n - 1]):
             yield n, pos
@@ -270,6 +301,8 @@ def ids(guests, name, count, seed):
         for g in guests:
             g.uc.mem_write(base, bytes(raw))
             ip = g.run(regs)
+            if name == "combine" and g.threaded and ip == g.merge:
+                ip = no  # same state as the original jump to this instruction
             v = {r: g.uc.reg_read(REG[r]) for r in regs if r != "r10"}
             assert ip == (yes if actual != n else no) and v[off] == unit * actual, (
                 name,
@@ -398,10 +431,13 @@ def test_names(guests, count, seed):
                 assert g.uc.mem_read(SP + 0x10, 1)[0] == (current if found else 13)
                 assert g.uc.reg_read(REG["rsp"]) == SP
                 assert bytes(g.uc.mem_read(SP + 0x30, 16)) == q(END - len(key)) + q(len(key))
-    return executed
+    from . import ordered
+    return executed + ordered.boundaries(guests)
 
 
 def compare(folder, raw, seed, count, audit=None):
+    from . import composition, movement, trigger_entry, year
+
     man = json.loads((folder / "manifest.json").read_text())
     target = (folder / "stellaris").read_bytes()
     if patch.digest(raw) != patch.SHA or patch.digest(target) != man["sha256"]:
@@ -412,6 +448,11 @@ def compare(folder, raw, seed, count, audit=None):
         assert info["candidate"] == man["sha256"] and info["sha256"] == patch.digest(target)
         print("additional in-process comparison", info["sha256"])
     print("original", patch.SHA, "candidate", man["sha256"], "seed", seed, flush=True)
+    if audit is None:
+        trigger_entry.verify(raw, target)
+    composition.verify(raw, target, seed=seed)
+    movement.verify(raw, target, seed=seed)
+    year.compare(raw, target, man["features"], count, seed)
     guests = [Guest(raw), Guest(target)]
     if any(r["name"] == "extract" for r in man["regions"]):
         print("extract:", test_extract(guests, count, seed), "cases ok", flush=True)

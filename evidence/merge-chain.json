@@ -1,0 +1,140 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ],
+  "bindings": {
+    "slots": 127,
+    "records": 128,
+    "duplicate": "0x70",
+    "comparisons": 8128,
+    "categories": [
+      "0x50000",
+      "0x100",
+      "0x100"
+    ]
+  },
+  "blocks": {
+    "0x12546a0": "0xd4d42c",
+    "0x1254ad0": "0xd50580"
+  },
+  "amount": 5000,
+  "scale": 100000,
+  "rows": [
+    597,
+    598,
+    599
+  ],
+  "cases": {
+    "stock": {
+      "0x12546a0": [
+        {
+          "writes": 1,
+          "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "writes": 1,
+          "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "writes": 1,
+          "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "0x1254ad0": [
+        {
+          "writes": 1,
+          "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "writes": 1,
+          "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "writes": 1,
+          "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "v9": {
+      "0x12546a0": [
+        {
+          "writes": 0,
+          "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+          "after": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+        },
+        {
+          "writes": 0,
+          "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+          "after": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+        },
+        {
+          "writes": 0,
+          "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+          "after": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+        }
+      ],
+      "0x1254ad0": [
+        {
+          "writes": 0,
+          "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+          "after": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+        },
+        {
+          "writes": 0,
+          "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+          "after": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+        },
+        {
+          "writes": 0,
+          "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+          "after": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+        }
+      ]
+    },
+    "restored": {
+      "0x12546a0": [
+        {
+          "writes": 1,
+          "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "writes": 1,
+          "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "writes": 1,
+          "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "0x1254ad0": [
+        {
+          "writes": 1,
+          "before": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "writes": 1,
+          "before": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "writes": 1,
+          "before": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+          "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  },
+  "repeated_clear_control": 597,
+  "scope": "Synthetic receiver, registered definitions, empty trigger, fixed parser input and substituted library/storage calls. Two native clear blocks run on a separate context, without assuming either enclosing caller can actually overlap this merge. Only marker publication is delayed. Restoration affects guest memory only."
+}

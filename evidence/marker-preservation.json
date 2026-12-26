@@ -1,0 +1,98 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "sites": {
+    "mark_merge": {
+      "pc": "0xa37d66",
+      "end": "0xa37d71",
+      "frame": "0xa37c90",
+      "unwind": [
+        144,
+        {
+          "16": -8,
+          "3": -56,
+          "12": -48,
+          "13": -40,
+          "14": -32,
+          "15": -24,
+          "6": -16
+        }
+      ]
+    },
+    "mark_scale": {
+      "pc": "0xa380f9",
+      "end": "0xa38104",
+      "frame": "0xa37fc0",
+      "unwind": [
+        48,
+        {
+          "16": -8,
+          "3": -32,
+          "14": -24,
+          "15": -16
+        }
+      ]
+    }
+  },
+  "clear_widths": {
+    "0xd4d42c": [
+      4,
+      1,
+      1
+    ],
+    "0xd4d457": [
+      4,
+      1,
+      1
+    ],
+    "0xd4f4f6": [
+      4,
+      1,
+      1
+    ],
+    "0xd50580": [
+      4,
+      1,
+      1
+    ]
+  },
+  "controls": {
+    "memory_only": {
+      "sha256": "8af8982bc2c50f35d241f1fb92de7d8d98b56a4281b80b2a361a4b4062ba8b81",
+      "pairs": 24,
+      "exact_same_schedule_as_stock": true
+    },
+    "nativeMark": {
+      "sha256": "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641",
+      "pairs": 24,
+      "exact_same_schedule_as_stock": true
+    }
+  },
+  "delayed_text_differences_in_v9": [
+    {
+      "scale": 100000,
+      "row": 597
+    },
+    {
+      "scale": 100000,
+      "row": 598
+    },
+    {
+      "scale": 100000,
+      "row": 599
+    },
+    {
+      "scale": 200000,
+      "row": 597
+    },
+    {
+      "scale": 200000,
+      "row": 598
+    },
+    {
+      "scale": 200000,
+      "row": 599
+    }
+  ],
+  "scope": "Same entering state at the two marker PCs. Modeled publication order. No claim of reachability or of equivalence at other sites."
+}

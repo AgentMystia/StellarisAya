@@ -1,0 +1,2157 @@
+{
+  "trials": {
+    "opening": {
+      "equal": true,
+      "images": [
+        "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+      ],
+      "roles": [
+        "stock",
+        "release"
+      ],
+      "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+      "start": "2200.01.01",
+      "start_tick": 0,
+      "ai": true,
+      "workers": false,
+      "annual": [
+        {
+          "date": "2201.01.01",
+          "tick": 0,
+          "global_count": 8534975,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 18315616,
+              "sha256": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          }
+        },
+        {
+          "date": "2202.01.01",
+          "tick": 0,
+          "global_count": 15284322,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 18538387,
+              "sha256": "6256683c98ea523c42226bc4e74b364e5287424726372e310f52706c3fc05a7f"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "526dcf6bcb15e80d593965814742c21697ad80117102b37de5fd0b945797fbe7"
+            }
+          }
+        },
+        {
+          "date": "2203.01.01",
+          "tick": 0,
+          "global_count": 22276783,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 18683733,
+              "sha256": "e67946003283e31639f40412132614aec2cf0aeb1d71c74c9f88378a1cff4f8b"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "ff792493eb2cfeace884c682cfef81ec8f0fe8a816a970fe92a567bb6b48f156"
+            }
+          }
+        },
+        {
+          "date": "2204.01.01",
+          "tick": 0,
+          "global_count": 29511166,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 18979248,
+              "sha256": "6e98d632bb27425efa616bb2034585473c32624887ba584ae4b66a770da33331"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "0206180fe4d7cca14ac5c4d2f39fb9929563e5a0b190e3756dde68a6d5f72227"
+            }
+          }
+        },
+        {
+          "date": "2205.01.01",
+          "tick": 0,
+          "global_count": 37211429,
+          "controllers": 62,
+          "archive": {
+            "gamestate": {
+              "bytes": 19489872,
+              "sha256": "12193a4d4ef1579ceb055f182d857515e079b117dcc323217f2b962bc149c51b"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "f19963c0be34093ad33dcbd778f76f458ff46c65fffa3fe000782a7265658edb"
+            }
+          }
+        },
+        {
+          "date": "2206.01.01",
+          "tick": 0,
+          "global_count": 44932106,
+          "controllers": 62,
+          "archive": {
+            "gamestate": {
+              "bytes": 19745831,
+              "sha256": "eb5725850439320659b86dcdbfc0a5fe397d9f1277d1cc8658c7793a0d278b3f"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "79352479065f5a2cb1b22ed17eef1e713912b94f8685115a580a7c2d56fb952a"
+            }
+          }
+        },
+        {
+          "date": "2207.01.01",
+          "tick": 0,
+          "global_count": 52863764,
+          "controllers": 62,
+          "archive": {
+            "gamestate": {
+              "bytes": 20025153,
+              "sha256": "7453e8e2a6d6ad994405fdacae0f19225b5c1d398ab18b1c535d5d2dc73c579f"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "68d18a97a169662aa68f9020ce7bbb0755cfdc178d04243a52a7140b5ed1581a"
+            }
+          }
+        },
+        {
+          "date": "2208.01.01",
+          "tick": 0,
+          "global_count": 61054308,
+          "controllers": 63,
+          "archive": {
+            "gamestate": {
+              "bytes": 20429624,
+              "sha256": "0ff3ca2c8b6a7a9b6e1de510015f330df8ad54c4bbe7c3f1102d932345b5733f"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+            }
+          }
+        },
+        {
+          "date": "2209.01.01",
+          "tick": 0,
+          "global_count": 69485156,
+          "controllers": 62,
+          "archive": {
+            "gamestate": {
+              "bytes": 20536513,
+              "sha256": "651ed4541f82878fecca759b5842d5608e07e6f234ead83524b2601ad90be8b5"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+            }
+          }
+        },
+        {
+          "date": "2210.01.01",
+          "tick": 0,
+          "global_count": 78170611,
+          "controllers": 64,
+          "archive": {
+            "gamestate": {
+              "bytes": 21093427,
+              "sha256": "a93216c3a53008bafb64daa797e9e4f824109ee9e0b09b9b49df5794f41f92fa"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+            }
+          }
+        }
+      ],
+      "synchronous": {
+        "ticks": 36000,
+        "controllers": 2220994,
+        "sha256": "809723509bee657eb4e726aee4e4bfb7e04487db7dcbbaefe58a9c4e084c0bd2",
+        "country_ids_without_controller": 216
+      },
+      "observer": {
+        "requested_ms": 125,
+        "day_mod_30": 0,
+        "tick": 1,
+        "runs": {
+          "phaseOpeningO": {
+            "count": 120,
+            "min_ns": 125022255,
+            "max_ns": 125238836,
+            "log_sha256": "9c296387c2a8a7d3efc1dbd82901faebf1620b0f27f9da7f2370c463b12b5e8b"
+          },
+          "phaseOpeningV": {
+            "count": 120,
+            "min_ns": 125024420,
+            "max_ns": 125366224,
+            "log_sha256": "fc397ec39ba7972108e0abfd2710d363622fdc75b942511237753d21a0d3601d"
+          }
+        }
+      },
+      "autosaves": {
+        "autosave_2208.01.01": {
+          "gamestate": {
+            "bytes": 20429624,
+            "sha256": "0ff3ca2c8b6a7a9b6e1de510015f330df8ad54c4bbe7c3f1102d932345b5733f"
+          },
+          "meta": {
+            "bytes": 1028,
+            "sha256": "78cc934a5294e6c77dcbb2b6bc7de20144cd3c98442e7dff2b8f5d0ca71e5177"
+          }
+        },
+        "autosave_2208.07.01": {
+          "gamestate": {
+            "bytes": 20597895,
+            "sha256": "98e1d398de3a964141d398d7c7410abf438af59b349765ac85ad411681057839"
+          },
+          "meta": {
+            "bytes": 1028,
+            "sha256": "767f09717145b01231b93da4979281922350ac16789454df6f9ab87774db18bb"
+          }
+        },
+        "autosave_2209.01.01": {
+          "gamestate": {
+            "bytes": 20536513,
+            "sha256": "651ed4541f82878fecca759b5842d5608e07e6f234ead83524b2601ad90be8b5"
+          },
+          "meta": {
+            "bytes": 1028,
+            "sha256": "31d9d54544bf8ec927595f0de22d7c2be235401b552fd3ce6f2ac4c442285644"
+          }
+        },
+        "autosave_2209.07.01": {
+          "gamestate": {
+            "bytes": 20795230,
+            "sha256": "5169a4ee8dfd77ffed43037ea63127e74750c7e952be6dcf9cd1d86065c7e11c"
+          },
+          "meta": {
+            "bytes": 1028,
+            "sha256": "c56f9ebc3e482e15b5a8c3a9108014ecbc4e96814ce449e204605303b96e6e81"
+          }
+        },
+        "autosave_2210.01.01": {
+          "gamestate": {
+            "bytes": 21093427,
+            "sha256": "a93216c3a53008bafb64daa797e9e4f824109ee9e0b09b9b49df5794f41f92fa"
+          },
+          "meta": {
+            "bytes": 1028,
+            "sha256": "253f5857b9ae1f7cd2724da619af9520faa3ec8611d16c2b7bd9b57a4f0a5f6f"
+          }
+        }
+      },
+      "actions": 0,
+      "decisions": 0,
+      "events": 0,
+      "errors_without_clock_sha256": "b6d88d770c5a7a3a2fc61e80d924c1d80a5701e4bccd90c334116c674e9fd8d1"
+    },
+    "serial": {
+      "equal": true,
+      "images": [
+        "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+      ],
+      "roles": [
+        "stock",
+        "release"
+      ],
+      "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+      "start": "2274.03.07",
+      "start_tick": 6,
+      "ai": true,
+      "workers": false,
+      "annual": [
+        {
+          "date": "2275.03.07",
+          "tick": 0,
+          "global_count": 1069321608,
+          "controllers": 60,
+          "archive": {
+            "gamestate": {
+              "bytes": 44056247,
+              "sha256": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          }
+        },
+        {
+          "date": "2276.03.07",
+          "tick": 0,
+          "global_count": 1088803858,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 44257191,
+              "sha256": "ce29e76abcefbc657a798da9b3eec84b1e97f890233daee3da4dcd0be5363319"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+            }
+          }
+        }
+      ],
+      "synchronous": {
+        "ticks": 7194,
+        "controllers": 435474,
+        "sha256": "ff34d2c8b5c2edf064ebfc26dc313aa857517f76a13d35442f3e7615b4a60eb0"
+      },
+      "observer": {
+        "requested_ms": 125,
+        "day_mod_30": 0,
+        "tick": 1,
+        "runs": {
+          "phaseTrialO": {
+            "count": 24,
+            "min_ns": 125035787,
+            "max_ns": 125077597,
+            "log_sha256": "8973bf421080d4483710ce1aa6998d50f5bbb722831495aae5fb91c0f3b5852b"
+          },
+          "phaseTrialV": {
+            "count": 24,
+            "min_ns": 125012351,
+            "max_ns": 125080099,
+            "log_sha256": "a84707b8a7dce4eb48d880d523febf571d779ff5f4bb5994bfe97b76b402e381"
+          }
+        }
+      },
+      "autosaves": {
+        "autosave_2274.07.01": {
+          "gamestate": {
+            "bytes": 44881748,
+            "sha256": "37dadcac2482ea6d6efdd380da66e7d746ae0c5a7dcc79fa333b8be2dd300705"
+          },
+          "meta": {
+            "bytes": 1059,
+            "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+          }
+        },
+        "autosave_2275.01.01": {
+          "gamestate": {
+            "bytes": 43935195,
+            "sha256": "cc31fbd0a8f852aa2f01ebbdd8ba3a336e5fd58907f690c1f5cdb05c6714bf90"
+          },
+          "meta": {
+            "bytes": 1059,
+            "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+          }
+        },
+        "autosave_2275.07.01": {
+          "gamestate": {
+            "bytes": 44310286,
+            "sha256": "91d4359f790b6832b3d4d1705e21c6b691659c7fb7905e20ceae40770d8806e6"
+          },
+          "meta": {
+            "bytes": 1059,
+            "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+          }
+        },
+        "autosave_2276.01.01": {
+          "gamestate": {
+            "bytes": 43891831,
+            "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+          },
+          "meta": {
+            "bytes": 1059,
+            "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+          }
+        }
+      },
+      "actions": 7,
+      "decisions": 5,
+      "events": 3,
+      "errors_without_clock_sha256": "0d374b99ef173e4e18653e15ce43be4553f5bb3015125fd904e27ceb60a55e62"
+    },
+    "quiet": {
+      "equal": true,
+      "images": [
+        "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+      ],
+      "roles": [
+        "stock",
+        "release"
+      ],
+      "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+      "start": "2274.03.07",
+      "start_tick": 6,
+      "ai": false,
+      "workers": false,
+      "annual": [
+        {
+          "date": "2275.03.07",
+          "tick": 0,
+          "global_count": 1069197293,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 43714118,
+              "sha256": "83e94209009f2127053af3dea2c6c707945a5db18d15f58d7c4b6c5287d944e7"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          }
+        },
+        {
+          "date": "2276.03.07",
+          "tick": 0,
+          "global_count": 1088300127,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 43564038,
+              "sha256": "fc91335b5b2a2e298e67faf03f9260cb6f7fbea9240d110e9299ebac4ff8ffa7"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a53a140acbfbc0d22a9629c50e52df6adc4102b635823f07d9785a1050c537ca"
+            }
+          }
+        },
+        {
+          "date": "2277.03.07",
+          "tick": 0,
+          "global_count": 1107384855,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 43458307,
+              "sha256": "877054406fd978e8699f993a9a80777582e153caf91d60a1f45795050b1051ae"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "9c76d3644bf471bc963652e9162a245d0b1d5cce344f1e297c5c8dfbd76f7276"
+            }
+          }
+        },
+        {
+          "date": "2278.03.07",
+          "tick": 0,
+          "global_count": 1126379158,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 43384790,
+              "sha256": "a00dd7c3131c847f3a8dc153f74417dbf28b90148707d32a5176df3329da5f99"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ae43f46d609d3c21a4e72dcbda7c14811c1fdd74184305c5195a3f9361bff27e"
+            }
+          }
+        },
+        {
+          "date": "2279.03.07",
+          "tick": 0,
+          "global_count": 1145319914,
+          "controllers": 61,
+          "archive": {
+            "gamestate": {
+              "bytes": 43340894,
+              "sha256": "31d2a88adf6604bbfd3bebf89d342592536b6434565e8f110ff4e10f769f8de9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a3ab96a0f69e47e45b1573b3f7fbb88f3b2b6a70c5841c66e8e65fa7ffe88af2"
+            }
+          }
+        },
+        {
+          "date": "2280.03.07",
+          "tick": 0,
+          "global_count": 1164566260,
+          "controllers": 62,
+          "archive": {
+            "gamestate": {
+              "bytes": 43843971,
+              "sha256": "2f3ab019040e01bb574206fff8c035a9e13a791a6574efb634818ad38549f499"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "d133925c18bae1d7ac3881f20ca95b75cbc36dd5f485e1b0209406b9249ed297"
+            }
+          }
+        },
+        {
+          "date": "2281.03.07",
+          "tick": 0,
+          "global_count": 1184130516,
+          "controllers": 62,
+          "archive": {
+            "gamestate": {
+              "bytes": 43851615,
+              "sha256": "44c69e52257a9210bb8c7b58f2d4325f1fd3b23132518a0d858f46e9b511415a"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a342cdab7b11d3284c560cf7dd570bf1d28d2664fe77e2cfe2abab241928272c"
+            }
+          }
+        },
+        {
+          "date": "2282.03.07",
+          "tick": 0,
+          "global_count": 1203895410,
+          "controllers": 63,
+          "archive": {
+            "gamestate": {
+              "bytes": 44009597,
+              "sha256": "74e6c658422cb4eb8434f899c92a8c0fc1f1a2bbd17e3c79c2ea4cd15a9f825d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "71936d6bd56465b9463c32412ba0b08a5489332ca4103bf45b121dbf8a6c5d77"
+            }
+          }
+        },
+        {
+          "date": "2283.03.07",
+          "tick": 0,
+          "global_count": 1223546563,
+          "controllers": 63,
+          "archive": {
+            "gamestate": {
+              "bytes": 44016701,
+              "sha256": "1862e9179640266d0b481b77cd0ace136814b37c43e733ff4fd923cacd4f452f"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "b2e882d7635a2ef50bc77a37d2c90033c637d7a24e269f7c28f5ce9099839ffd"
+            }
+          }
+        },
+        {
+          "date": "2284.03.07",
+          "tick": 0,
+          "global_count": 1243289621,
+          "controllers": 64,
+          "archive": {
+            "gamestate": {
+              "bytes": 44296103,
+              "sha256": "ec83eaa937055816977645cee92ba7ff68e68c96654449f26468c1139593230c"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "f867bfa77a4bee994e86de09a0e8c3cd793f6ae6011558cf5ec85b4d50c7ff29"
+            }
+          }
+        }
+      ],
+      "synchronous": {
+        "ticks": 35994,
+        "controllers": 2219514,
+        "sha256": "e9c819b57cfc5a7d62dc9bff492f6c52bc7cf1a8f0a4d8b51db4d9e4a5da4792"
+      },
+      "observer": {
+        "requested_ms": 125,
+        "day_mod_30": 0,
+        "tick": 1,
+        "runs": {
+          "phaseQuietO": {
+            "count": 120,
+            "min_ns": 125016624,
+            "max_ns": 125273595,
+            "log_sha256": "bd012c1cb39d801ef745da3973dcdf500ec8a0dcffa9d3e7f0c2b433c3af7e98"
+          },
+          "phaseQuietV": {
+            "count": 120,
+            "min_ns": 125021293,
+            "max_ns": 125082467,
+            "log_sha256": "46d51769dad5da1b2d7a9f1ddf5f218ae87e5816b19e33b518a34d308678db95"
+          }
+        }
+      },
+      "autosaves": {
+        "autosave_2282.01.01": {
+          "gamestate": {
+            "bytes": 44003877,
+            "sha256": "ba3fcd20ae549c233816940e6c30090468cc78f7daf6a67a16e8387b5ad60312"
+          },
+          "meta": {
+            "bytes": 1059,
+            "sha256": "083fc3fbd0abe4eb59fe29f002a5f7a50715433fde3a6436d2a9c40955dc5bba"
+          }
+        },
+        "autosave_2282.07.01": {
+          "gamestate": {
+            "bytes": 44151976,
+            "sha256": "dd4afdaae6882b5122c806cd498293a0963e84d22cbe962a6ec5b5562f0e175d"
+          },
+          "meta": {
+            "bytes": 1059,
+            "sha256": "fec91bf0d6bffe76cff35527eb7e5d152504fa869da935dbe8ff10ef780e63f1"
+          }
+        },
+        "autosave_2283.01.01": {
+          "gamestate": {
+            "bytes": 44120842,
+            "sha256": "67ba23c96401f60eb95981626aa92c0bfe672d7fc0051490fee834deaaeff916"
+          },
+          "meta": {
+            "bytes": 1059,
+            "sha256": "642c50accafa232caa2682f2124b74c6c426bddf16f60fd5d23f3998735eb843"
+          }
+        },
+        "autosave_2283.07.01": {
+          "gamestate": {
+            "bytes": 44141812,
+            "sha256": "5d397713f9d5394bd3c912605acf30248e80d285494d32a0b07e69ba91caa574"
+          },
+          "meta": {
+            "bytes": 1059,
+            "sha256": "a185e38263607dbfa5505b67bc888f39ac5e7c8d9ce56fc4abfc8ca9f44ee593"
+          }
+        },
+        "autosave_2284.01.01": {
+          "gamestate": {
+            "bytes": 44396140,
+            "sha256": "7aa243407821c8d8e04ebcc9a868a159e68707215eca312feb03ab5f58c85013"
+          },
+          "meta": {
+            "bytes": 1059,
+            "sha256": "81dc065d61e21f4d4c3fdd4fdda7be134f8cd388e9d1f82d52564f8cef562936"
+          }
+        }
+      },
+      "actions": 21,
+      "decisions": 23,
+      "events": 10,
+      "errors_without_clock_sha256": "c8a5af3ae34a38df3880de60b06edc69327cc9fefb1e694d66ba5c61f3a7a353"
+    }
+  },
+  "mid": {
+    "input_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+    "start": "2310.03.25",
+    "start_tick": 6,
+    "ai": true,
+    "workers": false,
+    "ticks": 7194,
+    "runs": [
+      {
+        "name": "phaseMidO",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 491022,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2311.03.25",
+            "global_count": 670521491,
+            "state": "4c4c3c585436ccbfe1fb921a8a18762ae3361754e2051739b91b8423efe106eb",
+            "archive": {
+              "gamestate": {
+                "bytes": 67204713,
+                "sha256": "41050b9c5accec51c2f3fdc212313347cb12e46fbe2d43901bf95af8e94c1c85"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+              }
+            }
+          },
+          {
+            "date": "2312.03.25",
+            "global_count": 698984903,
+            "state": "4ea64999abed20ccc1e7031ccc6da5937c0450a2d37d94bbb2eadb84b8a05675",
+            "archive": {
+              "gamestate": {
+                "bytes": 68659530,
+                "sha256": "a7a5fce344d819416cebb1fccb7ded95698e2138632409311c63699c103f12aa"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "0853079ee6536d0879df669472528c05b104b549d0b31b528de1eddba996fb99",
+        "errors_sha256": "435a15c843230e3067ebd03ccaba72b539ab59a81bd3171277aa45daaa2ca5da",
+        "actions_sha256": "00bbdfe77a4089c165ef5399ed1192780c377f76d4257e081bf6a1ba73eb9ff5",
+        "events_sha256": "b454da3ff15a51fafe3a0839021ce0401b8e3fcf24a2ec9968a7366a4417b9be",
+        "decisions_sha256": "d2c7bf5da671744e841abd7d4699adb617ffe69b8fe93fe6242b51ae0d8eeb92",
+        "autosaves": {
+          "autosave_2310.07.01": {
+            "gamestate": {
+              "bytes": 66747060,
+              "sha256": "6dbcb1877934c5293a96ad0098fb991166412a10bea39e5bb0a46e9ad02418dd"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+            }
+          },
+          "autosave_2311.01.01": {
+            "gamestate": {
+              "bytes": 67172128,
+              "sha256": "fd155b54b69fb7c4acffe1eb2c601533b314b99e3d82461ceb72293bc32082ce"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+            }
+          },
+          "autosave_2311.07.01": {
+            "gamestate": {
+              "bytes": 68844267,
+              "sha256": "38405b4778126ef20565c78b5a91a5fe1d87c8458c2d6d12aedba6684894d4bb"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+            }
+          },
+          "autosave_2312.01.01": {
+            "gamestate": {
+              "bytes": 68466093,
+              "sha256": "bc23810d183d7da2890790db7d56cd8e2052955c2aec0486ee1d15cd556e2046"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+            }
+          }
+        }
+      },
+      {
+        "name": "phaseMidV",
+        "role": "release",
+        "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "controllers": 485482,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2311.03.25",
+            "global_count": 670358565,
+            "state": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+            "archive": {
+              "gamestate": {
+                "bytes": 67215865,
+                "sha256": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+              }
+            }
+          },
+          {
+            "date": "2312.03.25",
+            "global_count": 698423826,
+            "state": "701a03a814a678486c37b58639af91d4956d5046b1e2d625d9c87b3b2daf1589",
+            "archive": {
+              "gamestate": {
+                "bytes": 67858439,
+                "sha256": "6bd1c7ea92ceec3fe608a2554b4dad11a0f85f32005551b8de7c3695a8d37353"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "5c7be8fbdb15490c235fc4f9b9534b3cfebeeae2cf42f9e25ee907f892e9d53c",
+        "errors_sha256": "2d0a081c541f1a2061b85eac0f4718ecf4ce23928eeed9f9e74b7a02e8e6c52f",
+        "actions_sha256": "9dac28387eea71d8f7431d8b967d76c50a34d301d7011290eebd17210f63eacf",
+        "events_sha256": "0eee3161567d6bf15c2a084c5182a760845d4c8b3ad4920006d3ea003b3745ed",
+        "decisions_sha256": "b018ca795820be405d4ac72eab3f05e0655a61af4161ff6c49f5aa7e8bd44363",
+        "autosaves": {
+          "autosave_2310.07.01": {
+            "gamestate": {
+              "bytes": 66747060,
+              "sha256": "6dbcb1877934c5293a96ad0098fb991166412a10bea39e5bb0a46e9ad02418dd"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+            }
+          },
+          "autosave_2311.01.01": {
+            "gamestate": {
+              "bytes": 67225890,
+              "sha256": "1ad9be278485978a0544e10491857fb59aad2100b79fe6ff2dce0231f1707935"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+            }
+          },
+          "autosave_2311.07.01": {
+            "gamestate": {
+              "bytes": 68213405,
+              "sha256": "d3e90f142cff05ead89ecbdcdc784fb387d19fbb2a98ee3e523dd60186e68330"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+            }
+          },
+          "autosave_2312.01.01": {
+            "gamestate": {
+              "bytes": 67670369,
+              "sha256": "2ffc8ddc390a2f3c3bd9e7c85681dce8ce831dbefcf889cd6d51fc640cdf569b"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+            }
+          }
+        }
+      },
+      {
+        "name": "phaseMidA",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 485482,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2311.03.25",
+            "global_count": 670358565,
+            "state": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+            "archive": {
+              "gamestate": {
+                "bytes": 67215865,
+                "sha256": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+              }
+            }
+          },
+          {
+            "date": "2312.03.25",
+            "global_count": 698423826,
+            "state": "701a03a814a678486c37b58639af91d4956d5046b1e2d625d9c87b3b2daf1589",
+            "archive": {
+              "gamestate": {
+                "bytes": 67858439,
+                "sha256": "6bd1c7ea92ceec3fe608a2554b4dad11a0f85f32005551b8de7c3695a8d37353"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "5c7be8fbdb15490c235fc4f9b9534b3cfebeeae2cf42f9e25ee907f892e9d53c",
+        "errors_sha256": "2d0a081c541f1a2061b85eac0f4718ecf4ce23928eeed9f9e74b7a02e8e6c52f",
+        "actions_sha256": "9dac28387eea71d8f7431d8b967d76c50a34d301d7011290eebd17210f63eacf",
+        "events_sha256": "0eee3161567d6bf15c2a084c5182a760845d4c8b3ad4920006d3ea003b3745ed",
+        "decisions_sha256": "b018ca795820be405d4ac72eab3f05e0655a61af4161ff6c49f5aa7e8bd44363",
+        "autosaves": {
+          "autosave_2310.07.01": {
+            "gamestate": {
+              "bytes": 66747060,
+              "sha256": "6dbcb1877934c5293a96ad0098fb991166412a10bea39e5bb0a46e9ad02418dd"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+            }
+          },
+          "autosave_2311.01.01": {
+            "gamestate": {
+              "bytes": 67225890,
+              "sha256": "1ad9be278485978a0544e10491857fb59aad2100b79fe6ff2dce0231f1707935"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+            }
+          },
+          "autosave_2311.07.01": {
+            "gamestate": {
+              "bytes": 68213405,
+              "sha256": "d3e90f142cff05ead89ecbdcdc784fb387d19fbb2a98ee3e523dd60186e68330"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+            }
+          },
+          "autosave_2312.01.01": {
+            "gamestate": {
+              "bytes": 67670369,
+              "sha256": "2ffc8ddc390a2f3c3bd9e7c85681dce8ce831dbefcf889cd6d51fc640cdf569b"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+            }
+          }
+        }
+      },
+      {
+        "name": "phaseMidB",
+        "role": "stock",
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "controllers": 485482,
+        "pending": 0,
+        "annual": [
+          {
+            "date": "2311.03.25",
+            "global_count": 670358565,
+            "state": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+            "archive": {
+              "gamestate": {
+                "bytes": 67215865,
+                "sha256": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+              }
+            }
+          },
+          {
+            "date": "2312.03.25",
+            "global_count": 698423579,
+            "state": "353751a73ba17921896b20653dfeedbb4f9837237dbf4efcc74c7de787a84a15",
+            "archive": {
+              "gamestate": {
+                "bytes": 67870054,
+                "sha256": "7bf14c4d5c35653b6b58f7628238292f07b4b1bc17ca858eff0fa04b2b28cdbe"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+              }
+            }
+          }
+        ],
+        "tick_sha256": "f1d826f5af1ac030d527be014ce6ee35b50f5e6a147e6f285a4ea8fa4ff7db68",
+        "errors_sha256": "4363b5a2a360caabe8f54d5eb11b55c92f26e0a1c587f67f5a585fc1f9272f65",
+        "actions_sha256": "9dac28387eea71d8f7431d8b967d76c50a34d301d7011290eebd17210f63eacf",
+        "events_sha256": "0eee3161567d6bf15c2a084c5182a760845d4c8b3ad4920006d3ea003b3745ed",
+        "decisions_sha256": "b018ca795820be405d4ac72eab3f05e0655a61af4161ff6c49f5aa7e8bd44363",
+        "autosaves": {
+          "autosave_2310.07.01": {
+            "gamestate": {
+              "bytes": 66747060,
+              "sha256": "6dbcb1877934c5293a96ad0098fb991166412a10bea39e5bb0a46e9ad02418dd"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+            }
+          },
+          "autosave_2311.01.01": {
+            "gamestate": {
+              "bytes": 67225890,
+              "sha256": "1ad9be278485978a0544e10491857fb59aad2100b79fe6ff2dce0231f1707935"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+            }
+          },
+          "autosave_2311.07.01": {
+            "gamestate": {
+              "bytes": 68213405,
+              "sha256": "d3e90f142cff05ead89ecbdcdc784fb387d19fbb2a98ee3e523dd60186e68330"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+            }
+          },
+          "autosave_2312.01.01": {
+            "gamestate": {
+              "bytes": 67670369,
+              "sha256": "2ffc8ddc390a2f3c3bd9e7c85681dce8ce831dbefcf889cd6d51fc640cdf569b"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+            }
+          }
+        }
+      }
+    ],
+    "pairs": [
+      {
+        "runs": [
+          "phaseMidO",
+          "phaseMidV"
+        ],
+        "first": {
+          "index": 2118,
+          "day": 831896,
+          "tick": 4,
+          "counts": [
+            658907561,
+            658907561
+          ],
+          "same_controllers": false
+        },
+        "changes": 5076,
+        "rng_changes": 5054,
+        "controller_changes": 5076,
+        "matching_archives": [],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2310.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidO",
+          "phaseMidA"
+        ],
+        "first": {
+          "index": 2118,
+          "day": 831896,
+          "tick": 4,
+          "counts": [
+            658907561,
+            658907561
+          ],
+          "same_controllers": false
+        },
+        "changes": 5076,
+        "rng_changes": 5054,
+        "controller_changes": 5076,
+        "matching_archives": [],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2310.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidO",
+          "phaseMidB"
+        ],
+        "first": {
+          "index": 2118,
+          "day": 831896,
+          "tick": 4,
+          "counts": [
+            658907561,
+            658907561
+          ],
+          "same_controllers": false
+        },
+        "changes": 5076,
+        "rng_changes": 5054,
+        "controller_changes": 5076,
+        "matching_archives": [],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2310.07.01"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidV",
+          "phaseMidA"
+        ],
+        "first": null,
+        "changes": 0,
+        "rng_changes": 0,
+        "controller_changes": 0,
+        "matching_archives": [
+          "2311.03.25",
+          "2312.03.25"
+        ],
+        "equal": true,
+        "matching_autosaves": [
+          "autosave_2310.07.01",
+          "autosave_2311.01.01",
+          "autosave_2311.07.01",
+          "autosave_2312.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidV",
+          "phaseMidB"
+        ],
+        "first": {
+          "index": 6830,
+          "day": 832367,
+          "tick": 6,
+          "counts": [
+            695583930,
+            695583929
+          ],
+          "same_controllers": true
+        },
+        "changes": 363,
+        "rng_changes": 363,
+        "controller_changes": 166,
+        "matching_archives": [
+          "2311.03.25"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2310.07.01",
+          "autosave_2311.01.01",
+          "autosave_2311.07.01",
+          "autosave_2312.01.01"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidA",
+          "phaseMidB"
+        ],
+        "first": {
+          "index": 6830,
+          "day": 832367,
+          "tick": 6,
+          "counts": [
+            695583930,
+            695583929
+          ],
+          "same_controllers": true
+        },
+        "changes": 363,
+        "rng_changes": 363,
+        "controller_changes": 166,
+        "matching_archives": [
+          "2311.03.25"
+        ],
+        "equal": false,
+        "matching_autosaves": [
+          "autosave_2310.07.01",
+          "autosave_2311.01.01",
+          "autosave_2311.07.01",
+          "autosave_2312.01.01"
+        ]
+      }
+    ],
+    "observer": {
+      "requested_ms": 125,
+      "day_mod_30": 0,
+      "tick": 1,
+      "runs": {
+        "phaseMidO": {
+          "count": 24,
+          "min_ns": 125021600,
+          "max_ns": 125247094,
+          "log_sha256": "03cde9d30d6156e2e925d1bb4fe9eb2a879eb2f21c5e41b2fa6d741539774f21"
+        },
+        "phaseMidV": {
+          "count": 24,
+          "min_ns": 125015775,
+          "max_ns": 125083249,
+          "log_sha256": "114b7870900df90df4465a57911066d19c2606643baa704a4bf0e24df3df0305"
+        },
+        "phaseMidA": {
+          "count": 24,
+          "min_ns": 125032420,
+          "max_ns": 125078625,
+          "log_sha256": "da076e245be5d15a31c4994469703ec56615a25967aa243f88c83035b092b7ec"
+        },
+        "phaseMidB": {
+          "count": 24,
+          "min_ns": 125021849,
+          "max_ns": 125079052,
+          "log_sha256": "1d367f219e68739f2695689f47a22c76f44f040617493a6e661908b66682aef7"
+        }
+      }
+    },
+    "classes": [
+      [
+        "phaseMidO"
+      ],
+      [
+        "phaseMidV",
+        "phaseMidA"
+      ],
+      [
+        "phaseMidB"
+      ]
+    ],
+    "exact": [
+      {
+        "names": [
+          "phaseMidV",
+          "phaseMidA"
+        ],
+        "images": [
+          "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1"
+        ],
+        "roles": [
+          "release",
+          "stock"
+        ],
+        "input_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+        "start": "2310.03.25",
+        "start_tick": 6,
+        "ai": true,
+        "workers": false,
+        "annual": [
+          {
+            "date": "2311.03.25",
+            "tick": 0,
+            "global_count": 670358565,
+            "controllers": 68,
+            "archive": {
+              "gamestate": {
+                "bytes": 67215865,
+                "sha256": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+              }
+            }
+          },
+          {
+            "date": "2312.03.25",
+            "tick": 0,
+            "global_count": 698423826,
+            "controllers": 66,
+            "archive": {
+              "gamestate": {
+                "bytes": 67858439,
+                "sha256": "6bd1c7ea92ceec3fe608a2554b4dad11a0f85f32005551b8de7c3695a8d37353"
+              },
+              "meta": {
+                "bytes": 1048,
+                "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+              }
+            }
+          }
+        ],
+        "synchronous": {
+          "ticks": 7194,
+          "controllers": 485482,
+          "sha256": "5c7be8fbdb15490c235fc4f9b9534b3cfebeeae2cf42f9e25ee907f892e9d53c"
+        },
+        "observer": {
+          "requested_ms": 125,
+          "day_mod_30": 0,
+          "tick": 1,
+          "runs": {
+            "phaseMidV": {
+              "count": 24,
+              "min_ns": 125015775,
+              "max_ns": 125083249,
+              "log_sha256": "114b7870900df90df4465a57911066d19c2606643baa704a4bf0e24df3df0305"
+            },
+            "phaseMidA": {
+              "count": 24,
+              "min_ns": 125032420,
+              "max_ns": 125078625,
+              "log_sha256": "da076e245be5d15a31c4994469703ec56615a25967aa243f88c83035b092b7ec"
+            }
+          }
+        },
+        "autosaves": {
+          "autosave_2310.07.01": {
+            "gamestate": {
+              "bytes": 66747060,
+              "sha256": "6dbcb1877934c5293a96ad0098fb991166412a10bea39e5bb0a46e9ad02418dd"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+            }
+          },
+          "autosave_2311.01.01": {
+            "gamestate": {
+              "bytes": 67225890,
+              "sha256": "1ad9be278485978a0544e10491857fb59aad2100b79fe6ff2dce0231f1707935"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+            }
+          },
+          "autosave_2311.07.01": {
+            "gamestate": {
+              "bytes": 68213405,
+              "sha256": "d3e90f142cff05ead89ecbdcdc784fb387d19fbb2a98ee3e523dd60186e68330"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+            }
+          },
+          "autosave_2312.01.01": {
+            "gamestate": {
+              "bytes": 67670369,
+              "sha256": "2ffc8ddc390a2f3c3bd9e7c85681dce8ce831dbefcf889cd6d51fc640cdf569b"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+            }
+          }
+        },
+        "actions": 4,
+        "decisions": 2,
+        "events": 9,
+        "errors_without_clock_sha256": "2d0a081c541f1a2061b85eac0f4718ecf4ce23928eeed9f9e74b7a02e8e6c52f"
+      }
+    ],
+    "unmatched_nonstock": [],
+    "initial_difference": {
+      "controllers": {
+        "index": 2118,
+        "day": 831896,
+        "tick": 4,
+        "counts": [
+          658907561,
+          658907561
+        ],
+        "membership": 0,
+        "changes": [
+          {
+            "count": [
+              67147,
+              67146
+            ]
+          }
+        ]
+      },
+      "global": {
+        "index": 2138,
+        "day": 831898,
+        "tick": 4,
+        "counts": [
+          659061330,
+          659061325
+        ]
+      }
+    },
+    "earlier_prefixes": [
+      {
+        "runs": [
+          "phaseMidO",
+          "dec22MidA"
+        ],
+        "same_trace": false,
+        "annual": []
+      },
+      {
+        "runs": [
+          "phaseMidO",
+          "dec22MidB"
+        ],
+        "same_trace": false,
+        "annual": []
+      },
+      {
+        "runs": [
+          "phaseMidO",
+          "dec22MidV"
+        ],
+        "same_trace": false,
+        "annual": []
+      },
+      {
+        "runs": [
+          "phaseMidV",
+          "dec22MidA"
+        ],
+        "same_trace": true,
+        "annual": [
+          "2311.03.25",
+          "2312.03.25"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidV",
+          "dec22MidB"
+        ],
+        "same_trace": false,
+        "annual": [
+          "2311.03.25"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidV",
+          "dec22MidV"
+        ],
+        "same_trace": true,
+        "annual": [
+          "2311.03.25",
+          "2312.03.25"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidA",
+          "dec22MidA"
+        ],
+        "same_trace": true,
+        "annual": [
+          "2311.03.25",
+          "2312.03.25"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidA",
+          "dec22MidB"
+        ],
+        "same_trace": false,
+        "annual": [
+          "2311.03.25"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidA",
+          "dec22MidV"
+        ],
+        "same_trace": true,
+        "annual": [
+          "2311.03.25",
+          "2312.03.25"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidB",
+          "dec22MidA"
+        ],
+        "same_trace": false,
+        "annual": [
+          "2311.03.25"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidB",
+          "dec22MidB"
+        ],
+        "same_trace": true,
+        "annual": [
+          "2311.03.25",
+          "2312.03.25"
+        ]
+      },
+      {
+        "runs": [
+          "phaseMidB",
+          "dec22MidV"
+        ],
+        "same_trace": false,
+        "annual": [
+          "2311.03.25"
+        ]
+      }
+    ]
+  },
+  "observations": [
+    {
+      "mode": "quiet",
+      "date": "2274.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44781036,
+              "sha256": "f61bae6c8c7a98db7c06a38b50e6280afcfe8af524d60a926fd6587d22572782"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "names": [
+            "qualityQuietA",
+            "qualityQuietV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2275.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43807374,
+              "sha256": "926d483ccaa5e6ff6c51461487e7a85a587c91f283372e42a6e7330f9feea8c6"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "names": [
+            "qualityQuietA",
+            "qualityQuietV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2275.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43833740,
+              "sha256": "5d416ca9c7ac77865e9aea725e9fbb23a86729366325259fdb35d20eed1181d3"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "names": [
+            "qualityQuietA",
+            "qualityQuietV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2276.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43605216,
+              "sha256": "0a0db09118e95b6770fe530b6a91a04545f1d9acd907129730a03164bcdbe5fa"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "names": [
+            "qualityQuietA",
+            "qualityQuietV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2282.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44003877,
+              "sha256": "ba3fcd20ae549c233816940e6c30090468cc78f7daf6a67a16e8387b5ad60312"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "083fc3fbd0abe4eb59fe29f002a5f7a50715433fde3a6436d2a9c40955dc5bba"
+            }
+          },
+          "names": [
+            "phaseQuietO",
+            "phaseQuietV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2282.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44003885,
+              "sha256": "d760f5563f02f81006b355279d097f4d9672aa08ff0aea32605045e7ca3e94d1"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "083fc3fbd0abe4eb59fe29f002a5f7a50715433fde3a6436d2a9c40955dc5bba"
+            }
+          },
+          "names": [
+            "qualityTenA",
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2282.07.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44151976,
+              "sha256": "dd4afdaae6882b5122c806cd498293a0963e84d22cbe962a6ec5b5562f0e175d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "fec91bf0d6bffe76cff35527eb7e5d152504fa869da935dbe8ff10ef780e63f1"
+            }
+          },
+          "names": [
+            "phaseQuietO",
+            "phaseQuietV",
+            "qualityTenA",
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2283.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44120842,
+              "sha256": "67ba23c96401f60eb95981626aa92c0bfe672d7fc0051490fee834deaaeff916"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "642c50accafa232caa2682f2124b74c6c426bddf16f60fd5d23f3998735eb843"
+            }
+          },
+          "names": [
+            "phaseQuietO",
+            "phaseQuietV",
+            "qualityTenA",
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2283.07.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44141812,
+              "sha256": "5d397713f9d5394bd3c912605acf30248e80d285494d32a0b07e69ba91caa574"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a185e38263607dbfa5505b67bc888f39ac5e7c8d9ce56fc4abfc8ca9f44ee593"
+            }
+          },
+          "names": [
+            "phaseQuietO",
+            "phaseQuietV",
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2283.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44141899,
+              "sha256": "ac23ae83c038ba19c77c09ee5240eac5d21f29804cc68c43a0c7ab22267f9b27"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "a185e38263607dbfa5505b67bc888f39ac5e7c8d9ce56fc4abfc8ca9f44ee593"
+            }
+          },
+          "names": [
+            "qualityTenA"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2284.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44396140,
+              "sha256": "7aa243407821c8d8e04ebcc9a868a159e68707215eca312feb03ab5f58c85013"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "81dc065d61e21f4d4c3fdd4fdda7be134f8cd388e9d1f82d52564f8cef562936"
+            }
+          },
+          "names": [
+            "phaseQuietO",
+            "phaseQuietV",
+            "qualityTenV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "quiet",
+      "date": "2284.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44396134,
+              "sha256": "e84618b4704ef7022c31f86a2fc34b01d0d4ba54601007a9431b9105d011e77d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "81dc065d61e21f4d4c3fdd4fdda7be134f8cd388e9d1f82d52564f8cef562936"
+            }
+          },
+          "names": [
+            "qualityTenA"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2274.07.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44881748,
+              "sha256": "37dadcac2482ea6d6efdd380da66e7d746ae0c5a7dcc79fa333b8be2dd300705"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "names": [
+            "phaseTrialO",
+            "phaseTrialV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2274.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44882935,
+              "sha256": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "names": [
+            "qualityTwoA",
+            "qualityTwoB",
+            "qualityTwoC",
+            "qualityTwoD",
+            "qualityTwoV",
+            "qualityTwoE",
+            "qualityTwoF",
+            "qualityTwoH",
+            "qualityTwoI",
+            "qualityLatestA",
+            "qualityLatestB",
+            "qualityLatestV",
+            "qualityLatestD",
+            "qualityTwoG"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2275.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43935195,
+              "sha256": "cc31fbd0a8f852aa2f01ebbdd8ba3a336e5fd58907f690c1f5cdb05c6714bf90"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "names": [
+            "phaseTrialO",
+            "phaseTrialV",
+            "qualityTwoA",
+            "qualityLatestB",
+            "qualityLatestV",
+            "qualityLatestD",
+            "qualityPlayC",
+            "qualityPlayF",
+            "qualityPlayD"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2275.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43935325,
+              "sha256": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          },
+          "names": [
+            "qualityTwoB",
+            "qualityTwoC",
+            "qualityTwoD",
+            "qualityTwoV",
+            "qualityTwoE",
+            "qualityTwoF",
+            "qualityTwoH",
+            "qualityTwoI",
+            "qualityLatestA",
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayE",
+            "qualityPlayV",
+            "qualityPlayX"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2275.07.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44310286,
+              "sha256": "91d4359f790b6832b3d4d1705e21c6b691659c7fb7905e20ceae40770d8806e6"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "names": [
+            "phaseTrialO",
+            "phaseTrialV",
+            "qualityLatestD",
+            "qualityPlayV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2275.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44308971,
+              "sha256": "83452df3370e98d624ed1470e0442fa3d15ce22afe31ad4a5fd0138c4d94d7a9"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+            }
+          },
+          "names": [
+            "qualityTwoA",
+            "qualityTwoB",
+            "qualityTwoC",
+            "qualityTwoD",
+            "qualityTwoV",
+            "qualityTwoE",
+            "qualityTwoF",
+            "qualityTwoH",
+            "qualityTwoI",
+            "qualityLatestA",
+            "qualityLatestB",
+            "qualityLatestV",
+            "qualityPlayC",
+            "qualityPlayF",
+            "qualityPlayD",
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayE",
+            "qualityPlayX"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2276.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43891831,
+              "sha256": "742d8d0ebdcc0fe5f66b3ac19424053ae88f0f5df88bf9e96611cd323e3be7d4"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "names": [
+            "phaseTrialO",
+            "phaseTrialV",
+            "qualityTwoA",
+            "qualityTwoC",
+            "qualityTwoD",
+            "qualityTwoE",
+            "qualityTwoF",
+            "qualityTwoH",
+            "qualityLatestV",
+            "qualityPlayC",
+            "qualityPlayD",
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayE",
+            "qualityPlayX"
+          ]
+        },
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43891889,
+              "sha256": "51ba6898e248e5a9b95c13e232aaff0f15a0282d3f009fce1a956e9588ac4f81"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "names": [
+            "qualityTwoB",
+            "qualityLatestD"
+          ]
+        },
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 43891890,
+              "sha256": "a8e1ce654171a42cd63fb915b8f921cd58f42db281638c3f239b88bb94bcf85b"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "8ad3c01c56c85e613034280971f97207ba59e3079c92b69708159e7762a7b02f"
+            }
+          },
+          "names": [
+            "qualityTwoV",
+            "qualityTwoI",
+            "qualityLatestA",
+            "qualityLatestB",
+            "qualityPlayF",
+            "qualityPlayV"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2276.07.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44561052,
+              "sha256": "591dd8d92ea785e6bfdab03a25a1e7044946aeded9b95356f559a3134166a939"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "names": [
+            "qualityPlayC"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2276.07.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44561078,
+              "sha256": "730814acbaa303c94c814944a2478935e79444c6e416460e46ed0ec0c61b0f7d"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "names": [
+            "qualityPlayF",
+            "qualityPlayV"
+          ]
+        },
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44561018,
+              "sha256": "063fe8a9d02d5f95efcc9bc76d5d03b09d58a219c8044a8a39aa3b6abbb12b79"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3281c82e029df75d17be70b4ccc683a9861e88ae38d41ad10b73dcad2fa9065a"
+            }
+          },
+          "names": [
+            "qualityPlayD",
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayE",
+            "qualityPlayX"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2277.01.01",
+      "tick": 2,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44342390,
+              "sha256": "76177e85acc9f40553f241611c08c385ddaaf7658c2354dce20828d9646f976c"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          },
+          "names": [
+            "qualityPlayC"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "serial",
+      "date": "2277.01.01",
+      "tick": 4,
+      "variants": [
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44342460,
+              "sha256": "62bf28b1a37a30520468d160bfd7fc7fbc0c06b681b4aaa8b8b2c4fa9a983185"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          },
+          "names": [
+            "qualityPlayF",
+            "qualityPlayV"
+          ]
+        },
+        {
+          "archive": {
+            "gamestate": {
+              "bytes": 44342400,
+              "sha256": "c00fc7c63a17206fde160a2e0fa617faae71d8befbcca671d7125dedbcf073b8"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0375afc1c994f034a0c901c878b917299185c7b9326753f47b8a18e931e13737"
+            }
+          },
+          "names": [
+            "qualityPlayD",
+            "qualityPlayA",
+            "qualityPlayB",
+            "qualityPlayE",
+            "qualityPlayX"
+          ]
+        }
+      ]
+    }
+  ],
+  "witness": {
+    "date": "2275.07.01",
+    "tick": 2,
+    "names": [
+      "phaseTrialO",
+      "phaseTrialV",
+      "qualityPlayV",
+      "qualityLatestD"
+    ],
+    "archive": {
+      "gamestate": {
+        "bytes": 44310286,
+        "sha256": "91d4359f790b6832b3d4d1705e21c6b691659c7fb7905e20ceae40770d8806e6"
+      },
+      "meta": {
+        "bytes": 1059,
+        "sha256": "49676cf4a0b337a44e45963f7ae92181f22c7c4cb3d621f3ac55f0d5b2b3ec5e"
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "fields": {
+    "global_slot": "0x4acf6a8",
+    "publish": "0x171cbce",
+    "reset": "0x171d033",
+    "exchange": "0xb8d3db",
+    "countries": "0x2cb1",
+    "distance_update": "0x2e1c"
+  },
+  "distance": {
+    "submit": [
+      "0x174a0c0",
+      "0x174a0f1"
+    ],
+    "attach": "0x174a102",
+    "join": "0x1749d20",
+    "serial_body": "0x1749cb5"
+  },
+  "repair": {
+    "repair_choices": [
+      "0x19bfdd5",
+      "0x19bff6b",
+      "0x19bffcf"
+    ],
+    "submit": [
+      "0x12a6675",
+      "0x12a66a3"
+    ],
+    "attach": "0x12a6713",
+    "join": "0x12a6786"
+  },
+  "queued_callbacks": {
+    "0x174be00": "0x174c8f0",
+    "0x174c099": "0x174c8f0",
+    "0x12abaae": "0x12ac430",
+    "0x12abd47": "0x12ac430"
+  },
+  "distance_handle_transfer": {
+    "worker_count": [
+      2,
+      32
+    ],
+    "capacity": 32,
+    "copy_blocks": [
+      8,
+      4,
+      1
+    ],
+    "wait": "0x34ff680"
+  },
+  "scope": [
+    "Ordinary frontend load with the same live progress pointer throughout field reads.",
+    "The field exchange orders only earlier writes by the reader itself.",
+    "Distance handles on the queued inline path transfer before the next field. Assume private frames, stable tasks, live references and normal SysV returns.",
+    "Repair submissions through the checked parser-return edge are after synchronous field reads.",
+    "No claim that dispatch is taken, that callbacks mark these rows, or that all other jobs join. Unresolved work includes asynchronous offspring, progress reentry and independent workers."
+  ]
+}

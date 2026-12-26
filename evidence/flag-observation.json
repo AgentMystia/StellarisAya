@@ -1,0 +1,142 @@
+{
+  "initial": "0x20000107",
+  "cleared": "0x20000103",
+  "scope": "Synthetic category 1, modifier A, empty localization, no game context. Each executable independently merges then formats before and after a serial three-row clear. No timing, race, real save, or screen rendering claim.",
+  "per_image": {
+    "imports": {
+      "memset": 108,
+      "memcpy": 192,
+      "memchr": 12,
+      "strlen": 54,
+      "strchr": 12
+    },
+    "cases": [
+      {
+        "row": 597,
+        "value": 100000,
+        "scale": 100000,
+        "before": "",
+        "after": "413a2011472b313030251121"
+      },
+      {
+        "row": 597,
+        "value": -100000,
+        "scale": 100000,
+        "before": "",
+        "after": "413a2011522d313030251121"
+      },
+      {
+        "row": 597,
+        "value": 0,
+        "scale": 100000,
+        "before": "",
+        "after": ""
+      },
+      {
+        "row": 597,
+        "value": 100000,
+        "scale": 200000,
+        "before": "",
+        "after": "413a2011472b323030251121"
+      },
+      {
+        "row": 597,
+        "value": -100000,
+        "scale": 200000,
+        "before": "",
+        "after": "413a2011522d323030251121"
+      },
+      {
+        "row": 597,
+        "value": 0,
+        "scale": 200000,
+        "before": "",
+        "after": ""
+      },
+      {
+        "row": 598,
+        "value": 100000,
+        "scale": 100000,
+        "before": "",
+        "after": "413a2011472b313030251121"
+      },
+      {
+        "row": 598,
+        "value": -100000,
+        "scale": 100000,
+        "before": "",
+        "after": "413a2011522d313030251121"
+      },
+      {
+        "row": 598,
+        "value": 0,
+        "scale": 100000,
+        "before": "",
+        "after": ""
+      },
+      {
+        "row": 598,
+        "value": 100000,
+        "scale": 200000,
+        "before": "",
+        "after": "413a2011472b323030251121"
+      },
+      {
+        "row": 598,
+        "value": -100000,
+        "scale": 200000,
+        "before": "",
+        "after": "413a2011522d323030251121"
+      },
+      {
+        "row": 598,
+        "value": 0,
+        "scale": 200000,
+        "before": "",
+        "after": ""
+      },
+      {
+        "row": 599,
+        "value": 100000,
+        "scale": 100000,
+        "before": "",
+        "after": "413a2011472b313030251121"
+      },
+      {
+        "row": 599,
+        "value": -100000,
+        "scale": 100000,
+        "before": "",
+        "after": "413a2011522d313030251121"
+      },
+      {
+        "row": 599,
+        "value": 0,
+        "scale": 100000,
+        "before": "",
+        "after": ""
+      },
+      {
+        "row": 599,
+        "value": 100000,
+        "scale": 200000,
+        "before": "",
+        "after": "413a2011472b323030251121"
+      },
+      {
+        "row": 599,
+        "value": -100000,
+        "scale": 200000,
+        "before": "",
+        "after": "413a2011522d323030251121"
+      },
+      {
+        "row": 599,
+        "value": 0,
+        "scale": 200000,
+        "before": "",
+        "after": ""
+      }
+    ]
+  }
+}

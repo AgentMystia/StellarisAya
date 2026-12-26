@@ -1,0 +1,182 @@
+{
+  "stock": {
+    "sha256": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "continuations": 70,
+    "survive": {
+      "pcs": 3008,
+      "calls": 204,
+      "returns": 21
+    },
+    "arbitrary": {
+      "pcs": 3061,
+      "calls": 207,
+      "returns": 22
+    },
+    "direct": {
+      "targets": 42,
+      "pcs": 6495,
+      "nested_calls": 461,
+      "pending_arguments": 461
+    },
+    "virtual_calls": 30,
+    "noreturn": [
+      "0x14e8ae5",
+      "0x14e8af1"
+    ],
+    "result_widths": {
+      "rax": 16,
+      "al": 23,
+      "eax": 16,
+      "xmm0.0": 1
+    },
+    "potentially_unspecified_at_return": {
+      "0xa2b163": [
+        "rax.0",
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0xa37f68": [
+        "rax.0",
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0xde0dc3": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0xde1e0f": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0xe9d7f5": [
+        "rax.0",
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x1248fce": [
+        "rax.1",
+        "rax.2"
+      ],
+      "0x124af46": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x12e85c9": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x12e8bb1": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x1529331": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x2d75437": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ]
+    }
+  },
+  "release": {
+    "sha256": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "continuations": 70,
+    "survive": {
+      "pcs": 3393,
+      "calls": 204,
+      "returns": 21
+    },
+    "arbitrary": {
+      "pcs": 3481,
+      "calls": 207,
+      "returns": 22
+    },
+    "direct": {
+      "targets": 43,
+      "pcs": 6846,
+      "nested_calls": 461,
+      "pending_arguments": 461
+    },
+    "virtual_calls": 30,
+    "noreturn": [
+      "0x14e8ae5",
+      "0x14e8af1"
+    ],
+    "result_widths": {
+      "rax": 17,
+      "al": 23,
+      "eax": 15,
+      "xmm0.0": 1
+    },
+    "potentially_unspecified_at_return": {
+      "0xa2b163": [
+        "rax.0",
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0xa37f68": [
+        "rax.0",
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0xde0dc3": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0xde1e0f": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0xe9d7f5": [
+        "rax.0",
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x1248fce": [
+        "rax.1",
+        "rax.2"
+      ],
+      "0x124af46": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x12e85c9": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x12e8bb1": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x1529331": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ],
+      "0x2d75437": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ]
+    }
+  }
+}

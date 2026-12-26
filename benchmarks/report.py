@@ -1,4 +1,4 @@
-"""Recompute the published medians from the per-process measurements."""
+"""Recompute the original v8 medians from the per-process measurements."""
 
 import argparse
 import csv
@@ -97,6 +97,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write-chart", action="store_true")
     args = parser.parse_args()
+    print("Historical v8 selection benchmark")
     stats = load()
     print(f"{'Scenario':<30} {'Unit':4} {'Stock':>8} {'Aya':>8} {'Saving':>9} {'Faster':>8}")
     for key, scenario in METRICS:
@@ -108,7 +109,7 @@ def main():
         image.write_text(chart(stats), encoding="utf-8")
     else:
         assert image.read_text(encoding="utf-8") == chart(stats), "Chart differs from the TSV"
-    evidence = json.loads((HERE.parent / "evidence" / "linux.json").read_text())
+    evidence = json.loads((HERE.parent / "evidence" / "linux-v8.json").read_text())
     dual = evidence["dual_execution"]
     counts = list(dual["site_counts"].values())
     assert len(counts) == 19 and all(a + b > 0 and failures == 0 for a, b, failures in counts)

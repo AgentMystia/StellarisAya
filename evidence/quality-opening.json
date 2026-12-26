@@ -1,0 +1,108 @@
+{
+  "runs": [
+    {
+      "name": "qualSimOpening1O",
+      "description": {
+        "mode": "sim",
+        "final": {
+          "day": 792360,
+          "date": "2201.01.01",
+          "tick": 0,
+          "run_active": false,
+          "target_day": null,
+          "count": 8534087,
+          "seed": 1898371333,
+          "ai": null
+        },
+        "choices": 0
+      },
+      "metrics": {
+        "year_s": 4.944
+      },
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1"
+    },
+    {
+      "name": "qualSimOpening1V",
+      "description": {
+        "mode": "sim",
+        "final": {
+          "day": 792360,
+          "date": "2201.01.01",
+          "tick": 0,
+          "run_active": false,
+          "target_day": null,
+          "count": 8534886,
+          "seed": 1898371333,
+          "ai": null
+        },
+        "choices": 0
+      },
+      "metrics": {
+        "year_s": 4.863
+      },
+      "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+    },
+    {
+      "name": "qualSimOpening2V",
+      "description": {
+        "mode": "sim",
+        "final": {
+          "day": 792360,
+          "date": "2201.01.01",
+          "tick": 0,
+          "run_active": false,
+          "target_day": null,
+          "count": 8534519,
+          "seed": 1898371333,
+          "ai": null
+        },
+        "choices": 0
+      },
+      "metrics": {
+        "year_s": 5.064
+      },
+      "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+    },
+    {
+      "name": "qualSimOpening2O",
+      "description": {
+        "mode": "sim",
+        "final": {
+          "day": 792360,
+          "date": "2201.01.01",
+          "tick": 0,
+          "run_active": false,
+          "target_day": null,
+          "count": 8534311,
+          "seed": 1898371333,
+          "ai": null
+        },
+        "choices": 0
+      },
+      "metrics": {
+        "year_s": 5.088
+      },
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1"
+    }
+  ],
+  "metrics": {
+    "year_s": {
+      "original": 5.016,
+      "patched": 4.9635,
+      "change_percent": -1.0466507177033568,
+      "speed_percent": 1.0577213659715978,
+      "paired_speed_percent": [
+        1.6656384947563163,
+        0.4739336492890933
+      ],
+      "median_pair_percent": 1.0697860720227048
+    }
+  },
+  "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+  "baseline": "original",
+  "candidate": "v9",
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ]
+}

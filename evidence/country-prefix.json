@@ -1,0 +1,203 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  ],
+  "cases": {
+    "empty": {
+      "input": [
+        17426790,
+        16777225
+      ],
+      "remaining": [],
+      "instant": false,
+      "visited": [],
+      "selected": null,
+      "after": [
+        17426790,
+        16777225
+      ],
+      "draws": [],
+      "remainders": []
+    },
+    "expiry": {
+      "input": [
+        17426790,
+        16777225
+      ],
+      "remaining": [
+        180,
+        179,
+        0
+      ],
+      "instant": false,
+      "visited": [
+        0,
+        1,
+        2
+      ],
+      "selected": 2,
+      "after": [
+        17426790,
+        16777225
+      ],
+      "draws": [],
+      "remainders": []
+    },
+    "every_waits": {
+      "input": [
+        17426789,
+        16777225
+      ],
+      "remaining": [
+        173,
+        173,
+        173
+      ],
+      "instant": false,
+      "visited": [
+        0,
+        1,
+        2
+      ],
+      "selected": null,
+      "after": [
+        17426792,
+        16777225
+      ],
+      "draws": [
+        1982070670,
+        1380222309,
+        1551114039
+      ],
+      "remainders": [
+        130,
+        129,
+        39
+      ]
+    },
+    "instant": {
+      "input": [
+        17426789,
+        16777225
+      ],
+      "remaining": [
+        180
+      ],
+      "instant": true,
+      "visited": [
+        0
+      ],
+      "selected": 0,
+      "after": [
+        17426789,
+        16777225
+      ],
+      "draws": [],
+      "remainders": []
+    },
+    "a": {
+      "input": [
+        17426790,
+        16777225
+      ],
+      "remaining": [
+        150,
+        150,
+        40,
+        40
+      ],
+      "instant": false,
+      "visited": [
+        0,
+        1,
+        2
+      ],
+      "selected": 2,
+      "after": [
+        17426793,
+        16777225
+      ],
+      "draws": [
+        1380222309,
+        1551114039,
+        1041265342
+      ],
+      "remainders": [
+        129,
+        39,
+        82
+      ]
+    },
+    "b": {
+      "input": [
+        17426789,
+        16777225
+      ],
+      "remaining": [
+        150,
+        150,
+        40,
+        40
+      ],
+      "instant": false,
+      "visited": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected": 3,
+      "after": [
+        17426793,
+        16777225
+      ],
+      "draws": [
+        1982070670,
+        1380222309,
+        1551114039,
+        1041265342
+      ],
+      "remainders": [
+        130,
+        129,
+        39,
+        82
+      ]
+    },
+    "wrap": {
+      "input": [
+        4294967295,
+        16777225
+      ],
+      "remaining": [
+        172,
+        170,
+        100
+      ],
+      "instant": false,
+      "visited": [
+        0,
+        1,
+        2
+      ],
+      "selected": 2,
+      "after": [
+        2,
+        16777225
+      ],
+      "draws": [
+        2138924015,
+        262040466,
+        2137415747
+      ],
+      "remainders": [
+        35,
+        66,
+        167
+      ]
+    }
+  },
+  "scope": "Incoming timer loop until a proposal qualifies for evaluation or the vector ends. The comparison does not predict whether a later scoring function would accept, refuse or defer an offer."
+}

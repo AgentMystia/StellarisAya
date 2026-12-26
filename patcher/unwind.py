@@ -13,6 +13,31 @@ from elftools.dwarf.callframe import FDE, CallFrameInfo
 from elftools.elf.elffile import ELFFile
 
 META = 0x57D0000  # R-- only, above the last original PT_LOAD (including bss)
+FAST = 0x5910000  # RX only, separate from the read-only unwind table
+PHDR = 0x7FF600   # zero padding following .rela.plt
+
+
+def add_segment(image, original, offset, length):
+    """Make room for one more program header without moving any old sections."""
+    ph = original["e_phoff"]
+    n, stride = original["e_phnum"], original["e_phentsize"]
+    assert (ph, n, stride) == (64, 14, 56)
+    headers = image[ph : ph + n * stride]
+    size = len(headers) + stride
+    first = original.get_segment(2)
+    assert first["p_type"] == "PT_LOAD" and first["p_flags"] == 4
+    assert first["p_offset"] == first["p_vaddr"] == 0
+    assert first["p_memsz"] == first["p_filesz"] == 0x7FF5E8
+    assert PHDR + size <= 0x800000 and not any(image[first["p_filesz"] : 0x800000])
+    assert original.get_segment(0)["p_type"] == "PT_PHDR"
+    struct.pack_into("<5Q", headers, 8, PHDR, PHDR, PHDR, size, size)
+    struct.pack_into("<QQ", headers, 2 * stride + 32, PHDR + size, PHDR + size)
+    headers.extend(struct.pack("<II6Q", 1, 5, offset, FAST, FAST, length, length, 4096))
+    image[PHDR : PHDR + size] = headers
+    # Only the relocated table is active. The original bytes stay intact.
+    image[ph : ph + n * stride] = original.stream.getvalue()[ph : ph + n * stride]
+    struct.pack_into("<Q", image, 32, PHDR)
+    struct.pack_into("<H", image, 56, n + 1)
 
 
 def _info(elf):
@@ -77,6 +102,8 @@ def add(image, original, linked, rows, code_addr, code_size):
     # Recover the linker's FDE addresses without rebasing a single instruction.
     addr, info = _info(linked)
     assert addr == META
+    fast = linked.get_section_by_name(".fast")
+    payload = fast.data() if fast else b""
     symbols = {
         sym["st_value"]: sym.name
         for sym in linked.get_section_by_name(".symtab").iter_symbols()
@@ -88,7 +115,9 @@ def add(image, original, linked, rows, code_addr, code_size):
         if not isinstance(fde, FDE):
             continue
         ip = fde["initial_location"]
-        assert code_addr <= ip < code_addr + code_size
+        end = ip + fde["address_range"]
+        assert (code_addr <= ip < end <= code_addr + code_size
+                or FAST <= ip < end <= FAST + len(payload))
         key = symbols[ip]
         if key != "first_named":
             name = key.removeprefix("lookup_") if key != "append_pair" else "append"
@@ -144,17 +173,28 @@ def add(image, original, linked, rows, code_addr, code_size):
     names = bytearray(original.get_section(original["e_shstrndx"]).data())
     idx = original.get_section_index(".eh_frame_hdr")
     struct.pack_into("<QQQ", headers, idx * 64 + 16, base, offset + len(body), len(table))
-    for name, flags, va, off, sz in [
+    sections = [
         (b".text.sre", 6, code_addr, code_addr, code_size),
         (b".eh_frame.sre", 2, META, offset, len(body)),
-    ]:
+    ]
+    if payload:
+        assert fast["sh_addr"] == FAST and META + size <= FAST
+        # libunwind-ptrace can derive the load bias from the last RX segment
+        # even for frames in the first. Keep p_vaddr-p_offset identical.
+        # These zero bytes are outside every PT_LOAD and never mapped.
+        assert len(image) <= FAST
+        image += bytes(FAST - len(image))
+        add_segment(image, original, len(image), len(payload))
+        sections.append((b".text.aya", 6, FAST, len(image), len(payload)))
+        image += payload
+    for name, flags, va, off, sz in sections:
         headers.extend(struct.pack("<II4QIIQQ", len(names), 1, flags, va, off, sz, 0, 0, 8, 0))
         names.extend(name + b"\0")
     struct.pack_into("<QQ", headers, original["e_shstrndx"] * 64 + 24, len(image), len(names))
     image += names
     image += bytes((-len(image)) % 8)
     struct.pack_into("<Q", image, 40, len(image))
-    struct.pack_into("<H", image, 60, count + 2)
+    struct.pack_into("<H", image, 60, count + len(sections))
     image += headers
     updated = ELFFile(io.BytesIO(image))
     assert index(updated) == old + sorted(new)

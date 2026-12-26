@@ -1,0 +1,3934 @@
+{
+  "images": {
+    "O": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "S": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+    "V": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "T": "fd2736a7bc80c487b3a73e2194e207345c151e500e12663c4c5eefcedc14e046",
+    "R": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7"
+  },
+  "sites": 6,
+  "counters": 42,
+  "batches": [
+    {
+      "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+      "date": "2200.01.01",
+      "phase": 0,
+      "workers": false,
+      "runs": [
+        {
+          "name": "boundquietOpenO",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "final_count": 8341310,
+          "end_sha256": "9381673e8d6ed3f5aadbf324f15085611fdde441da16ac267bb7bbe709700ebd",
+          "trace": {
+            "ticks": 3600,
+            "controllers": 219384,
+            "unassigned": 216,
+            "sha256": "51c19a847e09b42a76b77ac8a1be483168ca8e0b3fedf41460cc45e53605e736"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 17968856,
+              "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "boundquietOpenV",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "final_count": 8341310,
+          "end_sha256": "9381673e8d6ed3f5aadbf324f15085611fdde441da16ac267bb7bbe709700ebd",
+          "trace": {
+            "ticks": 3600,
+            "controllers": 219384,
+            "unassigned": 216,
+            "sha256": "51c19a847e09b42a76b77ac8a1be483168ca8e0b3fedf41460cc45e53605e736"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 7,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 7,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 17968856,
+              "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "poolquietOpenS",
+          "image": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+          "final_count": 8341310,
+          "end_sha256": "9381673e8d6ed3f5aadbf324f15085611fdde441da16ac267bb7bbe709700ebd",
+          "trace": {
+            "ticks": 3600,
+            "controllers": 219384,
+            "unassigned": 216,
+            "sha256": "51c19a847e09b42a76b77ac8a1be483168ca8e0b3fedf41460cc45e53605e736"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 7,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 7,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 17968856,
+              "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 17705,
+                "false": {
+                  "link_empty": 8605
+                }
+              },
+              "new": {
+                "pooled": 9647,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 27352,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 27352,
+                "false": {
+                  "buffers_empty": 27352
+                }
+              },
+              "enqueue": {
+                "pooled": 21329,
+                "false": {
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329
+                }
+              },
+              "clear": {
+                "pooled": 21329,
+                "false": {
+                  "type": 413672,
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329,
+                  "link_empty": 278
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 72105,
+                "false": {
+                  "link_empty": 39087
+                }
+              },
+              "new": {
+                "pooled": 23485,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 95590,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 95590,
+                "false": {
+                  "buffers_empty": 95590
+                }
+              },
+              "enqueue": {
+                "pooled": 89762,
+                "false": {
+                  "chain_empty": 78744,
+                  "buffers_empty": 89762
+                }
+              },
+              "clear": {
+                "pooled": 89762,
+                "false": {
+                  "type": 3942703,
+                  "chain_empty": 78744,
+                  "buffers_empty": 89762,
+                  "link_empty": 1227
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "poolquietOpenT",
+          "image": "fd2736a7bc80c487b3a73e2194e207345c151e500e12663c4c5eefcedc14e046",
+          "final_count": 8341310,
+          "end_sha256": "9381673e8d6ed3f5aadbf324f15085611fdde441da16ac267bb7bbe709700ebd",
+          "trace": {
+            "ticks": 3600,
+            "controllers": 219384,
+            "unassigned": 216,
+            "sha256": "51c19a847e09b42a76b77ac8a1be483168ca8e0b3fedf41460cc45e53605e736"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 17968856,
+              "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 17713,
+                "false": {
+                  "link_empty": 8634
+                }
+              },
+              "new": {
+                "pooled": 9639,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 27352,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 27352,
+                "false": {
+                  "buffers_empty": 27352
+                }
+              },
+              "enqueue": {
+                "pooled": 21329,
+                "false": {
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329
+                }
+              },
+              "clear": {
+                "pooled": 21329,
+                "false": {
+                  "type": 413672,
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329,
+                  "link_empty": 278
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 72113,
+                "false": {
+                  "link_empty": 39241
+                }
+              },
+              "new": {
+                "pooled": 23477,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 95590,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 95590,
+                "false": {
+                  "buffers_empty": 95590
+                }
+              },
+              "enqueue": {
+                "pooled": 89762,
+                "false": {
+                  "chain_empty": 78744,
+                  "buffers_empty": 89762
+                }
+              },
+              "clear": {
+                "pooled": 89762,
+                "false": {
+                  "type": 3942703,
+                  "chain_empty": 78744,
+                  "buffers_empty": 89762,
+                  "link_empty": 1227
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "poolquietOpenR",
+          "image": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+          "final_count": 8341310,
+          "end_sha256": "9381673e8d6ed3f5aadbf324f15085611fdde441da16ac267bb7bbe709700ebd",
+          "trace": {
+            "ticks": 3600,
+            "controllers": 219384,
+            "unassigned": 216,
+            "sha256": "51c19a847e09b42a76b77ac8a1be483168ca8e0b3fedf41460cc45e53605e736"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": true,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 1,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": true,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 1,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 17968856,
+              "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 17770,
+                "false": {
+                  "link_empty": 8693
+                }
+              },
+              "new": {
+                "pooled": 9582,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 27352,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 27352,
+                "false": {
+                  "buffers_empty": 27352
+                }
+              },
+              "enqueue": {
+                "pooled": 21329,
+                "false": {
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329
+                }
+              },
+              "clear": {
+                "pooled": 21329,
+                "false": {
+                  "type": 413672,
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329,
+                  "link_empty": 278
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 72170,
+                "false": {
+                  "link_empty": 39305
+                }
+              },
+              "new": {
+                "pooled": 23420,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 95590,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 95590,
+                "false": {
+                  "buffers_empty": 95590
+                }
+              },
+              "enqueue": {
+                "pooled": 89762,
+                "false": {
+                  "chain_empty": 78744,
+                  "buffers_empty": 89762
+                }
+              },
+              "clear": {
+                "pooled": 89762,
+                "false": {
+                  "type": 3942703,
+                  "chain_empty": 78744,
+                  "buffers_empty": 89762,
+                  "link_empty": 1227
+                }
+              }
+            }
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "OV",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "OS",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "OT",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "OR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "VS",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "VT",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "VR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "ST",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "SR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "TR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        }
+      ],
+      "same_counts": false,
+      "autosave_groups": [
+        {
+          "mode": "controlled",
+          "date": "2200.07.01",
+          "tick": 4,
+          "variants": [
+            {
+              "archive": {
+                "gamestate": {
+                  "bytes": 18862794,
+                  "sha256": "cdf9417c1e6ea3dcdfbebfba03abe8d12f4f462274fd7dfb357ebb3737e2f2ae"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+                }
+              },
+              "names": [
+                "boundquietOpenO",
+                "boundquietOpenV",
+                "poolquietOpenS",
+                "poolquietOpenT",
+                "poolquietOpenR"
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "controlled",
+          "date": "2201.01.01",
+          "tick": 0,
+          "variants": [
+            {
+              "archive": {
+                "gamestate": {
+                  "bytes": 17968856,
+                  "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+                },
+                "meta": {
+                  "bytes": 1028,
+                  "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+                }
+              },
+              "names": [
+                "boundquietOpenO",
+                "boundquietOpenV",
+                "poolquietOpenS",
+                "poolquietOpenT",
+                "poolquietOpenR"
+              ]
+            }
+          ]
+        }
+      ],
+      "same_autosaves": true,
+      "log_checks": {
+        "errors": 70,
+        "decisions": 0,
+        "events": 0
+      },
+      "actions": {
+        "O": [],
+        "V": [],
+        "S": [],
+        "T": [],
+        "R": []
+      },
+      "same_actions": true,
+      "different_counter_groups": {
+        "at_load": {
+          "ST": [
+            "recycle",
+            "new"
+          ],
+          "SR": [
+            "recycle",
+            "new"
+          ],
+          "TR": [
+            "recycle",
+            "new"
+          ]
+        },
+        "at_end": {
+          "ST": [
+            "recycle",
+            "new"
+          ],
+          "SR": [
+            "recycle",
+            "new"
+          ],
+          "TR": [
+            "recycle",
+            "new"
+          ]
+        }
+      }
+    },
+    {
+      "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+      "date": "2274.03.07",
+      "phase": 6,
+      "workers": false,
+      "runs": [
+        {
+          "name": "boundquietLatestO",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "final_count": 1069197293,
+          "end_sha256": "b4aa557e63e1c25233746878ebb427e177c9692fbc83ff081dc3ded46f713fdf",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 219514,
+            "unassigned": 0,
+            "sha256": "b44eb1adff74d8cba7776757e7b08f357ed4406ddaa32ab314e0b0007062c69b"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 43714118,
+              "sha256": "83e94209009f2127053af3dea2c6c707945a5db18d15f58d7c4b6c5287d944e7"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "boundquietLatestV",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "final_count": 1069197293,
+          "end_sha256": "b4aa557e63e1c25233746878ebb427e177c9692fbc83ff081dc3ded46f713fdf",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 219514,
+            "unassigned": 0,
+            "sha256": "b44eb1adff74d8cba7776757e7b08f357ed4406ddaa32ab314e0b0007062c69b"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 43714118,
+              "sha256": "83e94209009f2127053af3dea2c6c707945a5db18d15f58d7c4b6c5287d944e7"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "poolquietLatestS",
+          "image": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+          "final_count": 1069197293,
+          "end_sha256": "b4aa557e63e1c25233746878ebb427e177c9692fbc83ff081dc3ded46f713fdf",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 219514,
+            "unassigned": 0,
+            "sha256": "b44eb1adff74d8cba7776757e7b08f357ed4406ddaa32ab314e0b0007062c69b"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 43714118,
+              "sha256": "83e94209009f2127053af3dea2c6c707945a5db18d15f58d7c4b6c5287d944e7"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 150757,
+                "false": {
+                  "link_empty": 83667
+                }
+              },
+              "new": {
+                "pooled": 55718,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 206475,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 206475,
+                "false": {
+                  "buffers_empty": 206475
+                }
+              },
+              "enqueue": {
+                "pooled": 165773,
+                "false": {
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773
+                }
+              },
+              "clear": {
+                "pooled": 165773,
+                "false": {
+                  "type": 935288,
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773,
+                  "link_empty": 1425
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 2091188,
+                "false": {
+                  "link_empty": 1262649
+                }
+              },
+              "new": {
+                "pooled": 207147,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 2298335,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 2298335,
+                "false": {
+                  "buffers_empty": 2298335
+                }
+              },
+              "enqueue": {
+                "pooled": 2256610,
+                "false": {
+                  "chain_empty": 2114505,
+                  "buffers_empty": 2256610
+                }
+              },
+              "clear": {
+                "pooled": 2256610,
+                "false": {
+                  "type": 16603570,
+                  "chain_empty": 2114505,
+                  "buffers_empty": 2256610,
+                  "link_empty": 15487
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "poolquietLatestT",
+          "image": "fd2736a7bc80c487b3a73e2194e207345c151e500e12663c4c5eefcedc14e046",
+          "final_count": 1069197293,
+          "end_sha256": "b4aa557e63e1c25233746878ebb427e177c9692fbc83ff081dc3ded46f713fdf",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 219514,
+            "unassigned": 0,
+            "sha256": "b44eb1adff74d8cba7776757e7b08f357ed4406ddaa32ab314e0b0007062c69b"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 43714118,
+              "sha256": "83e94209009f2127053af3dea2c6c707945a5db18d15f58d7c4b6c5287d944e7"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 150751,
+                "false": {
+                  "link_empty": 83603
+                }
+              },
+              "new": {
+                "pooled": 55724,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 206475,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 206475,
+                "false": {
+                  "buffers_empty": 206475
+                }
+              },
+              "enqueue": {
+                "pooled": 165773,
+                "false": {
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773
+                }
+              },
+              "clear": {
+                "pooled": 165773,
+                "false": {
+                  "type": 935288,
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773,
+                  "link_empty": 1425
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 2091185,
+                "false": {
+                  "link_empty": 1262106
+                }
+              },
+              "new": {
+                "pooled": 207150,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 2298335,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 2298335,
+                "false": {
+                  "buffers_empty": 2298335
+                }
+              },
+              "enqueue": {
+                "pooled": 2256610,
+                "false": {
+                  "chain_empty": 2114505,
+                  "buffers_empty": 2256610
+                }
+              },
+              "clear": {
+                "pooled": 2256610,
+                "false": {
+                  "type": 16603570,
+                  "chain_empty": 2114505,
+                  "buffers_empty": 2256610,
+                  "link_empty": 15487
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "poolquietLatestR",
+          "image": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+          "final_count": 1069197293,
+          "end_sha256": "b4aa557e63e1c25233746878ebb427e177c9692fbc83ff081dc3ded46f713fdf",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 219514,
+            "unassigned": 0,
+            "sha256": "b44eb1adff74d8cba7776757e7b08f357ed4406ddaa32ab314e0b0007062c69b"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 43714118,
+              "sha256": "83e94209009f2127053af3dea2c6c707945a5db18d15f58d7c4b6c5287d944e7"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 150608,
+                "false": {
+                  "link_empty": 83520
+                }
+              },
+              "new": {
+                "pooled": 55867,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 206475,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 206475,
+                "false": {
+                  "buffers_empty": 206475
+                }
+              },
+              "enqueue": {
+                "pooled": 165773,
+                "false": {
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773
+                }
+              },
+              "clear": {
+                "pooled": 165773,
+                "false": {
+                  "type": 935288,
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773,
+                  "link_empty": 1425
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 2091039,
+                "false": {
+                  "link_empty": 1262506
+                }
+              },
+              "new": {
+                "pooled": 207296,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 2298335,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 2298335,
+                "false": {
+                  "buffers_empty": 2298335
+                }
+              },
+              "enqueue": {
+                "pooled": 2256610,
+                "false": {
+                  "chain_empty": 2114505,
+                  "buffers_empty": 2256610
+                }
+              },
+              "clear": {
+                "pooled": 2256610,
+                "false": {
+                  "type": 16603570,
+                  "chain_empty": 2114505,
+                  "buffers_empty": 2256610,
+                  "link_empty": 15487
+                }
+              }
+            }
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "OV",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "OS",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "OT",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "OR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "VS",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "VT",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "VR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "ST",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "SR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "TR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        }
+      ],
+      "same_counts": false,
+      "autosave_groups": [
+        {
+          "mode": "controlled",
+          "date": "2274.07.01",
+          "tick": 4,
+          "variants": [
+            {
+              "archive": {
+                "gamestate": {
+                  "bytes": 44781036,
+                  "sha256": "f61bae6c8c7a98db7c06a38b50e6280afcfe8af524d60a926fd6587d22572782"
+                },
+                "meta": {
+                  "bytes": 1059,
+                  "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+                }
+              },
+              "names": [
+                "boundquietLatestO",
+                "boundquietLatestV",
+                "poolquietLatestS",
+                "poolquietLatestT",
+                "poolquietLatestR"
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "controlled",
+          "date": "2275.01.01",
+          "tick": 2,
+          "variants": [
+            {
+              "archive": {
+                "gamestate": {
+                  "bytes": 43807417,
+                  "sha256": "4611b935f52c982dfdacea23e1f36ebdf4bf67c9a8a9818b7ea7654a4203feb3"
+                },
+                "meta": {
+                  "bytes": 1059,
+                  "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+                }
+              },
+              "names": [
+                "poolquietLatestT",
+                "poolquietLatestR"
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "controlled",
+          "date": "2275.01.01",
+          "tick": 4,
+          "variants": [
+            {
+              "archive": {
+                "gamestate": {
+                  "bytes": 43807374,
+                  "sha256": "926d483ccaa5e6ff6c51461487e7a85a587c91f283372e42a6e7330f9feea8c6"
+                },
+                "meta": {
+                  "bytes": 1059,
+                  "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+                }
+              },
+              "names": [
+                "boundquietLatestO",
+                "boundquietLatestV",
+                "poolquietLatestS"
+              ]
+            }
+          ]
+        }
+      ],
+      "same_autosaves": false,
+      "log_checks": {
+        "errors": 2255,
+        "decisions": 1,
+        "events": 1
+      },
+      "actions": {
+        "O": [
+          "818965 2 Return"
+        ],
+        "V": [
+          "818965 2 Return"
+        ],
+        "S": [
+          "818965 2 Return"
+        ],
+        "T": [
+          "818965 2 Return"
+        ],
+        "R": [
+          "818965 2 Return"
+        ]
+      },
+      "same_actions": true,
+      "different_counter_groups": {
+        "at_load": {
+          "ST": [
+            "recycle",
+            "new"
+          ],
+          "SR": [
+            "recycle",
+            "new"
+          ],
+          "TR": [
+            "recycle",
+            "new"
+          ]
+        },
+        "at_end": {
+          "ST": [
+            "recycle",
+            "new"
+          ],
+          "SR": [
+            "recycle",
+            "new"
+          ],
+          "TR": [
+            "recycle",
+            "new"
+          ]
+        }
+      }
+    },
+    {
+      "input_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+      "date": "2310.03.25",
+      "phase": 6,
+      "workers": false,
+      "runs": [
+        {
+          "name": "boundquietMidO",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "final_count": 670228568,
+          "end_sha256": "fa598dd29e624bfcd998e4418c4a894cc9402c7f3f3b3ed5fffc5a29a4e68a0b",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 243342,
+            "unassigned": 0,
+            "sha256": "bf1bf1d22cc2962ffdb448af81b86cfb3f562f66fa10efeb224765212a570752"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 66467070,
+              "sha256": "6c46b8ad17a84ecf4adba6ad6ac17dc04ae55f6bae909df0a5be6d3902ae166d"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "boundquietMidV",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "final_count": 670228568,
+          "end_sha256": "fa598dd29e624bfcd998e4418c4a894cc9402c7f3f3b3ed5fffc5a29a4e68a0b",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 243342,
+            "unassigned": 0,
+            "sha256": "bf1bf1d22cc2962ffdb448af81b86cfb3f562f66fa10efeb224765212a570752"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 66467070,
+              "sha256": "6c46b8ad17a84ecf4adba6ad6ac17dc04ae55f6bae909df0a5be6d3902ae166d"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "poolquietMidS",
+          "image": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+          "final_count": 670228568,
+          "end_sha256": "fa598dd29e624bfcd998e4418c4a894cc9402c7f3f3b3ed5fffc5a29a4e68a0b",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 243342,
+            "unassigned": 0,
+            "sha256": "bf1bf1d22cc2962ffdb448af81b86cfb3f562f66fa10efeb224765212a570752"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 66467070,
+              "sha256": "6c46b8ad17a84ecf4adba6ad6ac17dc04ae55f6bae909df0a5be6d3902ae166d"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 287835,
+                "false": {
+                  "link_empty": 188111
+                }
+              },
+              "new": {
+                "pooled": 117510,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 405345,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 405345,
+                "false": {
+                  "buffers_empty": 405345
+                }
+              },
+              "enqueue": {
+                "pooled": 326774,
+                "false": {
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774
+                }
+              },
+              "clear": {
+                "pooled": 326774,
+                "false": {
+                  "type": 1603724,
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774,
+                  "link_empty": 9751
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 8961310,
+                "false": {
+                  "link_empty": 5744545
+                }
+              },
+              "new": {
+                "pooled": 617785,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 9579095,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 9579095,
+                "false": {
+                  "buffers_empty": 9579095
+                }
+              },
+              "enqueue": {
+                "pooled": 9500853,
+                "false": {
+                  "chain_empty": 8925825,
+                  "buffers_empty": 9500853
+                }
+              },
+              "clear": {
+                "pooled": 9500853,
+                "false": {
+                  "type": 41980774,
+                  "chain_empty": 8925825,
+                  "buffers_empty": 9500853,
+                  "link_empty": 75300
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "poolquietMidT",
+          "image": "fd2736a7bc80c487b3a73e2194e207345c151e500e12663c4c5eefcedc14e046",
+          "final_count": 670228568,
+          "end_sha256": "fa598dd29e624bfcd998e4418c4a894cc9402c7f3f3b3ed5fffc5a29a4e68a0b",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 243342,
+            "unassigned": 0,
+            "sha256": "bf1bf1d22cc2962ffdb448af81b86cfb3f562f66fa10efeb224765212a570752"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 66467070,
+              "sha256": "6c46b8ad17a84ecf4adba6ad6ac17dc04ae55f6bae909df0a5be6d3902ae166d"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 287835,
+                "false": {
+                  "link_empty": 188222
+                }
+              },
+              "new": {
+                "pooled": 117510,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 405345,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 405345,
+                "false": {
+                  "buffers_empty": 405345
+                }
+              },
+              "enqueue": {
+                "pooled": 326774,
+                "false": {
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774
+                }
+              },
+              "clear": {
+                "pooled": 326774,
+                "false": {
+                  "type": 1603724,
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774,
+                  "link_empty": 9751
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 8961356,
+                "false": {
+                  "link_empty": 5745276
+                }
+              },
+              "new": {
+                "pooled": 617739,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 9579095,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 9579095,
+                "false": {
+                  "buffers_empty": 9579095
+                }
+              },
+              "enqueue": {
+                "pooled": 9500853,
+                "false": {
+                  "chain_empty": 8925825,
+                  "buffers_empty": 9500853
+                }
+              },
+              "clear": {
+                "pooled": 9500853,
+                "false": {
+                  "type": 41980774,
+                  "chain_empty": 8925825,
+                  "buffers_empty": 9500853,
+                  "link_empty": 75300
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "poolquietMidR",
+          "image": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+          "final_count": 670228568,
+          "end_sha256": "fa598dd29e624bfcd998e4418c4a894cc9402c7f3f3b3ed5fffc5a29a4e68a0b",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 243342,
+            "unassigned": 0,
+            "sha256": "bf1bf1d22cc2962ffdb448af81b86cfb3f562f66fa10efeb224765212a570752"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 66467070,
+              "sha256": "6c46b8ad17a84ecf4adba6ad6ac17dc04ae55f6bae909df0a5be6d3902ae166d"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 287835,
+                "false": {
+                  "link_empty": 188107
+                }
+              },
+              "new": {
+                "pooled": 117510,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 405345,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 405345,
+                "false": {
+                  "buffers_empty": 405345
+                }
+              },
+              "enqueue": {
+                "pooled": 326774,
+                "false": {
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774
+                }
+              },
+              "clear": {
+                "pooled": 326774,
+                "false": {
+                  "type": 1603724,
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774,
+                  "link_empty": 9751
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 8961289,
+                "false": {
+                  "link_empty": 5744512
+                }
+              },
+              "new": {
+                "pooled": 617806,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 9579095,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 9579095,
+                "false": {
+                  "buffers_empty": 9579095
+                }
+              },
+              "enqueue": {
+                "pooled": 9500853,
+                "false": {
+                  "chain_empty": 8925825,
+                  "buffers_empty": 9500853
+                }
+              },
+              "clear": {
+                "pooled": 9500853,
+                "false": {
+                  "type": 41980774,
+                  "chain_empty": 8925825,
+                  "buffers_empty": 9500853,
+                  "link_empty": 75300
+                }
+              }
+            }
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "OV",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "OS",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "OT",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "OR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "VS",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "VT",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "VR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "ST",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "SR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        },
+        {
+          "pair": "TR",
+          "first_tick_difference": null,
+          "difference": null,
+          "same_fields": true,
+          "same_annual": true
+        }
+      ],
+      "same_counts": false,
+      "autosave_groups": [
+        {
+          "mode": "controlled",
+          "date": "2310.07.01",
+          "tick": 2,
+          "variants": [
+            {
+              "archive": {
+                "gamestate": {
+                  "bytes": 66790540,
+                  "sha256": "4dde6b9a66191e1accf91be6426e87634bf384d112fb83d295bda99e759810a4"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+                }
+              },
+              "names": [
+                "boundquietMidO",
+                "boundquietMidV",
+                "poolquietMidS",
+                "poolquietMidT",
+                "poolquietMidR"
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "controlled",
+          "date": "2311.01.01",
+          "tick": 2,
+          "variants": [
+            {
+              "archive": {
+                "gamestate": {
+                  "bytes": 66749161,
+                  "sha256": "0c3442692405120f5aa3504562e9e589056a84467e41c1c980094b8057dcf8f9"
+                },
+                "meta": {
+                  "bytes": 1048,
+                  "sha256": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+                }
+              },
+              "names": [
+                "boundquietMidO",
+                "boundquietMidV",
+                "poolquietMidS",
+                "poolquietMidT",
+                "poolquietMidR"
+              ]
+            }
+          ]
+        }
+      ],
+      "same_autosaves": true,
+      "log_checks": {
+        "errors": 66578,
+        "decisions": 1,
+        "events": 6
+      },
+      "actions": {
+        "O": [
+          "831905 2 Return"
+        ],
+        "V": [
+          "831905 2 Return"
+        ],
+        "S": [
+          "831905 2 Return"
+        ],
+        "T": [
+          "831905 2 Return"
+        ],
+        "R": [
+          "831780 2 Return",
+          "831905 2 Return"
+        ]
+      },
+      "same_actions": false,
+      "different_counter_groups": {
+        "at_load": {
+          "ST": [
+            "recycle"
+          ],
+          "SR": [
+            "recycle"
+          ],
+          "TR": [
+            "recycle"
+          ]
+        },
+        "at_end": {
+          "ST": [
+            "recycle",
+            "new"
+          ],
+          "SR": [
+            "recycle",
+            "new"
+          ],
+          "TR": [
+            "recycle",
+            "new"
+          ]
+        }
+      }
+    },
+    {
+      "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+      "date": "2200.01.01",
+      "phase": 0,
+      "workers": true,
+      "runs": [
+        {
+          "name": "boundworkersOpenO",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "final_count": 8535307,
+          "end_sha256": "f6cd2e310f58b05b9b04f8fbefd468569765f97cff9fa84fc0a5c52c20fb7098",
+          "trace": {
+            "ticks": 3600,
+            "controllers": 221514,
+            "unassigned": 216,
+            "sha256": "ca1860767a6f6454889bcd47669022e63c4959b4fa9f557259c74a79825a85f5"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 7,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": true,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 1,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 7,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": true,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 1,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "c09d9ccbb610e910f1699ed32ae5aef4a365f3214217859d84a2f9cd162402e8"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 18303184,
+              "sha256": "b78d91a01a74b361040bf30dab0a743bb0d8383936cbf23bd7f9e434ab9740da"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "boundworkersOpenV",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "final_count": 8535357,
+          "end_sha256": "c1610ef961b2b92026ed3dce235bca0a227a7d089cc974563c6ca19c42d14b13",
+          "trace": {
+            "ticks": 3600,
+            "controllers": 221534,
+            "unassigned": 216,
+            "sha256": "28693cfb38ac9742560bc6e5ef375cf06b3f97c9e2c7cf5f567a2b32c5496770"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 7,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 7,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "c09d9ccbb610e910f1699ed32ae5aef4a365f3214217859d84a2f9cd162402e8"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 18300387,
+              "sha256": "12bb833230b1e2aa5e46becfeacf690ac12abb1286e9060ed23926a556106b92"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "poolworkersOpenS",
+          "image": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+          "final_count": 8534398,
+          "end_sha256": "86e466b6b428b74bd463c381d10012f7475dea83b44b2a48c8c7c6beca72c3d3",
+          "trace": {
+            "ticks": 3600,
+            "controllers": 221474,
+            "unassigned": 216,
+            "sha256": "bc47a86c435971f37d374fbadcaf749ac327329e196ef32beb7335c389d149ed"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "c09d9ccbb610e910f1699ed32ae5aef4a365f3214217859d84a2f9cd162402e8"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 18316265,
+              "sha256": "92101755b5205ce632dd58380c1a991dcbae4936a686fe1666e562af6a8aaae8"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 17745,
+                "false": {
+                  "link_empty": 8656
+                }
+              },
+              "new": {
+                "pooled": 9607,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 27352,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 27352,
+                "false": {
+                  "buffers_empty": 27352
+                }
+              },
+              "enqueue": {
+                "pooled": 21329,
+                "false": {
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329
+                }
+              },
+              "clear": {
+                "pooled": 21329,
+                "false": {
+                  "type": 413672,
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329,
+                  "link_empty": 278
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 115750,
+                "false": {
+                  "link_empty": 64196
+                }
+              },
+              "new": {
+                "pooled": 25049,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 140799,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 140799,
+                "false": {
+                  "buffers_empty": 140799
+                }
+              },
+              "enqueue": {
+                "pooled": 134645,
+                "false": {
+                  "chain_empty": 120469,
+                  "buffers_empty": 134645
+                }
+              },
+              "clear": {
+                "pooled": 134645,
+                "false": {
+                  "type": 4089836,
+                  "chain_empty": 120469,
+                  "buffers_empty": 134645,
+                  "link_empty": 1349
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "poolworkersOpenT",
+          "image": "fd2736a7bc80c487b3a73e2194e207345c151e500e12663c4c5eefcedc14e046",
+          "final_count": 8534808,
+          "end_sha256": "f38e63c62f2d4553aba014751a9dc8b68d3902fde3ac18c7ab789bea9b5d9886",
+          "trace": {
+            "ticks": 3600,
+            "controllers": 221504,
+            "unassigned": 216,
+            "sha256": "ae5187c1457cb51c61b8696d1c01a9b9d190360b129859b78363330e41024f4b"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "c09d9ccbb610e910f1699ed32ae5aef4a365f3214217859d84a2f9cd162402e8"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 18315342,
+              "sha256": "2e9e4198949ff93ddf886253609d9ac8b0a8ffd7979bba5688aea701af0940b5"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 17739,
+                "false": {
+                  "link_empty": 8653
+                }
+              },
+              "new": {
+                "pooled": 9613,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 27352,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 27352,
+                "false": {
+                  "buffers_empty": 27352
+                }
+              },
+              "enqueue": {
+                "pooled": 21329,
+                "false": {
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329
+                }
+              },
+              "clear": {
+                "pooled": 21329,
+                "false": {
+                  "type": 413672,
+                  "chain_empty": 17384,
+                  "buffers_empty": 21329,
+                  "link_empty": 278
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 115483,
+                "false": {
+                  "link_empty": 64047
+                }
+              },
+              "new": {
+                "pooled": 25056,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 140539,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 140539,
+                "false": {
+                  "buffers_empty": 140539
+                }
+              },
+              "enqueue": {
+                "pooled": 134385,
+                "false": {
+                  "chain_empty": 120218,
+                  "buffers_empty": 134385
+                }
+              },
+              "clear": {
+                "pooled": 134385,
+                "false": {
+                  "type": 4089528,
+                  "chain_empty": 120218,
+                  "buffers_empty": 134385,
+                  "link_empty": 1350
+                }
+              }
+            }
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "OV",
+          "first_tick_difference": 234,
+          "difference": {
+            "day": 792023,
+            "tick": 4,
+            "global_counts": [
+              2471042,
+              2471042
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "OS",
+          "first_tick_difference": 234,
+          "difference": {
+            "day": 792023,
+            "tick": 4,
+            "global_counts": [
+              2471042,
+              2471042
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "OT",
+          "first_tick_difference": 234,
+          "difference": {
+            "day": 792023,
+            "tick": 4,
+            "global_counts": [
+              2471042,
+              2471042
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "VS",
+          "first_tick_difference": 244,
+          "difference": {
+            "day": 792024,
+            "tick": 4,
+            "global_counts": [
+              2488651,
+              2488651
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "VT",
+          "first_tick_difference": 234,
+          "difference": {
+            "day": 792023,
+            "tick": 4,
+            "global_counts": [
+              2471042,
+              2471042
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "ST",
+          "first_tick_difference": 234,
+          "difference": {
+            "day": 792023,
+            "tick": 4,
+            "global_counts": [
+              2471042,
+              2471042
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        }
+      ],
+      "same_counts": false,
+      "different_counter_groups": {
+        "at_load": {
+          "ST": [
+            "recycle",
+            "new"
+          ]
+        },
+        "at_end": {
+          "ST": [
+            "recycle",
+            "new",
+            "handoff",
+            "copied",
+            "enqueue",
+            "clear"
+          ]
+        }
+      }
+    },
+    {
+      "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+      "date": "2274.03.07",
+      "phase": 6,
+      "workers": true,
+      "runs": [
+        {
+          "name": "boundworkersLatestO",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "final_count": 1069316861,
+          "end_sha256": "de83deea688b2251185e9bc0129dfbadfa2ae5058a4ba41355d265b74d095710",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 218864,
+            "unassigned": 0,
+            "sha256": "63a1d24b0c3178989fc0a8b04fb80c007240a45ad39eeb558b4c8f09828dafeb"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 43823824,
+              "sha256": "f2e15c9b0cd7a98f99dec5b02090d6c0035d8f767035b05a59a23d71a8178c54"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "boundworkersLatestV",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "final_count": 1069416465,
+          "end_sha256": "78a15378fd33003f5b977a355c9bab7655f4ed59c0f8daeb639685eb9b32a673",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 218854,
+            "unassigned": 0,
+            "sha256": "9e374d821229945160a5f2ba2ddc647cbd3b235456fcc7c09492a7656e10b452"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 5120,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": true,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 1,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 5120,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": true,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 1,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 43836380,
+              "sha256": "14c844377ab4cb5f8a71d6f55cafdf09fabd6000135ef3aee14bdd123f1fbfa1"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "poolworkersLatestS",
+          "image": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+          "final_count": 1069318457,
+          "end_sha256": "53660cdb394859b13bb78552e8ac9e9ea3a4d5f461e833961ff537fe254f5cd4",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 218864,
+            "unassigned": 0,
+            "sha256": "3e4eabc2806d20506ea69c06fa82c05527d8c3af0b585a6e956f906495b37ade"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 43726533,
+              "sha256": "9cda6f16e1a0f33287125d384e63c21da104a4cfd9d5532091d3799d7bdbabca"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 150717,
+                "false": {
+                  "link_empty": 83614
+                }
+              },
+              "new": {
+                "pooled": 55758,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 206475,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 206475,
+                "false": {
+                  "buffers_empty": 206475
+                }
+              },
+              "enqueue": {
+                "pooled": 165773,
+                "false": {
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773
+                }
+              },
+              "clear": {
+                "pooled": 165773,
+                "false": {
+                  "type": 935288,
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773,
+                  "link_empty": 1425
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 2434066,
+                "false": {
+                  "link_empty": 1479503
+                }
+              },
+              "new": {
+                "pooled": 216102,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 2650168,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 2650168,
+                "false": {
+                  "buffers_empty": 2650168
+                }
+              },
+              "enqueue": {
+                "pooled": 2608256,
+                "false": {
+                  "chain_empty": 2449263,
+                  "buffers_empty": 2608256
+                }
+              },
+              "clear": {
+                "pooled": 2608256,
+                "false": {
+                  "type": 17359320,
+                  "chain_empty": 2449263,
+                  "buffers_empty": 2608256,
+                  "link_empty": 16344
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "poolworkersLatestT",
+          "image": "fd2736a7bc80c487b3a73e2194e207345c151e500e12663c4c5eefcedc14e046",
+          "final_count": 1069326318,
+          "end_sha256": "6134a951217e844ebff4a0f12587e5507d712189c521d6a3e9230c68e0d6e5d6",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 218864,
+            "unassigned": 0,
+            "sha256": "59c4d021d12d55c08d0d39096aba3e13b114fe850cd191ea991bbbab6c98dc8b"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 5120,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 5120,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 43791892,
+              "sha256": "de1eac92d28f332e404a1519ae7e6bfa763c504f6526cb07aefd9bc24c7b6cf5"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 150702,
+                "false": {
+                  "link_empty": 83564
+                }
+              },
+              "new": {
+                "pooled": 55773,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 206475,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 206475,
+                "false": {
+                  "buffers_empty": 206475
+                }
+              },
+              "enqueue": {
+                "pooled": 165773,
+                "false": {
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773
+                }
+              },
+              "clear": {
+                "pooled": 165773,
+                "false": {
+                  "type": 935288,
+                  "chain_empty": 150846,
+                  "buffers_empty": 165773,
+                  "link_empty": 1425
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 2427435,
+                "false": {
+                  "link_empty": 1475179
+                }
+              },
+              "new": {
+                "pooled": 216435,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 2643870,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 2643870,
+                "false": {
+                  "buffers_empty": 2643870
+                }
+              },
+              "enqueue": {
+                "pooled": 2602035,
+                "false": {
+                  "chain_empty": 2443459,
+                  "buffers_empty": 2602035
+                }
+              },
+              "clear": {
+                "pooled": 2602035,
+                "false": {
+                  "type": 17385928,
+                  "chain_empty": 2443459,
+                  "buffers_empty": 2602035,
+                  "link_empty": 16435
+                }
+              }
+            }
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "OV",
+          "first_tick_difference": 78,
+          "difference": {
+            "day": 818714,
+            "tick": 4,
+            "global_counts": [
+              1050505983,
+              1050505983
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "OS",
+          "first_tick_difference": 78,
+          "difference": {
+            "day": 818714,
+            "tick": 4,
+            "global_counts": [
+              1050505983,
+              1050505983
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "OT",
+          "first_tick_difference": 78,
+          "difference": {
+            "day": 818714,
+            "tick": 4,
+            "global_counts": [
+              1050505983,
+              1050505983
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "VS",
+          "first_tick_difference": 78,
+          "difference": {
+            "day": 818714,
+            "tick": 4,
+            "global_counts": [
+              1050505983,
+              1050505983
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "VT",
+          "first_tick_difference": 78,
+          "difference": {
+            "day": 818714,
+            "tick": 4,
+            "global_counts": [
+              1050505983,
+              1050505983
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "ST",
+          "first_tick_difference": 78,
+          "difference": {
+            "day": 818714,
+            "tick": 4,
+            "global_counts": [
+              1050505983,
+              1050505983
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        }
+      ],
+      "same_counts": false,
+      "different_counter_groups": {
+        "at_load": {
+          "ST": [
+            "recycle",
+            "new"
+          ]
+        },
+        "at_end": {
+          "ST": [
+            "recycle",
+            "new",
+            "handoff",
+            "copied",
+            "enqueue",
+            "clear"
+          ]
+        }
+      }
+    },
+    {
+      "input_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+      "date": "2310.03.25",
+      "phase": 6,
+      "workers": true,
+      "runs": [
+        {
+          "name": "boundworkersMidO",
+          "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+          "final_count": 670298041,
+          "end_sha256": "5c950592ffbe78e7049ec6468af88ba0d44250ef0ce8ce9dd70af0c04c8e080e",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 242832,
+            "unassigned": 0,
+            "sha256": "05175c9c0d45072100ab82f94f8b8a3ea5367dd52fa00422ca8c55c8da082ffd"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 67278588,
+              "sha256": "0be87ba61825591848baf97ae2c14ab2d49c9631dc8bb891ab076141ce0c35d9"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "boundworkersMidV",
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+          "final_count": 670535279,
+          "end_sha256": "45f10f9097dd9e945254bb9f572191138e0eee5a789a7358462f96791b9eb915",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 242852,
+            "unassigned": 0,
+            "sha256": "75ea97a41c79287985d9f16a6d168c4250bd3828a6123bffa264dae7df428ddf"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 8,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 8,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 67336667,
+              "sha256": "cb69b2cd5ac8bd354721276531b4436857b542543d5afe0aacb5c69e393e7c41"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+            }
+          },
+          "counters": null
+        },
+        {
+          "name": "poolworkersMidS",
+          "image": "5a30ca90727dc885b3453f59a6d4f59ae9169980209c53dd76c1fe45903b26e7",
+          "final_count": 670768404,
+          "end_sha256": "5f240749cd1ba25aabf0f69bd079efe443c921f098074057485b3eb2e3e4a30a",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 244002,
+            "unassigned": 0,
+            "sha256": "2d5ebf3493ca6b0606c9c97f88b52c1700a3b4a607b39f774709638815bf156c"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 67220104,
+              "sha256": "b367b59ac6d8f2b255bd8abef05300c0c9baa36afbcec2c52d4237e099bd5331"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 287835,
+                "false": {
+                  "link_empty": 188221
+                }
+              },
+              "new": {
+                "pooled": 117510,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 405345,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 405345,
+                "false": {
+                  "buffers_empty": 405345
+                }
+              },
+              "enqueue": {
+                "pooled": 326774,
+                "false": {
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774
+                }
+              },
+              "clear": {
+                "pooled": 326774,
+                "false": {
+                  "type": 1603724,
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774,
+                  "link_empty": 9751
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 10226141,
+                "false": {
+                  "link_empty": 6537654
+                }
+              },
+              "new": {
+                "pooled": 650728,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 10876869,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 10876869,
+                "false": {
+                  "buffers_empty": 10876869
+                }
+              },
+              "enqueue": {
+                "pooled": 10797938,
+                "false": {
+                  "chain_empty": 10168329,
+                  "buffers_empty": 10797938
+                }
+              },
+              "clear": {
+                "pooled": 10797938,
+                "false": {
+                  "type": 44944077,
+                  "chain_empty": 10168329,
+                  "buffers_empty": 10797938,
+                  "link_empty": 84361
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "poolworkersMidT",
+          "image": "fd2736a7bc80c487b3a73e2194e207345c151e500e12663c4c5eefcedc14e046",
+          "final_count": 670560159,
+          "end_sha256": "9a0137b2c20d3a1f16622c2798343fcb276d9a3e460f8001d3582c7cd94575c7",
+          "trace": {
+            "ticks": 3594,
+            "controllers": 243392,
+            "unassigned": 0,
+            "sha256": "3bc7a6703b28aa9bd07eb0e9eea43d715a75b4d552b18f921c28483210f523f5"
+          },
+          "fields": [
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+            },
+            {
+              "rows": 47443,
+              "capacity": 58320,
+              "nonzero_first_dword": 0,
+              "nonzero_header_high": 0,
+              "nonzero_flag_high": 0,
+              "last_pool_unobserved": false,
+              "aligned_pool_headers": 0,
+              "possible": {
+                "pool": 0,
+                "zero_category": 0,
+                "flag_pointer": 0,
+                "dispatch16": 0,
+                "dispatch64": 0,
+                "minimum_low": 0,
+                "minimum_pointer": 0,
+                "second_pointer": 0
+              },
+              "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627"
+            }
+          ],
+          "annual": {
+            "gamestate": {
+              "bytes": 68065376,
+              "sha256": "8a0d550f420d40b19be10f859a52ec8f2f0400512e5460e2baae1afe538f066e"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+            }
+          },
+          "counters": {
+            "at_load": {
+              "recycle": {
+                "pooled": 287734,
+                "false": {
+                  "link_empty": 188092
+                }
+              },
+              "new": {
+                "pooled": 117611,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 405345,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 405345,
+                "false": {
+                  "buffers_empty": 405345
+                }
+              },
+              "enqueue": {
+                "pooled": 326774,
+                "false": {
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774
+                }
+              },
+              "clear": {
+                "pooled": 326774,
+                "false": {
+                  "type": 1603724,
+                  "chain_empty": 292272,
+                  "buffers_empty": 326774,
+                  "link_empty": 9751
+                }
+              }
+            },
+            "at_end": {
+              "recycle": {
+                "pooled": 10725517,
+                "false": {
+                  "link_empty": 6845186
+                }
+              },
+              "new": {
+                "pooled": 655517,
+                "false": {}
+              },
+              "handoff": {
+                "pooled": 11381034,
+                "false": {}
+              },
+              "copied": {
+                "pooled": 11381034,
+                "false": {
+                  "buffers_empty": 11381034
+                }
+              },
+              "enqueue": {
+                "pooled": 11303281,
+                "false": {
+                  "chain_empty": 10633109,
+                  "buffers_empty": 11303281
+                }
+              },
+              "clear": {
+                "pooled": 11303281,
+                "false": {
+                  "type": 46065085,
+                  "chain_empty": 10633109,
+                  "buffers_empty": 11303281,
+                  "link_empty": 86607
+                }
+              }
+            }
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "OV",
+          "first_tick_difference": 8,
+          "difference": {
+            "day": 831685,
+            "tick": 4,
+            "global_counts": [
+              642688890,
+              642688890
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "OS",
+          "first_tick_difference": 28,
+          "difference": {
+            "day": 831687,
+            "tick": 4,
+            "global_counts": [
+              642841108,
+              642841108
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "OT",
+          "first_tick_difference": 28,
+          "difference": {
+            "day": 831687,
+            "tick": 4,
+            "global_counts": [
+              642841108,
+              642841108
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "VS",
+          "first_tick_difference": 8,
+          "difference": {
+            "day": 831685,
+            "tick": 4,
+            "global_counts": [
+              642688890,
+              642688890
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "VT",
+          "first_tick_difference": 8,
+          "difference": {
+            "day": 831685,
+            "tick": 4,
+            "global_counts": [
+              642688890,
+              642688890
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        },
+        {
+          "pair": "ST",
+          "first_tick_difference": 218,
+          "difference": {
+            "day": 831706,
+            "tick": 4,
+            "global_counts": [
+              644295373,
+              644295373
+            ],
+            "different_controller_ids": 0,
+            "same_order": true,
+            "changed_controllers": 1,
+            "changed_fields": {
+              "count": 1
+            },
+            "same_unassigned": true
+          },
+          "same_fields": true,
+          "same_annual": false
+        }
+      ],
+      "same_counts": false,
+      "different_counter_groups": {
+        "at_load": {
+          "ST": [
+            "recycle",
+            "new"
+          ]
+        },
+        "at_end": {
+          "ST": [
+            "recycle",
+            "new",
+            "handoff",
+            "copied",
+            "enqueue",
+            "clear"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,812 @@
+{
+  "comparisons": [
+    {
+      "names": [
+        "beliefOpenO",
+        "beliefOpenV"
+      ],
+      "images": [
+        "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+      ],
+      "date": "2200.01.01",
+      "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+      "trace": {
+        "ticks": 3600,
+        "controllers": 219384,
+        "sha256": "51c19a847e09b42a76b77ac8a1be483168ca8e0b3fedf41460cc45e53605e736",
+        "country_ids_without_controller": 216
+      },
+      "annual": {
+        "gamestate": {
+          "bytes": 17968856,
+          "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+        },
+        "meta": {
+          "bytes": 1028,
+          "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+        }
+      },
+      "autosaves": [
+        {
+          "autosave_2200.07.01": {
+            "gamestate": {
+              "bytes": 18862794,
+              "sha256": "cdf9417c1e6ea3dcdfbebfba03abe8d12f4f462274fd7dfb357ebb3737e2f2ae"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+            }
+          },
+          "autosave_2201.01.01": {
+            "gamestate": {
+              "bytes": 17968856,
+              "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          }
+        },
+        {
+          "autosave_2200.07.01": {
+            "gamestate": {
+              "bytes": 18862794,
+              "sha256": "cdf9417c1e6ea3dcdfbebfba03abe8d12f4f462274fd7dfb357ebb3737e2f2ae"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+            }
+          },
+          "autosave_2201.01.01": {
+            "gamestate": {
+              "bytes": 17968856,
+              "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          }
+        }
+      ],
+      "matching_autosaves": [
+        "autosave_2200.07.01",
+        "autosave_2201.01.01"
+      ],
+      "end_state_sha256": "9381673e8d6ed3f5aadbf324f15085611fdde441da16ac267bb7bbe709700ebd",
+      "path": [],
+      "advance": [],
+      "before": [
+        536871175,
+        536871175,
+        536871175
+      ],
+      "after": [
+        536871175,
+        536871175,
+        536871175
+      ],
+      "command_entered": false,
+      "cleared": false,
+      "count_before": 2058620,
+      "count_after": 2058620,
+      "field_hashes": [
+        "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7",
+        "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7"
+      ]
+    },
+    {
+      "names": [
+        "aliasOpenO",
+        "aliasOpenV"
+      ],
+      "images": [
+        "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+      ],
+      "date": "2200.01.01",
+      "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+      "trace": {
+        "ticks": 3600,
+        "controllers": 219384,
+        "sha256": "61e34551724c3dd75c19153162f0139ebf30bc1c39586e14aa72d551fd7d4ad1",
+        "country_ids_without_controller": 216
+      },
+      "annual": {
+        "gamestate": {
+          "bytes": 17980572,
+          "sha256": "5256f3168a8f1cd5a99888e2228fe8c0dff03cf20e9b18c99f5941f9417b9713"
+        },
+        "meta": {
+          "bytes": 1028,
+          "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+        }
+      },
+      "autosaves": [
+        {
+          "autosave_2200.07.01": {
+            "gamestate": {
+              "bytes": 18855107,
+              "sha256": "047478340bea20b6be69c3948748ec4b6823051a744975b70fb0399d3669f6c4"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+            }
+          },
+          "autosave_2201.01.01": {
+            "gamestate": {
+              "bytes": 17980572,
+              "sha256": "5256f3168a8f1cd5a99888e2228fe8c0dff03cf20e9b18c99f5941f9417b9713"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          }
+        },
+        {
+          "autosave_2200.07.01": {
+            "gamestate": {
+              "bytes": 18855107,
+              "sha256": "047478340bea20b6be69c3948748ec4b6823051a744975b70fb0399d3669f6c4"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+            }
+          },
+          "autosave_2201.01.01": {
+            "gamestate": {
+              "bytes": 17980572,
+              "sha256": "5256f3168a8f1cd5a99888e2228fe8c0dff03cf20e9b18c99f5941f9417b9713"
+            },
+            "meta": {
+              "bytes": 1028,
+              "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+            }
+          }
+        }
+      ],
+      "matching_autosaves": [
+        "autosave_2200.07.01",
+        "autosave_2201.01.01"
+      ],
+      "end_state_sha256": "d4fcd90537ba43d563f3f09852019f7fc315030661c78974ff865f22854dbec5",
+      "path": [
+        {
+          "kind": "command_entry",
+          "pc": "0x1dcd4a0",
+          "thread": 1,
+          "count": 47443,
+          "cap": 58320,
+          "stack": [
+            "0x1dcd4a0",
+            "0x35064f6",
+            "0x3483357",
+            "0x3454a04",
+            "0x3454de4",
+            "0xb822d5",
+            "0x2eb6208",
+            "0x2eb6992",
+            "0x97208a",
+            "0x968c87"
+          ],
+          "after_ticks": 0
+        },
+        {
+          "kind": "clear_entry",
+          "pc": "0xd50580",
+          "thread": 1,
+          "count": 47443,
+          "cap": 58320,
+          "words": [
+            536871175,
+            536871175,
+            536871175
+          ],
+          "stack": [
+            "0xd50580",
+            "0x1dcd94f",
+            "0x35064f6",
+            "0x3483357",
+            "0x3454a04",
+            "0x3454de4",
+            "0xb822d5",
+            "0x2eb6208",
+            "0x2eb6992",
+            "0x97208a",
+            "0x968c87"
+          ],
+          "after_ticks": 0
+        }
+      ],
+      "advance": [],
+      "before": [
+        536871175,
+        536871175,
+        536871175
+      ],
+      "after": [
+        536871171,
+        536871171,
+        536871171
+      ],
+      "command_entered": true,
+      "cleared": true,
+      "count_before": 2058620,
+      "count_after": 2058631,
+      "field_hashes": [
+        "4dc40a6d8513381a63d36ea32093bcf261eed762ce5b44b34dc6e1d7da39acb7",
+        "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+      ]
+    },
+    {
+      "names": [
+        "aliasLatestO",
+        "aliasLatestV"
+      ],
+      "images": [
+        "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+      ],
+      "date": "2274.03.07",
+      "input_sha256": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+      "trace": {
+        "ticks": 3594,
+        "controllers": 218864,
+        "sha256": "f25133069e86068b957cfb74766bb3327dd73bd2718ed5e9859c397eb683a7bc"
+      },
+      "annual": {
+        "gamestate": {
+          "bytes": 43443729,
+          "sha256": "deb2256cbe59c8d6fe63cff3f6be74142c9d54baae5f90d573fd0caf05f3b79d"
+        },
+        "meta": {
+          "bytes": 1059,
+          "sha256": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+        }
+      },
+      "autosaves": [
+        {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44774052,
+              "sha256": "7445903dcaaf2bcff8ad7b352e8a36d6e32dea4d3050ade79f67ed2c867cfaac"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43562427,
+              "sha256": "19e25450c0f8b787e51efd2b158295a86ba26eb20c3d6f08699fc21637133dce"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          }
+        },
+        {
+          "autosave_2274.07.01": {
+            "gamestate": {
+              "bytes": 44774052,
+              "sha256": "7445903dcaaf2bcff8ad7b352e8a36d6e32dea4d3050ade79f67ed2c867cfaac"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+            }
+          },
+          "autosave_2275.01.01": {
+            "gamestate": {
+              "bytes": 43562427,
+              "sha256": "19e25450c0f8b787e51efd2b158295a86ba26eb20c3d6f08699fc21637133dce"
+            },
+            "meta": {
+              "bytes": 1059,
+              "sha256": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+            }
+          }
+        }
+      ],
+      "matching_autosaves": [
+        "autosave_2274.07.01",
+        "autosave_2275.01.01"
+      ],
+      "end_state_sha256": "0ed572e911c980c71e95b4605cd7ad9da49a05ddd951508f7fcfbf6dff9eca3b",
+      "path": [
+        {
+          "kind": "command_entry",
+          "pc": "0x1dcd4a0",
+          "thread": 1,
+          "count": 47443,
+          "cap": 58320,
+          "stack": [
+            "0x1dcd4a0",
+            "0x35064f6",
+            "0x3483357",
+            "0x3454a04",
+            "0x3454de4",
+            "0xb822d5",
+            "0x2eb6208",
+            "0x2eb6992",
+            "0x97208a",
+            "0x968c87"
+          ],
+          "after_ticks": 0
+        }
+      ],
+      "advance": [],
+      "before": [
+        536871171,
+        536871171,
+        536871171
+      ],
+      "after": [
+        536871171,
+        536871171,
+        536871171
+      ],
+      "command_entered": true,
+      "cleared": false,
+      "count_before": 1050092464,
+      "count_after": 1050092465,
+      "field_hashes": [
+        "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c",
+        "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+      ]
+    },
+    {
+      "names": [
+        "aliasMidO",
+        "aliasMidV"
+      ],
+      "images": [
+        "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+      ],
+      "date": "2310.03.25",
+      "input_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+      "trace": {
+        "ticks": 3594,
+        "controllers": 243382,
+        "sha256": "7b61487c12189cfcb3e68b50a03a2814cab26ccf6d8fdbcc359114f60c3bd4dd"
+      },
+      "annual": {
+        "gamestate": {
+          "bytes": 66372042,
+          "sha256": "8b96774b8a35a2ca5066b7320fdd6a7aec279fed64bb18f9fbddb666c18c8a63"
+        },
+        "meta": {
+          "bytes": 1048,
+          "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+        }
+      },
+      "autosaves": [
+        {
+          "autosave_2310.07.01": {
+            "gamestate": {
+              "bytes": 66799606,
+              "sha256": "0abf46881dcdc9c78e77542b29a050441b11378e8368cac13e5c191bbf3c8c4e"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+            }
+          },
+          "autosave_2311.01.01": {
+            "gamestate": {
+              "bytes": 66688054,
+              "sha256": "643e821dc104d7f768475ac50bc6cf39748a6417d694ec91dfc8cbee2a1e24dc"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+            }
+          }
+        },
+        {
+          "autosave_2310.07.01": {
+            "gamestate": {
+              "bytes": 66799606,
+              "sha256": "0abf46881dcdc9c78e77542b29a050441b11378e8368cac13e5c191bbf3c8c4e"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+            }
+          },
+          "autosave_2311.01.01": {
+            "gamestate": {
+              "bytes": 66688054,
+              "sha256": "643e821dc104d7f768475ac50bc6cf39748a6417d694ec91dfc8cbee2a1e24dc"
+            },
+            "meta": {
+              "bytes": 1048,
+              "sha256": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+            }
+          }
+        }
+      ],
+      "matching_autosaves": [
+        "autosave_2310.07.01",
+        "autosave_2311.01.01"
+      ],
+      "end_state_sha256": "8756d65888b5d9e3dfeef9980f09e7826a29110ecde6100f35e2c6096f16ffa1",
+      "path": [
+        {
+          "kind": "command_entry",
+          "pc": "0x1dcd4a0",
+          "thread": 1,
+          "count": 47443,
+          "cap": 58320,
+          "stack": [
+            "0x1dcd4a0",
+            "0x35064f6",
+            "0x3483357",
+            "0x3454a04",
+            "0x3454de4",
+            "0xb822d5",
+            "0x2eb6208",
+            "0x2eb6992",
+            "0x97208a",
+            "0x968c87"
+          ],
+          "after_ticks": 0
+        }
+      ],
+      "advance": [
+        {
+          "kind": "clear_entry",
+          "pc": "0xd50580",
+          "thread": 1,
+          "count": 47443,
+          "cap": 58320,
+          "words": [
+            536871171,
+            536871171,
+            536871171
+          ],
+          "stack": [
+            "0xd50580",
+            "0x2a001c6",
+            "0x163feb1",
+            "0x163ff6c",
+            "0x163feb1",
+            "0x163ff6c",
+            "0x163feb1",
+            "0x1641b5f",
+            "0x10b09ba",
+            "0x10ae230",
+            "0x155ce4a",
+            "0x11d1373",
+            "0x1494571",
+            "0xba58ff",
+            "0xb99c63",
+            "0x2f08547",
+            "0x2f07670",
+            "0x9fe6ad",
+            "0x9fe569",
+            "0xb81a5c",
+            "0x2eb6208",
+            "0x2eb6992",
+            "0x97208a",
+            "0x968c87"
+          ],
+          "after_ticks": 1864
+        },
+        {
+          "kind": "clear_entry",
+          "pc": "0xd4f4f6",
+          "thread": 1,
+          "count": 47443,
+          "cap": 58320,
+          "words": [
+            536871171,
+            536871171,
+            536871171
+          ],
+          "stack": [
+            "0xd4f4f6",
+            "0xd4d8ce",
+            "0xd4d569",
+            "0x149427e",
+            "0xba58ff",
+            "0xb99c63",
+            "0x2f08547",
+            "0x2f07670",
+            "0x9fe6ad",
+            "0x9fe569",
+            "0xb81a5c",
+            "0x2eb6208",
+            "0x2eb6992",
+            "0x97208a",
+            "0x968c87"
+          ],
+          "after_ticks": 2164
+        },
+        {
+          "kind": "clear_entry",
+          "pc": "0xd50580",
+          "thread": 1,
+          "count": 47443,
+          "cap": 58320,
+          "words": [
+            536871171,
+            536871171,
+            536871171
+          ],
+          "after_ticks": 2464
+        }
+      ],
+      "before": [
+        536871171,
+        536871171,
+        536871171
+      ],
+      "after": [
+        536871171,
+        536871171,
+        536871171
+      ],
+      "command_entered": true,
+      "cleared": false,
+      "count_before": 642627511,
+      "count_after": 642627514,
+      "field_hashes": [
+        "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c",
+        "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "pc": "0x968c82",
+      "resume": "0x968c87",
+      "caller": "0x968c50",
+      "observed": "0x96d780",
+      "kind": "direct",
+      "operand": "0x96d780"
+    },
+    {
+      "pc": "0x972085",
+      "resume": "0x97208a",
+      "caller": "0x96d780",
+      "observed": "0x2eb6960",
+      "kind": "direct",
+      "operand": "0x2eb6960"
+    },
+    {
+      "pc": "0x9fe564",
+      "resume": "0x9fe569",
+      "caller": "0x9fe560",
+      "observed": "0x9fe590",
+      "kind": "direct",
+      "operand": "0x9fe590"
+    },
+    {
+      "pc": "0x9fe6a8",
+      "resume": "0x9fe6ad",
+      "caller": "0x9fe590",
+      "observed": "0x2f07530",
+      "kind": "direct",
+      "operand": "0x2f07530"
+    },
+    {
+      "pc": "0xb81a57",
+      "resume": "0xb81a5c",
+      "caller": "0xb81a30",
+      "observed": "0x9fe560",
+      "kind": "direct",
+      "operand": "0x9fe560"
+    },
+    {
+      "pc": "0xb822d0",
+      "resume": "0xb822d5",
+      "caller": "0xb81a30",
+      "observed": "0x3454dd0",
+      "kind": "direct_after_two_jumps",
+      "operand": "0x344f7a0"
+    },
+    {
+      "pc": "0xb99c5e",
+      "resume": "0xb99c63",
+      "caller": "0xb99610",
+      "observed": "0xb9c3f0",
+      "kind": "direct",
+      "operand": "0xb9c3f0"
+    },
+    {
+      "pc": "0xba58fa",
+      "resume": "0xba58ff",
+      "caller": "0xb9c3f0",
+      "observed": "0x1493950",
+      "kind": "direct",
+      "operand": "0x1493950"
+    },
+    {
+      "pc": "0xd4d564",
+      "resume": "0xd4d569",
+      "caller": "0xd4d560",
+      "observed": "0xd4d5a0",
+      "kind": "direct",
+      "operand": "0xd4d5a0"
+    },
+    {
+      "pc": "0xd4d8c9",
+      "resume": "0xd4d8ce",
+      "caller": "0xd4d5a0",
+      "observed": "0xd4f320",
+      "kind": "direct",
+      "operand": "0xd4f320"
+    },
+    {
+      "pc": "0x10ae22b",
+      "resume": "0x10ae230",
+      "caller": "0x10ade60",
+      "observed": "0x10b0880",
+      "kind": "direct",
+      "operand": "0x10b0880"
+    },
+    {
+      "pc": "0x10b09b5",
+      "resume": "0x10b09ba",
+      "caller": "0x10b0880",
+      "observed": "0x1641b50",
+      "kind": "direct_after_adjustment",
+      "operand": "0x10b7080"
+    },
+    {
+      "pc": "0x11d136e",
+      "resume": "0x11d1373",
+      "caller": "0x11d0170",
+      "observed": "0x155cb00",
+      "kind": "direct",
+      "operand": "0x155cb00"
+    },
+    {
+      "pc": "0x149427b",
+      "resume": "0x149427e",
+      "caller": "0x1493950",
+      "observed": "0xd4d560",
+      "kind": "indirect",
+      "operand": "qword ptr [rax + 0x60]"
+    },
+    {
+      "pc": "0x149456c",
+      "resume": "0x1494571",
+      "caller": "0x1493950",
+      "observed": "0x11d0170",
+      "kind": "direct",
+      "operand": "0x11d0170"
+    },
+    {
+      "pc": "0x155ce45",
+      "resume": "0x155ce4a",
+      "caller": "0x155cb00",
+      "observed": "0x10ade60",
+      "kind": "direct",
+      "operand": "0x10ade60"
+    },
+    {
+      "pc": "0x163feae",
+      "resume": "0x163feb1",
+      "caller": "0x163fe40",
+      "observed": "0x163ff10",
+      "kind": "indirect",
+      "operand": "qword ptr [rax + 0x60]"
+    },
+    {
+      "pc": "0x163feae",
+      "resume": "0x163feb1",
+      "caller": "0x163fe40",
+      "observed": "0x2a000a0",
+      "kind": "indirect",
+      "operand": "qword ptr [rax + 0x60]"
+    },
+    {
+      "pc": "0x163ff69",
+      "resume": "0x163ff6c",
+      "caller": "0x163ff10",
+      "observed": "0x163fe40",
+      "kind": "indirect",
+      "operand": "qword ptr [rax + 0x58]"
+    },
+    {
+      "pc": "0x1641b5a",
+      "resume": "0x1641b5f",
+      "caller": "0x1641b50",
+      "observed": "0x163fe40",
+      "kind": "direct",
+      "operand": "0x163fe40"
+    },
+    {
+      "pc": "0x1dcd94a",
+      "resume": "0x1dcd94f",
+      "caller": "0x1dcd4a0",
+      "observed": "0xd50390",
+      "kind": "direct",
+      "operand": "0xd50390"
+    },
+    {
+      "pc": "0x2a001c1",
+      "resume": "0x2a001c6",
+      "caller": "0x2a000a0",
+      "observed": "0xd50390",
+      "kind": "direct",
+      "operand": "0xd50390"
+    },
+    {
+      "pc": "0x2eb6205",
+      "resume": "0x2eb6208",
+      "caller": "0x2eb6090",
+      "observed": "0xb81a30",
+      "kind": "indirect",
+      "operand": "qword ptr [rax + 0x60]"
+    },
+    {
+      "pc": "0x2eb698d",
+      "resume": "0x2eb6992",
+      "caller": "0x2eb6960",
+      "observed": "0x2eb6090",
+      "kind": "direct",
+      "operand": "0x2eb6090"
+    },
+    {
+      "pc": "0x2f0766b",
+      "resume": "0x2f07670",
+      "caller": "0x2f07530",
+      "observed": "0x2f07f20",
+      "kind": "direct",
+      "operand": "0x2f07f20"
+    },
+    {
+      "pc": "0x2f08544",
+      "resume": "0x2f08547",
+      "caller": "0x2f07f20",
+      "observed": "0xb99610",
+      "kind": "indirect",
+      "operand": "qword ptr [rax + 0x50]"
+    },
+    {
+      "pc": "0x34549ff",
+      "resume": "0x3454a04",
+      "caller": "0x3454870",
+      "observed": "0x3482ed0",
+      "kind": "direct",
+      "operand": "0x3482ed0"
+    },
+    {
+      "pc": "0x3454ddf",
+      "resume": "0x3454de4",
+      "caller": "0x3454dd0",
+      "observed": "0x3454870",
+      "kind": "direct",
+      "operand": "0x3454870"
+    },
+    {
+      "pc": "0x3483355",
+      "resume": "0x3483357",
+      "caller": "0x3482ed0",
+      "observed": "0x35064f0",
+      "kind": "indirect",
+      "operand": "qword ptr [rax]"
+    },
+    {
+      "pc": "0x35064f4",
+      "resume": "0x35064f6",
+      "caller": "0x35064f0",
+      "observed": "0x1dcd4a0",
+      "kind": "indirect",
+      "operand": "rdx"
+    }
+  ]
+}

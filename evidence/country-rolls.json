@@ -1,0 +1,410 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  ],
+  "proof": {
+    "date_truncation": "unsat",
+    "different_decisions_iff": "unsat",
+    "observed_pair": "unsat",
+    "one_ordinary_day": "unsat",
+    "weekly_window": "unsat",
+    "strict_equality_control": "sat",
+    "countdown_induction": "unsat",
+    "initial_zero_callback": "sat"
+  },
+  "cases": {
+    "controller_a": {
+      "inputs": [
+        63853392,
+        63856488,
+        180,
+        7,
+        [
+          17426790,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63852336,
+        "draw": 1380222309,
+        "remaining": 129,
+        "remainder": 129,
+        "ready": false,
+        "after": 17426791,
+        "stream": 16777225,
+        "next_i31": 1551114039
+      }
+    },
+    "controller_b": {
+      "inputs": [
+        63853392,
+        63856488,
+        180,
+        7,
+        [
+          17426789,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63852336,
+        "draw": 1982070670,
+        "remaining": 129,
+        "remainder": 130,
+        "ready": true,
+        "after": 17426790,
+        "stream": 16777225,
+        "next_i31": 1380222309
+      }
+    },
+    "week_a": {
+      "inputs": [
+        63854184,
+        63857280,
+        180,
+        7,
+        [
+          17256561,
+          16777221
+        ]
+      ],
+      "result": {
+        "first": 63853128,
+        "draw": 1519053577,
+        "remaining": 129,
+        "remainder": 97,
+        "ready": false,
+        "after": 17256562,
+        "stream": 16777221,
+        "next_i31": 1654073389
+      }
+    },
+    "week_b": {
+      "inputs": [
+        63854184,
+        63857280,
+        180,
+        7,
+        [
+          17256555,
+          16777221
+        ]
+      ],
+      "result": {
+        "first": 63853128,
+        "draw": 337051970,
+        "remaining": 129,
+        "remainder": 170,
+        "ready": true,
+        "after": 17256556,
+        "stream": 16777221,
+        "next_i31": 893266714
+      }
+    },
+    "below": {
+      "inputs": [
+        63853392,
+        63856487,
+        180,
+        7,
+        [
+          17426790,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63852335,
+        "draw": 1380222309,
+        "remaining": 128,
+        "remainder": 129,
+        "ready": true,
+        "after": 17426791,
+        "stream": 16777225,
+        "next_i31": 1551114039
+      }
+    },
+    "above": {
+      "inputs": [
+        63853392,
+        63856512,
+        180,
+        7,
+        [
+          17426789,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63852360,
+        "draw": 1982070670,
+        "remaining": 130,
+        "remainder": 130,
+        "ready": false,
+        "after": 17426790,
+        "stream": 16777225,
+        "next_i31": 1380222309
+      }
+    },
+    "last_hour": {
+      "inputs": [
+        63853392,
+        63856511,
+        180,
+        7,
+        [
+          17426789,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63852359,
+        "draw": 1982070670,
+        "remaining": 129,
+        "remainder": 130,
+        "ready": true,
+        "after": 17426790,
+        "stream": 16777225,
+        "next_i31": 1380222309
+      }
+    },
+    "not_yet": {
+      "inputs": [
+        63853559,
+        63857712,
+        180,
+        7,
+        [
+          17426790,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63853560,
+        "draw": null,
+        "remaining": null,
+        "remainder": null,
+        "ready": false,
+        "after": 17426790,
+        "stream": 16777225,
+        "next_i31": 1380222309
+      }
+    },
+    "first_hour": {
+      "inputs": [
+        63853560,
+        63857712,
+        180,
+        7,
+        [
+          17426790,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63853560,
+        "draw": 1380222309,
+        "remaining": 173,
+        "remainder": 129,
+        "ready": false,
+        "after": 17426791,
+        "stream": 16777225,
+        "next_i31": 1551114039
+      }
+    },
+    "deadline": {
+      "inputs": [
+        63857712,
+        63857712,
+        180,
+        7,
+        [
+          17426789,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63853560,
+        "draw": null,
+        "remaining": null,
+        "remainder": null,
+        "ready": true,
+        "after": 17426789,
+        "stream": 16777225,
+        "next_i31": 1982070670
+      }
+    },
+    "past": {
+      "inputs": [
+        63857713,
+        63857712,
+        180,
+        7,
+        [
+          17426790,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63853560,
+        "draw": null,
+        "remaining": null,
+        "remainder": null,
+        "ready": true,
+        "after": 17426790,
+        "stream": 16777225,
+        "next_i31": 1380222309
+      }
+    },
+    "private_wrap": {
+      "inputs": [
+        63853392,
+        63853416,
+        180,
+        7,
+        [
+          4294967295,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63849264,
+        "draw": 2138924015,
+        "remaining": 1,
+        "remainder": 35,
+        "ready": true,
+        "after": 0,
+        "stream": 16777225,
+        "next_i31": 262040466
+      }
+    },
+    "zero_roll": {
+      "inputs": [
+        63853392,
+        63853415,
+        180,
+        7,
+        [
+          1554016238,
+          1587985055
+        ]
+      ],
+      "result": {
+        "first": 63849263,
+        "draw": 0,
+        "remaining": 0,
+        "remainder": 0,
+        "ready": false,
+        "after": 1554016239,
+        "stream": 1587985055,
+        "next_i31": 1472929195
+      }
+    },
+    "negative_duration": {
+      "inputs": [
+        63853392,
+        63853416,
+        -2,
+        -4,
+        [
+          17426790,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63853368,
+        "draw": 1380222309,
+        "remaining": 1,
+        "remainder": 1,
+        "ready": false,
+        "after": 17426791,
+        "stream": 16777225,
+        "next_i31": 1551114039
+      }
+    },
+    "zero_duration": {
+      "inputs": [
+        63853392,
+        63853416,
+        0,
+        -1,
+        [
+          17426790,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": 63853392,
+        "draw": 1380222309,
+        "remaining": 1,
+        "remainder": null,
+        "ready": null,
+        "after": 17426791,
+        "stream": 16777225,
+        "next_i31": 1551114039
+      }
+    },
+    "wrapped_diff": {
+      "inputs": [
+        -2147483648,
+        0,
+        268435456,
+        0,
+        [
+          17426790,
+          16777225
+        ]
+      ],
+      "result": {
+        "first": -2147483648,
+        "draw": 1380222309,
+        "remaining": -89478485,
+        "remainder": 38045029,
+        "ready": true,
+        "after": 17426791,
+        "stream": 16777225,
+        "next_i31": 1551114039
+      }
+    },
+    "instant": {
+      "inputs": [
+        63853392,
+        63856488,
+        180,
+        7,
+        [
+          17426790,
+          16777225
+        ],
+        true
+      ],
+      "result": {
+        "first": 63852336,
+        "draw": 1380222309,
+        "remaining": 129,
+        "remainder": 129,
+        "ready": false,
+        "after": 17426791,
+        "stream": 16777225,
+        "next_i31": 1551114039
+      },
+      "incoming": {
+        "first": 63852336,
+        "draw": null,
+        "remaining": null,
+        "remainder": null,
+        "ready": true,
+        "after": 17426790,
+        "stream": 16777225,
+        "next_i31": 1380222309
+      }
+    }
+  },
+  "routes": [
+    "function",
+    "incoming",
+    "other"
+  ],
+  "scope": "Only the timing comparison, entered with valid controller, proposal, clock and independent streams. Instant bypass only at incoming. The controlled dates and rules need not be script-reachable. No proof of unobserved callback results or acceptance scores."
+}

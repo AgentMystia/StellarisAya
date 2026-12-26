@@ -1,0 +1,204 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ],
+  "definitions": [
+    {
+      "index": 597,
+      "key": "ideological_push_mult",
+      "token": "0x471a",
+      "category": "0x50000"
+    },
+    {
+      "index": 598,
+      "key": "foreign_ideological_push_mult",
+      "token": "0x471b",
+      "category": "0x100"
+    },
+    {
+      "index": 599,
+      "key": "ideological_resistance_mult",
+      "token": "0x471d",
+      "category": "0x100"
+    }
+  ],
+  "opening": {
+    "parser_markers": [
+      44,
+      16,
+      10
+    ],
+    "before_first_clear": {
+      "load": [
+        133,
+        48,
+        0
+      ],
+      "command": [
+        2,
+        1,
+        0
+      ]
+    }
+  },
+  "static": {
+    "file_sha256": "3453ee2abf7f28a6853c2990fc3349e726a10795ee68d471cef8bdf2328c832f",
+    "slot": "0x78",
+    "name": "empire_size",
+    "callbacks": [
+      {
+        "size": 1,
+        "empty": [
+          "0x1457000"
+        ],
+        "injected": [
+          "0x1457000",
+          "0xa37d66"
+        ]
+      },
+      {
+        "size": 2,
+        "empty": [
+          "0x1457000"
+        ],
+        "injected": [
+          "0x1457000",
+          "0xa380f9"
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "file_sha256": "87f00ac6c51e4feac3660fd4561a18c4a19ee9008679eb81765fe70c1d59fc01",
+    "name": "diplo_stance_belligerent",
+    "selected_2274": 4
+  },
+  "controlled": {
+    "stock": [
+      {
+        "index": 597,
+        "amount": 5000,
+        "scale": 100000,
+        "visible_sha256": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+        "late_visible": false,
+        "writes": 1,
+        "repeat_before_visible": false,
+        "repeat_after_sha256": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+      },
+      {
+        "index": 597,
+        "amount": 5000,
+        "scale": 200000,
+        "visible_sha256": "abb4aad92d04b3394a71da0e171ab6efda02958621c627341387e6ce971a347f",
+        "late_visible": false,
+        "writes": 1,
+        "repeat_before_visible": false,
+        "repeat_after_sha256": "abb4aad92d04b3394a71da0e171ab6efda02958621c627341387e6ce971a347f"
+      },
+      {
+        "index": 598,
+        "amount": 5000,
+        "scale": 100000,
+        "visible_sha256": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+        "late_visible": false,
+        "writes": 1,
+        "repeat_before_visible": false,
+        "repeat_after_sha256": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+      },
+      {
+        "index": 598,
+        "amount": 5000,
+        "scale": 200000,
+        "visible_sha256": "465254e140b469d9343f7ba76ddcb58f55d4fc4f843309c1bd5cbbc99b0a9f6b",
+        "late_visible": false,
+        "writes": 1,
+        "repeat_before_visible": false,
+        "repeat_after_sha256": "465254e140b469d9343f7ba76ddcb58f55d4fc4f843309c1bd5cbbc99b0a9f6b"
+      },
+      {
+        "index": 599,
+        "amount": 5000,
+        "scale": 100000,
+        "visible_sha256": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+        "late_visible": false,
+        "writes": 1,
+        "repeat_before_visible": false,
+        "repeat_after_sha256": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+      },
+      {
+        "index": 599,
+        "amount": 5000,
+        "scale": 200000,
+        "visible_sha256": "43055569623d633d11c777b84925fc592a52b8d0a7b02f2d68a1a1eaea7571c9",
+        "late_visible": false,
+        "writes": 1,
+        "repeat_before_visible": false,
+        "repeat_after_sha256": "43055569623d633d11c777b84925fc592a52b8d0a7b02f2d68a1a1eaea7571c9"
+      }
+    ],
+    "v9": [
+      {
+        "index": 597,
+        "amount": 5000,
+        "scale": 100000,
+        "visible_sha256": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681",
+        "late_visible": true,
+        "writes": 0,
+        "repeat_before_visible": true,
+        "repeat_after_sha256": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+      },
+      {
+        "index": 597,
+        "amount": 5000,
+        "scale": 200000,
+        "visible_sha256": "abb4aad92d04b3394a71da0e171ab6efda02958621c627341387e6ce971a347f",
+        "late_visible": true,
+        "writes": 0,
+        "repeat_before_visible": true,
+        "repeat_after_sha256": "abb4aad92d04b3394a71da0e171ab6efda02958621c627341387e6ce971a347f"
+      },
+      {
+        "index": 598,
+        "amount": 5000,
+        "scale": 100000,
+        "visible_sha256": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505",
+        "late_visible": true,
+        "writes": 0,
+        "repeat_before_visible": true,
+        "repeat_after_sha256": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+      },
+      {
+        "index": 598,
+        "amount": 5000,
+        "scale": 200000,
+        "visible_sha256": "465254e140b469d9343f7ba76ddcb58f55d4fc4f843309c1bd5cbbc99b0a9f6b",
+        "late_visible": true,
+        "writes": 0,
+        "repeat_before_visible": true,
+        "repeat_after_sha256": "465254e140b469d9343f7ba76ddcb58f55d4fc4f843309c1bd5cbbc99b0a9f6b"
+      },
+      {
+        "index": 599,
+        "amount": 5000,
+        "scale": 100000,
+        "visible_sha256": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873",
+        "late_visible": true,
+        "writes": 0,
+        "repeat_before_visible": true,
+        "repeat_after_sha256": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+      },
+      {
+        "index": 599,
+        "amount": 5000,
+        "scale": 200000,
+        "visible_sha256": "43055569623d633d11c777b84925fc592a52b8d0a7b02f2d68a1a1eaea7571c9",
+        "late_visible": true,
+        "writes": 0,
+        "repeat_before_visible": true,
+        "repeat_after_sha256": "43055569623d633d11c777b84925fc592a52b8d0a7b02f2d68a1a1eaea7571c9"
+      }
+    ]
+  },
+  "scope": "Hardware observations use other launches than the registration and policy controls. Conditional model, native strings and row parser with substituted string storage, six libc calls and fixed-point input. No actual scheduling or active policy source inferred from these traces. Worker exclusion assumes an unmodified empty definition, normal named binding, the checked body type and no subsequent extra rows."
+}

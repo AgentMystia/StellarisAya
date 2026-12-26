@@ -1,0 +1,456 @@
+{
+ "2200.01.01": {
+  "images": {
+   "5b51bd079444614fe9f156b0048b9048fcfc7a9a71d082cbb56dd51cfc00ef7f": "C",
+   "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B"
+  },
+  "mode": "serialai",
+  "observer": {
+   "day_mod_30": 0,
+   "requested_ms": 125,
+   "runs": {
+    "stable252200original": {
+     "count": 12,
+     "log_sha256": "93a4ad9ad2121feb76f4a658c67697167c962030453d3d082914b461cb738f28",
+     "max_ns": 125073160,
+     "min_ns": 125052100
+    },
+    "stable252200v12u": {
+     "count": 12,
+     "log_sha256": "5492cbfd140a5b286a44a6c5d7cd3da29b058cba114dc0e2c092edc736596591",
+     "max_ns": 125076776,
+     "min_ns": 125045948
+    }
+   },
+   "tick": 1
+  },
+  "pairs": [
+   {
+    "annual_differences": {},
+    "autosave_differences": [],
+    "control_differences": [],
+    "controls_match": true,
+    "game_log_match": true,
+    "observations_equal": true,
+    "order": "BC",
+    "synchronous": {
+     "ai_changes": 0,
+     "first": null,
+     "global_changes": 0,
+     "ticks": 3600
+    },
+    "tags": [
+     "stable252200original",
+     "stable252200v12u"
+    ],
+    "visible_differences": []
+   }
+  ],
+  "runs": [
+   {
+    "ai": "ec054c6409a001b3ddc840ad618ced5f9fbc6000dd271b72e9a444b105ed94e2",
+    "autosaves": 2,
+    "controller_records": 221504,
+    "controllers": 61,
+    "counter": 8534975,
+    "effects": 0,
+    "effects_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "end": "2201.01.01",
+    "errors_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+    "game": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a",
+    "history": "39d0eb1e882c45f11dbdba01ea0e2d26177d41b08cbfe17ef5d10c1ada3a967c",
+    "inputs": 0,
+    "log_sha256": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+    "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+    "paused": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+    "role": "B",
+    "selections": 0,
+    "tag": "stable252200original",
+    "ticks_sha256": "0a5126b8ca649ad75c15b967df507d64fe4309cea375f730eafdbb63d8ad4bdf",
+    "unattached_ids": 216
+   },
+   {
+    "ai": "ec054c6409a001b3ddc840ad618ced5f9fbc6000dd271b72e9a444b105ed94e2",
+    "autosaves": 2,
+    "controller_records": 221504,
+    "controllers": 61,
+    "counter": 8534975,
+    "effects": 0,
+    "effects_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "end": "2201.01.01",
+    "errors_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+    "game": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a",
+    "history": "39d0eb1e882c45f11dbdba01ea0e2d26177d41b08cbfe17ef5d10c1ada3a967c",
+    "inputs": 0,
+    "log_sha256": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+    "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+    "paused": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+    "role": "C",
+    "selections": 0,
+    "tag": "stable252200v12u",
+    "ticks_sha256": "0a5126b8ca649ad75c15b967df507d64fe4309cea375f730eafdbb63d8ad4bdf",
+    "unattached_ids": 216
+   }
+  ],
+  "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+  "settings": {
+   "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+   "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+   "settings.txt": "09bb06179f750360f3508da3a4d0ffcd36f0b53d3a22d47b1014b7c441fc0bb2"
+  },
+  "start": {
+   "count": 2058620,
+   "date": "2200.01.01",
+   "day": 792000,
+   "seed": 1898371333,
+   "tick": 0
+  },
+  "start_sha256": "42dc08ad828dcc2312bd91d3a9bff57bc70fa75dfaa501baef116664787d655b"
+ },
+ "2274.03.07": {
+  "images": {
+   "5b51bd079444614fe9f156b0048b9048fcfc7a9a71d082cbb56dd51cfc00ef7f": "C",
+   "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B"
+  },
+  "mode": "serialai",
+  "observer": {
+   "day_mod_30": 0,
+   "requested_ms": 125,
+   "runs": {
+    "stable252274original": {
+     "count": 12,
+     "log_sha256": "2acb3b7c076191dff9ca42ee19ac5ca38ab1d62e005c4433933617817f1bed49",
+     "max_ns": 125075034,
+     "min_ns": 125064222
+    },
+    "stable252274v12u": {
+     "count": 12,
+     "log_sha256": "173bfad7879929a026c03b4422ee475241b09b00a7d34f20bab9d7e7e3664d27",
+     "max_ns": 125075171,
+     "min_ns": 125063428
+    }
+   },
+   "tick": 1
+  },
+  "pairs": [
+   {
+    "annual_differences": {},
+    "autosave_differences": [],
+    "control_differences": [],
+    "controls_match": true,
+    "game_log_match": true,
+    "observations_equal": true,
+    "order": "BC",
+    "synchronous": {
+     "ai_changes": 0,
+     "first": null,
+     "global_changes": 0,
+     "ticks": 3594
+    },
+    "tags": [
+     "stable252274original",
+     "stable252274v12u"
+    ],
+    "visible_differences": []
+   }
+  ],
+  "runs": [
+   {
+    "ai": "67a418ac395360a312cd414b1bc3df8cef652809afc0c33e086a732100b2efea",
+    "autosaves": 2,
+    "controller_records": 218864,
+    "controllers": 60,
+    "counter": 1069321608,
+    "effects": 3,
+    "effects_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+    "end": "2275.03.07",
+    "errors_sha256": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+    "game": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+    "history": "399b5d139ba067df4a8fb666df71f6975a83e8418c37c43eec39f37dc798e4ad",
+    "inputs": 1,
+    "log_sha256": "837c33afb2e86abf1b750eb872039c6ada136a079faeec9adedc5ddc2d458673",
+    "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523",
+    "paused": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+    "role": "B",
+    "selections": 1,
+    "tag": "stable252274original",
+    "ticks_sha256": "5d89c00bd97bbd4088c438cfef5b7f1b1b797c7e0b5329ff0d2c79ecb1bee069",
+    "unattached_ids": 0
+   },
+   {
+    "ai": "67a418ac395360a312cd414b1bc3df8cef652809afc0c33e086a732100b2efea",
+    "autosaves": 2,
+    "controller_records": 218864,
+    "controllers": 60,
+    "counter": 1069321608,
+    "effects": 3,
+    "effects_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+    "end": "2275.03.07",
+    "errors_sha256": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+    "game": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+    "history": "399b5d139ba067df4a8fb666df71f6975a83e8418c37c43eec39f37dc798e4ad",
+    "inputs": 1,
+    "log_sha256": "837c33afb2e86abf1b750eb872039c6ada136a079faeec9adedc5ddc2d458673",
+    "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523",
+    "paused": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+    "role": "C",
+    "selections": 1,
+    "tag": "stable252274v12u",
+    "ticks_sha256": "5d89c00bd97bbd4088c438cfef5b7f1b1b797c7e0b5329ff0d2c79ecb1bee069",
+    "unattached_ids": 0
+   }
+  ],
+  "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+  "settings": {
+   "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+   "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+   "settings.txt": "09bb06179f750360f3508da3a4d0ffcd36f0b53d3a22d47b1014b7c441fc0bb2"
+  },
+  "start": {
+   "count": 1050092464,
+   "date": "2274.03.07",
+   "day": 818706,
+   "seed": 2043737909,
+   "tick": 6
+  },
+  "start_sha256": "e565727e8f72c8d638b59a4bbe5c831723eeec84e5b6662e7f47245211bcfea9"
+ },
+ "2310.03.25": {
+  "images": {
+   "5b51bd079444614fe9f156b0048b9048fcfc7a9a71d082cbb56dd51cfc00ef7f": "C",
+   "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B"
+  },
+  "mode": "serialai",
+  "observer": {
+   "day_mod_30": 0,
+   "requested_ms": 125,
+   "runs": {
+    "stable252310original": {
+     "count": 12,
+     "log_sha256": "4896ae6904b8ae3bab729b67fad825ae6ec3968d596a71d945f9cd1c8d9a5c58",
+     "max_ns": 125068329,
+     "min_ns": 125064341
+    },
+    "stable252310v12u": {
+     "count": 12,
+     "log_sha256": "e843cc2ffac68a4c4c595692ae4d6f003af18812f232be52623713aa39e75aa8",
+     "max_ns": 125080829,
+     "min_ns": 125021277
+    }
+   },
+   "tick": 1
+  },
+  "pairs": [
+   {
+    "annual_differences": {},
+    "autosave_differences": [],
+    "control_differences": [],
+    "controls_match": true,
+    "game_log_match": true,
+    "observations_equal": true,
+    "order": "BC",
+    "synchronous": {
+     "ai_changes": 0,
+     "first": null,
+     "global_changes": 0,
+     "ticks": 3594
+    },
+    "tags": [
+     "stable252310original",
+     "stable252310v12u"
+    ],
+    "visible_differences": []
+   }
+  ],
+  "runs": [
+   {
+    "ai": "77e801a494c870aca02f55a7ad09eb34386c480a9cee102884ff7826f775d2f8",
+    "autosaves": 2,
+    "controller_records": 243142,
+    "controllers": 68,
+    "counter": 670358565,
+    "effects": 5,
+    "effects_sha256": "34af685433aac93f7b4f3cc5d2b7e65781f0a5bb4a670a3b3e3a341f247a9507",
+    "end": "2311.03.25",
+    "errors_sha256": "0b98197af04baff0b7bc1fbab765cf485c47ee6bc6a21fa62bf4d0fdcee64a87",
+    "game": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f",
+    "history": "1edd3f903c19045dff772e49fdb49a2338fbf4a266b675d3d2ccc0df96c8aa12",
+    "inputs": 1,
+    "log_sha256": "95a277ca630a639f09c99443600dccb43c61a7fffcedca82180589ba7f656f33",
+    "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290",
+    "paused": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+    "role": "B",
+    "selections": 1,
+    "tag": "stable252310original",
+    "ticks_sha256": "a9e308be2f9277ca82d97fd838da47f30385f094245368c6dd324c1261ea28b6",
+    "unattached_ids": 0
+   },
+   {
+    "ai": "77e801a494c870aca02f55a7ad09eb34386c480a9cee102884ff7826f775d2f8",
+    "autosaves": 2,
+    "controller_records": 243142,
+    "controllers": 68,
+    "counter": 670358565,
+    "effects": 5,
+    "effects_sha256": "34af685433aac93f7b4f3cc5d2b7e65781f0a5bb4a670a3b3e3a341f247a9507",
+    "end": "2311.03.25",
+    "errors_sha256": "0b98197af04baff0b7bc1fbab765cf485c47ee6bc6a21fa62bf4d0fdcee64a87",
+    "game": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f",
+    "history": "1edd3f903c19045dff772e49fdb49a2338fbf4a266b675d3d2ccc0df96c8aa12",
+    "inputs": 1,
+    "log_sha256": "95a277ca630a639f09c99443600dccb43c61a7fffcedca82180589ba7f656f33",
+    "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290",
+    "paused": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+    "role": "C",
+    "selections": 1,
+    "tag": "stable252310v12u",
+    "ticks_sha256": "a9e308be2f9277ca82d97fd838da47f30385f094245368c6dd324c1261ea28b6",
+    "unattached_ids": 0
+   }
+  ],
+  "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+  "settings": {
+   "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+   "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+   "settings.txt": "09bb06179f750360f3508da3a4d0ffcd36f0b53d3a22d47b1014b7c441fc0bb2"
+  },
+  "start": {
+   "count": 642627511,
+   "date": "2310.03.25",
+   "day": 831684,
+   "seed": 1626943385,
+   "tick": 6
+  },
+  "start_sha256": "4460c4b4bff7d6120af2705a055c557d04072afd9cd2741d605840da9b58298a",
+  "trade_input": {
+   "calls": 53,
+   "fixture": "b31726348987631faf61949ce4bd1e6f47d963d6b0bbfee1a2679c0c59a10159",
+   "log": "0c1219af5ed1936ab7b56630c92ce2d228057fb931f9de707d1434e520ae4599",
+   "original_history": "1edd3f903c19045dff772e49fdb49a2338fbf4a266b675d3d2ccc0df96c8aa12",
+   "seconds": "d05f1808f4c23e740e17ed3a08f0325ed6b49c76af8838e3ada2a3e4ddb3d9b0",
+   "source": "wall25y2310"
+  }
+ },
+ "2320.03.25": {
+  "images": {
+   "5b51bd079444614fe9f156b0048b9048fcfc7a9a71d082cbb56dd51cfc00ef7f": "C",
+   "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B"
+  },
+  "mode": "serialai",
+  "observer": {
+   "day_mod_30": 0,
+   "requested_ms": 125,
+   "runs": {
+    "stable252320original": {
+     "count": 12,
+     "log_sha256": "b1680bf0588312cad6ac04f62f3ce41734d3483dca1ffec46d70d9b107c1bbc8",
+     "max_ns": 125073158,
+     "min_ns": 125062356
+    },
+    "stable252320v12u": {
+     "count": 12,
+     "log_sha256": "2bc4d8c2b3eb0876a0d7b1e105d5fc25256010e633a2b1ebc503a726afc0011c",
+     "max_ns": 125072387,
+     "min_ns": 125052596
+    }
+   },
+   "tick": 1
+  },
+  "pairs": [
+   {
+    "annual_differences": {},
+    "autosave_differences": [],
+    "control_differences": [],
+    "controls_match": true,
+    "game_log_match": true,
+    "observations_equal": true,
+    "order": "BC",
+    "synchronous": {
+     "ai_changes": 0,
+     "first": null,
+     "global_changes": 0,
+     "ticks": 3594
+    },
+    "tags": [
+     "stable252320original",
+     "stable252320v12u"
+    ],
+    "visible_differences": []
+   }
+  ],
+  "runs": [
+   {
+    "ai": "885c7ec39ef1380b7114faddd592ea073376712547b08dc674fce1d290e9bba5",
+    "autosaves": 2,
+    "controller_records": 248560,
+    "controllers": 68,
+    "counter": 972239057,
+    "effects": 1,
+    "effects_sha256": "59c5a654b86666f4c499f4eb6cb4795f60725d5dafc60ce2b66f426a30343458",
+    "enclave": {
+     "muutagans_destroyed": null
+    },
+    "end": "2321.03.25",
+    "errors_sha256": "8058717480094a2a991eb82f75c08571d9bcc9356c85c6b4bcdce3abd6810aae",
+    "game": "c61dcb0f601c701ed095e00344dcf8a3be67996a61b84aeb98206e8d4f1b5ff3",
+    "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+    "inputs": 0,
+    "log_sha256": "2c7782245dcbe0d8a09a4c5bd52ed87cef2b370ce9f18fddd69632ac8c51b41b",
+    "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11",
+    "paused": "ba842c7838cf505676ca7aeb0f2a599515b877f9c09a0dfe59b4f31924ae4516",
+    "role": "B",
+    "selections": 0,
+    "tag": "stable252320original",
+    "ticks_sha256": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+    "unattached_ids": 0
+   },
+   {
+    "ai": "885c7ec39ef1380b7114faddd592ea073376712547b08dc674fce1d290e9bba5",
+    "autosaves": 2,
+    "controller_records": 248560,
+    "controllers": 68,
+    "counter": 972239057,
+    "effects": 1,
+    "effects_sha256": "59c5a654b86666f4c499f4eb6cb4795f60725d5dafc60ce2b66f426a30343458",
+    "enclave": {
+     "muutagans_destroyed": null
+    },
+    "end": "2321.03.25",
+    "errors_sha256": "8058717480094a2a991eb82f75c08571d9bcc9356c85c6b4bcdce3abd6810aae",
+    "game": "c61dcb0f601c701ed095e00344dcf8a3be67996a61b84aeb98206e8d4f1b5ff3",
+    "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+    "inputs": 0,
+    "log_sha256": "2c7782245dcbe0d8a09a4c5bd52ed87cef2b370ce9f18fddd69632ac8c51b41b",
+    "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11",
+    "paused": "ba842c7838cf505676ca7aeb0f2a599515b877f9c09a0dfe59b4f31924ae4516",
+    "role": "C",
+    "selections": 0,
+    "tag": "stable252320v12u",
+    "ticks_sha256": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+    "unattached_ids": 0
+   }
+  ],
+  "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+  "settings": {
+   "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+   "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+   "settings.txt": "09bb06179f750360f3508da3a4d0ffcd36f0b53d3a22d47b1014b7c441fc0bb2"
+  },
+  "start": {
+   "count": 939858769,
+   "date": "2320.03.25",
+   "day": 835284,
+   "seed": 1626943385,
+   "tick": 6
+  },
+  "start_sha256": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48"
+ }
+}

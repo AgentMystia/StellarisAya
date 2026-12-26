@@ -1,0 +1,200 @@
+[
+  {
+    "date": "2200.01.01",
+    "first_difference": 234,
+    "comparisons": [
+      {
+        "name": "writerOpenO0",
+        "tick_sha256": "31daf701154253aa7e04e587da19a366d89e1e8ab63cafa55a37168852f41c68",
+        "common_ticks": 244,
+        "includes_first_difference": true
+      },
+      {
+        "name": "writerOpenO1",
+        "tick_sha256": "cac17577379385d3dc0fa0073ad76e72e25b02d1ee948c6e3b6bc5e15015d557",
+        "common_ticks": 234,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerOpenO2",
+        "tick_sha256": "2b7abff078db50d8164f3cd372ed98d591e5da969a75115f30d44c0e1270c129",
+        "common_ticks": 244,
+        "includes_first_difference": true
+      },
+      {
+        "name": "writerOpenO3",
+        "tick_sha256": "0268e56aadc19a1d4067053cc6a5af68a4711f611435d8b292451b689c78a21e",
+        "common_ticks": 244,
+        "includes_first_difference": true
+      },
+      {
+        "name": "writerOpenO4",
+        "tick_sha256": "9d664b126f0ba9e9dbcd9cca9b064b828fcc407a0925fbfd7bdcd8d077fc59c1",
+        "common_ticks": 234,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerOpenO5",
+        "tick_sha256": "89cb84c3a4ffbaa425c81dcd2a5035ee1477c3b5482bbe6206720f69cf450f1a",
+        "common_ticks": 244,
+        "includes_first_difference": true
+      },
+      {
+        "name": "writerOpenO6",
+        "tick_sha256": "770c67a5db2875c68ad822c12513a61988bea82bd5c7518ddf9bb9757943e752",
+        "common_ticks": 244,
+        "includes_first_difference": true
+      },
+      {
+        "name": "registryOpenO",
+        "tick_sha256": "9fa8a10f767d0e31c7be28efbcfe534be10a34e8bb88e0900ddad441ce6bdd16",
+        "common_ticks": 234,
+        "includes_first_difference": false
+      },
+      {
+        "name": "registryOpen1O",
+        "tick_sha256": "c436fef22d345a14447d3e2a6683764d230c07f2a12d0f62f84093eb3af13be9",
+        "common_ticks": 244,
+        "includes_first_difference": true
+      },
+      {
+        "name": "registryOpen2O",
+        "tick_sha256": "372477a0a269f04784eebd949219474cddfdb14366b6a58812532ea3f8876b7b",
+        "common_ticks": 114,
+        "includes_first_difference": false
+      }
+    ]
+  },
+  {
+    "date": "2274.03.07",
+    "first_difference": 78,
+    "comparisons": [
+      {
+        "name": "writerLatestO0",
+        "tick_sha256": "4363a3db22a0db33fd7374f849eab2bdf106139511cff347ed41448a3d09ca4b",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerLatestO1",
+        "tick_sha256": "66f381469d865cf99d2540746e0c99de060a9553976ec801fd0dbef96bf8794d",
+        "common_ticks": 78,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerLatestO2",
+        "tick_sha256": "a405ff7a8d657b9a3e5e0ad70bd33be20d5ee0d9a95f17560eb29c17b3dc9a05",
+        "common_ticks": 78,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerLatestO3",
+        "tick_sha256": "24471695d310fdb91b6b11b24bd60794c3de0d5de4400b2a75b414529e129f85",
+        "common_ticks": 78,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerLatestO4",
+        "tick_sha256": "d0add11bacd92c5518465e52470d16ba6e4afb8c465b8679860aa8e6c18fc746",
+        "common_ticks": 28,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerLatestO5",
+        "tick_sha256": "f58fcd54ae4f89c1e5fa4797a43e7902b95f0106fe0943dcc3fb2647b81d23b0",
+        "common_ticks": 178,
+        "includes_first_difference": true
+      },
+      {
+        "name": "writerLatestO6",
+        "tick_sha256": "18926db4375be8391f55d95632cde73f9fc38cf719a5fba783c0bbd09fe29a3e",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "registryLatestO",
+        "tick_sha256": "ba7eb17cdd806a7dfab2d892e250f8c5f6a5afedd8ecdad64a6e235dffa5a1d5",
+        "common_ticks": 78,
+        "includes_first_difference": false
+      },
+      {
+        "name": "registryLatest1O",
+        "tick_sha256": "ef67e711cf8f90443a6594a217e6d05a9674f22bdc50b4791a5e7af7d9ece56d",
+        "common_ticks": 28,
+        "includes_first_difference": false
+      },
+      {
+        "name": "registryLatest2O",
+        "tick_sha256": "da864a0b86d529f6b1f765417705daa135ab0fadc7b1249a8b7aff65fa9e6b56",
+        "common_ticks": 78,
+        "includes_first_difference": false
+      }
+    ]
+  },
+  {
+    "date": "2310.03.25",
+    "first_difference": 8,
+    "comparisons": [
+      {
+        "name": "writerMidO0",
+        "tick_sha256": "dc47814086cdf30cb23034e759841bf5f873e84e73ef7d6233ac492c2c1a5af3",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerMidO1",
+        "tick_sha256": "5d1b96593bff2361a9b232be7e8733322ca0e929e763343b692869591957384a",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerMidO2",
+        "tick_sha256": "9afe8fa84a62455e3c0ecc2855dcac84dd877c44d484470b0bea292ec2180a2c",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerMidO3",
+        "tick_sha256": "11afe2f736b7da494319960fe17b0c1c80c1a7e0a2dc30641da74d3fd8748429",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerMidO4",
+        "tick_sha256": "ab3dc46c611973956c103685cc0a667ca37667cb23abba080c307e2aca8cc46c",
+        "common_ticks": 28,
+        "includes_first_difference": true
+      },
+      {
+        "name": "writerMidO5",
+        "tick_sha256": "9bcab5a1e9537eb07f3a9eb7c57efe170027b75b6d988d6b347adbde7bcbf07e",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "writerMidO6",
+        "tick_sha256": "7a25dcba50eb134c01914adc6650af199118607425db0c39424fde9240a71c0e",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "registryMidO",
+        "tick_sha256": "bd07e0f880ae36b64ee49cfa406799bf9dd8ca580efb3ffb67f5ea59bca39a28",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "registryMid1O",
+        "tick_sha256": "f89454467a5676d8a01c2631279893f65a73fe17ac5cff385b48c6d609c2c249",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      },
+      {
+        "name": "registryMid2O",
+        "tick_sha256": "fba27bc71e682d5b8a48a988d130943d5d9fe5629489174d14e9f04ef13fde3c",
+        "common_ticks": 8,
+        "includes_first_difference": false
+      }
+    ]
+  }
+]

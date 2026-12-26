@@ -1,0 +1,193 @@
+{
+ "append_pair": {
+  "aliased": {
+   "helper_calls": [
+    2,
+    2
+   ],
+   "stores": [
+    4,
+    4,
+    8,
+    8,
+    4
+   ]
+  },
+  "first_store_offsets": [
+   1024,
+   28,
+   2048,
+   2056,
+   68
+  ],
+  "ordinary": {
+   "helper_calls": [
+    2,
+    0
+   ],
+   "stores": [
+    4,
+    4,
+    8,
+    8,
+    4
+   ]
+  }
+ },
+ "capacity": {
+  "0": {
+   "destination_sha256": "a6e30e852a203389a995d790f985ebea6452b7828b72e7e5f4e2082149d7f51f",
+   "fault": {
+    "access": 19,
+    "address": "0x55bc0dc2a004",
+    "errno": 6,
+    "pc": "0xa2b23e",
+    "width": 4
+   },
+   "ordered_stores_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "stores": 0
+  },
+  "11": {
+   "destination_sha256": "f93177ce1c28fb561875fb1d97dc5e4fd4f372c0be3bc907cd8d8c3301d116c5",
+   "fault": {
+    "access": 19,
+    "address": "0x55bc0dc2a004",
+    "errno": 6,
+    "pc": "0xa2b23e",
+    "width": 4
+   },
+   "ordered_stores_sha256": "fa2bc214dfe6934060a0206ac8d8d9970808d22c5bf68a7bc58e3f16bc8d8e3d",
+   "stores": 55
+  },
+  "12": {
+   "destination_sha256": "6d349112114a3591082060ec38eba7ce65acb66138481f0be9a1bc4d28438efe",
+   "fault": null,
+   "ordered_stores_sha256": "c4bd104c0298b7b6b64c7dba668f38a03ff1880fcb9e47b89d82d9eb2840a5b5",
+   "stores": 60
+  },
+  "13": {
+   "destination_sha256": "c87c993abe9429ff0d832e26384e6b43789eadf28f6ba2323d5802a7b956e1a3",
+   "fault": null,
+   "ordered_stores_sha256": "c4bd104c0298b7b6b64c7dba668f38a03ff1880fcb9e47b89d82d9eb2840a5b5",
+   "stores": 60
+  },
+  "4": {
+   "destination_sha256": "1a3bc75ee7a42cd3dffde71c0fb3c405a7fdfd4ac41b464d189a8a4108568c7a",
+   "fault": {
+    "access": 19,
+    "address": "0x55bc0dc2a004",
+    "errno": 6,
+    "pc": "0xa2b23e",
+    "width": 4
+   },
+   "ordered_stores_sha256": "93340e5be0a6e9f6ecd1d7539df53070d99f478a8e176c251013b64b444eeffd",
+   "stores": 20
+  },
+  "8": {
+   "destination_sha256": "23a9963b0c49c76ad721235d04803492f6a13a6ff6a4c0979d36c57253ffe4fd",
+   "fault": {
+    "access": 19,
+    "address": "0x55bc0dc2a004",
+    "errno": 6,
+    "pc": "0xa2b23e",
+    "width": 4
+   },
+   "ordered_stores_sha256": "e1fd27d2aefd87fd4642d1c0e26b1bf02fdd98042b2890a090414fd5dbc7074a",
+   "stores": 40
+  }
+ },
+ "differential": {
+  "aliases": {
+   "ids": {
+    "counts": [
+     1,
+     1
+    ],
+    "offset": 28,
+    "path": "slow"
+   },
+   "rows": {
+    "counts": [
+     1,
+     0
+    ],
+    "offset": 68,
+    "path": "slow"
+   }
+  },
+  "cases": 571,
+  "eight_row_masks": 256,
+  "paths": {
+   "done": 560,
+   "slow": 11
+  },
+  "random_mixed": 121,
+  "seed": 27144646
+ },
+ "guard_matrix": {
+  "accepted": [
+   "disjoint"
+  ],
+  "cases": 21,
+  "rejected": [
+   "dest_keys_descriptor~table_cell",
+   "dest_rows_descriptor~table_cell",
+   "keys~dest_keys_descriptor",
+   "keys~dest_rows",
+   "keys~dest_rows_descriptor",
+   "keys~source_descriptor",
+   "keys~source_rows",
+   "keys~table_cell",
+   "rows~dest_keys_descriptor",
+   "rows~dest_rows_descriptor",
+   "rows~source_descriptor",
+   "rows~source_rows",
+   "rows~table_cell",
+   "source_descriptor~dest_keys_descriptor",
+   "source_descriptor~dest_rows_descriptor",
+   "source_descriptor~table_cell",
+   "source~dest_keys_descriptor",
+   "source~dest_rows_descriptor",
+   "source~source_descriptor",
+   "source~table_cell"
+  ],
+  "result": {
+   "dest_keys_descriptor~table_cell": "slow",
+   "dest_rows_descriptor~table_cell": "slow",
+   "disjoint": "fast",
+   "keys~dest_keys_descriptor": "slow",
+   "keys~dest_rows": "slow",
+   "keys~dest_rows_descriptor": "slow",
+   "keys~source_descriptor": "slow",
+   "keys~source_rows": "slow",
+   "keys~table_cell": "slow",
+   "rows~dest_keys_descriptor": "slow",
+   "rows~dest_rows_descriptor": "slow",
+   "rows~source_descriptor": "slow",
+   "rows~source_rows": "slow",
+   "rows~table_cell": "slow",
+   "source_descriptor~dest_keys_descriptor": "slow",
+   "source_descriptor~dest_rows_descriptor": "slow",
+   "source_descriptor~table_cell": "slow",
+   "source~dest_keys_descriptor": "slow",
+   "source~dest_rows_descriptor": "slow",
+   "source~source_descriptor": "slow",
+   "source~table_cell": "slow"
+  },
+  "tail_boundaries": {
+   "copy": {
+    "accepted": 6,
+    "cases": 16
+   },
+   "merge": {
+    "accepted": 14,
+    "cases": 32
+   }
+  }
+ },
+ "guard_negatives": {
+  "points": 68,
+  "rejected": 69
+ },
+ "scope": "The original is the only oracle. The differential covers valid inline storage, reduced capacities, sub-eight rows and forged descriptor pointers, and asserts which path the candidate took. Fault prefixes cover the destination, excluding private stack and unmodeled allocator effects. The filter matrix executes every pairwise overlap. The guard negatives only show that the structural check rejects damage; they are not a proof that every damaged binary misbehaves."
+}

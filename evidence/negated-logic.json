@@ -1,0 +1,178 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  ],
+  "operators": {
+    "not": {
+      "vtable": "0x4730c50",
+      "method": "0x2d75e10",
+      "verified_bytes": 116,
+      "index": 219,
+      "optimized_bucket_owner": "0x4730c50",
+      "shortcut_in_candidate": true
+    },
+    "nor": {
+      "vtable": "0x4730d70",
+      "method": "0x2d75fd0",
+      "verified_bytes": 116,
+      "index": 37,
+      "optimized_bucket_owner": "0x471eb28",
+      "shortcut_in_candidate": false
+    },
+    "nand": {
+      "vtable": "0x4730e90",
+      "method": "0x2d766b0",
+      "verified_bytes": 120,
+      "index": 110,
+      "optimized_bucket_owner": "0x4730e90",
+      "shortcut_in_candidate": true
+    }
+  },
+  "cases": {
+    "equal": {
+      "predicates": [
+        "trigger0",
+        "or0",
+        "first0",
+        "outer",
+        "F",
+        "flip",
+        "T",
+        "same",
+        "F",
+        "inv",
+        "second0",
+        "F",
+        "U",
+        "F",
+        "tail0",
+        "allow0"
+      ],
+      "colliding_validations": [
+        "outer",
+        "U"
+      ],
+      "event": {
+        "global_calls": [
+          6838,
+          1135
+        ],
+        "selected": 0,
+        "counter": 742173314,
+        "mirror": 742173314,
+        "next_i31": 1051012544,
+        "scope_counter": 1791927254,
+        "effects": [
+          1,
+          2,
+          6
+        ],
+        "rolls": [
+          17,
+          3,
+          51
+        ]
+      }
+    },
+    "above": {
+      "predicates": [
+        "trigger0",
+        "or0",
+        "first0",
+        "outer",
+        "F",
+        "flip",
+        "T",
+        "same",
+        "F",
+        "inv",
+        "second0",
+        "F",
+        "U",
+        "F",
+        "tail0",
+        "allow0"
+      ],
+      "colliding_validations": [
+        "outer",
+        "U"
+      ],
+      "event": {
+        "global_calls": [
+          6838,
+          1135
+        ],
+        "selected": 0,
+        "counter": 742173314,
+        "mirror": 742173314,
+        "next_i31": 1051012544,
+        "scope_counter": 1791927255,
+        "effects": [
+          1,
+          11,
+          2,
+          6
+        ],
+        "rolls": [
+          17,
+          3,
+          51,
+          69
+        ]
+      }
+    },
+    "blocked": {
+      "predicates": [
+        "trigger0",
+        "or0",
+        "first0",
+        "outer",
+        "F",
+        "flip",
+        "T",
+        "same",
+        "F",
+        "inv",
+        "second0",
+        "last0",
+        "trigger0",
+        "or0",
+        "first0",
+        "outer",
+        "F",
+        "flip",
+        "T",
+        "same",
+        "F",
+        "inv",
+        "second0",
+        "last0"
+      ],
+      "colliding_validations": [
+        "outer",
+        "outer"
+      ],
+      "event": {
+        "global_calls": [
+          6838
+        ],
+        "selected": -1,
+        "counter": 742173313,
+        "mirror": 742173313,
+        "next_i31": 1025825642,
+        "scope_counter": 1791927253,
+        "effects": [
+          1,
+          6
+        ],
+        "rolls": [
+          17,
+          3
+        ]
+      }
+    }
+  },
+  "scope": "Finite ordinary logical evaluation with profile off, stable dispatch and private adequate stack. The identity control uses pure children. No removal or duplication of a stateful predicate is justified."
+}

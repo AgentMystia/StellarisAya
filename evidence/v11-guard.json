@@ -1,0 +1,41 @@
+{
+ "capped_windows": 31,
+ "days": [
+  831689,
+  832039
+ ],
+ "exits_per_window": {
+  "max": 40,
+  "median": 23,
+  "min": 3
+ },
+ "fast_exits": 805,
+ "identity": {
+  "arguments": [
+   "-loadrandomseed"
+  ],
+  "date": "2310.03.25",
+  "image": "c6bfefb2966690f8ca13103a9e4d6a89839a2d2434a68013ae35f541510d766b",
+  "observer": "filter_guard",
+  "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+  "tick_trace": true
+ },
+ "original_loop_exits": 960,
+ "original_loop_reasons": {
+  "n<8": 960
+ },
+ "original_loop_rows_capped_at_64": {
+  "1": 209,
+  "2": 32,
+  "3": 31,
+  "4": 35,
+  "5": 213,
+  "6": 176,
+  "7": 264
+ },
+ "records": 1765,
+ "scope": "One traced one_year run of the released v11 on 2310.03.25 with the game tick breakpoint opening a sampling window; inside a window the first exits of either kind are recorded. The ratio describes recorded exits, not a timing result.",
+ "tag": "bGuardV11",
+ "trace_sha256": "dc38706d4196386160f4fe0bc5d00f906240c8174cca0a72612709c78a20c1fb",
+ "windows": 71
+}

@@ -1,0 +1,66 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "localization": {
+    "call": "0x171cef4",
+    "literal": "LOAD_SAVE_GAME",
+    "search": "0x3508edd",
+    "copy": "0x350910d",
+    "diagnostic_bytes": [
+      "0x551d959",
+      "0x551d95a"
+    ],
+    "expansion": "0x3509274"
+  },
+  "display": {
+    "gate": "0x2f57dc0",
+    "ready_nonzero_returns": 1,
+    "ui_global": "0x4ad7b78",
+    "unresolved_when_set": "0x2f0c9ca",
+    "unresolved_when_null": "0xe36eda",
+    "drains": [
+      "0xe36eea",
+      "0x171cffd"
+    ]
+  },
+  "events": {
+    "object": "0x551d980",
+    "vtable": "0x479be18",
+    "drain": "0x35406d0",
+    "lazy": "0x305cb30",
+    "slot": "0x47dd378",
+    "builtin": "0x3065e10"
+  },
+  "poll": {
+    "counter": "0x4cc53e0",
+    "device_pump": "0x3065e59",
+    "device_callback": "0x3065d8d",
+    "poll": "0x3065e78",
+    "sentinel": "0x7f00"
+  },
+  "dequeue": {
+    "positions": 158,
+    "counter_dec": "0x30648ec",
+    "sentinel_dec": "0x30648c6",
+    "publication": "0x30e45f2",
+    "private_output": [
+      8,
+      64
+    ]
+  },
+  "controls": {
+    "template": "$A$",
+    "expansion": true,
+    "initial_sentinels": 1,
+    "second_drain_sentinels": 0,
+    "second_enters_device_pump": true,
+    "scope": "Conditional edge witnesses only. Neither establishes a flag access."
+  },
+  "assumptions": [
+    "Normal SysV returns, private valid stack, stable live objects, standard library bindings and separate storage for all listed structures and definitions.",
+    "Text result only: warm TLS, spare pointer capacity, both diagnostic bytes zero, valid localization table, 0 < resolved byte length < remaining space and no '$'. A lookup miss uses the literal itself.",
+    "Rendering gate result only: receiver byte at +0x90 nonzero and the original three relocated function pointers unchanged.",
+    "Events: stable constructed CSdlEvents singleton and initialized built-in SDL table without an override. Active valid queue, successful mutex operations, no copied type 0x201. Exclusion of device work requires a nonzero sentinel count at each poll."
+  ],
+  "scope": "Plain text formatting and the indicated queue operations cannot access the three flags. Each removal publishes earlier stores by this frontend, without establishing their order against a parser clear. Rendering and the device pump remain open. The second drain need not repeat the first one's path."
+}

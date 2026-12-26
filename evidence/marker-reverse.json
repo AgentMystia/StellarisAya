@@ -1,0 +1,132 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ],
+  "retained": "0xa25bef",
+  "order": "K C C+ H K+ H+ R",
+  "cases": {
+    "stock": {
+      "0x12546a0": {
+        "597": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+        },
+        "598": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+        },
+        "599": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+        }
+      },
+      "0x1254ad0": {
+        "597": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+        },
+        "598": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+        },
+        "599": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+        }
+      }
+    },
+    "v9": {
+      "0x12546a0": {
+        "597": {
+          "published_word": "0x20000107",
+          "visible": false,
+          "text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "598": {
+          "published_word": "0x20000107",
+          "visible": false,
+          "text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "599": {
+          "published_word": "0x20000107",
+          "visible": false,
+          "text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "0x1254ad0": {
+        "597": {
+          "published_word": "0x20000107",
+          "visible": false,
+          "text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "598": {
+          "published_word": "0x20000107",
+          "visible": false,
+          "text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "599": {
+          "published_word": "0x20000107",
+          "visible": false,
+          "text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "guard_model": {
+      "0x12546a0": {
+        "597": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+        },
+        "598": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+        },
+        "599": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+        }
+      },
+      "0x1254ad0": {
+        "597": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "8326fd1c67a3405977b16d8108fd7b113e9bcad702de1eb2bf4e4a0a49256681"
+        },
+        "598": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "014c054516b3b169f4ba05c811ac6d0693dd33e5bff4014e588078fcbf5da505"
+        },
+        "599": {
+          "published_word": "0x20000103",
+          "visible": true,
+          "text": "0ca53b426a0179b570a4e004d662b66e4e9d19480a4f4b6168086365060b1873"
+        }
+      }
+    }
+  },
+  "unprotected_control": {
+    "writes": 0,
+    "before": {
+      "word": "0x20000102",
+      "diagnostic": "0x27447e1",
+      "leaf": 0
+    },
+    "after": {
+      "word": "0x20000102",
+      "diagnostic": "0x27447e1",
+      "leaf": 0
+    }
+  },
+  "scope": "Controlled initial definition, fixed parser input, private frames, ordinary returns and modeled publication. Only the three-row guard is emulated as a routing choice. No patch, no other-row conclusion or live overlap claim."
+}

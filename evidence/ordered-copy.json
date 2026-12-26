@@ -1,0 +1,98 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  ],
+  "loop": {
+    "start": "0x5910a00",
+    "loop": "0x5910a30",
+    "step": "0x5910a75",
+    "slow": "0x5910a83",
+    "end": "0x5910a8c",
+    "widths": [
+      4,
+      4,
+      16,
+      4
+    ]
+  },
+  "proof": {
+    "nonempty": "sat",
+    "key_snapshot": "unsat",
+    "signed_definition_offset": "unsat",
+    "mask_decision": "unsat",
+    "capacity": "unsat",
+    "bounds": "unsat",
+    "source_offset": "unsat",
+    "destination_offset": "unsat",
+    "exit": "unsat",
+    "reject_unchanged": "unsat",
+    "wrong_source_width": "sat",
+    "ignored_exclusion": "sat"
+  },
+  "control": {
+    "synthetic_invalid_ownership": true,
+    "scalar_equal": true,
+    "offset": 4,
+    "original": 2,
+    "grouped": 0
+  },
+  "replay": {
+    "same_outputs": {
+      "accepted": 4,
+      "memory": "c1ef3b854367a9aaa9b7a41ece180eb8b13ebc2243495d0577593f51fd98bc18",
+      "writes": "bc57f4e3047cadae6aef7281efa133555d48faeb026c3cbf90115ae69bf6abeb",
+      "source": "756f7eee88e9a76f16b0f8ef402710c93782f1105d3e2ffa10cbe2ccd7a3f762"
+    },
+    "partial_outputs": {
+      "accepted": 5,
+      "memory": "d9da4008269a4ff03ae014d7fb8ff958a2fa509f770d4f8d0ca28acc064cc41a",
+      "writes": "a0234e86bb77a35ddad7a9d3f89b1083831892f91b2aea8073d4e961eca6aac6",
+      "source": "89775bdea88f29a569a7025c94020e5c32bc90123b4a3a19962f2ee87f051a09"
+    },
+    "reverse_partial": {
+      "accepted": 6,
+      "memory": "0eab3f4100e17888be778cb8879cb4d732aa53b7a2c7b58b60975a87b7e38a03",
+      "writes": "98a8f09e4c2ff79923dcf6d1248e65d37849fa2a6d6fa1689ea876564ebfcccb",
+      "source": "7d072569a3bf26837d9a64753b9fc0c1aa21b6342a2c3f712d94f73864951414"
+    },
+    "future_key": {
+      "accepted": 6,
+      "memory": "1b3c609ac8b0128102da36911b8f2c15c3616b54e9a4282c7b6020343a25dba0",
+      "writes": "1bdc9b2dbae67e66a890bdaf013993554131f02bd3e849e1bb87ded7417b0eb0",
+      "source": "7d072569a3bf26837d9a64753b9fc0c1aa21b6342a2c3f712d94f73864951414"
+    },
+    "future_row": {
+      "accepted": 6,
+      "memory": "5ec5bb62e130d51a66580d6eee34b42f475ff21f0365afe79bd2a1682ef150f9",
+      "writes": "2a2c7335b3e0901fd6a66a32300442cfbf3dab7fcff1c7f751fc59d876f4c5f9",
+      "source": "7d072569a3bf26837d9a64753b9fc0c1aa21b6342a2c3f712d94f73864951414"
+    },
+    "all_same": {
+      "accepted": 6,
+      "memory": "92f345ded26e69e5010abc56ff8cfaddb04ea537f49232ace50070d7f821fdde",
+      "writes": "32098ae293749ae398f210c4796930751d0faf59e5523729036be346e210c8ae",
+      "source": "7d072569a3bf26837d9a64753b9fc0c1aa21b6342a2c3f712d94f73864951414"
+    },
+    "both_masks": {
+      "accepted": 3,
+      "memory": "192154d2366f2ccd75133d003ab17f66cfa77878fca2f5e34e618e615695b5d9",
+      "writes": "400134b667533b252e75cc4829a871a39b46129f8ca2d084623ec2e9abb4d54e",
+      "source": "9a230dd83daf7b6200fea218701c54149d0b6fbf1554889a429d4955944c05fc"
+    },
+    "all_reject": {
+      "accepted": 0,
+      "memory": "3980409137d4237b8fc0cad6dc1be8c0d90212909052ff79b8cac148aa21c55b",
+      "writes": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source": "c17296995d843e192491e9dcafba4cee0518a0f35d7447ee005b87bffd53011d"
+    },
+    "signed_index": {
+      "accepted": 1,
+      "memory": "f19d660b8863dbbc03f3f603cbdc1bbe839ef5725cac3904e3bed30cb01adea3",
+      "writes": "9d171835153ae1f50d7a0941a0de7d5185e35a2688997b951f0c1ee3daec7037",
+      "source": "30d76ab228fcc65bf8a584bb4de77af6d4b074b1a6ff1f9b5b72b2403925fb49"
+    }
+  },
+  "scope": "Positive signed counts, valid source snapshots and definition addresses, stable private metadata and private stack. The two payloads and later source rows may overlap. No assertion that double ownership is valid. External callbacks, timing and changes to length or pointer fields are excluded."
+}

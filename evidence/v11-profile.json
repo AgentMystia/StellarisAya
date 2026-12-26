@@ -1,0 +1,63 @@
+{
+ "bProfxg": {
+  "block": [
+   "0x5910a00",
+   "0x5910ded"
+  ],
+  "candidate": "v11xg",
+  "fast_page_symbols": {
+   "lookup_combine": 202,
+   "lookup_econ_category": 64,
+   "lookup_filter": 630,
+   "lookup_merge_append": 74,
+   "lookup_release_hint": 528,
+   "lookup_retain": 430,
+   "lookup_ship_a": 429,
+   "lookup_ship_b": 296,
+   "lookup_validate": 245,
+   "lookup_visibility": 5115
+  },
+  "image": "2228c8959fd21542b931b499ea8c8e990a69d95dc138dfedc5f11fff7f9474e6",
+  "main_thread_samples": 81669,
+  "samples_in_block": 630
+ },
+ "bProfxh": {
+  "block": [
+   "0x5910a00",
+   "0x5910c78"
+  ],
+  "candidate": "v11xh",
+  "fast_page_symbols": {
+   "lookup_combine": 292,
+   "lookup_econ_category": 91,
+   "lookup_filter": 537,
+   "lookup_merge_append": 85,
+   "lookup_release_hint": 378,
+   "lookup_retain": 407,
+   "lookup_ship_a": 456,
+   "lookup_ship_b": 317,
+   "lookup_validate": 263,
+   "lookup_visibility": 5030
+  },
+  "image": "8cad6884e3ce2d9b736eea8e43f33450fd13a6d70d140e074500c7be4a12c112",
+  "main_thread_samples": 82345,
+  "samples_in_block": 537
+ },
+ "comparison": {
+  "block_ratio_group_over_scalar": 1.1731843575418994,
+  "released_fast_sha256": "ce71bfa5ea4cf606ed247c16b05f1615fa9c6fa07000d5f53697ad4116ab0355",
+  "released_filter_block": [
+   "0x5910a00",
+   "0x5910c78"
+  ],
+  "released_image_sha256": "c6bfefb2966690f8ca13103a9e4d6a89839a2d2434a68013ae35f541510d766b",
+  "scalar_fast_differing_bytes": 52,
+  "scalar_fast_equals_released": false,
+  "scalar_filter_block": [
+   "0x5910a00",
+   "0x5910c78"
+  ],
+  "scalar_filter_block_equals_released": true,
+  "scope": "Non-timing profile runs on the main thread inside one recorded window. The block runs from lookup_filter to the original-loop exit. Samples describe where time went, not behavior."
+ }
+}

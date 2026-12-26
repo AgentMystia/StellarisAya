@@ -1,0 +1,84 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "claims": {
+    "0x3500a8f": {
+      "claim": "0x3500a77",
+      "publish": "0x3500a94"
+    },
+    "0x3502858": {
+      "claim": "0x3502847",
+      "publish": "0x350285d"
+    },
+    "0x35029e8": {
+      "claim": "0x35029d3",
+      "publish": "0x35029ed"
+    },
+    "0x35033b4": {
+      "claim": "0x35033a2",
+      "publish": "0x35033b9"
+    },
+    "0x35034c4": {
+      "claim": "0x35034b2",
+      "publish": "0x35034c9"
+    },
+    "0x35039a9": {
+      "claim": "0x3503993",
+      "publish": "0x35039ae"
+    },
+    "0x3503c3d": {
+      "claim": "0x3503c27",
+      "publish": "0x3503c42"
+    }
+  },
+  "queue": {
+    "worker_pop": [
+      "0x3502bf5",
+      "0x3502c2e"
+    ],
+    "helper_pop": [
+      "0x3503379",
+      "0x3503489"
+    ]
+  },
+  "last": {
+    "last_handle": "0xb23ba8",
+    "handle_node_drop": "0xb23bd1",
+    "release_publications": [
+      "0xb23bdb",
+      "0x3502a00",
+      "0x35033c9",
+      "0x35034d9"
+    ]
+  },
+  "controls": {
+    "accepts": {
+      "null": true,
+      "initial": false,
+      "running": false,
+      "completed": true,
+      "released": true
+    },
+    "skip_wait_mask": 2,
+    "last_drop_without_claim": [
+      0,
+      3
+    ]
+  },
+  "proof": {
+    "retained_frontend_handle": "unsat",
+    "separate_handle_drop_keeps_observer": "unsat",
+    "publish_one_queue_reference": "unsat",
+    "pop_owner_drop_keeps_node": "unsat",
+    "accepted_live_node_implies_callback_return": "unsat",
+    "initialized_node": "unsat",
+    "retained_node_step": "unsat",
+    "no_second_owner": "unsat",
+    "no_early_completion": "unsat",
+    "negative_publish_before_return": "sat",
+    "negative_lost_queue_reference": "sat",
+    "negative_reclaimed_node_passes_mask": "sat",
+    "negative_early_2_passes_mask": "sat"
+  },
+  "scope": "Normal callback return, initialized non-null node retained by an owning handle, no early detachment or reuse, matched references without wrap, and no other status writers. Completion excludes subsequent cleanup or separately submitted work. Null and reclaimed controls are not valid joins."
+}

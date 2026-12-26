@@ -1,0 +1,339 @@
+{
+  "program": {
+    "baseline": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "experimental": "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641",
+    "removed": [
+      "mark_merge",
+      "mark_scale"
+    ],
+    "retained_sites": 33,
+    "common_page_bytes": 3828,
+    "removed_tail_bytes": 109
+  },
+  "scenarios": {
+    "Mid": {
+      "runs": [
+        {
+          "name": "ablateMid1V",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 832044,
+              "date": "2311.03.25",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 670676011,
+              "seed": 1626943385,
+              "ai": null
+            },
+            "choices": 1
+          },
+          "metrics": {
+            "year_s": 49.494
+          },
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+        },
+        {
+          "name": "ablateMid1N",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 832044,
+              "date": "2311.03.25",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 670558646,
+              "seed": 1626943385,
+              "ai": null
+            },
+            "choices": 1
+          },
+          "metrics": {
+            "year_s": 50.267
+          },
+          "image": "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641"
+        },
+        {
+          "name": "ablateMid2N",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 832044,
+              "date": "2311.03.25",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 670442561,
+              "seed": 1626943385,
+              "ai": null
+            },
+            "choices": 1
+          },
+          "metrics": {
+            "year_s": 50.182
+          },
+          "image": "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641"
+        },
+        {
+          "name": "ablateMid2V",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 832044,
+              "date": "2311.03.25",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 670524868,
+              "seed": 1626943385,
+              "ai": null
+            },
+            "choices": 2
+          },
+          "metrics": {
+            "year_s": 50.355
+          },
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+        }
+      ],
+      "metrics": {
+        "year_s": {
+          "original": 49.924499999999995,
+          "patched": 50.224500000000006,
+          "change_percent": 0.6009073701289225,
+          "speed_percent": -0.5973180419914792,
+          "paired_speed_percent": [
+            -1.5377882109535168,
+            0.3447451277350355
+          ],
+          "median_pair_percent": -0.5965215416092406
+        }
+      },
+      "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+      "baseline": "v9",
+      "candidate": "nativeMark",
+      "images": [
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641"
+      ]
+    },
+    "Latest": {
+      "runs": [
+        {
+          "name": "ablateLatest1V",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 819066,
+              "date": "2275.03.07",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 1069313555,
+              "seed": 2043737909,
+              "ai": null
+            },
+            "choices": 1
+          },
+          "metrics": {
+            "year_s": 25.491
+          },
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+        },
+        {
+          "name": "ablateLatest1N",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 819066,
+              "date": "2275.03.07",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 1069318768,
+              "seed": 2043737909,
+              "ai": null
+            },
+            "choices": 3
+          },
+          "metrics": {
+            "year_s": 28.387
+          },
+          "image": "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641"
+        },
+        {
+          "name": "ablateLatest2N",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 819066,
+              "date": "2275.03.07",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 1069434444,
+              "seed": 2043737909,
+              "ai": null
+            },
+            "choices": 3
+          },
+          "metrics": {
+            "year_s": 28.836
+          },
+          "image": "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641"
+        },
+        {
+          "name": "ablateLatest2V",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 819066,
+              "date": "2275.03.07",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 1069387801,
+              "seed": 2043737909,
+              "ai": null
+            },
+            "choices": 1
+          },
+          "metrics": {
+            "year_s": 25.709
+          },
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+        }
+      ],
+      "metrics": {
+        "year_s": {
+          "original": 25.6,
+          "patched": 28.6115,
+          "change_percent": 11.763671874999982,
+          "speed_percent": -10.525488003075678,
+          "paired_speed_percent": [
+            -10.201852960862368,
+            -10.844083784158688
+          ],
+          "median_pair_percent": -10.522968372510528
+        }
+      },
+      "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+      "baseline": "v9",
+      "candidate": "nativeMark",
+      "images": [
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641"
+      ]
+    },
+    "Open": {
+      "runs": [
+        {
+          "name": "ablateOpen1V",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 792360,
+              "date": "2201.01.01",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 8535448,
+              "seed": 1898371333,
+              "ai": null
+            },
+            "choices": 0
+          },
+          "metrics": {
+            "year_s": 4.861
+          },
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+        },
+        {
+          "name": "ablateOpen1N",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 792360,
+              "date": "2201.01.01",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 8534319,
+              "seed": 1898371333,
+              "ai": null
+            },
+            "choices": 0
+          },
+          "metrics": {
+            "year_s": 4.839
+          },
+          "image": "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641"
+        },
+        {
+          "name": "ablateOpen2N",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 792360,
+              "date": "2201.01.01",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 8534558,
+              "seed": 1898371333,
+              "ai": null
+            },
+            "choices": 0
+          },
+          "metrics": {
+            "year_s": 4.916
+          },
+          "image": "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641"
+        },
+        {
+          "name": "ablateOpen2V",
+          "description": {
+            "mode": "sim",
+            "final": {
+              "day": 792360,
+              "date": "2201.01.01",
+              "tick": 0,
+              "run_active": false,
+              "target_day": null,
+              "count": 8535136,
+              "seed": 1898371333,
+              "ai": null
+            },
+            "choices": 0
+          },
+          "metrics": {
+            "year_s": 4.846
+          },
+          "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+        }
+      ],
+      "metrics": {
+        "year_s": {
+          "original": 4.8535,
+          "patched": 4.8775,
+          "change_percent": 0.49448851344391365,
+          "speed_percent": -0.492055356227572,
+          "paired_speed_percent": [
+            0.45463938830334616,
+            -1.4239218877135973
+          ],
+          "median_pair_percent": -0.48464124970512557
+        }
+      },
+      "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+      "baseline": "v9",
+      "candidate": "nativeMark",
+      "images": [
+        "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "066dea8813378903507213c84f054a72ddd8ecf6273a6ec5e85579d5eb2a1641"
+      ]
+    }
+  }
+}

@@ -1,0 +1,598 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ],
+  "guards": {
+    "any": "(= (bvand delta #xffffffffdffffefb) zero)",
+    "marked": "(and mark (= (bvand delta #xfffffffffffffefb) zero))",
+    "clear": "(and mark (= (bvand delta #xfffffffffffffffb) zero) (bvugt (bvand ((_ extract 7 0) x) #xfb) #x02))",
+    "script": "(and mark (= (bvand delta #xfffffffffffffeff) zero))"
+  },
+  "definitions": [
+    "(declare-const x (_ BitVec 64))",
+    "(declare-const y (_ BitVec 64))",
+    "(declare-const k (_ BitVec 64))",
+    "(define-fun zero () (_ BitVec 64) #x0000000000000000)",
+    "(define-fun delta () (_ BitVec 64) (bvxor x y))",
+    "(define-fun mark () Bool (and (= ((_ extract 29 29) x) #b1) (= ((_ extract 29 29) y) #b1)))",
+    "(define-fun low () (_ BitVec 4) (bvand ((_ extract 3 0) x) #x3))"
+  ],
+  "outside": "For register thresholds only, k differs from x in bits lo through W-2 inclusive. lo is 3 for clear and 9 for script. W is the operand width.",
+  "formulas": 11,
+  "summary": {
+    "any": {
+      "decision": 15,
+      "same": 1
+    },
+    "marked": {
+      "same": 6,
+      "decision": 10
+    },
+    "clear": {
+      "same": 9,
+      "decision": 6,
+      "opaque": 1
+    },
+    "script": {
+      "same": 10,
+      "decision": 6
+    },
+    "clear_outside": {
+      "same": 13,
+      "opaque": 3
+    },
+    "script_outside": {
+      "same": 16
+    }
+  },
+  "sites": {
+    "0xa37e41": {
+      "use": "0xa37e54",
+      "operation": "jle",
+      "kills": {
+        "0xa37e5a": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        },
+        "0xa37f5a": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "dword ptr [r12 + 0xa8], 0",
+      "differences": {
+        "any": "decision",
+        "marked": "flags",
+        "clear": "flags",
+        "script": "equal"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "same",
+        "clear": "same",
+        "script": "same",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0xc21fd7": {
+      "use": "0xc21fde",
+      "operation": "jl",
+      "kills": {
+        "0xc21fe4": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        },
+        "0xc220df": {
+          "positions": 15,
+          "calls": {
+            "0xc220e5": "0x34b1c80"
+          },
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "dword ptr [rbx + 0xa8], 2",
+      "differences": {
+        "any": "decision",
+        "marked": "flags",
+        "clear": "flags",
+        "script": "equal"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "same",
+        "clear": "same",
+        "script": "same",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0xc77941": {
+      "use": "0xc7794f",
+      "operation": "cmovge",
+      "kills": {
+        "0xc77953": {
+          "positions": 17,
+          "calls": {
+            "0xc7797c": "0xc76f30"
+          },
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "dword ptr [rdx + 0xa8], edi",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "interval": "signed min(x,y) < k <= max(x,y)",
+        "clear_outside": "flags",
+        "script_outside": "equal",
+        "sign_only": "same decision can leave different flags"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0xd41594": {
+      "use": "0xd4159f",
+      "operation": "cmovge",
+      "kills": {
+        "0xd415a3": {
+          "positions": 5,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "dword ptr [rdx + 0xa8], ecx",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "interval": "signed min(x,y) < k <= max(x,y)",
+        "clear_outside": "flags",
+        "script_outside": "equal",
+        "sign_only": "same decision can leave different flags"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0xdff033": {
+      "use": "0xdff03b",
+      "operation": "jle",
+      "kills": {
+        "0xdff03d": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        },
+        "0xdff07e": {
+          "positions": 9,
+          "calls": {
+            "0xdff081": "0xe0d750"
+          },
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "dword ptr [r13 + 0x8e8], 0",
+      "differences": {
+        "any": "decision",
+        "marked": "flags",
+        "clear": "flags",
+        "script": "equal"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "same",
+        "clear": "same",
+        "script": "same",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0xdff072": {
+      "use": "0xdff07a",
+      "operation": "jg",
+      "kills": {
+        "0xdff07c": {
+          "positions": 10,
+          "calls": {
+            "0xdff08e": "0xe0eb60"
+          },
+          "masked_at": {}
+        },
+        "0xdff050": {
+          "positions": 10,
+          "calls": {
+            "0xdff055": "0xe00280"
+          },
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "dword ptr [r13 + 0x8e8], 0",
+      "differences": {
+        "any": "decision",
+        "marked": "flags",
+        "clear": "flags",
+        "script": "equal"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "same",
+        "clear": "same",
+        "script": "same",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0xdff243": {
+      "use": "0xdff24b",
+      "operation": "jle",
+      "kills": {
+        "0xdff24d": {
+          "positions": 13,
+          "calls": {
+            "0xdff259": "0x34b0220"
+          },
+          "masked_at": {}
+        },
+        "0xdff254": {
+          "positions": 12,
+          "calls": {
+            "0xdff259": "0x34b0220"
+          },
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "dword ptr [r13 + 0x8e8], 0",
+      "differences": {
+        "any": "decision",
+        "marked": "flags",
+        "clear": "flags",
+        "script": "equal"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "same",
+        "clear": "same",
+        "script": "same",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0x115fb77": {
+      "use": "0x115fb7f",
+      "operation": "je",
+      "kills": {
+        "0x115fba4": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "opaque": {
+        "0x115fb81": "0x115fb84"
+      },
+      "comparison": "rdi, qword ptr [r12 + 0x838]",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "aligned": "no equality if k is 4-aligned and the low two bits are nonzero",
+        "clear_outside": "flags",
+        "script_outside": "equal",
+        "sign_only": "same decision can leave different flags"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "clear_outside": "opaque",
+        "script_outside": "same"
+      }
+    },
+    "0x1167a97": {
+      "use": "0x1167a9f",
+      "operation": "je",
+      "kills": {
+        "0x1167ac4": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "opaque": {
+        "0x1167aa1": "0x1167aa4"
+      },
+      "comparison": "rdi, qword ptr [r12 + 0x838]",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "aligned": "no equality if k is 4-aligned and the low two bits are nonzero",
+        "clear_outside": "flags",
+        "script_outside": "equal",
+        "sign_only": "same decision can leave different flags"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "clear_outside": "opaque",
+        "script_outside": "same"
+      }
+    },
+    "0x11ced46": {
+      "use": "0x11ced4d",
+      "operation": "je",
+      "kills": {
+        "0x11ced53": {
+          "positions": 2,
+          "calls": {},
+          "masked_at": {}
+        },
+        "0x11cf0ae": {
+          "positions": 3,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "byte ptr [rax + 0x2ba], 0",
+      "differences": {
+        "any": "equal",
+        "marked": "equal",
+        "clear": "equal",
+        "script": "equal"
+      },
+      "local": {
+        "any": "same",
+        "marked": "same",
+        "clear": "same",
+        "script": "same",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0x136afae": {
+      "use": "0x136afb6",
+      "operation": "je",
+      "kills": {
+        "0x136afbc": {
+          "positions": 29,
+          "calls": {
+            "0x13685a0": "0x1377c10",
+            "0x136afcc": "0x1368580"
+          },
+          "masked_at": {}
+        },
+        "0x136b1d4": {
+          "positions": 4,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "byte ptr [r14 + 0x2b8], 0",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "flags",
+        "script": "equal"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "same",
+        "script": "same",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0x136b315": {
+      "use": "0x136b31c",
+      "operation": "jge",
+      "kills": {
+        "0x136b322": {
+          "positions": 30,
+          "calls": {
+            "0x13685a0": "0x1377c10",
+            "0x136afcc": "0x1368580"
+          },
+          "masked_at": {}
+        },
+        "0x136afc6": {
+          "positions": 27,
+          "calls": {
+            "0x13685a0": "0x1377c10",
+            "0x136afcc": "0x1368580"
+          },
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "qword ptr [r14 + 0x158], rdx",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "interval": "signed min(x,y) < k <= max(x,y)",
+        "clear_outside": "flags",
+        "script_outside": "equal",
+        "sign_only": "same decision can leave different flags"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0x143a35e": {
+      "use": "0x143a366",
+      "operation": "je",
+      "kills": {
+        "0x143a36c": {
+          "positions": 5,
+          "calls": {
+            "0x143a36f": "0x34b2420"
+          },
+          "masked_at": {}
+        },
+        "0x143a76d": {
+          "positions": 3,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "byte ptr [r14 + 0x1288], 2",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "flags",
+        "script": "equal"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "same",
+        "script": "same",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0x143a64e": {
+      "use": "0x143a656",
+      "operation": "jne",
+      "kills": {
+        "0x143a65c": {
+          "positions": 5,
+          "calls": {
+            "0x143a65f": "0x34b2420"
+          },
+          "masked_at": {}
+        },
+        "0x143a76d": {
+          "positions": 3,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "byte ptr [r14 + 0x1288], 1",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "flags",
+        "script": "equal"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "same",
+        "script": "same",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    },
+    "0x144007a": {
+      "use": "0x1440082",
+      "operation": "jne",
+      "kills": {
+        "0x1440084": {
+          "positions": 2,
+          "calls": {},
+          "masked_at": {}
+        }
+      },
+      "opaque": {
+        "0x14400aa": "0x14400b9"
+      },
+      "comparison": "byte ptr [r15 + 0x1288], 1",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "flags",
+        "script": "equal"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "opaque",
+        "script": "same",
+        "clear_outside": "opaque",
+        "script_outside": "same"
+      }
+    },
+    "0x2238c33": {
+      "use": "0x2238c3b",
+      "operation": "je",
+      "kills": {
+        "0x2238c41": {
+          "positions": 1,
+          "calls": {},
+          "masked_at": {}
+        },
+        "0x2239ee9": {
+          "positions": 11,
+          "calls": {
+            "0x2239ef6": "0xfad7a0"
+          },
+          "masked_at": {}
+        }
+      },
+      "opaque": {},
+      "comparison": "qword ptr [r12 + 0xc498], r14",
+      "differences": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "aligned": "no equality if k is 4-aligned and the low two bits are nonzero",
+        "clear_outside": "flags",
+        "script_outside": "equal",
+        "sign_only": "same decision can leave different flags"
+      },
+      "local": {
+        "any": "decision",
+        "marked": "decision",
+        "clear": "decision",
+        "script": "decision",
+        "clear_outside": "same",
+        "script_outside": "same"
+      }
+    }
+  },
+  "scope": "Paired normal-flow comparison only. Bases are 8-aligned, addresses stable and inputs equal outside the declared bits, including the high 32 bits of a qword and any comparator register. A changed decision or live flag is a local possibility. Alias, data, timing and visible consequences remain open."
+}

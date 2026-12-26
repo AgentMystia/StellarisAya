@@ -1,0 +1,1475 @@
+{
+  "cases": {
+    "remote_before_drain": {
+      "threads": [
+        "h",
+        "b",
+        "r"
+      ],
+      "chains": [
+        "h b+ r h+"
+      ],
+      "visible": [],
+      "paired": true,
+      "all_normal": [
+        true,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": false,
+      "can_pull_all": false,
+      "stock_in_v9": true,
+      "v9_in_stock": true,
+      "reasons": [
+        "same order",
+        "same order"
+      ],
+      "equal": true,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "b+",
+            "r",
+            "h+"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "b",
+              "b+",
+              "r",
+              "h+"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": null
+          }
+        }
+      ]
+    },
+    "own_before_drain": {
+      "threads": [
+        "h r",
+        "b"
+      ],
+      "chains": [
+        "h b+ r h+"
+      ],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": false,
+      "can_pull_all": false,
+      "stock_in_v9": false,
+      "v9_in_stock": false,
+      "reasons": [
+        "unmatched trace",
+        "unmatched trace"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "b+",
+            "r",
+            "h+"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          }
+        }
+      ]
+    },
+    "own_clear_shields": {
+      "threads": [
+        "h",
+        "b",
+        "w r"
+      ],
+      "chains": [
+        "h b+ h+ r w+"
+      ],
+      "visible": [],
+      "paired": true,
+      "all_normal": [
+        true,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": false,
+      "can_pull_all": false,
+      "stock_in_v9": true,
+      "v9_in_stock": true,
+      "reasons": [
+        "same order",
+        "same order"
+      ],
+      "equal": true,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "w",
+            "b+",
+            "h+",
+            "r",
+            "w+"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "b",
+              "w",
+              "b+",
+              "h+",
+              "r",
+              "w+"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": null
+          }
+        }
+      ]
+    },
+    "peer_clear_cannot_shield": {
+      "threads": [
+        "h",
+        "b",
+        "w",
+        "r"
+      ],
+      "chains": [
+        "h b+ h+ r w+"
+      ],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": false,
+      "can_pull_all": false,
+      "stock_in_v9": false,
+      "v9_in_stock": false,
+      "reasons": [
+        "unmatched trace",
+        "unmatched trace"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "w",
+            "b+",
+            "h+",
+            "r",
+            "w+"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          }
+        }
+      ]
+    },
+    "intermediate_only": {
+      "threads": [
+        "h",
+        "b w",
+        "r r2"
+      ],
+      "chains": [
+        "h b+ h+ r w+ r2"
+      ],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": false,
+      "can_pull_all": false,
+      "stock_in_v9": false,
+      "v9_in_stock": false,
+      "reasons": [
+        "unmatched trace",
+        "unmatched trace"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "b+",
+            "w",
+            "h+",
+            "r",
+            "w+",
+            "r2"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ],
+              [
+                "r2",
+                false
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ],
+              [
+                "r2",
+                false
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          }
+        }
+      ]
+    },
+    "fence_before_clear": {
+      "threads": [
+        "h f",
+        "w",
+        "r"
+      ],
+      "chains": [
+        "f w",
+        "w+ r"
+      ],
+      "visible": [],
+      "paired": true,
+      "all_normal": [
+        true,
+        true
+      ],
+      "clean": [
+        true,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": true,
+      "v9_in_stock": true,
+      "reasons": [
+        "same order",
+        "same order"
+      ],
+      "equal": true,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "h+",
+            "f",
+            "w",
+            "w+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "f",
+              "w",
+              "w+",
+              "r"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "f",
+              "w",
+              "w+",
+              "r"
+            ]
+          }
+        }
+      ]
+    },
+    "forced_later_clear": {
+      "threads": [
+        "h",
+        "b w",
+        "r"
+      ],
+      "chains": [
+        "h b+",
+        "h+ w+ r"
+      ],
+      "visible": [],
+      "paired": true,
+      "all_normal": [
+        true,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": true,
+      "v9_in_stock": true,
+      "reasons": [
+        "same order",
+        "same order"
+      ],
+      "equal": true,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "h+",
+            "b+",
+            "w",
+            "w+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "b",
+              "h+",
+              "b+",
+              "w",
+              "w+",
+              "r"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "b",
+              "b+",
+              "w",
+              "w+",
+              "r"
+            ]
+          }
+        }
+      ]
+    },
+    "relay": {
+      "threads": [
+        "h1",
+        "h2",
+        "b w",
+        "r"
+      ],
+      "chains": [
+        "h1 b+ h1+ h2 w+ h2+ r"
+      ],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": false,
+      "can_pull_all": false,
+      "stock_in_v9": false,
+      "v9_in_stock": false,
+      "reasons": [
+        "unmatched trace",
+        "unmatched trace"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "h1",
+            "b",
+            "b+",
+            "w",
+            "h1+",
+            "h2",
+            "w+",
+            "h2+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          }
+        }
+      ]
+    },
+    "retained_forwarding": {
+      "threads": [
+        "h k",
+        "b w",
+        "r"
+      ],
+      "chains": [
+        "h b+ k h+ w+ k+ r"
+      ],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": false,
+      "can_pull_all": false,
+      "stock_in_v9": false,
+      "v9_in_stock": false,
+      "reasons": [
+        "unmatched trace",
+        "unmatched trace"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "b+",
+            "w",
+            "k",
+            "h+",
+            "w+",
+            "k+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          }
+        }
+      ]
+    },
+    "reverse": {
+      "threads": [
+        "k",
+        "b",
+        "h",
+        "r"
+      ],
+      "chains": [
+        "k b+ h k+ h+ r"
+      ],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        true,
+        false
+      ],
+      "clean": [
+        false,
+        false
+      ],
+      "can_pull_hits": false,
+      "can_pull_all": false,
+      "stock_in_v9": false,
+      "v9_in_stock": false,
+      "reasons": [
+        "unmatched trace",
+        "unmatched trace"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "k",
+            "b",
+            "b+",
+            "h",
+            "k+",
+            "h+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          }
+        }
+      ]
+    },
+    "joined_before_clear": {
+      "threads": [
+        "k h f",
+        "h2 k2 f2",
+        "b",
+        "r"
+      ],
+      "chains": [
+        "f b",
+        "f2 b",
+        "b+ r"
+      ],
+      "visible": [],
+      "paired": true,
+      "all_normal": [
+        true,
+        true
+      ],
+      "clean": [
+        true,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": true,
+      "v9_in_stock": true,
+      "reasons": [
+        "same order",
+        "same order"
+      ],
+      "equal": true,
+      "samples": [
+        {
+          "order": [
+            "k",
+            "h2",
+            "h",
+            "k+",
+            "h2+",
+            "k2",
+            "h+",
+            "k2+",
+            "f",
+            "f2",
+            "b",
+            "b+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "k",
+              "h2",
+              "h",
+              "k+",
+              "h2+",
+              "k2",
+              "h+",
+              "k2+",
+              "f",
+              "f2",
+              "b",
+              "b+",
+              "r"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "k",
+              "h2",
+              "h2+",
+              "h",
+              "k+",
+              "h+",
+              "k2",
+              "k2+",
+              "f",
+              "f2",
+              "b",
+              "b+",
+              "r"
+            ]
+          }
+        }
+      ]
+    },
+    "reader_gap": {
+      "threads": [
+        "fq0 h xretry xsample fq1 r",
+        "xopen w fexchange xclose xfinish"
+      ],
+      "chains": [
+        "fq0 xopen",
+        "xclose fq1",
+        "xretry xfinish",
+        "fexchange xsample"
+      ],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": false,
+      "v9_in_stock": true,
+      "reasons": [
+        "unmatched trace",
+        "earliest H"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "fq0",
+            "xopen",
+            "h",
+            "w",
+            "w+",
+            "h+",
+            "fexchange",
+            "xretry",
+            "xsample",
+            "xclose",
+            "fq1",
+            "r",
+            "xfinish"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "fq0",
+              "xopen",
+              "h",
+              "h+",
+              "w",
+              "w+",
+              "fexchange",
+              "xretry",
+              "xsample",
+              "xclose",
+              "fq1",
+              "r",
+              "xfinish"
+            ]
+          }
+        }
+      ]
+    },
+    "reader_prefix": {
+      "threads": [
+        "h fq0 xretry xsample fq1 r",
+        "xopen w fexchange xclose xfinish"
+      ],
+      "chains": [
+        "fq0 xopen",
+        "xclose fq1",
+        "xretry xfinish",
+        "fexchange xsample"
+      ],
+      "visible": [],
+      "paired": true,
+      "all_normal": [
+        true,
+        true
+      ],
+      "clean": [
+        true,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": true,
+      "v9_in_stock": true,
+      "reasons": [
+        "same order",
+        "same order"
+      ],
+      "equal": true,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "h+",
+            "fq0",
+            "xopen",
+            "xretry",
+            "w",
+            "w+",
+            "fexchange",
+            "xclose",
+            "xsample",
+            "xfinish",
+            "fq1",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "fq0",
+              "xopen",
+              "xretry",
+              "w",
+              "w+",
+              "fexchange",
+              "xclose",
+              "xsample",
+              "xfinish",
+              "fq1",
+              "r"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "fq0",
+              "xopen",
+              "xretry",
+              "w",
+              "w+",
+              "fexchange",
+              "xclose",
+              "xsample",
+              "xfinish",
+              "fq1",
+              "r"
+            ]
+          }
+        }
+      ]
+    },
+    "movable_one": {
+      "threads": [
+        "h",
+        "b",
+        "r"
+      ],
+      "chains": [],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        true,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": true,
+      "v9_in_stock": true,
+      "reasons": [
+        "first clear",
+        "earliest H"
+      ],
+      "equal": true,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "b+",
+            "h+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "b",
+              "r",
+              "h+",
+              "b+"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "b",
+              "b+",
+              "r"
+            ]
+          }
+        }
+      ]
+    },
+    "movable_two": {
+      "threads": [
+        "h",
+        "b",
+        "r r2"
+      ],
+      "chains": [],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": false,
+      "v9_in_stock": true,
+      "reasons": [
+        "unmatched trace",
+        "earliest H"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "b+",
+            "r",
+            "h+",
+            "r2"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                false
+              ],
+              [
+                "r2",
+                true
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ],
+              [
+                "r2",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "b",
+              "b+",
+              "r",
+              "r2"
+            ]
+          }
+        }
+      ]
+    },
+    "retained_single": {
+      "threads": [
+        "k h",
+        "w",
+        "r"
+      ],
+      "chains": [],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        true,
+        true
+      ],
+      "clean": [
+        false,
+        false
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": true,
+      "v9_in_stock": true,
+      "reasons": [
+        "first clear",
+        "earliest H"
+      ],
+      "equal": true,
+      "samples": [
+        {
+          "order": [
+            "k",
+            "k+",
+            "h",
+            "w",
+            "w+",
+            "h+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "k",
+              "k+",
+              "w",
+              "r",
+              "h",
+              "h+",
+              "w+"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "k",
+              "k+",
+              "h",
+              "h+",
+              "w",
+              "w+",
+              "r"
+            ]
+          }
+        }
+      ]
+    },
+    "local_zero": {
+      "threads": [
+        "b r",
+        "h r2"
+      ],
+      "chains": [],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": false,
+      "v9_in_stock": true,
+      "reasons": [
+        "abnormal trace",
+        "earliest H"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "r",
+            "r2",
+            "b+",
+            "h+"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                false
+              ],
+              [
+                "r2",
+                true
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "b",
+              "h",
+              "r",
+              "h+",
+              "r2",
+              "b+"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ],
+              [
+                "r2",
+                true
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "b",
+              "r",
+              "r2",
+              "b+"
+            ]
+          }
+        }
+      ]
+    },
+    "hidden_completion": {
+      "threads": [
+        "h",
+        "w f x",
+        "r"
+      ],
+      "chains": [],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        true,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": true,
+      "v9_in_stock": true,
+      "reasons": [
+        "first clear",
+        "earliest H"
+      ],
+      "equal": true,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "w",
+            "w+",
+            "f",
+            "x",
+            "h+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "w",
+              "r",
+              "h+",
+              "w+",
+              "f",
+              "x"
+            ]
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "w",
+              "w+",
+              "f",
+              "x",
+              "r"
+            ]
+          }
+        }
+      ]
+    },
+    "visible_completion": {
+      "threads": [
+        "h",
+        "w f x",
+        "r"
+      ],
+      "chains": [],
+      "visible": [
+        "x"
+      ],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": true,
+      "can_pull_all": true,
+      "stock_in_v9": false,
+      "v9_in_stock": true,
+      "reasons": [
+        "unmatched trace",
+        "earliest H"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "w",
+            "w+",
+            "f",
+            "x",
+            "h+",
+            "r"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "x",
+                null
+              ],
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "x",
+                null
+              ],
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": true,
+            "constructed": [
+              "h",
+              "h+",
+              "w",
+              "w+",
+              "f",
+              "x",
+              "r"
+            ]
+          }
+        }
+      ]
+    },
+    "late_hit": {
+      "threads": [
+        "h r",
+        "b"
+      ],
+      "chains": [
+        "h b+ r h+"
+      ],
+      "visible": [],
+      "paired": false,
+      "all_normal": [
+        false,
+        true
+      ],
+      "clean": [
+        false,
+        true
+      ],
+      "can_pull_hits": false,
+      "can_pull_all": false,
+      "stock_in_v9": false,
+      "v9_in_stock": false,
+      "reasons": [
+        "unmatched trace",
+        "unmatched trace"
+      ],
+      "equal": false,
+      "samples": [
+        {
+          "order": [
+            "h",
+            "b",
+            "b+",
+            "r",
+            "h+"
+          ],
+          "stock": {
+            "sequence": [
+              [
+                "r",
+                true
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          },
+          "v9": {
+            "sequence": [
+              [
+                "r",
+                false
+              ]
+            ],
+            "matched": false,
+            "constructed": null
+          }
+        }
+      ]
+    }
+  },
+  "scope": "One already marked word. Bit 2 observed at named reads, chronological order of reads and designated external events. Finite common event graph. H+ is a ghost in v9. No fairness, clocks or trace probabilities. A null implication is unresolved. The examples alone do not imply game reachability."
+}

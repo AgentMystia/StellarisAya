@@ -1,0 +1,1587 @@
+{
+  "sha256": {
+    "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "candidate": "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  },
+  "structure": {
+    "leaf": {
+      "table": "0x4735d20",
+      "key_slot": 51,
+      "getter": "0x2d95140",
+      "field": "game+0x290",
+      "literal": "trigger+0x210",
+      "guard": "trigger+0x230 == 0",
+      "lanes": 8
+    },
+    "writes": {
+      "set_entry": "0x2ef7200",
+      "remove_entry": "0x2ef72e0",
+      "sizes": [
+        2,
+        4,
+        4
+      ],
+      "columns": [
+        "flag",
+        "date",
+        "duration"
+      ],
+      "append_order": [
+        "element",
+        "length"
+      ],
+      "deletion": "move last to first match and decrement each column length"
+    },
+    "weights": {
+      "total": 100000,
+      "divisor": 1000,
+      "excess": 23456,
+      "contribution": "floor(weight / 1000)",
+      "decision": "first eligible prefix with roll <= cumulative contribution, else retry"
+    }
+  },
+  "visits": {
+    "stock": {
+      "miss": {
+        "validate": 10,
+        "and_child": 2,
+        "or_head": 2,
+        "or_next": 4,
+        "search": 16
+      },
+      "removed": {
+        "validate": 6,
+        "and_child": 2,
+        "or_head": 1,
+        "or_next": 1,
+        "search": 9
+      },
+      "replace_swap": {
+        "validate": 6,
+        "and_child": 2,
+        "or_head": 1,
+        "or_next": 1,
+        "search": 11
+      }
+    },
+    "v9": {
+      "miss": {
+        "validate": 2,
+        "and_child": 2,
+        "or_head": 2,
+        "or_next": 4,
+        "search": 2,
+        "vector": 2
+      },
+      "removed": {
+        "validate": 2,
+        "and_child": 2,
+        "or_head": 1,
+        "or_next": 1,
+        "search": 1,
+        "vector": 1
+      },
+      "replace_swap": {
+        "validate": 2,
+        "and_child": 2,
+        "or_head": 1,
+        "or_next": 1,
+        "search": 1,
+        "vector": 2
+      }
+    },
+    "candidate": {
+      "miss": {
+        "validate": 2,
+        "and_child": 2,
+        "or_head": 2,
+        "or_next": 4,
+        "search": 2,
+        "vector": 2
+      },
+      "removed": {
+        "validate": 2,
+        "and_child": 2,
+        "or_head": 1,
+        "or_next": 1,
+        "search": 1,
+        "vector": 1
+      },
+      "replace_swap": {
+        "validate": 2,
+        "and_child": 2,
+        "or_head": 1,
+        "or_next": 1,
+        "search": 1,
+        "vector": 2
+      }
+    }
+  },
+  "events": {
+    "miss": {
+      "before": 8,
+      "after": 8,
+      "set": false,
+      "weights": [
+        100000
+      ],
+      "fallback": true,
+      "remove": false,
+      "indices": [
+        -1,
+        -1
+      ],
+      "present": false,
+      "global_lines": [
+        6838
+      ],
+      "seed": 257321053,
+      "choice_word": -1,
+      "selected": -1,
+      "counter": 742173313,
+      "scope": 1791927253,
+      "next_i31": 1025825642,
+      "rolls": [
+        [
+          1,
+          17,
+          17,
+          0
+        ],
+        [
+          6,
+          3,
+          0,
+          0
+        ]
+      ],
+      "choices": [],
+      "writes": []
+    },
+    "kept": {
+      "before": 8,
+      "after": 9,
+      "set": true,
+      "weights": [
+        100000
+      ],
+      "fallback": false,
+      "remove": false,
+      "indices": [
+        8
+      ],
+      "present": true,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 257321053,
+      "choice_word": 1025825642,
+      "selected": 0,
+      "counter": 742173314,
+      "scope": 1791927254,
+      "next_i31": 1051012544,
+      "rolls": [
+        [
+          1,
+          17,
+          18,
+          1
+        ],
+        [
+          2,
+          3,
+          3,
+          0
+        ],
+        [
+          6,
+          51,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          42,
+          100
+        ]
+      ],
+      "writes": [
+        [
+          0,
+          8,
+          564,
+          "0x2ef80b8"
+        ],
+        [
+          0,
+          "size",
+          9,
+          "0x2ef80c1"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef825a"
+        ],
+        [
+          1,
+          "size",
+          9,
+          "0x2ef8266"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x9f3a9a"
+        ],
+        [
+          2,
+          "size",
+          9,
+          "0x9f3aa6"
+        ]
+      ]
+    },
+    "kept_next": {
+      "before": 9,
+      "after": 9,
+      "set": false,
+      "weights": [
+        100000
+      ],
+      "fallback": false,
+      "remove": false,
+      "indices": [
+        8
+      ],
+      "present": true,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 1051012544,
+      "choice_word": 1487789623,
+      "selected": 0,
+      "counter": 742173316,
+      "scope": 3374875421,
+      "next_i31": 816700160,
+      "rolls": [
+        [
+          1,
+          77,
+          0,
+          0
+        ],
+        [
+          2,
+          35,
+          0,
+          0
+        ],
+        [
+          6,
+          84,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          23,
+          100
+        ]
+      ],
+      "writes": []
+    },
+    "removed": {
+      "before": 8,
+      "after": 8,
+      "set": true,
+      "weights": [
+        100000
+      ],
+      "fallback": false,
+      "remove": true,
+      "indices": [
+        8
+      ],
+      "present": false,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 257321053,
+      "choice_word": 1025825642,
+      "selected": 0,
+      "counter": 742173314,
+      "scope": 1791927254,
+      "next_i31": 1051012544,
+      "rolls": [
+        [
+          1,
+          17,
+          18,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          6,
+          51,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          42,
+          100
+        ]
+      ],
+      "writes": [
+        [
+          0,
+          8,
+          564,
+          "0x2ef80b8"
+        ],
+        [
+          0,
+          "size",
+          9,
+          "0x2ef80c1"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef825a"
+        ],
+        [
+          1,
+          "size",
+          9,
+          "0x2ef8266"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x9f3a9a"
+        ],
+        [
+          2,
+          "size",
+          9,
+          "0x9f3aa6"
+        ],
+        [
+          0,
+          8,
+          564,
+          "0x2ef7312"
+        ],
+        [
+          0,
+          "size",
+          8,
+          "0x2ef7316"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef7325"
+        ],
+        [
+          1,
+          "size",
+          8,
+          "0x2ef7332"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x2ef7341"
+        ],
+        [
+          2,
+          "size",
+          8,
+          "0x2ef734e"
+        ]
+      ]
+    },
+    "removed_next": {
+      "before": 8,
+      "after": 8,
+      "set": false,
+      "weights": [
+        100000
+      ],
+      "fallback": true,
+      "remove": false,
+      "indices": [
+        -1,
+        -1
+      ],
+      "present": false,
+      "global_lines": [
+        6838
+      ],
+      "seed": 1051012544,
+      "choice_word": -1,
+      "selected": -1,
+      "counter": 742173315,
+      "scope": 3374875420,
+      "next_i31": 1487789623,
+      "rolls": [
+        [
+          1,
+          77,
+          0,
+          0
+        ],
+        [
+          6,
+          35,
+          0,
+          0
+        ]
+      ],
+      "choices": [],
+      "writes": []
+    },
+    "choice_equal": {
+      "before": 8,
+      "after": 8,
+      "set": true,
+      "weights": [
+        42000,
+        58000
+      ],
+      "fallback": false,
+      "remove": true,
+      "indices": [
+        8
+      ],
+      "present": false,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 257321053,
+      "choice_word": 1025825642,
+      "selected": 0,
+      "counter": 742173314,
+      "scope": 1791927254,
+      "next_i31": 1051012544,
+      "rolls": [
+        [
+          1,
+          17,
+          18,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          6,
+          51,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          42,
+          42
+        ]
+      ],
+      "writes": [
+        [
+          0,
+          8,
+          564,
+          "0x2ef80b8"
+        ],
+        [
+          0,
+          "size",
+          9,
+          "0x2ef80c1"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef825a"
+        ],
+        [
+          1,
+          "size",
+          9,
+          "0x2ef8266"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x9f3a9a"
+        ],
+        [
+          2,
+          "size",
+          9,
+          "0x9f3aa6"
+        ],
+        [
+          0,
+          8,
+          564,
+          "0x2ef7312"
+        ],
+        [
+          0,
+          "size",
+          8,
+          "0x2ef7316"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef7325"
+        ],
+        [
+          1,
+          "size",
+          8,
+          "0x2ef7332"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x2ef7341"
+        ],
+        [
+          2,
+          "size",
+          8,
+          "0x2ef734e"
+        ]
+      ]
+    },
+    "choice_below": {
+      "before": 8,
+      "after": 9,
+      "set": true,
+      "weights": [
+        41000,
+        59000
+      ],
+      "fallback": false,
+      "remove": false,
+      "indices": [
+        8
+      ],
+      "present": true,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 257321053,
+      "choice_word": 1025825642,
+      "selected": 1,
+      "counter": 742173314,
+      "scope": 1791927255,
+      "next_i31": 1051012544,
+      "rolls": [
+        [
+          1,
+          17,
+          18,
+          1
+        ],
+        [
+          3,
+          3,
+          4,
+          1
+        ],
+        [
+          13,
+          51,
+          0,
+          0
+        ],
+        [
+          6,
+          69,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          42,
+          41
+        ],
+        [
+          1,
+          42,
+          100
+        ]
+      ],
+      "writes": [
+        [
+          0,
+          8,
+          564,
+          "0x2ef80b8"
+        ],
+        [
+          0,
+          "size",
+          9,
+          "0x2ef80c1"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef825a"
+        ],
+        [
+          1,
+          "size",
+          9,
+          "0x2ef8266"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x9f3a9a"
+        ],
+        [
+          2,
+          "size",
+          9,
+          "0x9f3aa6"
+        ]
+      ]
+    },
+    "zero_equal": {
+      "before": 8,
+      "after": 8,
+      "set": true,
+      "weights": [
+        0,
+        100000
+      ],
+      "fallback": false,
+      "remove": true,
+      "indices": [
+        8
+      ],
+      "present": false,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 154646722,
+      "choice_word": 0,
+      "selected": 0,
+      "counter": 1554016239,
+      "scope": 241621864,
+      "next_i31": 1472929195,
+      "rolls": [
+        [
+          1,
+          9,
+          100,
+          1
+        ],
+        [
+          2,
+          71,
+          100,
+          1
+        ],
+        [
+          6,
+          43,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "writes": [
+        [
+          0,
+          8,
+          564,
+          "0x2ef80b8"
+        ],
+        [
+          0,
+          "size",
+          9,
+          "0x2ef80c1"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef825a"
+        ],
+        [
+          1,
+          "size",
+          9,
+          "0x2ef8266"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x9f3a9a"
+        ],
+        [
+          2,
+          "size",
+          9,
+          "0x9f3aa6"
+        ],
+        [
+          0,
+          8,
+          564,
+          "0x2ef7312"
+        ],
+        [
+          0,
+          "size",
+          8,
+          "0x2ef7316"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef7325"
+        ],
+        [
+          1,
+          "size",
+          8,
+          "0x2ef7332"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x2ef7341"
+        ],
+        [
+          2,
+          "size",
+          8,
+          "0x2ef734e"
+        ]
+      ]
+    },
+    "rounding_gap": {
+      "before": 8,
+      "after": 8,
+      "set": true,
+      "weights": [
+        1999,
+        1999,
+        96002
+      ],
+      "fallback": true,
+      "remove": true,
+      "indices": [
+        8,
+        8
+      ],
+      "present": false,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 1674119386,
+      "choice_word": 1642368599,
+      "selected": 0,
+      "counter": 2147483648,
+      "scope": 1293333156,
+      "next_i31": 1141058502,
+      "rolls": [
+        [
+          1,
+          50,
+          100,
+          1
+        ],
+        [
+          2,
+          81,
+          100,
+          1
+        ],
+        [
+          6,
+          69,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          99,
+          1
+        ],
+        [
+          1,
+          99,
+          2
+        ],
+        [
+          2,
+          99,
+          98
+        ]
+      ],
+      "writes": [
+        [
+          0,
+          8,
+          564,
+          "0x2ef80b8"
+        ],
+        [
+          0,
+          "size",
+          9,
+          "0x2ef80c1"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef825a"
+        ],
+        [
+          1,
+          "size",
+          9,
+          "0x2ef8266"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x9f3a9a"
+        ],
+        [
+          2,
+          "size",
+          9,
+          "0x9f3aa6"
+        ],
+        [
+          0,
+          8,
+          564,
+          "0x2ef7312"
+        ],
+        [
+          0,
+          "size",
+          8,
+          "0x2ef7316"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef7325"
+        ],
+        [
+          1,
+          "size",
+          8,
+          "0x2ef7332"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x2ef7341"
+        ],
+        [
+          2,
+          "size",
+          8,
+          "0x2ef734e"
+        ]
+      ]
+    },
+    "replace_swap": {
+      "before": 17,
+      "after": 16,
+      "set": true,
+      "weights": [
+        100000
+      ],
+      "fallback": false,
+      "remove": true,
+      "indices": [
+        10
+      ],
+      "present": false,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 257321053,
+      "choice_word": 1025825642,
+      "selected": 0,
+      "counter": 742173314,
+      "scope": 1791927254,
+      "next_i31": 1051012544,
+      "rolls": [
+        [
+          1,
+          17,
+          18,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          6,
+          51,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          42,
+          100
+        ]
+      ],
+      "writes": [
+        [
+          1,
+          10,
+          62808000,
+          "0x2ef72bd"
+        ],
+        [
+          2,
+          10,
+          4294967295,
+          "0x2ef72c8"
+        ],
+        [
+          0,
+          10,
+          116,
+          "0x2ef7312"
+        ],
+        [
+          0,
+          "size",
+          16,
+          "0x2ef7316"
+        ],
+        [
+          1,
+          10,
+          62807966,
+          "0x2ef7325"
+        ],
+        [
+          1,
+          "size",
+          16,
+          "0x2ef7332"
+        ],
+        [
+          2,
+          10,
+          1016,
+          "0x2ef7341"
+        ],
+        [
+          2,
+          "size",
+          16,
+          "0x2ef734e"
+        ]
+      ]
+    },
+    "empty": {
+      "before": 0,
+      "after": 0,
+      "set": true,
+      "weights": [
+        100000
+      ],
+      "fallback": false,
+      "remove": true,
+      "indices": [
+        0
+      ],
+      "present": false,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 257321053,
+      "choice_word": 1025825642,
+      "selected": 0,
+      "counter": 742173314,
+      "scope": 1791927254,
+      "next_i31": 1051012544,
+      "rolls": [
+        [
+          1,
+          17,
+          18,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          6,
+          51,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          42,
+          100
+        ]
+      ],
+      "writes": [
+        [
+          0,
+          0,
+          564,
+          "0x2ef80b8"
+        ],
+        [
+          0,
+          "size",
+          1,
+          "0x2ef80c1"
+        ],
+        [
+          1,
+          0,
+          62808000,
+          "0x2ef825a"
+        ],
+        [
+          1,
+          "size",
+          1,
+          "0x2ef8266"
+        ],
+        [
+          2,
+          0,
+          4294967295,
+          "0x9f3a9a"
+        ],
+        [
+          2,
+          "size",
+          1,
+          "0x9f3aa6"
+        ],
+        [
+          0,
+          0,
+          564,
+          "0x2ef7312"
+        ],
+        [
+          0,
+          "size",
+          0,
+          "0x2ef7316"
+        ],
+        [
+          1,
+          0,
+          62808000,
+          "0x2ef7325"
+        ],
+        [
+          1,
+          "size",
+          0,
+          "0x2ef7332"
+        ],
+        [
+          2,
+          0,
+          4294967295,
+          "0x2ef7341"
+        ],
+        [
+          2,
+          "size",
+          0,
+          "0x2ef734e"
+        ]
+      ]
+    },
+    "wrap": {
+      "before": 8,
+      "after": 8,
+      "set": true,
+      "weights": [
+        100000
+      ],
+      "fallback": false,
+      "remove": true,
+      "indices": [
+        8
+      ],
+      "present": false,
+      "global_lines": [
+        6838,
+        1135
+      ],
+      "seed": 2096240262,
+      "choice_word": 7582132,
+      "selected": 0,
+      "counter": 1,
+      "scope": 490129211,
+      "next_i31": 2020591809,
+      "rolls": [
+        [
+          1,
+          95,
+          100,
+          1
+        ],
+        [
+          2,
+          74,
+          100,
+          1
+        ],
+        [
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "choices": [
+        [
+          0,
+          32,
+          100
+        ]
+      ],
+      "writes": [
+        [
+          0,
+          8,
+          564,
+          "0x2ef80b8"
+        ],
+        [
+          0,
+          "size",
+          9,
+          "0x2ef80c1"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef825a"
+        ],
+        [
+          1,
+          "size",
+          9,
+          "0x2ef8266"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x9f3a9a"
+        ],
+        [
+          2,
+          "size",
+          9,
+          "0x9f3aa6"
+        ],
+        [
+          0,
+          8,
+          564,
+          "0x2ef7312"
+        ],
+        [
+          0,
+          "size",
+          8,
+          "0x2ef7316"
+        ],
+        [
+          1,
+          8,
+          62808000,
+          "0x2ef7325"
+        ],
+        [
+          1,
+          "size",
+          8,
+          "0x2ef7332"
+        ],
+        [
+          2,
+          8,
+          4294967295,
+          "0x2ef7341"
+        ],
+        [
+          2,
+          "size",
+          8,
+          "0x2ef734e"
+        ]
+      ]
+    }
+  },
+  "complete_trace": [
+    [
+      "write",
+      "0x3497aca",
+      "0x4cc3f70",
+      4,
+      742173313
+    ],
+    [
+      "global",
+      742173312,
+      1819488145,
+      257321053
+    ],
+    [
+      "write",
+      "0x2f01935",
+      "0x4cc4344",
+      4,
+      742173313
+    ],
+    [
+      "return",
+      6838,
+      257321053,
+      742173313
+    ],
+    [
+      "seed",
+      1,
+      1587985055,
+      3857779450
+    ],
+    [
+      "seed",
+      257321053,
+      1587985055,
+      1791927251
+    ],
+    [
+      "effect",
+      1
+    ],
+    [
+      "scope",
+      1791927251,
+      0,
+      2024125517
+    ],
+    [
+      "compare",
+      1,
+      17,
+      18,
+      1
+    ],
+    [
+      "set",
+      8
+    ],
+    [
+      "store",
+      0,
+      8,
+      564,
+      "0x2ef80b8"
+    ],
+    [
+      "store",
+      0,
+      "size",
+      9,
+      "0x2ef80c1"
+    ],
+    [
+      "store",
+      1,
+      8,
+      62808000,
+      "0x2ef825a"
+    ],
+    [
+      "store",
+      1,
+      "size",
+      9,
+      "0x2ef8266"
+    ],
+    [
+      "store",
+      2,
+      8,
+      4294967295,
+      "0x9f3a9a"
+    ],
+    [
+      "store",
+      2,
+      "size",
+      9,
+      "0x9f3aa6"
+    ],
+    [
+      "predicate",
+      "trigger0",
+      null
+    ],
+    [
+      "predicate",
+      "or0",
+      null
+    ],
+    [
+      "predicate",
+      "first0",
+      0
+    ],
+    [
+      "has",
+      9
+    ],
+    [
+      "index",
+      8
+    ],
+    [
+      "predicate",
+      "tail0",
+      1
+    ],
+    [
+      "predicate",
+      "allow0",
+      null
+    ],
+    [
+      "total",
+      100000,
+      0
+    ],
+    [
+      "write",
+      "0x3497aca",
+      "0x4cc3f70",
+      4,
+      742173314
+    ],
+    [
+      "global",
+      742173313,
+      1819488145,
+      1025825642
+    ],
+    [
+      "write",
+      "0x2f01935",
+      "0x4cc4344",
+      4,
+      742173314
+    ],
+    [
+      "return",
+      1135,
+      1025825642,
+      742173314
+    ],
+    [
+      "choice",
+      0,
+      42,
+      100
+    ],
+    [
+      "select",
+      0
+    ],
+    [
+      "effect",
+      2
+    ],
+    [
+      "scope",
+      1791927252,
+      0,
+      1868124103
+    ],
+    [
+      "compare",
+      2,
+      3,
+      4,
+      1
+    ],
+    [
+      "remove",
+      9
+    ],
+    [
+      "store",
+      0,
+      8,
+      564,
+      "0x2ef7312"
+    ],
+    [
+      "store",
+      0,
+      "size",
+      8,
+      "0x2ef7316"
+    ],
+    [
+      "store",
+      1,
+      8,
+      62808000,
+      "0x2ef7325"
+    ],
+    [
+      "store",
+      1,
+      "size",
+      8,
+      "0x2ef7332"
+    ],
+    [
+      "store",
+      2,
+      8,
+      4294967295,
+      "0x2ef7341"
+    ],
+    [
+      "store",
+      2,
+      "size",
+      8,
+      "0x2ef734e"
+    ],
+    [
+      "effect",
+      6
+    ],
+    [
+      "scope",
+      1791927253,
+      0,
+      934017951
+    ],
+    [
+      "compare",
+      6,
+      51,
+      0,
+      0
+    ]
+  ],
+  "imports": {
+    "_Znwm": 2,
+    "_Znam": 5,
+    "__cxa_guard_acquire": 6,
+    "__cxa_guard_release": 6,
+    "log2": 1,
+    "ceil": 1,
+    "_ZdaPv": 2,
+    "memset": 12,
+    "diagnostic": 8,
+    "strlen": 12,
+    "memcpy": 12
+  },
+  "assumptions": [
+    "valid stable literal flag table with matching counts and spare capacity",
+    "normal zero-mask paths, private stack, no concurrent observers",
+    "synthetic hidden event, modeled imports and diagnostics",
+    "two successive event invocations, no intervening game ticks"
+  ]
+}

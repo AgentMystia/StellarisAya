@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="363" viewBox="0 0 920 363" role="img" aria-labelledby="title desc">
+<title id="title">Time to simulate one year in Stellaris 4.6.2</title>
+<desc id="desc">2310.03.25. Each build ran 6 times. Original median 55.5135 seconds, Aya v8 median 51.1760 seconds, Aya v9 median 49.0975 seconds.</desc>
+<rect width="920" height="363" rx="14" fill="#f7f9fc"/>
+<g font-family="system-ui,sans-serif" fill="#182836">
+<text x="30" y="39" font-size="23" font-weight="650">One year of simulation</text>
+<text x="30" y="67" font-size="15">2310.03.25 · Normal AI · 6 launches per build · Each dot is one run</text>
+<text x="887" y="39" text-anchor="end" font-size="15">Seconds · Lower is faster</text>
+<text x="887" y="94" text-anchor="end" font-size="14" fill="#536579">Median</text>
+<path d="M155.00 100v205" stroke="#d6deea"/>
+<text x="155.00" y="334" font-size="15" text-anchor="middle">47</text>
+<path d="M274.00 100v205" stroke="#d6deea"/>
+<text x="274.00" y="334" font-size="15" text-anchor="middle">49</text>
+<path d="M393.00 100v205" stroke="#d6deea"/>
+<text x="393.00" y="334" font-size="15" text-anchor="middle">51</text>
+<path d="M512.00 100v205" stroke="#d6deea"/>
+<text x="512.00" y="334" font-size="15" text-anchor="middle">53</text>
+<path d="M631.00 100v205" stroke="#d6deea"/>
+<text x="631.00" y="334" font-size="15" text-anchor="middle">55</text>
+<path d="M750.00 100v205" stroke="#d6deea"/>
+<text x="750.00" y="334" font-size="15" text-anchor="middle">57</text>
+<text x="30" y="135" font-size="18" font-weight="620" fill="#54667e">Original</text>
+<text x="887" y="135" text-anchor="end" font-size="18" font-weight="620" fill="#54667e">55.5135 s</text>
+<path stroke="#54667e" stroke-width="2" d="M614.76 129H670.92"/>
+<path stroke="#54667e" stroke-width="3" d="M661.55 103v52"/>
+<circle cx="659.92" cy="111.50" r="3.9" fill="#54667e" stroke="#fff" stroke-width="0.8"><title>Original · 1 · 55.486 s</title></circle>
+<circle cx="614.76" cy="118.50" r="3.9" fill="#54667e" stroke="#fff" stroke-width="0.8"><title>Original · 2 · 54.727 s</title></circle>
+<circle cx="628.68" cy="125.50" r="3.9" fill="#54667e" stroke="#fff" stroke-width="0.8"><title>Original · 3 · 54.961 s</title></circle>
+<circle cx="670.92" cy="132.50" r="3.9" fill="#54667e" stroke="#fff" stroke-width="0.8"><title>Original · 4 · 55.671 s</title></circle>
+<circle cx="667.59" cy="139.50" r="3.9" fill="#54667e" stroke="#fff" stroke-width="0.8"><title>Original · 5 · 55.615 s</title></circle>
+<circle cx="663.19" cy="146.50" r="3.9" fill="#54667e" stroke="#fff" stroke-width="0.8"><title>Original · 6 · 55.541 s</title></circle>
+<text x="30" y="208" font-size="18" font-weight="620" fill="#4269ba">Aya v8</text>
+<text x="887" y="208" text-anchor="end" font-size="18" font-weight="620" fill="#4269ba">51.1760 s</text>
+<path stroke="#4269ba" stroke-width="2" d="M380.33 202H431.73"/>
+<path stroke="#4269ba" stroke-width="3" d="M403.47 176v52"/>
+<circle cx="396.27" cy="184.50" r="3.9" fill="#4269ba" stroke="#fff" stroke-width="0.8"><title>Aya v8 · 1 · 51.055 s</title></circle>
+<circle cx="398.36" cy="191.50" r="3.9" fill="#4269ba" stroke="#fff" stroke-width="0.8"><title>Aya v8 · 2 · 51.090 s</title></circle>
+<circle cx="413.88" cy="198.50" r="3.9" fill="#4269ba" stroke="#fff" stroke-width="0.8"><title>Aya v8 · 3 · 51.351 s</title></circle>
+<circle cx="408.59" cy="205.50" r="3.9" fill="#4269ba" stroke="#fff" stroke-width="0.8"><title>Aya v8 · 4 · 51.262 s</title></circle>
+<circle cx="431.73" cy="212.50" r="3.9" fill="#4269ba" stroke="#fff" stroke-width="0.8"><title>Aya v8 · 5 · 51.651 s</title></circle>
+<circle cx="380.33" cy="219.50" r="3.9" fill="#4269ba" stroke="#fff" stroke-width="0.8"><title>Aya v8 · 6 · 50.787 s</title></circle>
+<text x="30" y="281" font-size="18" font-weight="620" fill="#007d66">Aya v9</text>
+<text x="887" y="281" text-anchor="end" font-size="18" font-weight="620" fill="#007d66">49.0975 s</text>
+<path stroke="#007d66" stroke-width="2" d="M238.78 275H403.06"/>
+<path stroke="#007d66" stroke-width="3" d="M279.80 249v52"/>
+<circle cx="288.40" cy="257.50" r="3.9" fill="#007d66" stroke="#fff" stroke-width="0.8"><title>Aya v9 · 1 · 49.242 s</title></circle>
+<circle cx="238.78" cy="264.50" r="3.9" fill="#007d66" stroke="#fff" stroke-width="0.8"><title>Aya v9 · 2 · 48.408 s</title></circle>
+<circle cx="271.20" cy="271.50" r="3.9" fill="#007d66" stroke="#fff" stroke-width="0.8"><title>Aya v9 · 3 · 48.953 s</title></circle>
+<circle cx="296.37" cy="278.50" r="3.9" fill="#007d66" stroke="#fff" stroke-width="0.8"><title>Aya v9 · 4 · 49.376 s</title></circle>
+<circle cx="403.06" cy="285.50" r="3.9" fill="#007d66" stroke="#fff" stroke-width="0.8"><title>Aya v9 · 5 · 51.169 s</title></circle>
+<circle cx="262.46" cy="292.50" r="3.9" fill="#007d66" stroke="#fff" stroke-width="0.8"><title>Aya v9 · 6 · 48.806 s</title></circle>
+</g>
+</svg>

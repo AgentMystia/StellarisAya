@@ -1,0 +1,316 @@
+{
+  "dispatch": {
+    "0xa2b0eb": [
+      8,
+      "rdi",
+      "rax"
+    ],
+    "0xa37e7d": [
+      8,
+      "rdi",
+      "rax"
+    ],
+    "0xa2b14e": [
+      0,
+      "rdi",
+      null
+    ],
+    "0xa37eea": [
+      0,
+      "rdi",
+      null
+    ],
+    "0xa37f58": [
+      0,
+      "rdi",
+      null
+    ],
+    "0xe9d7cd": [
+      0,
+      "rdi",
+      null
+    ],
+    "0xa2b110": [
+      88,
+      "rdi rsi",
+      "rax"
+    ],
+    "0xa37ea1": [
+      88,
+      "rdi rsi",
+      "rax"
+    ],
+    "0xa37f16": [
+      88,
+      "rdi rsi",
+      "rax"
+    ],
+    "0xe9d77a": [
+      96,
+      "rdi rsi",
+      null
+    ]
+  },
+  "name_effects": {
+    "identity": 2,
+    "counted_string_0x20": 5,
+    "counted_string_0x28": 8,
+    "counted": 9,
+    "counted_string_0x30": 9,
+    "counted_string_0x58": 1
+  },
+  "allocated_vptr": "0x44f14d0",
+  "name_tables": {
+    "0x44f1468": [
+      "0xa28520",
+      "0xa28530"
+    ],
+    "0x4535770": [
+      "0xcaa610",
+      "0xcaa650"
+    ],
+    "0x4538018": [
+      "0xcf9db0",
+      "0xcf9dc0"
+    ],
+    "0x4539258": [
+      "0xd33b20",
+      "0xd33b60"
+    ],
+    "0x453e280": [
+      "0xdd9480",
+      "0xdd94a0"
+    ],
+    "0x453e2d8": [
+      "0xdd9640",
+      "0xdd9660"
+    ],
+    "0x453e330": [
+      "0xdd9800",
+      "0xdd9820"
+    ],
+    "0x453ef18": [
+      "0xe12620",
+      "0xe12660"
+    ],
+    "0x453ef70": [
+      "0xe12780",
+      "0xe127c0"
+    ],
+    "0x453efc8": [
+      "0xe128e0",
+      "0xe12920"
+    ],
+    "0x453f020": [
+      "0xe12a40",
+      "0xe12a80"
+    ],
+    "0x453f078": [
+      "0xe12ba0",
+      "0xe12be0"
+    ],
+    "0x453f0d0": [
+      "0xe12d00",
+      "0xe12d40"
+    ],
+    "0x453f128": [
+      "0xe12e60",
+      "0xe12ea0"
+    ],
+    "0x453f180": [
+      "0xe12fc0",
+      "0xe13000"
+    ],
+    "0x453f1d8": [
+      "0xe13120",
+      "0xe13160"
+    ],
+    "0x453f508": [
+      "0xe1b960",
+      "0xe1b9a0"
+    ],
+    "0x453f560": [
+      "0xe1bae0",
+      "0xe1bb20"
+    ],
+    "0x453f5b8": [
+      "0xe1bc60",
+      "0xe1bca0"
+    ],
+    "0x4549fe0": [
+      "0xf54470",
+      "0xf54490"
+    ],
+    "0x454cbf8": [
+      "0xfab830",
+      "0xfab850"
+    ],
+    "0x454cc50": [
+      "0xfaba80",
+      "0xfabaa0"
+    ],
+    "0x455fcf8": [
+      "0x116f840",
+      "0x116f880"
+    ],
+    "0x455fda0": [
+      "0x1176690",
+      "0x11766d0"
+    ],
+    "0x4564858": [
+      "0x11b9790",
+      "0x11b97b0"
+    ],
+    "0x456a530": [
+      "0x123ffc0",
+      "0x1240000"
+    ],
+    "0x45736a8": [
+      "0x133acb0",
+      "0x133acf0"
+    ],
+    "0x4586888": [
+      "0x1463210",
+      "0x1463230"
+    ],
+    "0x4587218": [
+      "0x1500d60",
+      "0x1500da0"
+    ],
+    "0x4587270": [
+      "0x1500ed0",
+      "0x1500f10"
+    ],
+    "0x45af508": [
+      "0x163d6f0",
+      "0x163d710"
+    ],
+    "0x45b4260": [
+      "0x16e8590",
+      "0x16e85d0"
+    ],
+    "0x45b42b8": [
+      "0x16e86f0",
+      "0x16e8730"
+    ],
+    "0x45dadb0": [
+      "0x1c61fc0",
+      "0x1c62000"
+    ]
+  },
+  "secondary_tables": {
+    "0x44f32a8": -120,
+    "0x4561b28": -120
+  },
+  "modifier_tables": {
+    "0x44f12a0": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x44f14d0": [
+      "0xa2b1c0",
+      "0xa2b1d0"
+    ],
+    "0x44f32a8": [
+      "0xa35020",
+      "0xa35030"
+    ],
+    "0x44ffb48": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x453e4c0": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x45425f0": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x4542758": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x4548a50": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x454b618": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x4557ea8": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x4561b28": [
+      "0xa35020",
+      "0xa35030"
+    ],
+    "0x45628b8": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x4565308": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x4566128": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x456c920": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x4573ca0": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x4576e70": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x45861b8": [
+      "0xa35020",
+      "0xa35030"
+    ],
+    "0x458aff0": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x45ad858": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x45b1c50": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x45d8e68": [
+      "0xa27ab0",
+      "0xa27c30"
+    ],
+    "0x45dd208": [
+      "0xa27ab0",
+      "0xa27c30"
+    ]
+  },
+  "native_helper_reads_before_nested_forwarding": {
+    "0xa2acb0": {
+      "inputs": "rdi rsi rdx rcx r8",
+      "outbound_calls": 10
+    },
+    "0xa2afc0": {
+      "inputs": "rdi rsi rdx",
+      "outbound_calls": 7
+    }
+  },
+  "scope": "Both ELF files. Direct single-inheritance name types and listed modifier slot pairs only.",
+  "effects": [
+    "Name +8 identity or atomic increment. +0 RET or atomic decrement and on zero optional string delete then aligned delete.",
+    "Modifier +88 identity, atomic increment, or pool pop/allocation then native copies.",
+    "Modifier +96 RET or atomic decrement and on zero pool append then tail to 0xe9d740."
+  ],
+  "remaining": "Dynamic membership, equal memory at reads, ABI allocators, nested forwarding, recursive effects, unwind and interleavings."
+}

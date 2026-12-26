@@ -1,0 +1,155 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  ],
+  "original_and_v10": {
+    "padding": {
+      "store_width": 4,
+      "result": {
+        "counter": 2,
+        "stream": 305419896,
+        "word": 445755983,
+        "percent": 83,
+        "advance": false
+      },
+      "final": {
+        "counter": 2,
+        "stream": 0,
+        "word": 649684609,
+        "percent": 9,
+        "advance": false
+      },
+      "memory": "030304f08b396ae886ede741ee36f77aa5d9a5a2e79bc11b7059eaeab8601556"
+    },
+    "quiet": {
+      "store_width": 4,
+      "result": {
+        "keys": 1,
+        "draw": {
+          "counter": 2,
+          "stream": 7,
+          "word": 43820730,
+          "percent": 30,
+          "advance": false
+        }
+      },
+      "keys": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "source": 2,
+      "next_word": {
+        "counter": 2,
+        "stream": 7,
+        "word": 43820730,
+        "percent": 30,
+        "advance": false
+      }
+    },
+    "interleaved": {
+      "store_width": 4,
+      "result": {
+        "keys": 1,
+        "draw": {
+          "counter": 2,
+          "stream": 7,
+          "word": 43820730,
+          "percent": 30,
+          "advance": true
+        }
+      },
+      "keys": [
+        1,
+        4,
+        5
+      ],
+      "source": 3,
+      "next_word": {
+        "counter": 4,
+        "stream": 7,
+        "word": 1205405764,
+        "percent": 64,
+        "advance": false
+      }
+    }
+  },
+  "v9": {
+    "padding": {
+      "store_width": 8,
+      "result": {
+        "counter": 2,
+        "stream": 0,
+        "word": 649684609,
+        "percent": 9,
+        "advance": false
+      },
+      "final": {
+        "counter": 2,
+        "stream": 0,
+        "word": 649684609,
+        "percent": 9,
+        "advance": false
+      },
+      "memory": "030304f08b396ae886ede741ee36f77aa5d9a5a2e79bc11b7059eaeab8601556"
+    },
+    "quiet": {
+      "store_width": 4,
+      "result": {
+        "keys": 4,
+        "draw": {
+          "counter": 2,
+          "stream": 7,
+          "word": 43820730,
+          "percent": 30,
+          "advance": false
+        }
+      },
+      "keys": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "source": 2,
+      "next_word": {
+        "counter": 2,
+        "stream": 7,
+        "word": 43820730,
+        "percent": 30,
+        "advance": false
+      }
+    },
+    "interleaved": {
+      "store_width": 4,
+      "result": {
+        "keys": 4,
+        "draw": {
+          "counter": 2,
+          "stream": 7,
+          "word": 43820730,
+          "percent": 30,
+          "advance": true
+        }
+      },
+      "keys": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "source": 3,
+      "next_word": {
+        "counter": 2,
+        "stream": 7,
+        "word": 43820730,
+        "percent": 30,
+        "advance": false
+      }
+    }
+  },
+  "scope": "Artificial observer on ID and padding bytes as RNG state. Only the draw on the second input during the interleaving updates guest memory. Unpublished payload observation and mixed ownership have not been established in game."
+}

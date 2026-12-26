@@ -1,0 +1,358 @@
+{
+  "stock": {
+    "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "frames": 147531,
+    "relative": 84401,
+    "roots": 147533,
+    "outside_frames": [
+      "0x968c00",
+      "0x968c40"
+    ],
+    "exposed": 9,
+    "exposed_relative": [],
+    "states": 1656958,
+    "indirect": {
+      "call": 13838,
+      "jmp": 4700
+    },
+    "condition_checks": {
+      "cmove": 482,
+      "cmovg": 19,
+      "cmovle": 9,
+      "cmovne": 216,
+      "cmovns": 92,
+      "cmovs": 29,
+      "jae": 7,
+      "jb": 6,
+      "je": 44461,
+      "jg": 194,
+      "jle": 5324,
+      "jne": 4321,
+      "jns": 49,
+      "jo": 1,
+      "js": 438,
+      "setae": 1,
+      "setb": 1,
+      "sete": 183,
+      "setg": 34,
+      "setle": 6,
+      "setne": 1166,
+      "setns": 7,
+      "seto": 1,
+      "sets": 2
+    },
+    "killed": {
+      "add": 45368,
+      "cmp": 31176,
+      "lock add": 178,
+      "lock cmpxchg": 19,
+      "lock sub": 76,
+      "lock xadd": 116,
+      "neg": 158,
+      "sub": 43780,
+      "ucomisd": 15,
+      "ucomiss": 218
+    },
+    "boundaries": {
+      "0x38147c3/32": {
+        "flags": [
+          "AF"
+        ],
+        "entries": [
+          "0x3814780"
+        ]
+      },
+      "0x3814907/63": {
+        "flags": [
+          "ZF",
+          "CF",
+          "SF",
+          "OF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x38148f0"
+        ]
+      },
+      "0x3814991/32": {
+        "flags": [
+          "AF"
+        ],
+        "entries": [
+          "0x3814970"
+        ]
+      },
+      "0x3815034/63": {
+        "flags": [
+          "ZF",
+          "CF",
+          "SF",
+          "OF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x3815000"
+        ]
+      },
+      "0x3815568/53": {
+        "flags": [
+          "ZF",
+          "SF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x3815530"
+        ]
+      },
+      "0x3815bc1/63": {
+        "flags": [
+          "ZF",
+          "CF",
+          "SF",
+          "OF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x3815bb0"
+        ]
+      },
+      "0x38221a8/32": {
+        "flags": [
+          "AF"
+        ],
+        "entries": [
+          "0x3822190"
+        ]
+      },
+      "0x38221e8/32": {
+        "flags": [
+          "AF"
+        ],
+        "entries": [
+          "0x38221d0"
+        ]
+      },
+      "0x3822216/63": {
+        "flags": [
+          "ZF",
+          "CF",
+          "SF",
+          "OF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x3822210"
+        ]
+      }
+    }
+  },
+  "v9": {
+    "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "frames": 147565,
+    "relative": 84401,
+    "roots": 147567,
+    "outside_frames": [
+      "0x968c00",
+      "0x968c40"
+    ],
+    "exposed": 9,
+    "exposed_relative": [],
+    "states": 1657148,
+    "indirect": {
+      "call": 13839,
+      "jmp": 4700
+    },
+    "condition_checks": {
+      "cmove": 482,
+      "cmovg": 19,
+      "cmovle": 9,
+      "cmovne": 216,
+      "cmovns": 92,
+      "cmovs": 29,
+      "jae": 7,
+      "jb": 6,
+      "je": 44466,
+      "jg": 194,
+      "jle": 5327,
+      "jne": 4327,
+      "jns": 49,
+      "jo": 1,
+      "js": 438,
+      "setae": 1,
+      "setb": 1,
+      "sete": 183,
+      "setg": 34,
+      "setle": 6,
+      "setne": 1166,
+      "setns": 7,
+      "seto": 1,
+      "sets": 2
+    },
+    "killed": {
+      "add": 45379,
+      "cmp": 31205,
+      "lock add": 178,
+      "lock cmpxchg": 19,
+      "lock sub": 76,
+      "lock xadd": 116,
+      "neg": 158,
+      "sub": 43781,
+      "ucomisd": 15,
+      "ucomiss": 218
+    },
+    "boundaries": {
+      "0x38147c3/32": {
+        "flags": [
+          "AF"
+        ],
+        "entries": [
+          "0x3814780"
+        ]
+      },
+      "0x3814907/63": {
+        "flags": [
+          "ZF",
+          "CF",
+          "SF",
+          "OF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x38148f0"
+        ]
+      },
+      "0x3814991/32": {
+        "flags": [
+          "AF"
+        ],
+        "entries": [
+          "0x3814970"
+        ]
+      },
+      "0x3815034/63": {
+        "flags": [
+          "ZF",
+          "CF",
+          "SF",
+          "OF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x3815000"
+        ]
+      },
+      "0x3815568/53": {
+        "flags": [
+          "ZF",
+          "SF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x3815530"
+        ]
+      },
+      "0x3815bc1/63": {
+        "flags": [
+          "ZF",
+          "CF",
+          "SF",
+          "OF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x3815bb0"
+        ]
+      },
+      "0x38221a8/32": {
+        "flags": [
+          "AF"
+        ],
+        "entries": [
+          "0x3822190"
+        ]
+      },
+      "0x38221e8/32": {
+        "flags": [
+          "AF"
+        ],
+        "entries": [
+          "0x38221d0"
+        ]
+      },
+      "0x3822216/63": {
+        "flags": [
+          "ZF",
+          "CF",
+          "SF",
+          "OF",
+          "PF",
+          "AF"
+        ],
+        "entries": [
+          "0x3822210"
+        ]
+      }
+    }
+  },
+  "relative_targets_sha256": "952265f600a188d04d25a4e991e744f51680b6481da4a2ae2588e79b040c4220",
+  "successors": [
+    "0xa37e5a",
+    "0xa37f5a",
+    "0xc21fe4",
+    "0xc220df",
+    "0xc77953",
+    "0xd415a3",
+    "0xdff03d",
+    "0xdff050",
+    "0xdff07c",
+    "0xdff07e",
+    "0xdff24d",
+    "0xdff254",
+    "0x115fb81",
+    "0x115fba4",
+    "0x1167aa1",
+    "0x1167ac4",
+    "0x11ced53",
+    "0x11cf0ae",
+    "0x136afbc",
+    "0x136afc6",
+    "0x136b1d4",
+    "0x136b322",
+    "0x143a36c",
+    "0x143a65c",
+    "0x143a76d",
+    "0x1440084",
+    "0x14400aa",
+    "0x2238c41",
+    "0x2239ee9"
+  ],
+  "continuations": {
+    "states": 892,
+    "indirect": {
+      "call": 16,
+      "jmp": 8
+    },
+    "condition_checks": {
+      "je": 35,
+      "jle": 7,
+      "jne": 3,
+      "js": 1
+    },
+    "killed": {
+      "add": 15,
+      "cmp": 48,
+      "sub": 16
+    },
+    "boundaries": {}
+  },
+  "scope": "Six arithmetic flags may differ at entry and on return from any call. Allow fresh undefined arithmetic flags while any difference survives. Other state and ordinary non-flag effects must pair, including undefined register results. After equality the same continuation can be chosen. Requires every indirect target to be covered without syscall exposure or to satisfy the same contract. No treatment of faults, signals, unwinding, syscall paths, unverified external or nonstandard entries."
+}

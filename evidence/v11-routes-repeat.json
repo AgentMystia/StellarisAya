@@ -1,0 +1,146 @@
+{
+ "code_sha256": {
+  "0x1151970..0x1151b08": "0c22154601f0c2629dcaaaef201dbbcba6ac4aae8e8706a53cdb502da8c1434b",
+  "0x141b4b0..0x141b5b0": "35761cc5787993ce336125e03a1b9f57921d0245bd75017e043b0c007a88d6c8",
+  "0x141b630..0x141b6d0": "88b3bd33acf60c3909afd0fb12fda441b5fdbe26b41c20f5407ff9446f0785f3",
+  "0x1907810..0x1907b80": "202164ac359f0c8415582f2157fa518aca91c1330c89b9af751a7e4a63649a4f",
+  "0x191bd20..0x191d010": "23f31db1e0c4d56d1c08d8da7f0c41a8d07c2def11177deaaa9fb0bf95c7c792",
+  "0x191e070..0x191e210": "21e461e6bf3f23000012acc81c1167166da0e44aaa2f762a12150eed386b8c8b",
+  "0x194f060..0x194ff50": "254aa62d5db22a9d8a340cb5a18c2b7b8a80b172b9c96556b76b3f5add067cf0",
+  "0x1a8acf0..0x1a8b033": "c376d95e1c388fdceb77fbb7c22fd6f79d74b761c632644dc8cf53a1caca66ff",
+  "0x1a8c7b0..0x1a8ca70": "c3da67f6d9baa41b1da94a25328a28cc134b04c03b22e6e9d683a6bf82084629",
+  "0x1af2150..0x1af2288": "1e384a36e2a7aeba71e42c7d29d36ab14cc7d6fa3a1e65bb2f9d40d39dbc4eb5",
+  "0x2f08535..0x2f08547": "673086e1ef210c262fcbc284fe8a1cbf793e6941a96fbc45c7241f581cca3f73",
+  "0x34343b2..0x34343df": "f2f5aa51ea466eaa0d65a95fd6374ff7be66b98f2e2480ebaeea9c29bcafe732"
+ },
+ "images": {
+  "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v11": "c6bfefb2966690f8ca13103a9e4d6a89839a2d2434a68013ae35f541510d766b",
+  "v11s": "53359ab56f8ace3d5ef21d70cfe2d33460440117f4fc001f8a32c3254117e167"
+ },
+ "mode": "routes",
+ "runs": {
+  "path24repeatoriginal": {
+   "after": 961365365,
+   "fleet_3407": [
+    {
+     "count": 961365334,
+     "source": 135,
+     "target": 29
+    },
+    {
+     "count": 961365334,
+     "result": [
+      29,
+      26,
+      382,
+      229,
+      457,
+      285,
+      186,
+      268,
+      138,
+      474,
+      367,
+      135
+     ]
+    },
+    {
+     "count": 961365334,
+     "selected_fleet": 150995349
+    }
+   ],
+   "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+   "observations": 4,
+   "queries": 1,
+   "role": "original",
+   "ticks": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+   "trace_sha256": "c19d115552b93f76e1bb0b1cbcfe753c123b99901e0224ec9714be623fda0a53"
+  },
+  "path24repeatv11": {
+   "after": 961365365,
+   "fleet_3407": [
+    {
+     "count": 961365334,
+     "source": 135,
+     "target": 29
+    },
+    {
+     "count": 961365334,
+     "result": [
+      29,
+      26,
+      382,
+      229,
+      457,
+      285,
+      186,
+      268,
+      138,
+      474,
+      367,
+      135
+     ]
+    },
+    {
+     "count": 961365334,
+     "selected_fleet": 150995349
+    }
+   ],
+   "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+   "observations": 4,
+   "queries": 1,
+   "role": "v11",
+   "ticks": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+   "trace_sha256": "c19d115552b93f76e1bb0b1cbcfe753c123b99901e0224ec9714be623fda0a53"
+  },
+  "path24repeatv11s": {
+   "after": 961365365,
+   "fleet_3407": [
+    {
+     "count": 961365334,
+     "source": 135,
+     "target": 29
+    },
+    {
+     "count": 961365334,
+     "result": [
+      29,
+      26,
+      382,
+      229,
+      457,
+      285,
+      186,
+      268,
+      138,
+      474,
+      367,
+      135
+     ]
+    },
+    {
+     "count": 961365334,
+     "selected_fleet": 150995349
+    }
+   ],
+   "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+   "observations": 4,
+   "queries": 1,
+   "role": "v11s",
+   "ticks": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+   "trace_sha256": "c19d115552b93f76e1bb0b1cbcfe753c123b99901e0224ec9714be623fda0a53"
+  }
+ },
+ "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+ "scope": "Tick 3 to tick 4. Call 0x191cabc and return 0x191cac1. Inputs and result IDs at +8, selected fleet at +48. Only fleet 3407 carries detail.",
+ "settings": {
+  "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+  "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+  "settings.txt": "09bb06179f750360f3508da3a4d0ffcd36f0b53d3a22d47b1014b7c441fc0bb2"
+ },
+ "start": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+ "types": {}
+}

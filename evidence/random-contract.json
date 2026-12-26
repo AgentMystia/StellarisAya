@@ -1,0 +1,1314 @@
+{
+  "sha256": {
+    "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+    "candidate": "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  },
+  "core": {
+    "positions": 397,
+    "contracts": {
+      "construct": {
+        "start": "0x348d110",
+        "advance": 0,
+        "counter_store": [
+          "0x3497a4c"
+        ],
+        "temporary": true
+      },
+      "reseed": {
+        "start": "0x348d140",
+        "advance": 0,
+        "counter_store": [
+          "0x3497a4c"
+        ],
+        "temporary": true
+      },
+      "stream_construct": {
+        "start": "0x34979b0",
+        "advance": 0,
+        "counter_store": [],
+        "temporary": false
+      },
+      "set_counter": {
+        "start": "0x348d190",
+        "advance": 0,
+        "counter_store": [],
+        "temporary": false
+      },
+      "counter": {
+        "start": "0x348d280",
+        "advance": 0,
+        "counter_store": [],
+        "temporary": false
+      },
+      "stream": {
+        "start": "0x348d290",
+        "advance": 0,
+        "counter_store": [],
+        "temporary": false
+      },
+      "u32": {
+        "start": "0x348d240",
+        "advance": 1,
+        "counter_store": [
+          "0x3497a4c"
+        ],
+        "temporary": false
+      },
+      "i31": {
+        "start": "0x348d1c0",
+        "advance": 1,
+        "counter_store": [
+          "0x3497aca"
+        ],
+        "temporary": false
+      },
+      "u64": {
+        "start": "0x348d210",
+        "advance": 2,
+        "counter_store": [
+          "0x3497b62"
+        ],
+        "temporary": false
+      },
+      "fixed": {
+        "start": "0x348d250",
+        "advance": 2,
+        "counter_store": [
+          "0x3497c08"
+        ],
+        "temporary": false
+      },
+      "float": {
+        "start": "0x348d270",
+        "advance": 1,
+        "counter_store": [
+          "0x3497c66"
+        ],
+        "temporary": false
+      },
+      "int": {
+        "start": "0x348d1a0",
+        "advance": 1,
+        "counter_store": [
+          "0x3497aca"
+        ],
+        "temporary": false
+      },
+      "ordered_int": {
+        "start": "0x3497c80",
+        "advance": 1,
+        "counter_store": [
+          "0x3497cc8"
+        ],
+        "temporary": false
+      },
+      "int64": {
+        "start": "0x348d1d0",
+        "advance": 2,
+        "counter_store": [
+          "0x3497b62"
+        ],
+        "temporary": false
+      },
+      "ordered_int64": {
+        "start": "0x3497dc0",
+        "advance": 2,
+        "counter_store": [
+          "0x3497e56"
+        ],
+        "temporary": false
+      },
+      "peek": {
+        "start": "0x3497a50",
+        "advance": 0,
+        "counter_store": [],
+        "temporary": false
+      },
+      "equal": {
+        "start": "0x348d2a0",
+        "advance": 0,
+        "counter_store": [],
+        "temporary": false
+      },
+      "copy": {
+        "start": "0x348d2b0",
+        "advance": 0,
+        "counter_store": [],
+        "temporary": false
+      },
+      "unsigned_int": {
+        "start": "0x348d220",
+        "advance": 1,
+        "counter_store": [
+          "0x3497a4c"
+        ],
+        "temporary": false
+      },
+      "ordered_int64_wrapper": {
+        "start": "0x348d260",
+        "advance": 2,
+        "counter_store": [
+          "0x3497e56"
+        ],
+        "temporary": false
+      }
+    },
+    "lifted": [
+      {
+        "address": "0x3497a10",
+        "advance": 1,
+        "maximum": 4294967295
+      },
+      {
+        "address": "0x3497a50",
+        "advance": 0,
+        "maximum": 4294967295
+      },
+      {
+        "address": "0x3497a90",
+        "advance": 1,
+        "maximum": 2147483647
+      }
+    ]
+  },
+  "percentage": {
+    "draw": "0x28c6f46",
+    "evaluate": "0x28c6f71",
+    "compare": "0x28c6f76",
+    "excess": 28,
+    "bound": 136665859373,
+    "denominator": 137438953472,
+    "global_lines": [
+      6838,
+      1135
+    ]
+  },
+  "replacements": {
+    "v9": {
+      "filter": {
+        "positions": 91,
+        "stores": 11,
+        "exits": [
+          "0xa2ae0d",
+          "0xa2afa8"
+        ]
+      },
+      "extract": {
+        "positions": 4,
+        "stores": 1,
+        "exits": [
+          "0xa2ae24"
+        ]
+      },
+      "append": {
+        "positions": 22,
+        "stores": 5,
+        "exits": [
+          "0xa2ae43",
+          "0xa2ae5f"
+        ]
+      },
+      "retain": {
+        "positions": 42,
+        "stores": 7,
+        "exits": [
+          "0xa2b0d0",
+          "0xa2b0e8"
+        ]
+      },
+      "link": {
+        "positions": 23,
+        "stores": 7,
+        "exits": [
+          "0xa2b11c",
+          "0xa2b13a"
+        ]
+      },
+      "merge_append": {
+        "positions": 21,
+        "stores": 5,
+        "exits": [
+          "0xa37d25",
+          "0xa37d51"
+        ]
+      },
+      "mark_merge": {
+        "positions": 5,
+        "stores": 1,
+        "exits": [
+          "0xa37d71"
+        ]
+      },
+      "combine": {
+        "positions": 61,
+        "stores": 0,
+        "exits": [
+          "0xa37d20",
+          "0xa37de3"
+        ]
+      },
+      "scale": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0xa38022",
+          "0xa38109"
+        ]
+      },
+      "mark_scale": {
+        "positions": 5,
+        "stores": 1,
+        "exits": [
+          "0xa38104"
+        ]
+      },
+      "econ_category": {
+        "positions": 48,
+        "stores": 0,
+        "exits": [
+          "0xde0ab3",
+          "0xde0aef"
+        ]
+      },
+      "econ_resource": {
+        "positions": 48,
+        "stores": 0,
+        "exits": [
+          "0xde1b03",
+          "0xde1b3c"
+        ]
+      },
+      "release_hint": {
+        "positions": 17,
+        "stores": 0,
+        "exits": [
+          "0xe9d777",
+          "0xe9d77d"
+        ]
+      },
+      "rarity": {
+        "positions": 155,
+        "stores": 0,
+        "exits": [
+          "0x1076230",
+          "0x1076240"
+        ]
+      },
+      "validate": {
+        "positions": 16,
+        "stores": 0,
+        "exits": [
+          "0x1248f88",
+          "0x1248f9b"
+        ]
+      },
+      "and_child": {
+        "positions": 18,
+        "stores": 0,
+        "exits": [
+          "0x124ae8d",
+          "0x124ae90"
+        ]
+      },
+      "cost_2": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0x12c1b2d",
+          "0x12c1b6a"
+        ]
+      },
+      "cost_4": {
+        "positions": 31,
+        "stores": 0,
+        "exits": [
+          "0x12e8383",
+          "0x12e856e"
+        ]
+      },
+      "cost_3": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0x12e8942",
+          "0x12e8b4b"
+        ]
+      },
+      "cap_fc": {
+        "positions": 33,
+        "stores": 0,
+        "exits": [
+          "0x14e78e8",
+          "0x14e791d"
+        ]
+      },
+      "cap_dd": {
+        "positions": 33,
+        "stores": 0,
+        "exits": [
+          "0x14e7b20",
+          "0x14e7b5d"
+        ]
+      },
+      "cap_de": {
+        "positions": 33,
+        "stores": 0,
+        "exits": [
+          "0x14e7c72",
+          "0x14e7ce0"
+        ]
+      },
+      "cap_179": {
+        "positions": 33,
+        "stores": 0,
+        "exits": [
+          "0x14e7f08",
+          "0x14e7f66"
+        ]
+      },
+      "cost_5": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0x1528de5",
+          "0x1528e27"
+        ]
+      },
+      "cost_1": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0x15290c2",
+          "0x15292cb"
+        ]
+      },
+      "root_b": {
+        "positions": 17,
+        "stores": 0,
+        "exits": [
+          "0x1c2bb6e"
+        ]
+      },
+      "root_a": {
+        "positions": 17,
+        "stores": 0,
+        "exits": [
+          "0x1c2c709"
+        ]
+      },
+      "root_c": {
+        "positions": 17,
+        "stores": 0,
+        "exits": [
+          "0x1c2cc67"
+        ]
+      },
+      "ship_a": {
+        "positions": 61,
+        "stores": 0,
+        "exits": [
+          "0x1ca2b15",
+          "0x1ca2b53"
+        ]
+      },
+      "ship_b": {
+        "positions": 61,
+        "stores": 0,
+        "exits": [
+          "0x1ca2c3f",
+          "0x1ca2c74"
+        ]
+      },
+      "or_head": {
+        "positions": 18,
+        "stores": 0,
+        "exits": [
+          "0x2d753e1",
+          "0x2d753e4"
+        ]
+      },
+      "or_next": {
+        "positions": 18,
+        "stores": 0,
+        "exits": [
+          "0x2d75411",
+          "0x2d75414"
+        ]
+      },
+      "flag": {
+        "positions": 23,
+        "stores": 0,
+        "exits": [
+          "0x2d7f2ff",
+          "0x2d7f307"
+        ]
+      },
+      "update_hint": {
+        "positions": 10,
+        "stores": 0,
+        "exits": [
+          "0x360da30",
+          "0x360da43"
+        ]
+      },
+      "visibility": {
+        "positions": 14,
+        "stores": 1,
+        "exits": [
+          "0x3613735",
+          "0x3613747"
+        ]
+      }
+    },
+    "candidate": {
+      "filter": {
+        "positions": 38,
+        "stores": 4,
+        "exits": [
+          "0xa2ae0d",
+          "0xa2afa8"
+        ]
+      },
+      "extract": {
+        "positions": 4,
+        "stores": 1,
+        "exits": [
+          "0xa2ae24"
+        ]
+      },
+      "append": {
+        "positions": 22,
+        "stores": 5,
+        "exits": [
+          "0xa2ae43",
+          "0xa2ae5f"
+        ]
+      },
+      "retain": {
+        "positions": 42,
+        "stores": 7,
+        "exits": [
+          "0xa2b0d0",
+          "0xa2b0e8"
+        ]
+      },
+      "link": {
+        "positions": 23,
+        "stores": 7,
+        "exits": [
+          "0xa2b11c",
+          "0xa2b13a"
+        ]
+      },
+      "merge_append": {
+        "positions": 22,
+        "stores": 6,
+        "exits": [
+          "0xa37d25",
+          "0xa37d51"
+        ]
+      },
+      "mark_merge": "stock",
+      "combine": {
+        "positions": 61,
+        "stores": 0,
+        "exits": [
+          "0xa37de3",
+          "0x5910c60"
+        ]
+      },
+      "scale": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0xa38022",
+          "0xa38109"
+        ]
+      },
+      "mark_scale": "stock",
+      "econ_category": {
+        "positions": 48,
+        "stores": 0,
+        "exits": [
+          "0xde0ab3",
+          "0xde0aef"
+        ]
+      },
+      "econ_resource": {
+        "positions": 48,
+        "stores": 0,
+        "exits": [
+          "0xde1b03",
+          "0xde1b3c"
+        ]
+      },
+      "release_hint": {
+        "positions": 17,
+        "stores": 0,
+        "exits": [
+          "0xe9d777",
+          "0xe9d77d"
+        ]
+      },
+      "rarity": {
+        "positions": 155,
+        "stores": 0,
+        "exits": [
+          "0x1076230",
+          "0x1076240"
+        ]
+      },
+      "validate": {
+        "positions": 16,
+        "stores": 0,
+        "exits": [
+          "0x1248f88",
+          "0x1248f9b"
+        ]
+      },
+      "and_child": {
+        "positions": 18,
+        "stores": 0,
+        "exits": [
+          "0x124ae8d",
+          "0x124ae90"
+        ]
+      },
+      "cost_2": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0x12c1b2d",
+          "0x12c1b6a"
+        ]
+      },
+      "cost_4": {
+        "positions": 31,
+        "stores": 0,
+        "exits": [
+          "0x12e8383",
+          "0x12e856e"
+        ]
+      },
+      "cost_3": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0x12e8942",
+          "0x12e8b4b"
+        ]
+      },
+      "cap_fc": {
+        "positions": 33,
+        "stores": 0,
+        "exits": [
+          "0x14e78e8",
+          "0x14e791d"
+        ]
+      },
+      "cap_dd": {
+        "positions": 33,
+        "stores": 0,
+        "exits": [
+          "0x14e7b20",
+          "0x14e7b5d"
+        ]
+      },
+      "cap_de": {
+        "positions": 33,
+        "stores": 0,
+        "exits": [
+          "0x14e7c72",
+          "0x14e7ce0"
+        ]
+      },
+      "cap_179": {
+        "positions": 33,
+        "stores": 0,
+        "exits": [
+          "0x14e7f08",
+          "0x14e7f66"
+        ]
+      },
+      "cost_5": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0x1528de5",
+          "0x1528e27"
+        ]
+      },
+      "cost_1": {
+        "positions": 32,
+        "stores": 0,
+        "exits": [
+          "0x15290c2",
+          "0x15292cb"
+        ]
+      },
+      "root_b": {
+        "positions": 17,
+        "stores": 0,
+        "exits": [
+          "0x1c2bb6e"
+        ]
+      },
+      "root_a": {
+        "positions": 17,
+        "stores": 0,
+        "exits": [
+          "0x1c2c709"
+        ]
+      },
+      "root_c": {
+        "positions": 17,
+        "stores": 0,
+        "exits": [
+          "0x1c2cc67"
+        ]
+      },
+      "ship_a": {
+        "positions": 61,
+        "stores": 0,
+        "exits": [
+          "0x1ca2b15",
+          "0x1ca2b53"
+        ]
+      },
+      "ship_b": {
+        "positions": 61,
+        "stores": 0,
+        "exits": [
+          "0x1ca2c3f",
+          "0x1ca2c74"
+        ]
+      },
+      "or_head": {
+        "positions": 18,
+        "stores": 0,
+        "exits": [
+          "0x2d753e1",
+          "0x2d753e4"
+        ]
+      },
+      "or_next": {
+        "positions": 18,
+        "stores": 0,
+        "exits": [
+          "0x2d75411",
+          "0x2d75414"
+        ]
+      },
+      "flag": {
+        "positions": 23,
+        "stores": 0,
+        "exits": [
+          "0x2d7f2ff",
+          "0x2d7f307"
+        ]
+      },
+      "update_hint": {
+        "positions": 10,
+        "stores": 0,
+        "exits": [
+          "0x360da30",
+          "0x360da43"
+        ]
+      },
+      "visibility": {
+        "positions": 14,
+        "stores": 1,
+        "exits": [
+          "0x3613735",
+          "0x3613747"
+        ]
+      }
+    }
+  },
+  "logic": {
+    "classes": {
+      "root": {
+        "vtable": "0x456ac28",
+        "body": "0x124ae10",
+        "getter": "0xa75560",
+        "slot": 100
+      },
+      "and": {
+        "vtable": "0x456ab18",
+        "body": "0x124ae10",
+        "getter": "0xa75560",
+        "slot": 144
+      },
+      "or": {
+        "vtable": "0x4730b30",
+        "body": "0x2d753c0",
+        "getter": "0x2d809a0",
+        "slot": 145
+      },
+      "constant": {
+        "vtable": "0x4731f30",
+        "body": "0x2d83ec0",
+        "getter": "0x2d841d0",
+        "slot": 232
+      }
+    },
+    "empty_and": true,
+    "empty_or": false,
+    "assumptions": [
+      "finite tree, valid stable vectors and boolean leaves",
+      "AND +8 and +0x28 zero, profile off, private adequate stack",
+      "ordinary returns, only AL observed"
+    ]
+  },
+  "ordered_copy": true,
+  "prior_abi_rows": 18,
+  "prior_event_rows": 10,
+  "ranges": {
+    "int": {
+      "singleton_result": 17,
+      "zero_span_fault": "0x348d1b2",
+      "before": 4294967295,
+      "visible_counter": 0,
+      "stream": 826366246
+    },
+    "ordered_int": {
+      "singleton_result": 17,
+      "zero_span_fault": "0x3497cd9",
+      "before": 4294967295,
+      "visible_counter": 0,
+      "stream": 826366246
+    },
+    "int64": {
+      "singleton_result": 17,
+      "zero_span_fault": "0x348d1f4",
+      "before": 4294967295,
+      "visible_counter": 1,
+      "stream": 826366246
+    },
+    "ordered_int64": {
+      "singleton_result": 17,
+      "zero_span_fault": "0x3497e6e",
+      "before": 4294967295,
+      "visible_counter": 1,
+      "stream": 826366246
+    },
+    "unsigned_int": {
+      "singleton_result": 17,
+      "zero_span_fault": "0x348d233",
+      "before": 4294967295,
+      "visible_counter": 0,
+      "stream": 826366246
+    },
+    "ordered_int64_wrapper": {
+      "singleton_result": 17,
+      "zero_span_fault": "0x3497e6e",
+      "before": 4294967295,
+      "visible_counter": 1,
+      "stream": 826366246
+    }
+  },
+  "events": {
+    "recorded_0": {
+      "global_calls": [
+        6838
+      ],
+      "selected": -1,
+      "counter": 1,
+      "mirror": 1,
+      "next_i31": 1870664411,
+      "scope_counter": 789374524,
+      "effects": [
+        1,
+        6,
+        16
+      ],
+      "rolls": [
+        76,
+        87,
+        86
+      ]
+    },
+    "recorded_1": {
+      "global_calls": [
+        6838,
+        1135
+      ],
+      "selected": 0,
+      "counter": 742173314,
+      "mirror": 742173314,
+      "next_i31": 1051012544,
+      "scope_counter": 1791927256,
+      "effects": [
+        1,
+        11,
+        2,
+        6,
+        16
+      ],
+      "rolls": [
+        17,
+        3,
+        51,
+        69,
+        25
+      ]
+    },
+    "recorded_2": {
+      "global_calls": [
+        6838
+      ],
+      "selected": 0,
+      "counter": 1509608734,
+      "mirror": 1509608734,
+      "next_i31": 1661596710,
+      "scope_counter": 156841217,
+      "effects": [
+        1,
+        2,
+        6
+      ],
+      "rolls": [
+        74,
+        70,
+        76
+      ]
+    },
+    "recorded_3": {
+      "global_calls": [
+        6838
+      ],
+      "selected": 1,
+      "counter": 743007838,
+      "mirror": 743007838,
+      "next_i31": 1228595570,
+      "scope_counter": 3499914117,
+      "effects": [
+        1,
+        11,
+        3,
+        13,
+        6,
+        16
+      ],
+      "rolls": [
+        9,
+        34,
+        32,
+        49,
+        5,
+        79
+      ]
+    },
+    "recorded_4": {
+      "global_calls": [
+        6838
+      ],
+      "selected": -1,
+      "counter": 1,
+      "mirror": 1,
+      "next_i31": 1342645387,
+      "scope_counter": 1596902219,
+      "effects": [
+        1,
+        11,
+        6
+      ],
+      "rolls": [
+        70,
+        36,
+        8
+      ]
+    },
+    "recorded_5": {
+      "global_calls": [
+        6838,
+        1135
+      ],
+      "selected": 1,
+      "counter": 866070131,
+      "mirror": 866070131,
+      "next_i31": 950571475,
+      "scope_counter": 3512683850,
+      "effects": [
+        1,
+        11,
+        3,
+        13,
+        6
+      ],
+      "rolls": [
+        78,
+        73,
+        76,
+        68,
+        47
+      ]
+    },
+    "recorded_6": {
+      "global_calls": [
+        6838
+      ],
+      "selected": -1,
+      "counter": 0,
+      "mirror": 0,
+      "next_i31": 443551149,
+      "scope_counter": 781287442,
+      "effects": [
+        1,
+        11,
+        6
+      ],
+      "rolls": [
+        74,
+        3,
+        80
+      ]
+    },
+    "recorded_7": {
+      "global_calls": [
+        6838,
+        1135
+      ],
+      "selected": 1,
+      "counter": 1107233816,
+      "mirror": 1107233816,
+      "next_i31": 169095318,
+      "scope_counter": 2936184685,
+      "effects": [
+        1,
+        11,
+        3,
+        6,
+        16
+      ],
+      "rolls": [
+        37,
+        9,
+        29,
+        34,
+        5
+      ]
+    },
+    "recorded_8": {
+      "global_calls": [
+        6838,
+        1135
+      ],
+      "selected": 0,
+      "counter": 1,
+      "mirror": 1,
+      "next_i31": 1192333878,
+      "scope_counter": 985296088,
+      "effects": [
+        1,
+        2,
+        6,
+        16
+      ],
+      "rolls": [
+        16,
+        50,
+        6,
+        8
+      ]
+    },
+    "recorded_9": {
+      "global_calls": [
+        6838,
+        1135
+      ],
+      "selected": 3,
+      "counter": 323237990,
+      "mirror": 323237990,
+      "next_i31": 1386979039,
+      "scope_counter": 3891738357,
+      "effects": [
+        1,
+        11,
+        5,
+        6,
+        16
+      ],
+      "rolls": [
+        14,
+        29,
+        7,
+        52,
+        29
+      ]
+    },
+    "equal": {
+      "global_calls": [
+        6838,
+        1135
+      ],
+      "selected": 0,
+      "counter": 742173314,
+      "mirror": 742173314,
+      "next_i31": 1051012544,
+      "scope_counter": 1791927254,
+      "effects": [
+        1,
+        2,
+        6
+      ],
+      "rolls": [
+        17,
+        3,
+        51
+      ],
+      "predicates": [
+        "trigger0",
+        "or0",
+        "first0",
+        "second0",
+        "tail0",
+        "allow0"
+      ]
+    },
+    "above": {
+      "global_calls": [
+        6838,
+        1135
+      ],
+      "selected": 0,
+      "counter": 742173314,
+      "mirror": 742173314,
+      "next_i31": 1051012544,
+      "scope_counter": 1791927255,
+      "effects": [
+        1,
+        11,
+        2,
+        6
+      ],
+      "rolls": [
+        17,
+        3,
+        51,
+        69
+      ]
+    },
+    "blocked": {
+      "global_calls": [
+        6838
+      ],
+      "selected": -1,
+      "counter": 742173313,
+      "mirror": 742173313,
+      "next_i31": 1025825642,
+      "scope_counter": 1791927253,
+      "effects": [
+        1,
+        6
+      ],
+      "rolls": [
+        17,
+        3
+      ],
+      "predicates": [
+        "trigger0",
+        "or0",
+        "first0",
+        "second0",
+        "last0",
+        "trigger0",
+        "or0",
+        "first0",
+        "second0",
+        "last0"
+      ]
+    }
+  },
+  "imports": {
+    "_Znwm": 2,
+    "_Znam": 5,
+    "__cxa_guard_acquire": 6,
+    "__cxa_guard_release": 6,
+    "log2": 1,
+    "ceil": 1,
+    "_ZdaPv": 2,
+    "strlen": 13,
+    "memcpy": 13,
+    "memset": 12,
+    "diagnostic": 16
+  },
+  "one_option_visits": {
+    "stock": {
+      "validate": 6,
+      "and_child": 2,
+      "or_head": 1,
+      "or_next": 1
+    },
+    "v9": {
+      "validate": 2,
+      "and_child": 2,
+      "or_head": 1,
+      "or_next": 1
+    },
+    "candidate": {
+      "validate": 2,
+      "and_child": 2,
+      "or_head": 1,
+      "or_next": 1
+    }
+  },
+  "equal_case_execution": [
+    [
+      "write",
+      "0x3497aca",
+      "0x4cc3f70",
+      4,
+      742173313
+    ],
+    [
+      "global",
+      742173312,
+      1819488145,
+      257321053
+    ],
+    [
+      "write",
+      "0x2f01935",
+      "0x4cc4344",
+      4,
+      742173313
+    ],
+    [
+      "return",
+      6838,
+      257321053,
+      742173313
+    ],
+    [
+      "seed",
+      1,
+      1587985055,
+      3857779450
+    ],
+    [
+      "seed",
+      257321053,
+      1587985055,
+      1791927251
+    ],
+    [
+      "effect",
+      1
+    ],
+    [
+      "scope",
+      1791927251,
+      0,
+      2024125517
+    ],
+    [
+      "compare",
+      1,
+      17,
+      17,
+      0
+    ],
+    [
+      "predicate",
+      "trigger0",
+      null
+    ],
+    [
+      "predicate",
+      "or0",
+      null
+    ],
+    [
+      "predicate",
+      "first0",
+      0
+    ],
+    [
+      "predicate",
+      "second0",
+      1
+    ],
+    [
+      "predicate",
+      "tail0",
+      1
+    ],
+    [
+      "predicate",
+      "allow0",
+      null
+    ],
+    [
+      "write",
+      "0x3497aca",
+      "0x4cc3f70",
+      4,
+      742173314
+    ],
+    [
+      "global",
+      742173313,
+      1819488145,
+      1025825642
+    ],
+    [
+      "write",
+      "0x2f01935",
+      "0x4cc4344",
+      4,
+      742173314
+    ],
+    [
+      "return",
+      1135,
+      1025825642,
+      742173314
+    ],
+    [
+      "select",
+      0
+    ],
+    [
+      "effect",
+      2
+    ],
+    [
+      "scope",
+      1791927252,
+      0,
+      1868124103
+    ],
+    [
+      "compare",
+      2,
+      3,
+      0,
+      0
+    ],
+    [
+      "effect",
+      6
+    ],
+    [
+      "scope",
+      1791927253,
+      0,
+      934017951
+    ],
+    [
+      "compare",
+      6,
+      51,
+      0,
+      0
+    ]
+  ],
+  "conditions": [
+    "matching initial state and machine environment",
+    "ordered access to each stream, no unmodeled aliases or observers",
+    "same continuation state, callbacks and predicate results at changed sites",
+    "synthetic event tree, profiling off, successful modeled imports"
+  ]
+}

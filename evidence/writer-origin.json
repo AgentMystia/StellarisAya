@@ -1,0 +1,933 @@
+{
+  "routines": 41,
+  "origins": {
+    "parameter": 13,
+    "new": 2
+  },
+  "direct_calls": {
+    "unknown": 21,
+    "stack": 8,
+    "heap": 1
+  },
+  "sites": [
+    {
+      "function": "0xa2acb0",
+      "pc": "0xa2ace1",
+      "base": "rdi",
+      "displacement": 168,
+      "width": 4,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0xa2acb0",
+            "rdi"
+          ]
+        ],
+        "copies": [],
+        "states": 16
+      },
+      "direct_calls": [
+        {
+          "parent": "0xa27ab0",
+          "call": "0xa27bff",
+          "interval": null,
+          "roots": [
+            [
+              "call_clobber",
+              "0xa27b28",
+              "0x800910"
+            ],
+            [
+              "field",
+              "0xa27abb",
+              "rbx, qword ptr [rsi]"
+            ],
+            [
+              "field",
+              "0xa27ae5",
+              "rbx, qword ptr [rax]"
+            ]
+          ],
+          "copies": [
+            "0xa27abb",
+            "0xa27ae5",
+            "0xa27b2d",
+            "0xa27bf1"
+          ],
+          "states": 58
+        },
+        {
+          "parent": "0xa3e980",
+          "call": "0xa3ea23",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0xa3e980",
+              "rdi"
+            ]
+          ],
+          "copies": [],
+          "states": 33
+        },
+        {
+          "parent": "0x2284f10",
+          "call": "0x2284fdf",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x2284f10",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x2284f21",
+            "0x2284fd1"
+          ],
+          "states": 52
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0xdf4f10",
+      "pc": "0xdf539b",
+      "base": "rbx",
+      "displacement": 2280,
+      "width": 4,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0xdf4f10",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0xdf4f24",
+          "0xdf4fe0",
+          "0xdf50ef",
+          "0xdf52d3"
+        ],
+        "states": 363
+      },
+      "direct_calls": [],
+      "interval": null
+    },
+    {
+      "function": "0xfe0f10",
+      "pc": "0xfe10db",
+      "base": "rcx",
+      "displacement": 168,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0xfe0f10",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0xfe0f2d",
+          "0xfe1070"
+        ],
+        "states": 111
+      },
+      "direct_calls": [
+        {
+          "parent": "0x23b3ae0",
+          "call": "0x23b3b03",
+          "interval": {
+            "storage": "stack",
+            "size": 216,
+            "begin": 200,
+            "end": 208
+          },
+          "roots": [
+            [
+              "stack",
+              "0x23b3afe",
+              32
+            ]
+          ],
+          "copies": [
+            "0x23b3afe"
+          ],
+          "states": 1
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x115f9d0",
+      "pc": "0x115fb97",
+      "base": "r12",
+      "displacement": 2104,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x115f9d0",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0x115f9e1"
+        ],
+        "states": 107
+      },
+      "direct_calls": [
+        {
+          "parent": "0x11837e0",
+          "call": "0x1183808",
+          "interval": null,
+          "roots": [
+            [
+              "field",
+              "0x1183804",
+              "rdi, qword ptr [rax + rbp*8]"
+            ]
+          ],
+          "copies": [
+            "0x1183804"
+          ],
+          "states": 1
+        },
+        {
+          "parent": "0x1183a20",
+          "call": "0x1183a48",
+          "interval": null,
+          "roots": [
+            [
+              "field",
+              "0x1183a44",
+              "rdi, qword ptr [rax + rbx*8]"
+            ]
+          ],
+          "copies": [
+            "0x1183a44"
+          ],
+          "states": 1
+        },
+        {
+          "parent": "0x1183e40",
+          "call": "0x1183f5f",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x1183e40",
+              "rcx"
+            ]
+          ],
+          "copies": [
+            "0x1183e54",
+            "0x1183f5c"
+          ],
+          "states": 80
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x11678f0",
+      "pc": "0x1167ab7",
+      "base": "r12",
+      "displacement": 2104,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x11678f0",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0x1167901"
+        ],
+        "states": 107
+      },
+      "direct_calls": [
+        {
+          "parent": "0x115b110",
+          "call": "0x115b121",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x115b110",
+              "rdi"
+            ]
+          ],
+          "copies": [],
+          "states": 9
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x117d700",
+      "pc": "0x117d755",
+      "base": "rbp",
+      "displacement": 344,
+      "width": 4,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x117d700",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0x117d70e",
+          "0x117d72c",
+          "0x117d743"
+        ],
+        "states": 183
+      },
+      "direct_calls": [
+        {
+          "parent": "0x117e6b0",
+          "call": "0x117e762",
+          "interval": null,
+          "roots": [
+            [
+              "field",
+              "0x117e74d",
+              "r12, qword ptr [r14 + rbx]"
+            ]
+          ],
+          "copies": [
+            "0x117e74d",
+            "0x117e75f"
+          ],
+          "states": 7
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x19a9080",
+      "pc": "0x19a91d4",
+      "base": "r15",
+      "displacement": 1048,
+      "width": 4,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x19a9080",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0x19a9089"
+        ],
+        "states": 89
+      },
+      "direct_calls": [
+        {
+          "parent": "0x19b56a0",
+          "call": "0x19b5bc7",
+          "interval": null,
+          "roots": [
+            [
+              "field",
+              "0x19b5b9e",
+              "rbx, qword ptr [rcx + rdx + 8]"
+            ],
+            [
+              "field",
+              "0x19b5bb0",
+              "rbx, qword ptr [rip + 0x310e861]"
+            ]
+          ],
+          "copies": [
+            "0x19b5b9e",
+            "0x19b5bb0",
+            "0x19b5bc4"
+          ],
+          "states": 11
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x19aa2c0",
+      "pc": "0x19aa2ef",
+      "base": "rbx",
+      "displacement": 1048,
+      "width": 4,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x19aa2c0",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0x19aa2c1"
+        ],
+        "states": 12
+      },
+      "direct_calls": [
+        {
+          "parent": "0x19a9080",
+          "call": "0x19a9358",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19a9080",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19a9089",
+            "0x19a9355"
+          ],
+          "states": 180
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x19ccda0",
+      "pc": "0x19cd18b",
+      "base": "r12",
+      "displacement": 4392,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x19ccda0",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0x19ccdb1"
+        ],
+        "states": 237
+      },
+      "direct_calls": [
+        {
+          "parent": "0x19bf5f0",
+          "call": "0x19bf650",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19bf5f0",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19bf5fa",
+            "0x19bf64d"
+          ],
+          "states": 28
+        },
+        {
+          "parent": "0x19c5520",
+          "call": "0x19c56da",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19c5520",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19c5538",
+            "0x19c56d7"
+          ],
+          "states": 124
+        },
+        {
+          "parent": "0x19c85d0",
+          "call": "0x19c8625",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19c85d0",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19c85d4",
+            "0x19c861f"
+          ],
+          "states": 25
+        },
+        {
+          "parent": "0x19c85d0",
+          "call": "0x19c8688",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19c85d0",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19c85d4",
+            "0x19c8682"
+          ],
+          "states": 52
+        },
+        {
+          "parent": "0x19cc7c0",
+          "call": "0x19ccac3",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19cc7c0",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19cc7d4",
+            "0x19cc830",
+            "0x19cca55",
+            "0x19ccac0"
+          ],
+          "states": 200
+        },
+        {
+          "parent": "0x19cd220",
+          "call": "0x19cd26a",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19cd220",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19cd237",
+            "0x19cd267"
+          ],
+          "states": 23
+        },
+        {
+          "parent": "0x19e1be0",
+          "call": "0x19e1e70",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19e1be0",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19e1bf4",
+            "0x19e1c2d",
+            "0x19e1cd5",
+            "0x19e1ce0",
+            "0x19e1e6d"
+          ],
+          "states": 178
+        },
+        {
+          "parent": "0x19f6c80",
+          "call": "0x19f6d22",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19f6c80",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19f6c96",
+            "0x19f6d1f"
+          ],
+          "states": 47
+        },
+        {
+          "parent": "0x19fe5b0",
+          "call": "0x19fe6ea",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x19fe5b0",
+              "rdi"
+            ]
+          ],
+          "copies": [
+            "0x19fe5bb",
+            "0x19fe6e7"
+          ],
+          "states": 90
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x1b29ab0",
+      "pc": "0x1b29b29",
+      "base": "rdi",
+      "displacement": 168,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x1b29ab0",
+            "rdi"
+          ]
+        ],
+        "copies": [],
+        "states": 26
+      },
+      "direct_calls": [
+        {
+          "parent": "0x1b29380",
+          "call": "0x1b293ab",
+          "interval": {
+            "storage": "stack",
+            "size": 232,
+            "begin": 216,
+            "end": 224
+          },
+          "roots": [
+            [
+              "stack",
+              "0x1b293a0",
+              48
+            ]
+          ],
+          "copies": [
+            "0x1b293a0",
+            "0x1b293a5"
+          ],
+          "states": 3
+        },
+        {
+          "parent": "0x1b2ac20",
+          "call": "0x1b2ac34",
+          "interval": {
+            "storage": "stack",
+            "size": 184,
+            "begin": 168,
+            "end": 176
+          },
+          "roots": [
+            [
+              "stack",
+              "0x1b2ac2e",
+              0
+            ]
+          ],
+          "copies": [
+            "0x1b2ac2e",
+            "0x1b2ac31"
+          ],
+          "states": 2
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x1be3c20",
+      "pc": "0x1be3e3c",
+      "base": "rbp",
+      "displacement": 1400,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x1be3c20",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0x1be3c31",
+          "0x1be3c45",
+          "0x1be3e25"
+        ],
+        "states": 138
+      },
+      "direct_calls": [
+        {
+          "parent": "0x1be5790",
+          "call": "0x1be5797",
+          "interval": null,
+          "roots": [
+            [
+              "parameter",
+              "0x1be5790",
+              "rdi"
+            ]
+          ],
+          "copies": [],
+          "states": 5
+        },
+        {
+          "parent": "0x1c09430",
+          "call": "0x1c094d2",
+          "interval": null,
+          "roots": [
+            [
+              "field",
+              "0x1c09496",
+              "r13, qword ptr [rax + r15*8]"
+            ]
+          ],
+          "copies": [
+            "0x1c09496",
+            "0x1c094cc"
+          ],
+          "states": 17
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x1c76b80",
+      "pc": "0x1c76bfd",
+      "base": "rdi",
+      "displacement": 168,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x1c76b80",
+            "rdi"
+          ]
+        ],
+        "copies": [],
+        "states": 27
+      },
+      "direct_calls": [
+        {
+          "parent": "0x234e010",
+          "call": "0x234f643",
+          "interval": {
+            "storage": "stack",
+            "size": 1240,
+            "begin": 1224,
+            "end": 1232
+          },
+          "roots": [
+            [
+              "stack",
+              "0x234f635",
+              1056
+            ]
+          ],
+          "copies": [
+            "0x234f635"
+          ],
+          "states": 3
+        },
+        {
+          "parent": "0x2352d30",
+          "call": "0x23531d8",
+          "interval": {
+            "storage": "stack",
+            "size": 456,
+            "begin": 256,
+            "end": 264
+          },
+          "roots": [
+            [
+              "stack",
+              "0x23531cd",
+              88
+            ]
+          ],
+          "copies": [
+            "0x23531cd"
+          ],
+          "states": 3
+        },
+        {
+          "parent": "0x2354ee0",
+          "call": "0x23551b4",
+          "interval": {
+            "storage": "stack",
+            "size": 488,
+            "begin": 408,
+            "end": 416
+          },
+          "roots": [
+            [
+              "frame",
+              "0x23551a4",
+              -288
+            ]
+          ],
+          "copies": [
+            "0x2354ee1",
+            "0x23551a4",
+            "0x23551ab"
+          ],
+          "states": 4
+        },
+        {
+          "parent": "0x2354ee0",
+          "call": "0x23568d4",
+          "interval": {
+            "storage": "stack",
+            "size": 488,
+            "begin": 224,
+            "end": 232
+          },
+          "roots": [
+            [
+              "frame",
+              "0x23568ca",
+              -472
+            ]
+          ],
+          "copies": [
+            "0x2354ee1",
+            "0x23568ca"
+          ],
+          "states": 2
+        },
+        {
+          "parent": "0x238e060",
+          "call": "0x238e095",
+          "interval": {
+            "storage": "stack",
+            "size": 200,
+            "begin": 184,
+            "end": 192
+          },
+          "roots": [
+            [
+              "stack",
+              "0x238e087",
+              16
+            ]
+          ],
+          "copies": [
+            "0x238e087",
+            "0x238e08c"
+          ],
+          "states": 4
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x1d09c00",
+      "pc": "0x1d09cb6",
+      "base": "r13",
+      "displacement": 520,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "parameter",
+            "0x1d09c00",
+            "rdi"
+          ]
+        ],
+        "copies": [
+          "0x1d09c1d"
+        ],
+        "states": 44
+      },
+      "direct_calls": [
+        {
+          "parent": "0x1d06b10",
+          "call": "0x1d07013",
+          "interval": {
+            "storage": "heap",
+            "size": 728,
+            "begin": 520,
+            "end": 528
+          },
+          "roots": [
+            [
+              "new",
+              "0x1d06fee",
+              ""
+            ]
+          ],
+          "copies": [
+            "0x1d06ff3",
+            "0x1d07007"
+          ],
+          "states": 9
+        }
+      ],
+      "interval": null
+    },
+    {
+      "function": "0x222c1b0",
+      "pc": "0x222c6da",
+      "base": "rbx",
+      "displacement": 520,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "new",
+            "0x222c5ac",
+            ""
+          ]
+        ],
+        "copies": [
+          "0x222c5b1"
+        ],
+        "states": 48
+      },
+      "direct_calls": [],
+      "interval": {
+        "storage": "heap",
+        "size": 696,
+        "begin": 520,
+        "end": 528
+      }
+    },
+    {
+      "function": "0x222c1b0",
+      "pc": "0x222ccb1",
+      "base": "rbx",
+      "displacement": 520,
+      "width": 8,
+      "source": {
+        "roots": [
+          [
+            "new",
+            "0x222cb80",
+            ""
+          ]
+        ],
+        "copies": [
+          "0x222cb85"
+        ],
+        "states": 48
+      },
+      "direct_calls": [],
+      "interval": {
+        "storage": "heap",
+        "size": 696,
+        "begin": 520,
+        "end": 528
+      }
+    }
+  ]
+}

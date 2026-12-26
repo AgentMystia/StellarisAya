@@ -1,0 +1,168 @@
+{
+  "switches": {
+    "0x10fd021": {
+      "table": "0x389bce4",
+      "maximum": 3,
+      "default": "0x10fd06c",
+      "targets": [
+        "0x10fd023",
+        "0x10fd049",
+        "0x10fd055",
+        "0x10fd05f"
+      ]
+    },
+    "0x18b3183": {
+      "table": "0x3923fdc",
+      "maximum": 13,
+      "default": "0x18b2f79",
+      "targets": [
+        "0x18b3289",
+        "0x18b3185",
+        "0x18b3211",
+        "0x18b2f79",
+        "0x18b2f79",
+        "0x18b2f79",
+        "0x18b2f79",
+        "0x18b2f79",
+        "0x18b2f79",
+        "0x18b3254",
+        "0x18b2f79",
+        "0x18b2f79",
+        "0x18b2f79",
+        "0x18b32e1"
+      ]
+    },
+    "0x1a76793": {
+      "table": "0x392dd1c",
+      "maximum": 5,
+      "default": "0x1a767b6",
+      "targets": [
+        "0x1a76795",
+        "0x1a767c1",
+        "0x1a767b6",
+        "0x1a767b6",
+        "0x1a767e0",
+        "0x1a767ff"
+      ]
+    },
+    "0x1e7aa27": {
+      "table": "0x395ab64",
+      "maximum": 3,
+      "default": "0x1e7aaaf",
+      "targets": [
+        "0x1e7aa87",
+        "0x1e7aa29",
+        "0x1e7aa53",
+        "0x1e7aa68"
+      ]
+    },
+    "0x2132571": {
+      "table": "0x3974230",
+      "maximum": 3,
+      "default": "0x21325ff",
+      "targets": [
+        "0x2132573",
+        "0x2132584",
+        "0x21325e3",
+        "0x21325f4"
+      ]
+    },
+    "0x2138842": {
+      "table": "0x3974240",
+      "maximum": 3,
+      "default": "0x21388b8",
+      "targets": [
+        "0x2138844",
+        "0x2138886",
+        "0x213885a",
+        "0x2138870"
+      ]
+    }
+  },
+  "entries": 36,
+  "distinct": 27,
+  "at_dispatch": {
+    "0x10fd021": {
+      "sources": [
+        "0x10fd04e",
+        "0x10fd058"
+      ],
+      "dirty": [
+        "r12.1",
+        "r12.2"
+      ]
+    },
+    "0x18b3183": {
+      "sources": [
+        "0x18b30cb"
+      ],
+      "dirty": [
+        "rbp-0x65",
+        "rbp-0x66",
+        "rbp-0x67"
+      ]
+    },
+    "0x1a76793": {
+      "sources": [
+        "0x1a7676c"
+      ],
+      "dirty": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ]
+    },
+    "0x1e7aa27": {
+      "sources": [
+        "0x1e7a9c5"
+      ],
+      "dirty": [
+        "rbp.1",
+        "rbp.2"
+      ]
+    },
+    "0x2132571": {
+      "sources": [
+        "0x213252b"
+      ],
+      "dirty": [
+        "rbx.1",
+        "rbx.2"
+      ]
+    },
+    "0x2138842": {
+      "sources": [
+        "0x21384bb"
+      ],
+      "dirty": [
+        "r15.1",
+        "r15.2"
+      ]
+    },
+    "0x2711d5a": {
+      "sources": [
+        "0x2711d3c"
+      ],
+      "dirty": [
+        "rax.1",
+        "rax.2",
+        "rax.3"
+      ]
+    }
+  },
+  "direct_tails_overwriting_rax": {
+    "0x1a76795": "0xb58c10",
+    "0x1a767c1": "0xb58e00",
+    "0x1a767e0": "0xb58ff0",
+    "0x1a767ff": "0xb591e0"
+  },
+  "shared_return_preserving_upper_rax": "0x1a767c0",
+  "dynamic_tail": {
+    "pc": "0x2711d5a",
+    "slot": "0x80",
+    "receiver": "[rbx+0xa30]",
+    "caller_overwriting_return": "0x270f493",
+    "open": "Upper RAX reaches the tail. Dynamic target and its internal uses remain open."
+  },
+  "scope": "Ordinary frame entry, ABI calls, private nonaliased frame slots and stable memory. Equal AL, arbitrary upper RAX at the eight calls. Dispatch only, excluding subsequent effects and exception entries."
+}

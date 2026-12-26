@@ -6,6 +6,11 @@ Uses Debian's existing solver runtime without installing a Python package.
 """
 
 import ctypes as ct
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from year_proofs import run
 
 lib = ct.CDLL("libz3.so.4")
 
@@ -24,8 +29,8 @@ z3("del_config", None, ptr)(cfg)
 solve = z3("eval_smtlib2_string", ct.c_char_p, ptr, ct.c_char_p)
 
 
-def check(name, formula, result="unsat"):
-    text = "(reset) (set-logic QF_BV) (set-option :timeout 10000) " + formula + " (check-sat)"
+def check(name, formula, result="unsat", logic="QF_BV"):
+    text = f"(reset) (set-logic {logic}) (set-option :timeout 10000) " + formula + " (check-sat)"
     actual = solve(ctx, text.encode()).decode().strip()
     if actual != result:
         raise RuntimeError((name, actual))
@@ -176,4 +181,5 @@ for logwidth in (2, 4):
       (distinct (bvadd p offset) (bvadd p orig))
       (distinct offset (bvsub (bvmul ((_ sign_extend 32) after) {bv(1 << logwidth, 64)}) {bv(1 << logwidth, 64)}))))""",
     )
+run(check, var, bv, join)
 z3("del_context", None, ptr)(ctx)

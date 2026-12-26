@@ -1,0 +1,197 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "release": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "sites": {
+    "0x360da39": {
+      "redirect": "0x3829730",
+      "native_instructions": 381,
+      "normal_edges": 436,
+      "calls": {
+        "0x360d5ae": "qword ptr [rax + 0xd0]",
+        "0x360d5c1": "0x3614380",
+        "0x360d5d7": "0x36142b0",
+        "0x360d5e4": "0x353d350",
+        "0x360d5f1": "0x353ced0",
+        "0x360d600": "0x801f30",
+        "0x360d610": "0xb86310",
+        "0x360d65b": "0x353d270",
+        "0x360d6ba": "0x353d330",
+        "0x360d6ca": "0x360dbd0",
+        "0x360d6d7": "0x353d330",
+        "0x360d6e3": "0x353d330",
+        "0x360d6f0": "0x353d330",
+        "0x360d70f": "0x353d330",
+        "0x360d727": "0x353d2d0",
+        "0x360d741": "0x353d2f0",
+        "0x360d74c": "0x353e450",
+        "0x360d759": "0x353e490",
+        "0x360d770": "qword ptr [rcx + 0x48]",
+        "0x360d782": "qword ptr [rax + 0x30]",
+        "0x360d790": "0x360dde0",
+        "0x360d79a": "0x353d330",
+        "0x360d7ae": "0x360dff0",
+        "0x360d7b5": "0x353d2e0",
+        "0x360d7c9": "qword ptr [rax + rcx*8]",
+        "0x360d7cf": "0x353d340",
+        "0x360d828": "0x353d270",
+        "0x360d830": "0x800400",
+        "0x360d855": "0x353d330",
+        "0x360d883": "qword ptr [rax + 0x10]",
+        "0x360d893": "0x353d330",
+        "0x360d8c4": "qword ptr [rax + 0x10]",
+        "0x360d8dc": "0x353b9d0",
+        "0x360d931": "qword ptr [rax + 0x48]",
+        "0x360d93c": "qword ptr [rax + 0x30]",
+        "0x360d972": "0x360e0f0",
+        "0x360d9be": "0x353d270",
+        "0x360d9c6": "0x800400",
+        "0x360da54": "qword ptr [rax + 0x40]",
+        "0x360da68": "qword ptr [rax + 0xd8]",
+        "0x360da75": "0x3617760",
+        "0x360daaa": "0x3617770",
+        "0x360dabd": "qword ptr [rax + 0xd0]",
+        "0x360dac9": "qword ptr [rax + 0xc8]",
+        "0x360db16": "0x353d330",
+        "0x360db23": "0x353d2c0",
+        "0x360db2b": "0x353d410",
+        "0x360db6c": "0x353d270",
+        "0x360db74": "0x800400"
+      },
+      "row": [
+        [],
+        [],
+        [
+          "0x360da54",
+          "0x360da5b",
+          "0x360da5e",
+          "0x360da68"
+        ],
+        [
+          "0x360da54",
+          "0x360da5b",
+          "0x360da5e",
+          "0x360da68",
+          "0x360da75",
+          "0x360da84"
+        ]
+      ],
+      "selection": [
+        [],
+        [],
+        [
+          "0x360daaa"
+        ],
+        [
+          "0x360daaa",
+          "0x360dabd",
+          "0x360dac9",
+          "0x360dacf"
+        ],
+        [
+          "0x360dac9",
+          "0x360dacf"
+        ]
+      ]
+    },
+    "0xe9d770": {
+      "redirect": "0x5910c20",
+      "native_instructions": 47,
+      "normal_edges": 51,
+      "calls": {
+        "0xe9d77a": "qword ptr [rax + 0x60]",
+        "0xe9d7cd": "qword ptr [rax]"
+      },
+      "row": [
+        [
+          "0xe9d77a"
+        ]
+      ],
+      "names": [
+        [],
+        [
+          "0xe9d7cd"
+        ]
+      ],
+      "reset": [
+        [
+          "0xe9d7d1",
+          "0xe9d7dc",
+          "0xe9d7e4"
+        ]
+      ]
+    },
+    "0x3613730": {
+      "redirect": "0x5910cc0",
+      "native_instructions": 237,
+      "normal_edges": 262,
+      "calls": {
+        "0x3613722": "0x36136c0",
+        "0x3613741": "qword ptr [rax + 0x80]",
+        "0x361375b": "qword ptr [rax + 0x2c0]",
+        "0x361384f": "0x362d040",
+        "0x361385c": "qword ptr [rax + 0x68]",
+        "0x361386b": "qword ptr [rax + 0x48]",
+        "0x361387a": "0x3616d30",
+        "0x36138a9": "0x3616d30",
+        "0x36139db": "qword ptr [rax + 0x98]",
+        "0x36139f6": "0x3616d30"
+      },
+      "scratch_states": 520,
+      "suffix_paths": 2892,
+      "next_calls": {
+        "0x3613722": [
+          "reload"
+        ],
+        "0x36139f6": [
+          "0x3613722",
+          "reload"
+        ],
+        "0x36139db": [
+          "0x3613722",
+          "0x36139f6",
+          "reload"
+        ],
+        "0x36138a9": [
+          "0x3613722",
+          "0x36139db",
+          "0x36139f6",
+          "reload"
+        ],
+        "0x361387a": [
+          "0x3613722",
+          "0x36138a9",
+          "0x36139db",
+          "0x36139f6",
+          "reload"
+        ],
+        "0x361386b": [
+          "0x361387a"
+        ],
+        "0x361385c": [
+          "0x3613722",
+          "0x361386b",
+          "0x36138a9",
+          "0x36139db",
+          "0x36139f6",
+          "reload"
+        ],
+        "0x361384f": [
+          "0x361385c"
+        ],
+        "0x361375b": [
+          "0x3613722",
+          "0x361384f",
+          "0x361385c",
+          "reload"
+        ],
+        "after_getter": [
+          "0x3613722",
+          "0x361375b",
+          "0x361384f",
+          "0x361385c",
+          "reload"
+        ]
+      }
+    }
+  }
+}

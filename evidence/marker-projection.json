@@ -1,0 +1,26 @@
+{
+  "proof": {
+    "initial": "unsat",
+    "forwarded_word_except_bit8": "unsat",
+    "both_test_the_same_marker": "unsat",
+    "issue_parser_or_marker": "unsat",
+    "append_kept": "unsat",
+    "append_hidden_only_on_hit": "unsat",
+    "publish_kept": "unsat",
+    "publish_hidden": "unsat",
+    "peer_publishes_kept": "unsat",
+    "peer_publishes_hidden": "unsat",
+    "unchanged_bit8_implies_complete_word": "unsat",
+    "saturated_script_bit_inductive": "unsat",
+    "marker_without_parser_preserves_bit8": "unsat",
+    "parser_resets_projection_gap": "unsat",
+    "negative_stale_after_parser": "sat",
+    "guard_exact_over_signed_index": "unsat",
+    "paired_full_or_partial_store": "unsat",
+    "negative_bit8_observable": "sat",
+    "negative_hidden_without_the_hit": "sat",
+    "negative_clear_breaks_ordinary_projection": "sat",
+    "negative_guard_excluding_last_row": "sat"
+  },
+  "scope": "Empty initial queues and equal initial memory. Ordinary rows permit only full OR 0x20000000 or 0x20000100. Bit 8 is projected out unless constant. Protected rows retain all stores, including clears. Paired order, no unproved alias or intervening observer of a projected difference."
+}

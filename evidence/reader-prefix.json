@@ -1,0 +1,58 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "get": "0x171ce8f",
+  "poll": "0x171ce97",
+  "receiver_slot": "0x4acef00",
+  "session_install": "0x171c721",
+  "default_store": "0x2f0c28b",
+  "default_mode": 2,
+  "internal": [
+    "0x171c159",
+    "0x171e4d6"
+  ],
+  "external": "0x20d7812",
+  "modes": {
+    "0": {
+      "server": "CProxyServer",
+      "table": "0x478c138",
+      "poll": "0x2fb0750"
+    },
+    "1": {
+      "server": "CNetworkServer",
+      "table": "0x478c018",
+      "poll": "0x2fab800"
+    },
+    "2": {
+      "server": "CDummyServer",
+      "table": "0x478c258",
+      "poll": "0x2fb4440"
+    }
+  },
+  "contexts": {
+    "null_context_selectors": [
+      0,
+      2
+    ],
+    "null_return": "0x368512b",
+    "clock_write": "0x3686b46",
+    "clock_field": "0x194",
+    "disabled_return": "0x3687281",
+    "enable_field": "0x1b8",
+    "later_setter": "0x3686a93",
+    "open": [
+      "0x3686b5b",
+      "0x3688d70"
+    ]
+  },
+  "controls": {
+    "completed": "0x171d033",
+    "dummy_queued": "0x171ce9c",
+    "dummy_running": "0x171ce9c",
+    "empty_proxy": "0x171ce9c",
+    "empty_network": "0x171ce9c",
+    "live_proxy": "0x3686b00",
+    "live_network": "0x3688d70"
+  },
+  "scope": "Live registered frontend and application, stable session after installation, valid immutable mode during construction, ordinary SysV and non-aliasing fields. Mode 2 only follows from an unchanged default or actual descriptor value. Both prefix calls are read-only outside private stack on that route. No lock, progress observation or pending command dispatch there. Active transport callbacks, other poll calls and independent tasks remain open."
+}

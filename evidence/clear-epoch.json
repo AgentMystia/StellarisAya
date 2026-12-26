@@ -1,0 +1,48 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "listener": {
+    "0x47a6930": "0x35ed7b0",
+    "0x47a6958": "0x365bf30",
+    "0x4794d48": "0x3455220"
+  },
+  "interactive": {
+    "event": [
+      13,
+      0,
+      0
+    ],
+    "observer": "0x3452f80",
+    "slot": "console + 8",
+    "length_offset": 32,
+    "replace": "0x345302a",
+    "consume": "0x3454ddf",
+    "reset": "0x34b3730"
+  },
+  "dated": {
+    "turn": "0xb99610",
+    "dated_call": "0xb997af",
+    "comparison": "0x14522d0",
+    "parser": "0x145228d",
+    "daily": "0xb99c5e",
+    "app_update": "0xb81a57",
+    "after_update": "0xb822d0"
+  },
+  "clear": {
+    "same_id_bypass": "0xd503a4",
+    "inner_if_accepted": "0xd4f4f6",
+    "after_id_change": "0xd50580",
+    "rows": [
+      597,
+      598,
+      599
+    ]
+  },
+  "commands": {
+    "create_ideology": "0x1dcd94a",
+    "adopt_ideology": "0x1dce9c3",
+    "change_ideology_custodian": "0x1dd0188",
+    "reveal_ideologies": "0x1dd0644"
+  },
+  "scope": "One ordinary UI thread and turn. Stable registered CEditBox and console observer, valid text and list, normal synchronous returns. No reentrant parser or other writers to the pending string. Other command routes, independent tasks, and actual row contents at each clear are not constrained."
+}

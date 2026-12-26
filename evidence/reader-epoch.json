@@ -1,0 +1,121 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "inline": {
+    "enable_byte": "0x47e9de8",
+    "signed_count_offset": "0x6c8",
+    "submission": [
+      "0x171cd2b",
+      "0x171cd59"
+    ],
+    "invoke": "0x171cda8",
+    "status": [
+      0,
+      1,
+      2
+    ],
+    "resume": "0x171d033",
+    "poll_calls_reached": 0
+  },
+  "poll": {
+    "calls": {
+      "0x171ce8f": "0xb86960",
+      "0x171ce97": "0x2f090c0",
+      "0x171ceb0": "0xe37720",
+      "0x171cebc": "0xe37900",
+      "0x171cef4": "0x3508370",
+      "0x171cf44": "0x34a1410",
+      "0x171cf79": "0x801eb0",
+      "0x171cfa8": "0x3507f30",
+      "0x171cfc1": "0xe36ba0",
+      "0x171cfed": "0x34a1470",
+      "0x171cff2": "0x353ea30",
+      "0x171cffd": "virtual +0x18",
+      "0x171d016": "0x801c70",
+      "0x171d024": "0x8026f0"
+    },
+    "neutral": [
+      "0x171ceb0",
+      "0x171cebc",
+      "0x171cf44",
+      "0x171cf79",
+      "0x171cfa8",
+      "0x171cfed",
+      "0x171cff2",
+      "0x171d016",
+      "0x171d024"
+    ],
+    "open_before_sample": [
+      "0x171ce8f",
+      "0x171ce97"
+    ],
+    "open_after_query": [
+      "0x171cef4",
+      "0x171cfc1",
+      "0x171cffd"
+    ]
+  },
+  "mutex": {
+    "object_slot": "0x4ad7b88",
+    "open": [
+      "0xe377ef",
+      "0xe3786d"
+    ],
+    "parser": "0x1720929",
+    "close": [
+      "0xe378d4",
+      "0xe378e9"
+    ],
+    "query": [
+      "0xe3790d",
+      "0xe3792a"
+    ],
+    "conditional_clear": "0xd4d42c"
+  },
+  "publication": {
+    "slot": "0x4acf6a8",
+    "field_exchange": "0xb8d3db",
+    "sample": "0x171ceb5",
+    "premise": "A sample reading from a later field exchange by the clearing thread orders subsequent frontend reads after publication of that clear. Repeated percentage values cannot identify that exchange."
+  },
+  "progress_ambiguity": {
+    "push": "0x17208e5",
+    "append": "0xe37b95",
+    "residue": 28,
+    "condition": "Spare capacity, valid nonempty parent with span 0..100 and no other range changes. Equal samples produce equal query results before, inside and after this reader range."
+  },
+  "order": {
+    "early": "Query unlock before reader opening lock orders all frontend stores issued through that unlock before the clear.",
+    "late": "Query lock after reader closing unlock orders subsequent frontend reads after publication of the clear, but says nothing about the earlier sample.",
+    "read_from": "A sample sourced by a later field exchange orders the following frontend reads even if the closing lock has not yet been taken."
+  },
+  "model_only": {
+    "events": [
+      "q0",
+      "open",
+      "read",
+      "clear",
+      "publish",
+      "exchange",
+      "retry",
+      "sample",
+      "close",
+      "q1",
+      "observe",
+      "finish"
+    ],
+    "observed_bits": [
+      4,
+      0
+    ],
+    "premise": "Unknown post-query callbacks could perform a marker and an observation. Neither has been established."
+  },
+  "assumptions": [
+    "Ordinary SysV dispatch from 0x171cbc1, valid private stack and TLS, unmodified temporary descriptors and live non-null handles.",
+    "Stable node, allocator and progress pointers. Fresh private synchronous node. No cancellation, replacement, reentrant use or exceptional exits.",
+    "Successful mutex operations on the same stable object and ordinary x86 memory.",
+    "Standard library calls without reentry. Live progress records, strings, TLS and scheduler storage separate from the three definition rows.",
+    "The selected clear is synchronous inside this 0xbc7f80 invocation. The later-exchange cut additionally needs the stated source of the load."
+  ],
+  "scope": "Neutral means no direct or nested access to the three flags under these assumptions. The ordering bounds cover the frontend thread only. No proof that an opaque callback cannot overlap parsing or queue new work."
+}

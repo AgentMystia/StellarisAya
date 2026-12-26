@@ -70,18 +70,44 @@ inline bool registered(const Byte* table, std::size_t count, const Byte* member)
 // There is no cache across game states or across individual lookups.
 extern "C" const Byte* first_named(const Byte* table, std::uint32_t count,
                                    const Byte* key, std::size_t size, const Byte* owner) noexcept {
-    // This is a negative filter only. In particular a disabled or duplicate
-    // name still takes the original ordered first-match path on a possible hit.
-    if (load<std::int32_t>(owner + 0x29c) == 1) {
+    // 0x1a3d020 tests pointers at +8 in the 40-byte timed rows. A possible
+    // winner must belong to that list and have the requested byte length.
+    // Negative filter only. Keep the ordered lookup on any possible hit,
+    // including a duplicate name or a disabled first entry.
+    const auto attached = load<std::uint32_t>(owner + 0x29c);
+    if (!attached) return nullptr;
+    if (attached <= 4) {
         const auto* row = load<const Byte*>(owner + 0x290);
-        const auto* only = load<const Byte*>(row + 8);
-        if (!only || !registered(table,count,only) || load<std::size_t>(only + 0x28) != size)
-            return nullptr;
+        for (std::uint32_t n = 0; ; ++n) {
+            if (n == attached) return nullptr;
+            const auto* member = load<const Byte*>(row + 40 * n + 8);
+            if (member && registered(table, count, member) &&
+                load<std::size_t>(member + 0x28) == size)
+                break;
+        }
     }
-    for (std::size_t i = 0; i < count; ++i) {
-        const Byte* object = load<const Byte*>(table + i * 8);
-        if (load<std::size_t>(object + 0x28) != size) continue;
+    // Issue several independent pointer loads per loop. Test lengths in
+    // table order and stop on a possible match, including an empty key.
+    std::size_t i = 0;
+    while (i < count) {
+        const Byte* object;
+        while (i + 4 <= count) {
+            object = load<const Byte*>(table + i * 8);
+            if (load<std::size_t>(object + 0x28) == size) goto compare;
+            object = load<const Byte*>(table + i * 8 + 8);
+            if (load<std::size_t>(object + 0x28) == size) { ++i; goto compare; }
+            object = load<const Byte*>(table + i * 8 + 16);
+            if (load<std::size_t>(object + 0x28) == size) { i += 2; goto compare; }
+            object = load<const Byte*>(table + i * 8 + 24);
+            if (load<std::size_t>(object + 0x28) == size) { i += 3; goto compare; }
+            i += 4;
+        }
+        if (i == count) break;
+        object = load<const Byte*>(table + i * 8);
+        if (load<std::size_t>(object + 0x28) != size) { ++i; continue; }
+compare:
         if (!size || equal(load<const Byte*>(object + 0x20),key,size)) return object;
+        ++i;
     }
     return nullptr;
 }

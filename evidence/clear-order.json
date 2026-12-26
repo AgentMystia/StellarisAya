@@ -1,0 +1,94 @@
+{
+  "direct_clear_callers": {
+    "0xd4d42c": [],
+    "0xd4d457": [],
+    "0xd4f4f6": [
+      "0xd4d8c9",
+      "0xd50574",
+      "0x172b8a6",
+      "0x1dd0644"
+    ],
+    "0xd50580": [
+      "0x1dcd94a",
+      "0x1dce9c3",
+      "0x1dd0188",
+      "0x29feffe",
+      "0x2a001c1"
+    ]
+  },
+  "task_order": {
+    "normal_positions": 8610,
+    "joins": {
+      "0xb9d531": [
+        "0xb9d5a3"
+      ],
+      "0xba1734": [
+        "0xba17e4",
+        "0xba189e"
+      ],
+      "0xba19a8": [
+        "0xba1a23"
+      ],
+      "0xba26c4": [
+        "0xba2778",
+        "0xba282f"
+      ],
+      "0xba292c": [
+        "0xba29a3"
+      ],
+      "0xba3664": [
+        "0xba3718",
+        "0xba37cf"
+      ],
+      "0xba38c8": [
+        "0xba3943"
+      ],
+      "0xba3da1": [
+        "0xba3e13"
+      ],
+      "0xba4261": [
+        "0xba42d3"
+      ],
+      "0xba4721": [
+        "0xba4793"
+      ],
+      "0xba4be1": [
+        "0xba4c53"
+      ],
+      "0xba50a1": [
+        "0xba5113"
+      ],
+      "0xba5561": [
+        "0xba55d3"
+      ],
+      "0xba7cf4": [
+        "0xba7da8",
+        "0xba7e5f"
+      ]
+    },
+    "nested_pumps": [
+      "0xba188d",
+      "0xba281e",
+      "0xba37be",
+      "0xba7e4e"
+    ]
+  },
+  "completion_callbacks": [
+    "0x3500a8f",
+    "0x3502858",
+    "0x35029e8",
+    "0x35033b4",
+    "0x35034c4",
+    "0x35039a9",
+    "0x3503c3d"
+  ],
+  "worker_call_sites": [
+    "0xc08c77",
+    "0x1490a10",
+    "0x1493139",
+    "0x14c6ebb",
+    "0x14c76af"
+  ],
+  "merge_function": "0xa37c90",
+  "scope": "Normal returns of tasks present in the checked stable batches, before the country call at 0xba58fa. Assumes live task records and a final reference release only after all callback users finish. No bound on other task groups, indirect reentry, loading or independent commands."
+}

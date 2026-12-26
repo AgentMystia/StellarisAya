@@ -1,0 +1,83 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf"
+  ],
+  "profile": {
+    "wrapper": "0x1248f30",
+    "sample": "0x1248f4d",
+    "flag": "0x551b2c0",
+    "early": {
+      "0x124ae87": "0x3829766",
+      "0x2d753da": "0x38297ca",
+      "0x2d75408": "0x382982c"
+    },
+    "tables": 122,
+    "body_targets": 85,
+    "projection": "Toggle writes and callbacks are visible. Reads are pure, private steps can stutter. Stable object and dispatch slots, ordinary RAM, adequate stack, existing trigger body and unwind contracts. Does not fix the timing or compare exact read traces.",
+    "forward": "Pair a hit with a zero native sample at the early guard. On fallback drop that read and pair the actual native calls, even if the flag changed between the two reads.",
+    "reverse": "Place the extra read and private setup adjacent to the native sample. Leave unknown methods on the original route."
+  },
+  "rarity_calls": [
+    "0x1076407",
+    "0x1076719",
+    "0x1ab9346",
+    "0x1ab9351",
+    "0x1ab9397",
+    "0x1ab93a2",
+    "0x1ab93d2",
+    "0x1ab93dc",
+    "0x1ab94a7",
+    "0x1ab94b1",
+    "0x1ab9522",
+    "0x1ab952c",
+    "0x1ab95df",
+    "0x1ab95e9",
+    "0x1ab96e7",
+    "0x1ab96f1",
+    "0x1ab9762",
+    "0x1ab976c",
+    "0x1ab9977",
+    "0x1ab9982",
+    "0x1ab9a4e",
+    "0x1ab9a58",
+    "0x1ab9c4a",
+    "0x1ab9c55",
+    "0x1ab9d28",
+    "0x1ab9d32",
+    "0x1c30530",
+    "0x1c468bc",
+    "0x238c435",
+    "0x29f35f9"
+  ],
+  "typeinfo": {
+    "CStaticModifier": "0x4561d30",
+    "TPdxNullObject<CStaticModifier>": "0x44f3368"
+  },
+  "primary_slots": {
+    "0x4561b00": "0x118e730",
+    "0x44f3280": "0xa34fe0"
+  },
+  "secondary_this_offset": 120,
+  "constructors": [
+    "0x118b260",
+    "0x118b8a0",
+    "0x118bd90"
+  ],
+  "null_constructor": "0xa08590",
+  "null_global": "0x4ac2f70",
+  "insert_calls": [
+    "0x118e405",
+    "0x118e49c",
+    "0x118f7ff",
+    "0x118fa5c"
+  ],
+  "insert": "0x118ef80",
+  "validity": "Effective disabled byte in year_proofs.ordered_consumer is the raw byte for ordinary objects and 1 for a null object, even if a registry row itself points to that object. The null getter always returns 0.",
+  "result": "Local RTTI closure gives two pure validity targets. In the enclosing loop, a negative filter preserves the complete result and cleanup. The first successful key overwrites the private dword by zero extension. On exhaustion RCX comes from the common iterator before CL becomes 4.",
+  "premises": [
+    "Complete local Itanium RTTI using ordinary RELA pointers. Registry entries are live primary CStaticModifier objects and the null singleton is initialized.",
+    "Valid stable storage and lengths, private frames, normal ABI returns, common inputs and paired outcomes of shared calls, standard pure bcmp, no faults, observers of scratch state or racing changes.",
+    "Registration evidence covers direct calls to this insert helper. Allocation succeeds, n+1 fits signed int32, callbacks preserve object types and private storage, and release preserves new storage. Other registry writers and construction, destruction, unwinding and dynamic extensions remain open."
+  ]
+}

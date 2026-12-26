@@ -1,0 +1,30 @@
+{
+  "window": "star_mapicon",
+  "key": "has_intel_hostile",
+  "field": "0xa30",
+  "container_lookup": "0x35d70c0",
+  "names": "0x678",
+  "buttons": "0x660",
+  "null_window": "GUI+0x2c0",
+  "null_button": "GUI+0x278",
+  "primary_tables": {
+    "0x47a3770": "15CButtonStandard",
+    "0x45f7c40": "13CEffectButton",
+    "0x47a3c18": "23CCallbackButtonStandard",
+    "0x47a9ef0": "18CMultiSpriteButton",
+    "0x47aa3b0": "19CNullButtonStandard"
+  },
+  "tail": "0x2711d5a",
+  "slot": "0x80",
+  "target": "0x35be160",
+  "direct_caller": "0x270f48e",
+  "producer": "0xb5f590",
+  "zero_extend": "0xb5f77a",
+  "possible_upper_bits": [
+    8,
+    31
+  ],
+  "hidden": "RAX survives until the unconditional overwrite at 0x270f493.",
+  "visible": "Clear byte +9, load child +0x190, overwrite RAX at 0x35be175 before the first callback.",
+  "scope": "Both ELFs. Only an incoming RAX difference. Ordinary ABI calls, initialized CGui, completed constructors, aligned typed arrays with corresponding entries, stable live objects and private frames. Other factories, indirect entry, exceptions and concurrent replacement excluded."
+}

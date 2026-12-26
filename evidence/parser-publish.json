@@ -1,0 +1,102 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "no_dictionary": {
+    "rows": [
+      597,
+      598,
+      599
+    ],
+    "writer": "0xa25bef",
+    "after_first_inclusive": 10810,
+    "path_sha256": "5d631c7ccbe867b2da818d10d7b0ff0840b55e28d19f93588516be7c02998ad9",
+    "library_entries": {
+      "0x801400": 2,
+      "0x801470": 4,
+      "0x801eb0": 18
+    },
+    "last": "0xa25a18",
+    "next_field_calls": 2,
+    "separate_outer_exchange": [
+      42,
+      100
+    ]
+  },
+  "named": {
+    "rows": [
+      597,
+      598,
+      599
+    ],
+    "writer": "0xa25bef",
+    "after_first_inclusive": 11780,
+    "path_sha256": "aa683e9efcbda72158c6a8935169a8956dc20c3935ed9cc6fb0bc8f924de86be",
+    "library_entries": {
+      "0x8005a0": 2,
+      "0x801400": 2,
+      "0x801470": 4,
+      "0x8016f0": 6,
+      "0x801eb0": 22,
+      "0x34a1410": 4,
+      "0x34a1470": 5
+    },
+    "last": "0xa25a18",
+    "next_field_calls": 2,
+    "separate_outer_exchange": [
+      42,
+      100
+    ]
+  },
+  "outer_field_exchange": "0xb8d3db",
+  "countries_token": "0x2cb1",
+  "parser": "0x1720929",
+  "close": [
+    "0xe378d4",
+    "0xe378e9"
+  ],
+  "induction": {
+    "start": "unsat",
+    "same_view": "unsat",
+    "ones_only_before_local_clear": "unsat",
+    "append_H": "unsat",
+    "append_K": "unsat",
+    "publish_one_H": "unsat",
+    "publish_one_K": "unsat",
+    "first_clear_without_live_ones": "unsat",
+    "zero_suffix_stable": "unsat",
+    "undrained_K": "sat",
+    "undrained_H": "sat"
+  },
+  "controls": {
+    "conditional_on": "C+ before H",
+    "equal": [
+      "K on clear thread",
+      "K on merge thread",
+      "earlier exchange before C",
+      "C before K on the same thread"
+    ],
+    "late_exchange": [
+      "k",
+      "next",
+      "ret",
+      "c",
+      "c+",
+      "h",
+      "k+",
+      "f",
+      "h+",
+      "r"
+    ],
+    "late_reads": {
+      "W": [
+        "0x20000103",
+        "0x20000107"
+      ],
+      "B": [
+        "0x20000103",
+        "0x20000107"
+      ]
+    }
+  },
+  "scope": "Synthetic binary modifier with 3 preallocated records, library and allocation models. No assertion of actual timing, allocation synchronization or a specific save embedding. The next game field must exchange only with a live progress pointer. Successful closing lock requires a stable non-null progress manager. Bit-2 theorem starts with empty FIFOs and bit 2 set, projects H/K and byte or word clears only, and requires every peer's pending ones to drain before the first published clear. Other threads, callbacks and other bits remain open."
+}

@@ -1,0 +1,498 @@
+{
+  "gate": {
+    "stored_argument_positions": 460,
+    "outer": "0x2eb698d",
+    "zero_entries": [
+      "0x9fea8f",
+      "0x9ffcbf",
+      "0xb86bc4"
+    ],
+    "tail_guard": "0x3451c30",
+    "pending_dispatch": "0x3454ddf",
+    "pre_guard_callbacks": [
+      "0x346ff50",
+      "0x3451c60",
+      "0x3458bc0"
+    ]
+  },
+  "tick": {
+    "tick_slot": "0x4568628",
+    "tail": "0x11f3f1d",
+    "daily_call": "0xb99c5e",
+    "switch_cases": [
+      2,
+      4,
+      13,
+      14
+    ]
+  },
+  "daily": {
+    "positions": 17327,
+    "active_pumps": [
+      "0xba188d",
+      "0xba281e",
+      "0xba37be",
+      "0xba7e4e",
+      "0xbaad6e",
+      "0xbac9ee",
+      "0xbaf4f5",
+      "0xbaf87e"
+    ],
+    "joins": {
+      "0xb9d531": {
+        "slot": "0x1490",
+        "wait": [
+          "0xb9d5a3"
+        ]
+      },
+      "0xba1734": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba17e4",
+          "0xba189e"
+        ]
+      },
+      "0xba19a8": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba1a23"
+        ]
+      },
+      "0xba26c4": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba2778",
+          "0xba282f"
+        ]
+      },
+      "0xba292c": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba29a3"
+        ]
+      },
+      "0xba3664": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba3718",
+          "0xba37cf"
+        ]
+      },
+      "0xba38c8": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba3943"
+        ]
+      },
+      "0xba3da1": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba3e13"
+        ]
+      },
+      "0xba4261": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba42d3"
+        ]
+      },
+      "0xba4721": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba4793"
+        ]
+      },
+      "0xba4be1": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba4c53"
+        ]
+      },
+      "0xba50a1": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba5113"
+        ]
+      },
+      "0xba5561": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba55d3"
+        ]
+      },
+      "0xba60d4": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba6153"
+        ]
+      },
+      "0xba6650": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba66c3"
+        ]
+      },
+      "0xba6af3": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba6b73"
+        ]
+      },
+      "0xba7cf4": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba7da8",
+          "0xba7e5f"
+        ]
+      },
+      "0xba7f53": {
+        "slot": "0x270",
+        "wait": [
+          "0xba7fd3"
+        ]
+      },
+      "0xba8431": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba84a3"
+        ]
+      },
+      "0xba8de4": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba8e63"
+        ]
+      },
+      "0xba9325": {
+        "slot": "0x1490",
+        "wait": [
+          "0xba93a3"
+        ]
+      },
+      "0xbaa0a7": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbaa123"
+        ]
+      },
+      "0xbaac14": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbaacc8",
+          "0xbaad7f"
+        ]
+      },
+      "0xbaae75": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbaaef3"
+        ]
+      },
+      "0xbab3c5": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbab443"
+        ]
+      },
+      "0xbabd08": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbabd83"
+        ]
+      },
+      "0xbac894": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbac948",
+          "0xbac9ff"
+        ]
+      },
+      "0xbacaf5": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbacb73"
+        ]
+      },
+      "0xbad384": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbad403"
+        ]
+      },
+      "0xbad8a3": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbad923"
+        ]
+      },
+      "0xbae104": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbae183"
+        ]
+      },
+      "0xbae603": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbae683"
+        ]
+      },
+      "0xbaf394": {
+        "slot": "0x1490",
+        "wait": [
+          "0xbaf448",
+          "0xbaf506"
+        ]
+      },
+      "0xbaf724": {
+        "slot": "0x270",
+        "wait": [
+          "0xbaf7d8",
+          "0xbaf88f"
+        ]
+      }
+    }
+  },
+  "heads": {
+    "saved_heads": [
+      "0xb9dab0",
+      "0xb9dcd0",
+      "0xb9def0",
+      "0xb9e110",
+      "0xb9e330",
+      "0xb9e550",
+      "0xb9e770",
+      "0xb9e990",
+      "0xb9ebb0",
+      "0xb9edd0",
+      "0xb9eff0",
+      "0xb9f210",
+      "0xb9f430",
+      "0xb9f650",
+      "0xb9f870",
+      "0xb9fa90",
+      "0xb9fcb0",
+      "0xb9fed0",
+      "0xba00f0",
+      "0xba0310",
+      "0xba0530",
+      "0xba0750",
+      "0xba0970"
+    ],
+    "wait": "0xc8d120",
+    "reverse_arguments": [
+      "0x3e0",
+      "0x3e8",
+      "0x3f0",
+      "0x3f8",
+      "0x400",
+      "0x408",
+      "0x410",
+      "0x418",
+      "0x420",
+      "0x428",
+      "0x430",
+      "0x438",
+      "0x440",
+      "0x448",
+      "0x450",
+      "0x458",
+      "0x460",
+      "0x468",
+      "0x470",
+      "0x478",
+      "0x480",
+      "0x488",
+      "0x490"
+    ],
+    "calls": 22,
+    "tail": 1
+  },
+  "commands": {
+    "create_ideology": {
+      "name_slot": "0x47d4c30",
+      "handler": "0x1dcd4a0",
+      "call": "0x1dcd94a",
+      "target": "0xd50390"
+    },
+    "adopt_ideology": {
+      "name_slot": "0x47d4d60",
+      "handler": "0x1dce8c0",
+      "call": "0x1dce9c3",
+      "target": "0xd50390"
+    },
+    "change_ideology_custodian": {
+      "name_slot": "0x47d4fc0",
+      "handler": "0x1dcfef0",
+      "call": "0x1dd0188",
+      "target": "0xd50390"
+    },
+    "reveal_ideologies": {
+      "name_slot": "0x47d5058",
+      "handler": "0x1dd04c0",
+      "call": "0x1dd0644",
+      "target": "0xd4f320"
+    }
+  },
+  "direct_inputs": {
+    "0x2eb6090": [
+      "0x9fea8f",
+      "0x9ffcbf",
+      "0xb86bc4",
+      "0x2eb698d"
+    ],
+    "0x344f7a0": [
+      "0xb822d0",
+      "0x3574b1c"
+    ],
+    "0x3451bd0": [
+      "0x344f7ad"
+    ],
+    "0x3454dd0": [
+      "0x3451c4c"
+    ],
+    "0x3454870": [
+      "0xd894e1",
+      "0x145228d",
+      "0x1d89bae",
+      "0x26bd47b",
+      "0x3454ddf"
+    ],
+    "0x3482ed0": [
+      "0x1d98f14",
+      "0x34549ff",
+      "0x345c091",
+      "0x346755f",
+      "0x34679f5",
+      "0x3467ba1",
+      "0x34686c3",
+      "0x348a104",
+      "0x3572bb3",
+      "0x3575ada",
+      "0x3575c38",
+      "0x3579374",
+      "0x357965d",
+      "0x357977d"
+    ]
+  },
+  "scripts": {
+    "vtable_entries": {
+      "0x46ed920": "0x29f93b0",
+      "0x46eed98": "0x29fdce0",
+      "0x46ef048": "0x2a000a0",
+      "0x45c3b10": "0x1831580",
+      "0x479cdd0": "0x3574480"
+    },
+    "adoption_gates": {
+      "0x1dcd94a": {
+        "guard": "0x1dcd937",
+        "verified_predecessors": true
+      },
+      "0x1dce9c3": {
+        "guard": "0x1dce9b0",
+        "verified_predecessors": true
+      },
+      "0x1dd0188": {
+        "guard": "0x1dd0176",
+        "verified_predecessors": true
+      },
+      "0x2a001c1": {
+        "guard": "0x2a001b0",
+        "verified_predecessors": true
+      },
+      "0x29feffe": {
+        "guard": "0x29fefee",
+        "verified_predecessors": true
+      }
+    },
+    "proposal_calls": [
+      "0x29f99ab",
+      "0x18316dc",
+      "0x172b5c5"
+    ],
+    "proposal_clear": "0x172b8a6",
+    "computed_jump_bodies": {
+      "0x29f93b0": {
+        "reachable": 283,
+        "goal": "0x29f99ab",
+        "dispatch": [
+          {
+            "table": "0x3a045dc",
+            "entries": 72,
+            "load": "0x29f94c9",
+            "jump": "0x29f94d0",
+            "continue_indices": [
+              0,
+              21,
+              34,
+              62,
+              63,
+              64,
+              69,
+              70,
+              71
+            ]
+          },
+          {
+            "table": "0x3a046fc",
+            "entries": 89,
+            "load": "0x29f9696",
+            "jump": "0x29f969d",
+            "continue_indices": [
+              0,
+              18,
+              28,
+              70,
+              84,
+              85,
+              86,
+              87,
+              88
+            ]
+          }
+        ]
+      },
+      "0x29fdce0": {
+        "reachable": 1119,
+        "goal": "0x29feffe",
+        "dispatch": [
+          {
+            "table": "0x3a054e0",
+            "entries": 72,
+            "load": "0x29fdeef",
+            "jump": "0x29fdef6",
+            "continue_indices": [
+              0,
+              21,
+              34,
+              62,
+              63,
+              64,
+              69,
+              70,
+              71
+            ]
+          },
+          {
+            "table": "0x3a05600",
+            "entries": 89,
+            "load": "0x29fe0c9",
+            "jump": "0x29fe0d0",
+            "continue_indices": [
+              0,
+              18,
+              28,
+              70,
+              84,
+              85,
+              86,
+              87,
+              88
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "scope": "Pending command through 3454dd0 only. Stable task handles and callback bindings, private frames, normal synchronous returns. Other parser entries, additional vector elements, unrelated tasks and script dispatch are not excluded."
+}

@@ -1,0 +1,3230 @@
+{
+ "append_pair": {
+  "aliased": {
+   "helper_calls": [
+    2,
+    2
+   ],
+   "stores": [
+    4,
+    4,
+    8,
+    8,
+    4
+   ]
+  },
+  "first_store_offsets": [
+   1024,
+   28,
+   2048,
+   2056,
+   68
+  ],
+  "ordinary": {
+   "helper_calls": [
+    2,
+    0
+   ],
+   "stores": [
+    4,
+    4,
+    8,
+    8,
+    4
+   ]
+  }
+ },
+ "capacity": {
+  "0": {
+   "destination_sha256": "a6e30e852a203389a995d790f985ebea6452b7828b72e7e5f4e2082149d7f51f",
+   "fault": {
+    "access": 19,
+    "address": "0x55bc0dc2a004",
+    "errno": 6,
+    "pc": "0xa2b23e",
+    "width": 4
+   },
+   "ordered_stores_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "stores": 0
+  },
+  "11": {
+   "destination_sha256": "f93177ce1c28fb561875fb1d97dc5e4fd4f372c0be3bc907cd8d8c3301d116c5",
+   "fault": {
+    "access": 19,
+    "address": "0x55bc0dc2a004",
+    "errno": 6,
+    "pc": "0xa2b23e",
+    "width": 4
+   },
+   "ordered_stores_sha256": "fa2bc214dfe6934060a0206ac8d8d9970808d22c5bf68a7bc58e3f16bc8d8e3d",
+   "stores": 55
+  },
+  "12": {
+   "destination_sha256": "6d349112114a3591082060ec38eba7ce65acb66138481f0be9a1bc4d28438efe",
+   "fault": null,
+   "ordered_stores_sha256": "c4bd104c0298b7b6b64c7dba668f38a03ff1880fcb9e47b89d82d9eb2840a5b5",
+   "stores": 60
+  },
+  "13": {
+   "destination_sha256": "c87c993abe9429ff0d832e26384e6b43789eadf28f6ba2323d5802a7b956e1a3",
+   "fault": null,
+   "ordered_stores_sha256": "c4bd104c0298b7b6b64c7dba668f38a03ff1880fcb9e47b89d82d9eb2840a5b5",
+   "stores": 60
+  },
+  "4": {
+   "destination_sha256": "1a3bc75ee7a42cd3dffde71c0fb3c405a7fdfd4ac41b464d189a8a4108568c7a",
+   "fault": {
+    "access": 19,
+    "address": "0x55bc0dc2a004",
+    "errno": 6,
+    "pc": "0xa2b23e",
+    "width": 4
+   },
+   "ordered_stores_sha256": "93340e5be0a6e9f6ecd1d7539df53070d99f478a8e176c251013b64b444eeffd",
+   "stores": 20
+  },
+  "8": {
+   "destination_sha256": "23a9963b0c49c76ad721235d04803492f6a13a6ff6a4c0979d36c57253ffe4fd",
+   "fault": {
+    "access": 19,
+    "address": "0x55bc0dc2a004",
+    "errno": 6,
+    "pc": "0xa2b23e",
+    "width": 4
+   },
+   "ordered_stores_sha256": "e1fd27d2aefd87fd4642d1c0e26b1bf02fdd98042b2890a090414fd5dbc7074a",
+   "stores": 40
+  }
+ },
+ "copy": {
+  "control": {
+   "grouped": 0,
+   "offset": 4,
+   "original": 2,
+   "scalar_equal": true,
+   "synthetic_invalid_ownership": true
+  },
+  "images": [
+   "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+   "c6bfefb2966690f8ca13103a9e4d6a89839a2d2434a68013ae35f541510d766b"
+  ],
+  "loop": {
+   "append": "0x3829680",
+   "checks": 20,
+   "done": "0x5910c73",
+   "guard_end": "0x5910c11",
+   "guards": {
+    "copy": {
+     "comparisons": [
+      "headers/keys",
+      "headers/records"
+     ],
+     "end": 58889946,
+     "miss": 58889983,
+     "start": 58889876
+    },
+    "filter": {
+     "comparisons": [
+      "header1/keys",
+      "header2/keys",
+      "descriptor/keys",
+      "keys/table",
+      "keys/records",
+      "keys/source",
+      "header1/records",
+      "header2/records",
+      "descriptor/records",
+      "records/table",
+      "records/source",
+      "header1/source",
+      "header2/source",
+      "descriptor/source",
+      "source/table",
+      "descriptor/header1",
+      "descriptor/header2",
+      "descriptor/table",
+      "header1/table",
+      "header2/table"
+     ],
+     "end": 93391889,
+     "miss": 93391992,
+     "start": 93391405
+    },
+    "merge": {
+     "comparisons": [
+      "header1/keys",
+      "header2/keys",
+      "keys/source",
+      "keys/records",
+      "header1/records",
+      "header2/records",
+      "records/source",
+      "header1/source",
+      "header2/source"
+     ],
+     "end": 93392448,
+     "miss": 10714405,
+     "start": 93392197
+    }
+   },
+   "loop": "0x5910c30",
+   "order": "cheap-first",
+   "publish_blocks": 1,
+   "scalar": {
+    "copy": {
+     "amount_after_bytes": null,
+     "helpers": [
+      "0xa2b210",
+      "0xa2b3b0"
+     ],
+     "public_write_bytes": 28,
+     "stores": [
+      4,
+      4,
+      16,
+      4
+     ]
+    },
+    "merge": {
+     "amount_after_bytes": 8,
+     "helpers": [
+      "0xa2b210",
+      "0xa381c0"
+     ],
+     "public_write_bytes": 28,
+     "stores": [
+      4,
+      4,
+      8,
+      4,
+      4,
+      4
+     ]
+    }
+   },
+   "shift": "0x5910c11",
+   "slow": "0x5910c78",
+   "start": "0x5910a00"
+  },
+  "proof": {
+   "bounds": "unsat",
+   "capacity": "unsat",
+   "destination_offset": "unsat",
+   "exit": "unsat",
+   "ignored_exclusion": "sat",
+   "key_snapshot": "unsat",
+   "mask_decision": "unsat",
+   "nonempty": "sat",
+   "reject_unchanged": "unsat",
+   "signed_definition_offset": "unsat",
+   "source_offset": "unsat",
+   "wrong_source_width": "sat"
+  },
+  "replay": {
+   "all_reject": {
+    "accepted": 0,
+    "memory": "3980409137d4237b8fc0cad6dc1be8c0d90212909052ff79b8cac148aa21c55b",
+    "source": "c17296995d843e192491e9dcafba4cee0518a0f35d7447ee005b87bffd53011d",
+    "writes": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "all_same": {
+    "accepted": 6,
+    "memory": "92f345ded26e69e5010abc56ff8cfaddb04ea537f49232ace50070d7f821fdde",
+    "source": "7d072569a3bf26837d9a64753b9fc0c1aa21b6342a2c3f712d94f73864951414",
+    "writes": "32098ae293749ae398f210c4796930751d0faf59e5523729036be346e210c8ae"
+   },
+   "both_masks": {
+    "accepted": 3,
+    "memory": "192154d2366f2ccd75133d003ab17f66cfa77878fca2f5e34e618e615695b5d9",
+    "source": "9a230dd83daf7b6200fea218701c54149d0b6fbf1554889a429d4955944c05fc",
+    "writes": "400134b667533b252e75cc4829a871a39b46129f8ca2d084623ec2e9abb4d54e"
+   },
+   "future_key": {
+    "accepted": 6,
+    "memory": "1b3c609ac8b0128102da36911b8f2c15c3616b54e9a4282c7b6020343a25dba0",
+    "source": "7d072569a3bf26837d9a64753b9fc0c1aa21b6342a2c3f712d94f73864951414",
+    "writes": "1bdc9b2dbae67e66a890bdaf013993554131f02bd3e849e1bb87ded7417b0eb0"
+   },
+   "future_row": {
+    "accepted": 6,
+    "memory": "5ec5bb62e130d51a66580d6eee34b42f475ff21f0365afe79bd2a1682ef150f9",
+    "source": "7d072569a3bf26837d9a64753b9fc0c1aa21b6342a2c3f712d94f73864951414",
+    "writes": "2a2c7335b3e0901fd6a66a32300442cfbf3dab7fcff1c7f751fc59d876f4c5f9"
+   },
+   "partial_outputs": {
+    "accepted": 5,
+    "memory": "d9da4008269a4ff03ae014d7fb8ff958a2fa509f770d4f8d0ca28acc064cc41a",
+    "source": "89775bdea88f29a569a7025c94020e5c32bc90123b4a3a19962f2ee87f051a09",
+    "writes": "a0234e86bb77a35ddad7a9d3f89b1083831892f91b2aea8073d4e961eca6aac6"
+   },
+   "reverse_partial": {
+    "accepted": 6,
+    "memory": "0eab3f4100e17888be778cb8879cb4d732aa53b7a2c7b58b60975a87b7e38a03",
+    "source": "7d072569a3bf26837d9a64753b9fc0c1aa21b6342a2c3f712d94f73864951414",
+    "writes": "98a8f09e4c2ff79923dcf6d1248e65d37849fa2a6d6fa1689ea876564ebfcccb"
+   },
+   "same_outputs": {
+    "accepted": 4,
+    "memory": "c1ef3b854367a9aaa9b7a41ece180eb8b13ebc2243495d0577593f51fd98bc18",
+    "source": "756f7eee88e9a76f16b0f8ef402710c93782f1105d3e2ffa10cbe2ccd7a3f762",
+    "writes": "bc57f4e3047cadae6aef7281efa133555d48faeb026c3cbf90115ae69bf6abeb"
+   },
+   "signed_index": {
+    "accepted": 1,
+    "memory": "f19d660b8863dbbc03f3f603cbdc1bbe839ef5725cac3904e3bed30cb01adea3",
+    "source": "30d76ab228fcc65bf8a584bb4de77af6d4b074b1a6ff1f9b5b72b2403925fb49",
+    "writes": "9d171835153ae1f50d7a0941a0de7d5185e35a2688997b951f0c1ee3daec7037"
+   }
+  },
+  "scope": "Positive signed counts, valid source snapshots and definition addresses, stable private metadata and private stack. The two payloads and later source rows may overlap. No assertion that double ownership is valid. External callbacks, timing and changes to length or pointer fields are excluded."
+ },
+ "differential": {
+  "aliases": {
+   "ids": {
+    "counts": [
+     1,
+     1
+    ],
+    "offset": 28,
+    "path": "slow"
+   },
+   "rows": {
+    "counts": [
+     1,
+     0
+    ],
+    "offset": 68,
+    "path": "slow"
+   }
+  },
+  "cases": 571,
+  "eight_row_masks": 256,
+  "paths": {
+   "done": 560,
+   "slow": 11
+  },
+  "random_mixed": 121,
+  "seed": 27144646
+ },
+ "guard_matrix": {
+  "accepted": [
+   "disjoint"
+  ],
+  "cases": 21,
+  "rejected": [
+   "dest_keys_descriptor~table_cell",
+   "dest_rows_descriptor~table_cell",
+   "keys~dest_keys_descriptor",
+   "keys~dest_rows",
+   "keys~dest_rows_descriptor",
+   "keys~source_descriptor",
+   "keys~source_rows",
+   "keys~table_cell",
+   "rows~dest_keys_descriptor",
+   "rows~dest_rows_descriptor",
+   "rows~source_descriptor",
+   "rows~source_rows",
+   "rows~table_cell",
+   "source_descriptor~dest_keys_descriptor",
+   "source_descriptor~dest_rows_descriptor",
+   "source_descriptor~table_cell",
+   "source~dest_keys_descriptor",
+   "source~dest_rows_descriptor",
+   "source~source_descriptor",
+   "source~table_cell"
+  ],
+  "result": {
+   "dest_keys_descriptor~table_cell": "slow",
+   "dest_rows_descriptor~table_cell": "slow",
+   "disjoint": "fast",
+   "keys~dest_keys_descriptor": "slow",
+   "keys~dest_rows": "slow",
+   "keys~dest_rows_descriptor": "slow",
+   "keys~source_descriptor": "slow",
+   "keys~source_rows": "slow",
+   "keys~table_cell": "slow",
+   "rows~dest_keys_descriptor": "slow",
+   "rows~dest_rows_descriptor": "slow",
+   "rows~source_descriptor": "slow",
+   "rows~source_rows": "slow",
+   "rows~table_cell": "slow",
+   "source_descriptor~dest_keys_descriptor": "slow",
+   "source_descriptor~dest_rows_descriptor": "slow",
+   "source_descriptor~table_cell": "slow",
+   "source~dest_keys_descriptor": "slow",
+   "source~dest_rows_descriptor": "slow",
+   "source~source_descriptor": "slow",
+   "source~table_cell": "slow"
+  },
+  "tail_boundaries": {
+   "copy": {
+    "accepted": 6,
+    "cases": 16
+   },
+   "merge": {
+    "accepted": 14,
+    "cases": 32
+   }
+  }
+ },
+ "guard_negatives": {
+  "points": 68,
+  "rejected": 69
+ },
+ "header": {
+  "guard": {
+   "forged_28_accepted": "unsat",
+   "forged_28_without_header_rules": "sat",
+   "forged_68_accepted": "unsat",
+   "forged_68_without_header_rules": "sat",
+   "key_length_vs_descriptor": "unsat",
+   "key_length_vs_keys": "unsat",
+   "key_length_vs_records": "unsat",
+   "key_length_vs_source": "unsat",
+   "key_length_vs_table": "unsat",
+   "key_vs_descriptor": "unsat",
+   "key_vs_header1": "unsat",
+   "key_vs_header2": "unsat",
+   "key_vs_source": "unsat",
+   "key_vs_table": "unsat",
+   "record_length_vs_descriptor": "unsat",
+   "record_length_vs_keys": "unsat",
+   "record_length_vs_records": "unsat",
+   "record_length_vs_source": "unsat",
+   "record_length_vs_table": "unsat",
+   "record_vs_descriptor": "unsat",
+   "record_vs_header1": "unsat",
+   "record_vs_header2": "unsat",
+   "record_vs_source": "unsat",
+   "record_vs_table": "unsat",
+   "scope": "Positive signed n, nonwrapping endpoints, relocated table cell, stable metadata. Seven intervals with pairwise disjointness. The frame's own scratch area [rsp+0xc, 0x20) and the struct pointers [rsp+0x38, 0x48) are outside the model: a data pointer aimed there is not excluded, and no constructor of such a pointer is known."
+  },
+  "helpers": {
+   "copy": {
+    "amount_after_bytes": null,
+    "helpers": [
+     "0xa2b210",
+     "0xa2b3b0"
+    ],
+    "public_write_bytes": 28,
+    "stores": [
+     4,
+     4,
+     16,
+     4
+    ]
+   },
+   "merge": {
+    "amount_after_bytes": 8,
+    "helpers": [
+     "0xa2b210",
+     "0xa381c0"
+    ],
+    "public_write_bytes": 28,
+    "stores": [
+     4,
+     4,
+     8,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "images": [
+   "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+   "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf",
+   "c6bfefb2966690f8ca13103a9e4d6a89839a2d2434a68013ae35f541510d766b"
+  ],
+  "inline": {
+   "stock": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      32,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      72,
+      8,
+      true
+     ],
+     [
+      80,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ]
+    ]
+   },
+   "v10": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      32,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      72,
+      8,
+      true
+     ],
+     [
+      80,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      true
+     ]
+    ]
+   },
+   "v11": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      32,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      72,
+      8,
+      true
+     ],
+     [
+      80,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ]
+    ]
+   },
+   "v9": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      32,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      72,
+      8,
+      true
+     ],
+     [
+      80,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      true
+     ]
+    ]
+   }
+  },
+  "invalid_view": {
+   "stock": {
+    "keys": 1,
+    "records": 0,
+    "trace": [
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      32,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      68,
+      8,
+      true
+     ],
+     [
+      76,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      68,
+      8,
+      false
+     ],
+     [
+      76,
+      8,
+      false
+     ],
+     [
+      84,
+      8,
+      false
+     ],
+     [
+      92,
+      8,
+      false
+     ],
+     [
+      68,
+      8,
+      true
+     ],
+     [
+      76,
+      8,
+      true
+     ],
+     [
+      84,
+      8,
+      true
+     ],
+     [
+      92,
+      8,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ]
+    ]
+   },
+   "v10": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      32,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      68,
+      8,
+      true
+     ],
+     [
+      76,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      true
+     ]
+    ]
+   },
+   "v11": {
+    "keys": 1,
+    "records": 0,
+    "trace": [
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      32,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      68,
+      8,
+      true
+     ],
+     [
+      76,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      68,
+      8,
+      false
+     ],
+     [
+      76,
+      8,
+      false
+     ],
+     [
+      84,
+      8,
+      false
+     ],
+     [
+      92,
+      8,
+      false
+     ],
+     [
+      68,
+      8,
+      true
+     ],
+     [
+      76,
+      8,
+      true
+     ],
+     [
+      84,
+      8,
+      true
+     ],
+     [
+      92,
+      8,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ]
+    ]
+   },
+   "v9": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      32,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      68,
+      8,
+      true
+     ],
+     [
+      76,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      true
+     ]
+    ]
+   }
+  },
+  "key_overlap": {
+   "stock": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      72,
+      8,
+      true
+     ],
+     [
+      80,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ]
+    ]
+   },
+   "v10": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      72,
+      8,
+      true
+     ],
+     [
+      80,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      true
+     ]
+    ]
+   },
+   "v11": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      72,
+      8,
+      true
+     ],
+     [
+      80,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      56,
+      8,
+      false
+     ]
+    ]
+   },
+   "v9": {
+    "keys": 1,
+    "records": 1,
+    "trace": [
+     [
+      28,
+      4,
+      false
+     ],
+     [
+      24,
+      4,
+      false
+     ],
+     [
+      68,
+      4,
+      false
+     ],
+     [
+      64,
+      4,
+      false
+     ],
+     [
+      16,
+      8,
+      false
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      28,
+      4,
+      true
+     ],
+     [
+      56,
+      8,
+      false
+     ],
+     [
+      72,
+      8,
+      true
+     ],
+     [
+      80,
+      8,
+      true
+     ],
+     [
+      68,
+      4,
+      true
+     ]
+    ]
+   }
+  },
+  "ordered": {
+   "append": "0x3829680",
+   "checks": 20,
+   "done": "0x5910c73",
+   "guard_end": "0x5910c11",
+   "guards": {
+    "copy": {
+     "comparisons": [
+      "headers/keys",
+      "headers/records"
+     ],
+     "end": 58889946,
+     "miss": 58889983,
+     "start": 58889876
+    },
+    "filter": {
+     "comparisons": [
+      "header1/keys",
+      "header2/keys",
+      "descriptor/keys",
+      "keys/table",
+      "keys/records",
+      "keys/source",
+      "header1/records",
+      "header2/records",
+      "descriptor/records",
+      "records/table",
+      "records/source",
+      "header1/source",
+      "header2/source",
+      "descriptor/source",
+      "source/table",
+      "descriptor/header1",
+      "descriptor/header2",
+      "descriptor/table",
+      "header1/table",
+      "header2/table"
+     ],
+     "end": 93391889,
+     "miss": 93391992,
+     "start": 93391405
+    },
+    "merge": {
+     "comparisons": [
+      "header1/keys",
+      "header2/keys",
+      "keys/source",
+      "keys/records",
+      "header1/records",
+      "header2/records",
+      "records/source",
+      "header1/source",
+      "header2/source"
+     ],
+     "end": 93392448,
+     "miss": 10714405,
+     "start": 93392197
+    }
+   },
+   "loop": "0x5910c30",
+   "order": "cheap-first",
+   "publish_blocks": 1,
+   "scalar": {
+    "copy": {
+     "amount_after_bytes": null,
+     "helpers": [
+      "0xa2b210",
+      "0xa2b3b0"
+     ],
+     "public_write_bytes": 28,
+     "stores": [
+      4,
+      4,
+      16,
+      4
+     ]
+    },
+    "merge": {
+     "amount_after_bytes": 8,
+     "helpers": [
+      "0xa2b210",
+      "0xa381c0"
+     ],
+     "public_write_bytes": 28,
+     "stores": [
+      4,
+      4,
+      8,
+      4,
+      4,
+      4
+     ]
+    }
+   },
+   "shift": "0x5910c11",
+   "slow": "0x5910c78",
+   "start": "0x5910a00"
+  },
+  "ownership": {
+   "delete_calls": [
+    "0xa25763",
+    "0xa257a8"
+   ],
+   "inline": [
+    [
+     32,
+     48
+    ],
+    [
+     72,
+     136
+    ]
+   ],
+   "release_methods": [
+    "0xa27f10",
+    "0xa28160"
+   ]
+  },
+  "proof": {
+   "key_address_out_of_bounds": "unsat",
+   "key_borrowed_overwrites_header": "unsat",
+   "key_distinct_other": "sat",
+   "key_external_overwrites_header": "unsat",
+   "key_forged": "sat",
+   "key_inline_fifth": "sat",
+   "key_inline_overwrites_header": "unsat",
+   "key_maximal": "sat",
+   "row_address_out_of_bounds": "unsat",
+   "row_borrowed_overwrites_header": "unsat",
+   "row_distinct_other": "sat",
+   "row_external_overwrites_header": "unsat",
+   "row_forged": "sat",
+   "row_inline_fifth": "sat",
+   "row_inline_overwrites_header": "unsat",
+   "row_maximal": "sat"
+  },
+  "scope": "Live owning objects or explicitly separated descriptor intervals. Requires matching metadata at use and no conflicting header mutation. The overlapping view at +68 is not an owning array. The per-access log uses emulator callback granularity. Widths come from decoded instructions."
+ },
+ "images": [
+  "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+  "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf",
+  "c6bfefb2966690f8ca13103a9e4d6a89839a2d2434a68013ae35f541510d766b"
+ ],
+ "incoming": {
+  "comparisons": 16,
+  "continuation_states": 892,
+  "entries": 147565,
+  "exposed": 9,
+  "frames": 147563,
+  "image": "c6bfefb2966690f8ca13103a9e4d6a89839a2d2434a68013ae35f541510d766b",
+  "relative": 84401,
+  "states": 1657138,
+  "successors": 29
+ },
+ "inline": {
+  "stock": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     32,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     72,
+     8,
+     true
+    ],
+    [
+     80,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ]
+   ]
+  },
+  "v10": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     32,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     72,
+     8,
+     true
+    ],
+    [
+     80,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     true
+    ]
+   ]
+  },
+  "v11": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     32,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     72,
+     8,
+     true
+    ],
+    [
+     80,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ]
+   ]
+  },
+  "v9": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     32,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     72,
+     8,
+     true
+    ],
+    [
+     80,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     true
+    ]
+   ]
+  }
+ },
+ "invalid_view": {
+  "stock": {
+   "keys": 1,
+   "records": 0,
+   "trace": [
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     32,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     68,
+     8,
+     true
+    ],
+    [
+     76,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     68,
+     8,
+     false
+    ],
+    [
+     76,
+     8,
+     false
+    ],
+    [
+     84,
+     8,
+     false
+    ],
+    [
+     92,
+     8,
+     false
+    ],
+    [
+     68,
+     8,
+     true
+    ],
+    [
+     76,
+     8,
+     true
+    ],
+    [
+     84,
+     8,
+     true
+    ],
+    [
+     92,
+     8,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ]
+   ]
+  },
+  "v10": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     32,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     68,
+     8,
+     true
+    ],
+    [
+     76,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     true
+    ]
+   ]
+  },
+  "v11": {
+   "keys": 1,
+   "records": 0,
+   "trace": [
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     32,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     68,
+     8,
+     true
+    ],
+    [
+     76,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     68,
+     8,
+     false
+    ],
+    [
+     76,
+     8,
+     false
+    ],
+    [
+     84,
+     8,
+     false
+    ],
+    [
+     92,
+     8,
+     false
+    ],
+    [
+     68,
+     8,
+     true
+    ],
+    [
+     76,
+     8,
+     true
+    ],
+    [
+     84,
+     8,
+     true
+    ],
+    [
+     92,
+     8,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ]
+   ]
+  },
+  "v9": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     32,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     68,
+     8,
+     true
+    ],
+    [
+     76,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     true
+    ]
+   ]
+  }
+ },
+ "key_overlap": {
+  "stock": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     72,
+     8,
+     true
+    ],
+    [
+     80,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ]
+   ]
+  },
+  "v10": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     72,
+     8,
+     true
+    ],
+    [
+     80,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     true
+    ]
+   ]
+  },
+  "v11": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     72,
+     8,
+     true
+    ],
+    [
+     80,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     56,
+     8,
+     false
+    ]
+   ]
+  },
+  "v9": {
+   "keys": 1,
+   "records": 1,
+   "trace": [
+    [
+     28,
+     4,
+     false
+    ],
+    [
+     24,
+     4,
+     false
+    ],
+    [
+     68,
+     4,
+     false
+    ],
+    [
+     64,
+     4,
+     false
+    ],
+    [
+     16,
+     8,
+     false
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     28,
+     4,
+     true
+    ],
+    [
+     56,
+     8,
+     false
+    ],
+    [
+     72,
+     8,
+     true
+    ],
+    [
+     80,
+     8,
+     true
+    ],
+    [
+     68,
+     4,
+     true
+    ]
+   ]
+  }
+ },
+ "merge": {
+  "destination_sha256": "6e61bb779d4a115ba31f89246b70e1ebd59e60e13ec43403f6663e96cbacfb4d",
+  "fault": {
+   "access": 19,
+   "address": "0x20f0148b4",
+   "errno": 6,
+   "pc": "0xa38326",
+   "width": 8
+  },
+  "ordered_stores_sha256": "c9078432565c86bb5e41ce2fc474fe040e5e35d0c14c8838cb37e79157a601fc",
+  "stores": 6
+ },
+ "overlay": {
+  "images": [
+   "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+   "c6bfefb2966690f8ca13103a9e4d6a89839a2d2434a68013ae35f541510d766b"
+  ],
+  "original_and_v11": {
+   "copy_4_live_0": {
+    "keys": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "next_word": {
+     "advance": false,
+     "counter": 2,
+     "percent": 30,
+     "stream": 7,
+     "word": 43820730
+    },
+    "result": {
+     "draw": {
+      "advance": false,
+      "counter": 2,
+      "percent": 30,
+      "stream": 7,
+      "word": 43820730
+     },
+     "keys": 1
+    },
+    "source": 2,
+    "store_width": 4
+   },
+   "copy_4_live_1": {
+    "keys": [
+     1,
+     4,
+     5
+    ],
+    "next_word": {
+     "advance": false,
+     "counter": 4,
+     "percent": 64,
+     "stream": 7,
+     "word": 1205405764
+    },
+    "result": {
+     "draw": {
+      "advance": true,
+      "counter": 2,
+      "percent": 30,
+      "stream": 7,
+      "word": 43820730
+     },
+     "keys": 1
+    },
+    "source": 3,
+    "store_width": 4
+   },
+   "copy_8_live_0": {
+    "keys": [
+     1,
+     2,
+     4,
+     5,
+     1,
+     2,
+     4,
+     5
+    ],
+    "next_word": {
+     "advance": false,
+     "counter": 2,
+     "percent": 30,
+     "stream": 7,
+     "word": 43820730
+    },
+    "result": {
+     "draw": {
+      "advance": false,
+      "counter": 2,
+      "percent": 30,
+      "stream": 7,
+      "word": 43820730
+     },
+     "keys": 1
+    },
+    "source": 2,
+    "store_width": 4
+   },
+   "copy_8_live_1": {
+    "keys": [
+     1,
+     4,
+     5,
+     1,
+     2,
+     4,
+     5
+    ],
+    "next_word": {
+     "advance": false,
+     "counter": 4,
+     "percent": 64,
+     "stream": 7,
+     "word": 1205405764
+    },
+    "result": {
+     "draw": {
+      "advance": true,
+      "counter": 2,
+      "percent": 30,
+      "stream": 7,
+      "word": 43820730
+     },
+     "keys": 1
+    },
+    "source": 3,
+    "store_width": 4
+   },
+   "interleaved": {
+    "keys": [
+     1,
+     4,
+     5
+    ],
+    "next_word": {
+     "advance": false,
+     "counter": 4,
+     "percent": 64,
+     "stream": 7,
+     "word": 1205405764
+    },
+    "result": {
+     "draw": {
+      "advance": true,
+      "counter": 2,
+      "percent": 30,
+      "stream": 7,
+      "word": 43820730
+     },
+     "keys": 1
+    },
+    "source": 3,
+    "store_width": 4
+   },
+   "padding": {
+    "final": {
+     "advance": false,
+     "counter": 2,
+     "percent": 9,
+     "stream": 0,
+     "word": 649684609
+    },
+    "memory": "030304f08b396ae886ede741ee36f77aa5d9a5a2e79bc11b7059eaeab8601556",
+    "result": {
+     "advance": false,
+     "counter": 2,
+     "percent": 83,
+     "stream": 305419896,
+     "word": 445755983
+    },
+    "store_width": 4
+   },
+   "quiet": {
+    "keys": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "next_word": {
+     "advance": false,
+     "counter": 2,
+     "percent": 30,
+     "stream": 7,
+     "word": 43820730
+    },
+    "result": {
+     "draw": {
+      "advance": false,
+      "counter": 2,
+      "percent": 30,
+      "stream": 7,
+      "word": 43820730
+     },
+     "keys": 1
+    },
+    "source": 2,
+    "store_width": 4
+   }
+  },
+  "scope": "Artificial observer on ID and padding bytes as RNG state. Only the draw on the second input during the interleaving updates guest memory. Unpublished payload observation and mixed ownership have not been established in game.",
+  "v9": {
+   "interleaved": {
+    "keys": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "next_word": {
+     "advance": false,
+     "counter": 2,
+     "percent": 30,
+     "stream": 7,
+     "word": 43820730
+    },
+    "result": {
+     "draw": {
+      "advance": true,
+      "counter": 2,
+      "percent": 30,
+      "stream": 7,
+      "word": 43820730
+     },
+     "keys": 4
+    },
+    "source": 3,
+    "store_width": 4
+   },
+   "padding": {
+    "final": {
+     "advance": false,
+     "counter": 2,
+     "percent": 9,
+     "stream": 0,
+     "word": 649684609
+    },
+    "memory": "030304f08b396ae886ede741ee36f77aa5d9a5a2e79bc11b7059eaeab8601556",
+    "result": {
+     "advance": false,
+     "counter": 2,
+     "percent": 9,
+     "stream": 0,
+     "word": 649684609
+    },
+    "store_width": 8
+   },
+   "quiet": {
+    "keys": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "next_word": {
+     "advance": false,
+     "counter": 2,
+     "percent": 30,
+     "stream": 7,
+     "word": 43820730
+    },
+    "result": {
+     "draw": {
+      "advance": false,
+      "counter": 2,
+      "percent": 30,
+      "stream": 7,
+      "word": 43820730
+     },
+     "keys": 4
+    },
+    "source": 2,
+    "store_width": 4
+   }
+  }
+ },
+ "scope": "The original is the only oracle. The differential covers valid inline storage, reduced capacities, sub-eight rows and forged descriptor pointers, and asserts which path the candidate took. Fault prefixes cover the destination, excluding private stack and unmodeled allocator effects. The filter matrix executes every pairwise overlap. The guard negatives only show that the structural check rejects damage; they are not a proof that every damaged binary misbehaves.",
+ "shared": {
+  "country_prefix": {
+   "scope": "Incoming timer loop until a proposal qualifies for evaluation or the vector ends. The comparison does not predict whether a later scoring function would accept, refuse or defer an offer.",
+   "sha256": "69232a8c20f673909bdf071be6c2e29e280533ff2212f611575b8e901face858"
+  },
+  "country_rolls": {
+   "scope": "Only the timing comparison, entered with valid controller, proposal, clock and independent streams. Instant bypass only at incoming. The controlled dates and rules need not be script-reachable. No proof of unobserved callback results or acceptance scores.",
+   "sha256": "c5b212746d3403f7b4d8f24aff8413c00be8a3377ef0d34c77a1f2707048a79b"
+  },
+  "coupled_flags": {
+   "scope": "Native registration, prepopulated modifier input and real merge, clear, parser and formatting. Delay of the second merge store is modeled. The joint read is an additional observer of the final word. Mixed scheduling and caller reachability in a campaign remain unproved.",
+   "sha256": "6f6531877e1c1cfa662e745a9eb02689730f1545fa19f20db81c9b3551e93390"
+  },
+  "decision_effects": {
+   "scope": [
+    "valid stable literal flag table with matching counts and spare capacity",
+    "normal zero-mask paths, private stack, no concurrent observers",
+    "synthetic hidden event, modeled imports and diagnostics",
+    "two successive event invocations, no intervening game ticks"
+   ],
+   "sha256": "360807a2870eccc0741f6f69efc7745b64b19fc915521e1f82814b54a81f814c"
+  },
+  "hint_reads": {
+   "scope": "Ordinary private loads. Whole-page mapping and access permissions, no loss of readability of the receiver's first page between its two loads, no new grant before the cited later read, adequate live call stack, no object remapping or racing mutations. Cache hints are treated as non-observable. The absolute pointer guard requires nonwrapping speculative pointer arithmetic. Abrupt exit needs independent storage proof.",
+   "sha256": "1f486ba9ba51d5ef801b3c08961ac519aa3063319ea5904a306cc49c8fe58378"
+  },
+  "negated_logic": {
+   "scope": "Finite ordinary logical evaluation with profile off, stable dispatch and private adequate stack. The identity control uses pure children. No removal or duplication of a stateful predicate is justified.",
+   "sha256": "6edc1d0a83ee32770a2096aa8f4fdba432240348e42274a3be030bfd4d91f18f"
+  },
+  "random_contract": {
+   "scope": [
+    "matching initial state and machine environment",
+    "ordered access to each stream, no unmodeled aliases or observers",
+    "same continuation state, callbacks and predicate results at changed sites",
+    "synthetic event tree, profiling off, successful modeled imports"
+   ],
+   "sha256": "33f0446e7d5c358032caabb4a2fa0d21aa2d36a7c64f11d06cd3863e519682b9"
+  },
+  "vector_lifetime": {
+   "scope": "Verified direct call forms and ordinary continuations. Source objects and their buffers live at entry. Active frames, ABI-preserving calls, successful independent allocations, no escapes or writes into other live slots. No assertion of termination, arbitrary alias exclusion, indirect entry coverage or exceptional cleanup.",
+   "sha256": "63c6329bea8cbdfa267c1eeace0e5a3174adf469326015a4ca1305ba30930c78"
+  },
+  "weight_cases": {
+   "scope": "Normal nonexclusive eligibility and stable vector locations. Model uses returned signed weights, not a promise about script grammar. The event fixtures set a flag, attempt selection and optionally remove it. The abstract branch ends at selection or retry.",
+   "sha256": "73c21b2e4378c6781380bb4d766034f40a7ab36675c1bce49222a6c07e0c0acb"
+  }
+ },
+ "structure": {
+  "append": "0x3829680",
+  "checks": 20,
+  "done": "0x5910c73",
+  "guard_end": "0x5910c11",
+  "guards": {
+   "copy": {
+    "comparisons": [
+     "headers/keys",
+     "headers/records"
+    ],
+    "end": 58889946,
+    "miss": 58889983,
+    "start": 58889876
+   },
+   "filter": {
+    "comparisons": [
+     "header1/keys",
+     "header2/keys",
+     "descriptor/keys",
+     "keys/table",
+     "keys/records",
+     "keys/source",
+     "header1/records",
+     "header2/records",
+     "descriptor/records",
+     "records/table",
+     "records/source",
+     "header1/source",
+     "header2/source",
+     "descriptor/source",
+     "source/table",
+     "descriptor/header1",
+     "descriptor/header2",
+     "descriptor/table",
+     "header1/table",
+     "header2/table"
+    ],
+    "end": 93391889,
+    "miss": 93391992,
+    "start": 93391405
+   },
+   "merge": {
+    "comparisons": [
+     "header1/keys",
+     "header2/keys",
+     "keys/source",
+     "keys/records",
+     "header1/records",
+     "header2/records",
+     "records/source",
+     "header1/source",
+     "header2/source"
+    ],
+    "end": 93392448,
+    "miss": 10714405,
+    "start": 93392197
+   }
+  },
+  "loop": "0x5910c30",
+  "order": "cheap-first",
+  "publish_blocks": 1,
+  "scalar": {
+   "copy": {
+    "amount_after_bytes": null,
+    "helpers": [
+     "0xa2b210",
+     "0xa2b3b0"
+    ],
+    "public_write_bytes": 28,
+    "stores": [
+     4,
+     4,
+     16,
+     4
+    ]
+   },
+   "merge": {
+    "amount_after_bytes": 8,
+    "helpers": [
+     "0xa2b210",
+     "0xa381c0"
+    ],
+    "public_write_bytes": 28,
+    "stores": [
+     4,
+     4,
+     8,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "shift": "0x5910c11",
+  "slow": "0x5910c78",
+  "start": "0x5910a00"
+ }
+}

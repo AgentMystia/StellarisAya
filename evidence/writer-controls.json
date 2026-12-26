@@ -1,0 +1,399 @@
+{
+  "input_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+  "runs": [
+    {
+      "ticks": 3594,
+      "controllers": 243382,
+      "tick_sha256": "9bcab5a1e9537eb07f3a9eb7c57efe170027b75b6d988d6b347adbde7bcbf07e",
+      "counts": {
+        "load": {
+          "0xd4d42c": {
+            "other": {
+              "hits": 17,
+              "would_clear": 3
+            }
+          }
+        },
+        "advance": {
+          "0xd4f4f6": {
+            "main": {
+              "hits": 1,
+              "would_clear": 0
+            }
+          }
+        }
+      },
+      "recorded_stacks": [
+        {
+          "phase": "load",
+          "pc": "0xd4d42c",
+          "thread": "other",
+          "ordinal": 0,
+          "stack": 16
+        },
+        {
+          "phase": "advance",
+          "pc": "0xd4f4f6",
+          "thread": "main",
+          "ordinal": 1,
+          "stack": 17
+        }
+      ],
+      "selected": [
+        {
+          "phase": "advance",
+          "after_ticks": 2164,
+          "pc": "0xd4f4f6",
+          "role": "main",
+          "count": 47443,
+          "words": [
+            536871171,
+            536871171,
+            536871171
+          ]
+        }
+      ],
+      "events": 18,
+      "sequence_sha256": "14a642f657feeeedc21a71f4a9ff70cb6124e648c1c0ddcdc06f4cebd2300ab8",
+      "name": "writerMidO5",
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+      "global_count": 670379840,
+      "annual": {
+        "gamestate": {
+          "bytes": 67605571,
+          "sha256": "01d5f4e899954dccbfa75d9c42bee374fc5db50f06a7afab6e71146e4fea5a87"
+        },
+        "meta": {
+          "bytes": 1048,
+          "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+        }
+      },
+      "fields": [
+        {
+          "count": 47443,
+          "capacity": 58320,
+          "marked": 2237,
+          "field_bytes": 759088,
+          "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c",
+          "used_sha256": "419834aecac5943402668c1f157d159bd7d3681e280c88530c9a02401e7dfa52"
+        },
+        {
+          "count": 47443,
+          "capacity": 58320,
+          "marked": 2238,
+          "field_bytes": 759088,
+          "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627",
+          "used_sha256": "753c6d9910f968dd775695c42646b148b799ca33890be4b23842a5f22c00f0d5"
+        }
+      ],
+      "without_tick_offsets": "e981793d5366c65205ced23654f2f07330ed0bce89229ce6a0eba3c5ef680e82"
+    },
+    {
+      "ticks": 3594,
+      "controllers": 242862,
+      "tick_sha256": "a06f9ff6d44e02a7c6a0ff527858ea36fd45864636b8811d19b777280ddcbc2f",
+      "counts": {
+        "load": {
+          "0xd4d42c": {
+            "other": {
+              "hits": 17,
+              "would_clear": 3
+            }
+          }
+        },
+        "advance": {
+          "0xd4f4f6": {
+            "main": {
+              "hits": 1,
+              "would_clear": 0
+            }
+          }
+        }
+      },
+      "recorded_stacks": [
+        {
+          "phase": "load",
+          "pc": "0xd4d42c",
+          "thread": "other",
+          "ordinal": 0,
+          "stack": 16
+        },
+        {
+          "phase": "advance",
+          "pc": "0xd4f4f6",
+          "thread": "main",
+          "ordinal": 1,
+          "stack": 17
+        }
+      ],
+      "selected": [
+        {
+          "phase": "advance",
+          "after_ticks": 2464,
+          "pc": "0xd4f4f6",
+          "role": "main",
+          "count": 47443,
+          "words": [
+            536871171,
+            536871171,
+            536871171
+          ]
+        }
+      ],
+      "events": 18,
+      "sequence_sha256": "8dae2aa203ee52e156a6356633b18842f0a282c7f56c7122ea08bfc1cd4990dd",
+      "name": "writerMidV5",
+      "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+      "global_count": 670320951,
+      "annual": {
+        "gamestate": {
+          "bytes": 67172134,
+          "sha256": "77b13ef3b4a7723f95f9ea49f03e247d5bb7e12d4d4d3bb892c090d9b10a51e6"
+        },
+        "meta": {
+          "bytes": 1048,
+          "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+        }
+      },
+      "fields": [
+        {
+          "count": 47443,
+          "capacity": 58320,
+          "marked": 2237,
+          "field_bytes": 759088,
+          "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c",
+          "used_sha256": "419834aecac5943402668c1f157d159bd7d3681e280c88530c9a02401e7dfa52"
+        },
+        {
+          "count": 47443,
+          "capacity": 58320,
+          "marked": 2238,
+          "field_bytes": 759088,
+          "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627",
+          "used_sha256": "753c6d9910f968dd775695c42646b148b799ca33890be4b23842a5f22c00f0d5"
+        }
+      ],
+      "without_tick_offsets": "e981793d5366c65205ced23654f2f07330ed0bce89229ce6a0eba3c5ef680e82"
+    },
+    {
+      "ticks": 3594,
+      "controllers": 242842,
+      "tick_sha256": "f5469e4b0b5e678ede5a8b8e3e18c0f259988ff978d56c8279cceefa07694edc",
+      "counts": {
+        "load": {
+          "0xd4d42c": {
+            "other": {
+              "hits": 17,
+              "would_clear": 3
+            }
+          }
+        },
+        "advance": {
+          "0xd4f4f6": {
+            "main": {
+              "hits": 1,
+              "would_clear": 0
+            }
+          }
+        }
+      },
+      "recorded_stacks": [
+        {
+          "phase": "load",
+          "pc": "0xd4d42c",
+          "thread": "other",
+          "ordinal": 0,
+          "stack": 16
+        },
+        {
+          "phase": "advance",
+          "pc": "0xd4f4f6",
+          "thread": "main",
+          "ordinal": 1,
+          "stack": 17
+        }
+      ],
+      "selected": [
+        {
+          "phase": "advance",
+          "after_ticks": 2464,
+          "pc": "0xd4f4f6",
+          "role": "main",
+          "count": 47443,
+          "words": [
+            536871171,
+            536871171,
+            536871171
+          ]
+        }
+      ],
+      "events": 18,
+      "sequence_sha256": "8dae2aa203ee52e156a6356633b18842f0a282c7f56c7122ea08bfc1cd4990dd",
+      "name": "repeatAMidO5",
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+      "global_count": 670540238,
+      "annual": {
+        "gamestate": {
+          "bytes": 67193038,
+          "sha256": "404ca67d04a83125d7d40bf586521149ec05c47156dcb1ee78785af77e9fadf3"
+        },
+        "meta": {
+          "bytes": 1048,
+          "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+        }
+      },
+      "fields": [
+        {
+          "count": 47443,
+          "capacity": 58320,
+          "marked": 2237,
+          "field_bytes": 759088,
+          "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c",
+          "used_sha256": "419834aecac5943402668c1f157d159bd7d3681e280c88530c9a02401e7dfa52"
+        },
+        {
+          "count": 47443,
+          "capacity": 58320,
+          "marked": 2238,
+          "field_bytes": 759088,
+          "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627",
+          "used_sha256": "753c6d9910f968dd775695c42646b148b799ca33890be4b23842a5f22c00f0d5"
+        }
+      ],
+      "without_tick_offsets": "e981793d5366c65205ced23654f2f07330ed0bce89229ce6a0eba3c5ef680e82"
+    },
+    {
+      "ticks": 3594,
+      "controllers": 244902,
+      "tick_sha256": "9cb3afdbdbb74b371720ac695abe5ce679e1fb582a594e978ad2e95edc9aff1d",
+      "counts": {
+        "load": {
+          "0xd4d42c": {
+            "other": {
+              "hits": 17,
+              "would_clear": 3
+            }
+          }
+        },
+        "advance": {
+          "0xd4f4f6": {
+            "main": {
+              "hits": 1,
+              "would_clear": 0
+            }
+          }
+        }
+      },
+      "recorded_stacks": [
+        {
+          "phase": "load",
+          "pc": "0xd4d42c",
+          "thread": "other",
+          "ordinal": 0,
+          "stack": 16
+        },
+        {
+          "phase": "advance",
+          "pc": "0xd4f4f6",
+          "thread": "main",
+          "ordinal": 1,
+          "stack": 17
+        }
+      ],
+      "selected": [
+        {
+          "phase": "advance",
+          "after_ticks": 2164,
+          "pc": "0xd4f4f6",
+          "role": "main",
+          "count": 47443,
+          "words": [
+            536871171,
+            536871171,
+            536871171
+          ]
+        }
+      ],
+      "events": 18,
+      "sequence_sha256": "14a642f657feeeedc21a71f4a9ff70cb6124e648c1c0ddcdc06f4cebd2300ab8",
+      "name": "repeatBMidO5",
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+      "global_count": 670508289,
+      "annual": {
+        "gamestate": {
+          "bytes": 67168332,
+          "sha256": "8945b95f9765f8f42d24c5603c6433727f1bc35907de41a339d0664ce4e95617"
+        },
+        "meta": {
+          "bytes": 1048,
+          "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+        }
+      },
+      "fields": [
+        {
+          "count": 47443,
+          "capacity": 58320,
+          "marked": 2237,
+          "field_bytes": 759088,
+          "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c",
+          "used_sha256": "419834aecac5943402668c1f157d159bd7d3681e280c88530c9a02401e7dfa52"
+        },
+        {
+          "count": 47443,
+          "capacity": 58320,
+          "marked": 2238,
+          "field_bytes": 759088,
+          "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627",
+          "used_sha256": "753c6d9910f968dd775695c42646b148b799ca33890be4b23842a5f22c00f0d5"
+        }
+      ],
+      "without_tick_offsets": "e981793d5366c65205ced23654f2f07330ed0bce89229ce6a0eba3c5ef680e82"
+    }
+  ],
+  "pairs": [
+    {
+      "left": "writerMidO5",
+      "right": "writerMidV5",
+      "first_tick_difference": 8,
+      "same_ordered_events": false,
+      "same_annual": false
+    },
+    {
+      "left": "writerMidO5",
+      "right": "repeatAMidO5",
+      "first_tick_difference": 38,
+      "same_ordered_events": false,
+      "same_annual": false
+    },
+    {
+      "left": "writerMidO5",
+      "right": "repeatBMidO5",
+      "first_tick_difference": 8,
+      "same_ordered_events": true,
+      "same_annual": false
+    },
+    {
+      "left": "writerMidV5",
+      "right": "repeatAMidO5",
+      "first_tick_difference": 8,
+      "same_ordered_events": true,
+      "same_annual": false
+    },
+    {
+      "left": "writerMidV5",
+      "right": "repeatBMidO5",
+      "first_tick_difference": 38,
+      "same_ordered_events": false,
+      "same_annual": false
+    },
+    {
+      "left": "repeatAMidO5",
+      "right": "repeatBMidO5",
+      "first_tick_difference": 8,
+      "same_ordered_events": false,
+      "same_annual": false
+    }
+  ],
+  "extra_stacks": [],
+  "extra_edges": []
+}

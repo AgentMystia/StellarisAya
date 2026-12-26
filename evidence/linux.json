@@ -1,7 +1,7 @@
 {
-  "candidate": "v8",
+  "candidate": "v9",
   "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
-  "sha256": "07628dd1c4abbec8f35a196a5d96ff3116126f3123a6ca5b827c686a6f5c223b",
+  "sha256": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
   "build": 27144646,
   "manual_save_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
   "ten_years": {
@@ -79,107 +79,394 @@
         "gamestate": "767ed80eafcfd1c68689c6f4be6cb0d2e25a9c2282ac0050839912329552fddc",
         "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
       }
-    ]
+    ],
+    "event_choices": 6,
+    "effect_log_entries": 53,
+    "error_log_without_clock_sha256": "fa628fd853eb4250c741f26acee6f6057b28aa024e98ad2e08962aaa09e7c919"
   },
   "dual_execution": {
-    "image": "a19a4986e11250d7fd05231a553fc68a362f5d196231f4f916d41cb1965beb18",
-    "checks": 48138138357,
+    "image": "6bf5cb19171c5d96176c773305deacd57806f7b3e14fea5a82806e6d472504d7",
+    "checks": 51783481014,
     "site_counts": {
       "rarity": [
-        855400,
-        2566368,
+        645476,
+        1936548,
         0
       ],
       "econ_category": [
-        1638517,
-        529278258,
+        1630771,
+        504893135,
         0
       ],
       "econ_resource": [
-        37622330,
-        185116085,
+        33386569,
+        162361369,
         0
       ],
       "combine": [
-        279112761,
-        2589349175,
+        294001970,
+        2761087200,
         0
       ],
       "scale": [
-        72154369,
-        72940274,
+        76204667,
+        73085549,
         0
       ],
       "ship_a": [
-        304019459,
-        997828035,
+        263022299,
+        987734480,
         0
       ],
       "ship_b": [
-        7998486,
-        1293849008,
+        8541608,
+        1242215171,
         0
       ],
       "flag": [
-        23236109,
-        566223839,
+        24655424,
+        458019687,
         0
       ],
       "cap_dd": [
-        379884,
-        2433622,
+        298469,
+        2037800,
         0
       ],
       "cap_de": [
-        829960,
-        1020901,
+        634185,
+        778926,
         0
       ],
       "cap_fc": [
-        2800918,
-        12588,
+        2324124,
+        12145,
         0
       ],
       "cap_179": [
         0,
-        2508849,
+        2020830,
         0
       ],
       "cost_1": [
-        1616,
-        17750295,
+        0,
+        14126203,
         0
       ],
       "cost_2": [
-        270849,
-        297377,
+        267381,
+        295599,
         0
       ],
       "cost_3": [
         0,
-        5858589,
+        5760669,
         0
       ],
       "cost_4": [
-        87522,
-        4239261,
+        141746,
+        4071666,
         0
       ],
       "cost_5": [
-        404,
-        2096851,
+        0,
+        1668444,
         0
       ],
       "append": [
-        20566880199,
+        85198452,
         0,
         0
       ],
       "extract": [
-        20566880199,
+        85198452,
         0,
+        0
+      ],
+      "filter": [
+        138366373,
+        54680200,
+        0
+      ],
+      "link": [
+        1287061199,
+        0,
+        0
+      ],
+      "mark_merge": [
+        2810219884,
+        0,
+        0
+      ],
+      "mark_scale": [
+        85687115,
+        0,
+        0
+      ],
+      "root_a": [
+        261204530,
+        0,
+        0
+      ],
+      "root_b": [
+        23104012,
+        0,
+        0
+      ],
+      "root_c": [
+        23104012,
+        0,
+        0
+      ],
+      "retain": [
+        90916577,
+        1287061199,
+        0
+      ],
+      "validate": [
+        4779031996,
+        9502102549,
+        0
+      ],
+      "visibility": [
+        1414911803,
+        218920069,
+        0
+      ],
+      "merge_append": [
+        2797986864,
+        12233020,
+        0
+      ],
+      "release_hint": [
+        68803286,
+        888802205,
+        0
+      ],
+      "update_hint": [
+        1462,
+        4388009952,
+        0
+      ],
+      "and_child": [
+        5446677425,
+        4034761952,
+        0
+      ],
+      "or_head": [
+        413091791,
+        1333644875,
+        0
+      ],
+      "or_next": [
+        607683370,
+        2717156280,
         0
       ]
     }
-  }
+  },
+  "normal_ai": {
+    "candidate_count": 937388637,
+    "comparison_count": 936849058,
+    "end_date": "2320.03.25",
+    "tick": 6,
+    "stock_count": 939855399
+  },
+  "dock": {
+    "gamestate": "269d1e9ec58ec0cd02ffba83507e19cb7106f1b86d83397767be418a7a326a5c",
+    "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290",
+    "order": "dock",
+    "count": 51,
+    "draws": 102,
+    "paused": {
+      "gamestate": {
+        "bytes": 66284211,
+        "sha256": "93d4e68809187036acc4ed705bd72069f655e7595f40575d27120f1db7696dcb"
+      },
+      "meta": {
+        "bytes": 1048,
+        "sha256": "ee4786f0432c0c76c4b5b4a6d9419ea8b281bf2a3041047bf2b963a0efa91963"
+      }
+    },
+    "synchronous": {
+      "ticks": 3594,
+      "controllers": 242972,
+      "sha256": "db70b191fee5a8d3a5f57daa5b52c40bfe2afec2c0b6d5e9ef031ca63209f35a"
+    }
+  },
+  "fields": {
+    "gamestate": "6c46b8ad17a84ecf4adba6ad6ac17dc04ae55f6bae909df0a5be6d3902ae166d",
+    "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290",
+    "definitions": {
+      "loaded": {
+        "count": 47443,
+        "capacity": 58320,
+        "marked": 2237,
+        "field_bytes": 759088,
+        "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c",
+        "used_sha256": "419834aecac5943402668c1f157d159bd7d3681e280c88530c9a02401e7dfa52"
+      },
+      "selected": {
+        "count": 47443,
+        "capacity": 58320,
+        "marked": 2237,
+        "field_bytes": 759088,
+        "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c",
+        "used_sha256": "419834aecac5943402668c1f157d159bd7d3681e280c88530c9a02401e7dfa52"
+      },
+      "cleared": {
+        "count": 47443,
+        "capacity": 58320,
+        "marked": 2237,
+        "field_bytes": 759088,
+        "fields_sha256": "f17c03b5c05ce717f32c4918c68511e0ab1036cfa7286736457b7f6b9b21018c",
+        "used_sha256": "419834aecac5943402668c1f157d159bd7d3681e280c88530c9a02401e7dfa52"
+      },
+      "after_year": {
+        "count": 47443,
+        "capacity": 58320,
+        "marked": 2238,
+        "field_bytes": 759088,
+        "fields_sha256": "3b7098e5fd1b8d59490727a1072287de45ece1839b8fd0bbbedb5ddb58c99627",
+        "used_sha256": "753c6d9910f968dd775695c42646b148b799ca33890be4b23842a5f22c00f0d5"
+      }
+    },
+    "stock_stacks": {
+      "stack_samples": 720,
+      "game_samples": 508,
+      "game_reached_entry": 508,
+      "reached_entry": 719,
+      "unresolved_external": 1
+    },
+    "stack_samples": 720,
+    "game_samples": 642,
+    "game_reached_entry": 642,
+    "reached_entry": 719,
+    "unresolved_external": 1,
+    "unwound": {
+      "tail": {
+        "samples": 76,
+        "min_depth": 7
+      },
+      "extra_page": {
+        "samples": 149,
+        "min_depth": 12
+      }
+    },
+    "static_entries": {
+      "count": 3320,
+      "validity": {
+        "0x118e730": 3320
+      },
+      "null_validity": "0xa34fe0",
+      "ordered_fields_sha256": "de410a54d836869c1c073f3ab70ea7a393fa3c3024d362b70d489ec4f9ed1efc"
+    },
+    "trigger_index": {
+      "read_only_tables": 122,
+      "relocated_pairs_sha256": "fe6540fa5198d8bf50d62cb564557ace6ae5ee8cd82de0a45e9d05589ac93910",
+      "bytes": 1024,
+      "sha256": "7829a100da820a7d8b9678eaf98166428830490c16e33d190d47a59ec58aa926"
+    }
+  },
+  "stacks": {
+    "stock": {
+      "stack_samples": 4096,
+      "game_samples": 2677,
+      "game_reached_entry": 2677,
+      "reached_entry": 4093,
+      "unresolved_external": 3,
+      "incomplete_by_module": {
+        "libGL.so.1.7.0": 2,
+        "libGLdispatch.so.0.0.0": 1
+      },
+      "stops": {
+        "step 0": 3
+      }
+    },
+    "candidate": {
+      "stack_samples": 4096,
+      "game_samples": 3668,
+      "game_reached_entry": 3668,
+      "reached_entry": 4092,
+      "unresolved_external": 4,
+      "incomplete_by_module": {
+        "libGLdispatch.so.0.0.0": 3,
+        "libGL.so.1.7.0": 1
+      },
+      "stops": {
+        "step 0": 4
+      }
+    }
+  },
+  "mirror_body": {
+    "input_sha256": "a97c756c20b1df29f320fbdf6e4da4fff7dd3dcdcd5959a1edf07a468d0ca410",
+    "command": "event astral_rift.1699 16777225",
+    "draws": 59,
+    "new_country": 570425360,
+    "direct_line_sha256": "a96f19a4f5e408a164f6bc767108b4d5843274fb83fafb53ea5c1a1aa456491d",
+    "normal_line_sha256": "2bf913c5ee6dfbccb7ec4dc834ab87ae75d5877d9a3a406e98df16d16e937f21",
+    "normalized_errors_sha256": "c10143dcc5d21275cafd65a67cf065fc5944fe3c4041fbea7232a39f43be613c",
+    "archive": {
+      "gamestate": {
+        "bytes": 71423819,
+        "sha256": "a22702462e7f90e101cdabebbe10690a6d75e9f5b0f3fb0dfa6ed656539b8ef9"
+      },
+      "meta": {
+        "bytes": 1048,
+        "sha256": "7fc0f0a123f34edf3931951ddce3f506679d5fb3994ba21b3ff221c3abbf118d"
+      }
+    }
+  },
+  "reload": {
+    "stock_reads_candidate": {
+      "input_sha256": "9c2dd643ac76548faec6d7f7ef069b67e39cde77302977b578c7fd9ada62b006",
+      "date": "2320.03.25",
+      "tick": 6,
+      "continued_to": "2320.04.02",
+      "end_tick": 2
+    },
+    "candidate_reads_stock": {
+      "input_sha256": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+      "date": "2320.03.25",
+      "tick": 6,
+      "continued_to": "2320.04.02",
+      "end_tick": 2
+    }
+  },
+  "opening": {
+    "ticks": 3600,
+    "controllers": 219384,
+    "sha256": "51c19a847e09b42a76b77ac8a1be483168ca8e0b3fedf41460cc45e53605e736",
+    "country_ids_without_controller": 216,
+    "input_sha256": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+    "archive": {
+      "gamestate": {
+        "bytes": 17968856,
+        "sha256": "d7ad27696f4e4c9e2c52b086a989b5e692845be84c551fe873474536d1ceea01"
+      },
+      "meta": {
+        "bytes": 1028,
+        "sha256": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      }
+    },
+    "normal_ai": {
+      "checks": 319737566,
+      "sites_reached": 32,
+      "failures": 0
+    }
+  },
+  "stock_diagnostics": [
+    {
+      "stock_start": "2315.03.25",
+      "input_sha256": "d322416a7e4ede35ef991a70b7d4c78783ab6eb009d10c7d3d9e92e8f6a3d167",
+      "source": "eventscope.cpp:3491",
+      "line_without_clock_sha256": "4f8ef7789207893cc0a1a66102926815933737f7ae598071ed6a2d0552dbb428"
+    },
+    {
+      "stock_start": "2319.03.25",
+      "input_sha256": "89ad43600e518eb952f014fa3af65a4f771aedc42b312684d7993079e854f2c8",
+      "source": "eventtarget.cpp:4139",
+      "line_without_clock_sha256": "d97366aea9ed32e5946548210eda06aaa9c3f1d10cc218dc532c106ae180d11f"
+    }
+  ]
 }

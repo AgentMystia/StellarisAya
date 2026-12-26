@@ -1,0 +1,527 @@
+{
+ "comparisons": [
+  {
+   "begin": 961356022,
+   "common_changes": 9343,
+   "common_suffix": 0,
+   "equal": true,
+   "last_common_count": 961365365,
+   "left": {
+    "excess": [],
+    "next": []
+   },
+   "previous": {
+    "stack": [
+     "0x3497acc",
+     "0x2f01921",
+     "0xe323fb",
+     "0x2f08547",
+     "0x2f07670",
+     "0x9fe6ad",
+     "0x9fe569",
+     "0xb81a5c",
+     "0x2eb6208",
+     "0x2eb6992",
+     "0x97208a",
+     "0x968c87"
+    ],
+    "thread": 1
+   },
+   "right": {
+    "excess": [],
+    "next": []
+   },
+   "tags": [
+    "roll24aoriginal",
+    "roll24av11"
+   ]
+  },
+  {
+   "begin": 961356022,
+   "common_changes": 9343,
+   "common_suffix": 0,
+   "equal": true,
+   "last_common_count": 961365365,
+   "left": {
+    "excess": [],
+    "next": []
+   },
+   "previous": {
+    "stack": [
+     "0x3497acc",
+     "0x2f01921",
+     "0xe323fb",
+     "0x2f08547",
+     "0x2f07670",
+     "0x9fe6ad",
+     "0x9fe569",
+     "0xb81a5c",
+     "0x2eb6208",
+     "0x2eb6992",
+     "0x97208a",
+     "0x968c87"
+    ],
+    "thread": 1
+   },
+   "right": {
+    "excess": [],
+    "next": []
+   },
+   "tags": [
+    "roll24aoriginal",
+    "roll24boriginal"
+   ]
+  },
+  {
+   "begin": 961356022,
+   "common_changes": 9343,
+   "common_suffix": 0,
+   "equal": true,
+   "last_common_count": 961365365,
+   "left": {
+    "excess": [],
+    "next": []
+   },
+   "previous": {
+    "stack": [
+     "0x3497acc",
+     "0x2f01921",
+     "0xe323fb",
+     "0x2f08547",
+     "0x2f07670",
+     "0x9fe6ad",
+     "0x9fe569",
+     "0xb81a5c",
+     "0x2eb6208",
+     "0x2eb6992",
+     "0x97208a",
+     "0x968c87"
+    ],
+    "thread": 1
+   },
+   "right": {
+    "excess": [],
+    "next": []
+   },
+   "tags": [
+    "roll24aoriginal",
+    "roll24bv11"
+   ]
+  },
+  {
+   "begin": 961365225,
+   "common_changes": 140,
+   "common_suffix": 0,
+   "equal": true,
+   "last_common_count": 961365365,
+   "left": {
+    "excess": [],
+    "next": []
+   },
+   "previous": {
+    "stack": [
+     "0x3497acc",
+     "0x2f01921",
+     "0xe323fb",
+     "0x2f08547",
+     "0x2f07670",
+     "0x9fe6ad",
+     "0x9fe569",
+     "0xb81a5c",
+     "0x2eb6208",
+     "0x2eb6992",
+     "0x97208a",
+     "0x968c87"
+    ],
+    "thread": 1
+   },
+   "right": {
+    "excess": [],
+    "next": []
+   },
+   "tags": [
+    "roll24aoriginal",
+    "roll24coriginal"
+   ]
+  },
+  {
+   "begin": 961365225,
+   "common_changes": 131,
+   "common_suffix": 7,
+   "equal": false,
+   "last_common_count": 961365356,
+   "left": {
+    "excess": [
+     {
+      "count": 1,
+      "stack": [
+       "0x3497acc",
+       "0x2f01921",
+       "0x11519a0",
+       "0x1af2276",
+       "0x1af2b1b",
+       "0x1a8c8e4",
+       "0x1a8b01b",
+       "0x2f08547",
+       "0x2f07670",
+       "0x9fe6ad",
+       "0x9fe569",
+       "0xb81a5c"
+      ],
+      "thread": 1
+     },
+     {
+      "count": 1,
+      "stack": [
+       "0x3497acc",
+       "0x2f01921",
+       "0x11519d3",
+       "0x1af2276",
+       "0x1af2b1b",
+       "0x1a8c8e4",
+       "0x1a8b01b",
+       "0x2f08547",
+       "0x2f07670",
+       "0x9fe6ad",
+       "0x9fe569",
+       "0xb81a5c"
+      ],
+      "thread": 1
+     }
+    ],
+    "next": [
+     {
+      "stack": [
+       "0x3497acc",
+       "0x2f01921",
+       "0x11519a0",
+       "0x1af2276",
+       "0x1af2b1b",
+       "0x1a8c8e4",
+       "0x1a8b01b",
+       "0x2f08547",
+       "0x2f07670",
+       "0x9fe6ad",
+       "0x9fe569",
+       "0xb81a5c"
+      ],
+      "thread": 1
+     },
+     {
+      "stack": [
+       "0x3497acc",
+       "0x2f01921",
+       "0x11519d3",
+       "0x1af2276",
+       "0x1af2b1b",
+       "0x1a8c8e4",
+       "0x1a8b01b",
+       "0x2f08547",
+       "0x2f07670",
+       "0x9fe6ad",
+       "0x9fe569",
+       "0xb81a5c"
+      ],
+      "thread": 1
+     },
+     {
+      "stack": [
+       "0x3497acc",
+       "0x2f01921",
+       "0x1b0604b",
+       "0x1a8c904",
+       "0x1a8b01b",
+       "0x141bf72",
+       "0x2f08547",
+       "0x2f07670",
+       "0x9fe6ad",
+       "0x9fe569",
+       "0xb81a5c",
+       "0x2eb6208"
+      ],
+      "thread": 1
+     }
+    ]
+   },
+   "previous": {
+    "stack": [
+     "0x3497acc",
+     "0x2f01921",
+     "0x11519d3",
+     "0x1af2276",
+     "0x1af2b1b",
+     "0x1a8c8e4",
+     "0x1a8b01b",
+     "0x2f08547",
+     "0x2f07670",
+     "0x9fe6ad",
+     "0x9fe569",
+     "0xb81a5c"
+    ],
+    "thread": 1
+   },
+   "right": {
+    "excess": [],
+    "next": [
+     {
+      "stack": [
+       "0x3497acc",
+       "0x2f01921",
+       "0x1b0604b",
+       "0x1a8c904",
+       "0x1a8b01b",
+       "0x141bf72",
+       "0x2f08547",
+       "0x2f07670",
+       "0x9fe6ad",
+       "0x9fe569",
+       "0xb81a5c",
+       "0x2eb6208"
+      ],
+      "thread": 1
+     },
+     {
+      "stack": [
+       "0x3497acc",
+       "0x2f01921",
+       "0x1b06064",
+       "0x1a8c904",
+       "0x1a8b01b",
+       "0x141bf72",
+       "0x2f08547",
+       "0x2f07670",
+       "0x9fe6ad",
+       "0x9fe569",
+       "0xb81a5c",
+       "0x2eb6208"
+      ],
+      "thread": 1
+     },
+     {
+      "stack": [
+       "0x3497acc",
+       "0x2f01921",
+       "0x1b0604b",
+       "0x1a8c904",
+       "0x1a8b01b",
+       "0x141bf72",
+       "0x2f08547",
+       "0x2f07670",
+       "0x9fe6ad",
+       "0x9fe569",
+       "0xb81a5c",
+       "0x2eb6208"
+      ],
+      "thread": 1
+     }
+    ]
+   },
+   "tags": [
+    "roll24aoriginal",
+    "roll24cv11"
+   ]
+  }
+ ],
+ "groups": {
+  "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe": [
+   "qa112320v11",
+   "roll24aoriginal",
+   "roll24av11",
+   "roll24boriginal",
+   "roll24bv11",
+   "roll24coriginal"
+  ],
+  "78846c1526222659c56bd0a4da996bd6664f5f7b566685b7f5045c6b80cbcb71": [
+   "qa112320original",
+   "qa11repeat2320original",
+   "qa11repeat2320v11",
+   "rep24r12320original",
+   "rep24r22320original",
+   "rep24r32320original",
+   "rep24r42320original",
+   "roll24cv11"
+  ]
+ },
+ "images": {
+  "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v11": "c6bfefb2966690f8ca13103a9e4d6a89839a2d2434a68013ae35f541510d766b"
+ },
+ "orbit": {
+  "name": "on_fleet_leave_orbit",
+  "returns": [
+   "0x11519a0",
+   "0x11519d3"
+  ],
+  "routine_sha256": {
+   "original": "0c22154601f0c2629dcaaaef201dbbcba6ac4aae8e8706a53cdb502da8c1434b",
+   "v11": "0c22154601f0c2629dcaaaef201dbbcba6ac4aae8e8706a53cdb502da8c1434b"
+  },
+  "start": "0x1151970",
+  "stop": "0x1151b08"
+ },
+ "ordinary": {
+  "candidate_only": [
+   "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe"
+  ],
+  "same_observed_set": false,
+  "stock_only": []
+ },
+ "runs": {
+  "qa112320original": {
+   "after": 961365363,
+   "history": "78846c1526222659c56bd0a4da996bd6664f5f7b566685b7f5045c6b80cbcb71",
+   "role": "original",
+   "ticks": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+   "watched": false
+  },
+  "qa112320v11": {
+   "after": 961365365,
+   "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+   "role": "v11",
+   "ticks": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+   "watched": false
+  },
+  "qa11repeat2320original": {
+   "after": 961365363,
+   "history": "78846c1526222659c56bd0a4da996bd6664f5f7b566685b7f5045c6b80cbcb71",
+   "role": "original",
+   "ticks": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+   "watched": false
+  },
+  "qa11repeat2320v11": {
+   "after": 961365363,
+   "history": "78846c1526222659c56bd0a4da996bd6664f5f7b566685b7f5045c6b80cbcb71",
+   "role": "v11",
+   "ticks": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+   "watched": false
+  },
+  "rep24r12320original": {
+   "after": 961365363,
+   "history": "78846c1526222659c56bd0a4da996bd6664f5f7b566685b7f5045c6b80cbcb71",
+   "role": "original",
+   "ticks": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+   "watched": false
+  },
+  "rep24r22320original": {
+   "after": 961365363,
+   "history": "78846c1526222659c56bd0a4da996bd6664f5f7b566685b7f5045c6b80cbcb71",
+   "role": "original",
+   "ticks": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+   "watched": false
+  },
+  "rep24r32320original": {
+   "after": 961365363,
+   "history": "78846c1526222659c56bd0a4da996bd6664f5f7b566685b7f5045c6b80cbcb71",
+   "role": "original",
+   "ticks": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+   "watched": false
+  },
+  "rep24r42320original": {
+   "after": 961365363,
+   "history": "78846c1526222659c56bd0a4da996bd6664f5f7b566685b7f5045c6b80cbcb71",
+   "role": "original",
+   "ticks": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+   "watched": false
+  },
+  "roll24aoriginal": {
+   "after": 961365365,
+   "begin": 961356022,
+   "changes": 9343,
+   "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+   "observer": "rolls",
+   "role": "original",
+   "sites": 1,
+   "threads": [
+    1
+   ],
+   "ticks": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+   "watch_sha256": "15957a468c169a26fbe19c8952cd5ef8d09c99a6f011cb3755dccd0a90b05197",
+   "watched": true
+  },
+  "roll24av11": {
+   "after": 961365365,
+   "begin": 961356022,
+   "changes": 9343,
+   "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+   "observer": "rolls",
+   "role": "v11",
+   "sites": 1,
+   "threads": [
+    1
+   ],
+   "ticks": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+   "watch_sha256": "15957a468c169a26fbe19c8952cd5ef8d09c99a6f011cb3755dccd0a90b05197",
+   "watched": true
+  },
+  "roll24boriginal": {
+   "after": 961365365,
+   "begin": 961356022,
+   "changes": 9343,
+   "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+   "observer": "rolls",
+   "role": "original",
+   "sites": 1,
+   "threads": [
+    1
+   ],
+   "ticks": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+   "watch_sha256": "15957a468c169a26fbe19c8952cd5ef8d09c99a6f011cb3755dccd0a90b05197",
+   "watched": true
+  },
+  "roll24bv11": {
+   "after": 961365365,
+   "begin": 961356022,
+   "changes": 9343,
+   "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+   "observer": "rolls",
+   "role": "v11",
+   "sites": 1,
+   "threads": [
+    1
+   ],
+   "ticks": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+   "watch_sha256": "15957a468c169a26fbe19c8952cd5ef8d09c99a6f011cb3755dccd0a90b05197",
+   "watched": true
+  },
+  "roll24coriginal": {
+   "after": 961365365,
+   "begin": 961365225,
+   "changes": 140,
+   "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+   "observer": "tail",
+   "role": "original",
+   "sites": 1,
+   "threads": [
+    1
+   ],
+   "ticks": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+   "watch_sha256": "53c461242c795dfa7a0d664995db5047b7ea9e6cdca8a6201e4b16922082426d",
+   "watched": true
+  },
+  "roll24cv11": {
+   "after": 961365363,
+   "begin": 961365225,
+   "changes": 138,
+   "history": "78846c1526222659c56bd0a4da996bd6664f5f7b566685b7f5045c6b80cbcb71",
+   "observer": "tail",
+   "role": "v11",
+   "sites": 1,
+   "threads": [
+    1
+   ],
+   "ticks": "aa77bc73a51c2ccfd1f0ccb3a1922589ab1e7912227ccf6e4477ca218e440c30",
+   "watch_sha256": "7ffd70c51f711023d03f4986684e1da093b4c74b003a2047041316ea8a9632ee",
+   "watched": true
+  }
+ },
+ "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+ "scope": "One save and profile. Watched launches are diagnostics only. GDB reports changed values and up to 12 relative PCs after a store, not same-value writes, read sources or complete scheduling choices.",
+ "settings": {
+  "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+  "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+  "settings.txt": "09bb06179f750360f3508da3a4d0ffcd36f0b53d3a22d47b1014b7c441fc0bb2"
+ },
+ "start": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48"
+}

@@ -1,0 +1,244 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ],
+  "routines": 1014,
+  "routes": {
+    "app_return": "0x9f8b8e",
+    "initializer_return": "0x9fa59b",
+    "slot": "0x44ecec0",
+    "once": [
+      "0x9f9b8e",
+      "0x9fa0e4",
+      "0x9fa0f0"
+    ],
+    "direct_edges": 16,
+    "unreferenced_leaves": [
+      "0x2744ea0",
+      "0x2744ee0",
+      "0x2744f50",
+      "0x2744f90",
+      "0x2745000",
+      "0x2745060"
+    ]
+  },
+  "owners": {
+    "0xe9cf23": "0xe9ced0",
+    "0x27446b7": "0x2744620",
+    "0x2744840": "0x2744810",
+    "0x27448bb": "0x2744810",
+    "0x2744ae7": "0x2744a10",
+    "0x2744c65": "0x2744a10",
+    "0x2744cd7": "0x2744a10",
+    "0x2744ec2": "0x2744ea0",
+    "0x2744f32": "0x2744ee0",
+    "0x2744f78": "0x2744f50",
+    "0x2744fe2": "0x2744f90",
+    "0x2745042": "0x2745000",
+    "0x274507f": "0x2745060",
+    "0x27450d3": "0x2745060"
+  },
+  "neutral": {
+    "0xa25dc7": {
+      "positions": 56,
+      "calls": {},
+      "masked_at": {}
+    },
+    "0xa25fa2": {
+      "positions": 40,
+      "calls": {
+        "0xa26041": "0x352a1c0"
+      },
+      "masked_at": {}
+    },
+    "0xc784c4": {
+      "positions": 94,
+      "calls": {
+        "0xc784e1": "0x34b1190",
+        "0xc78502": "0x34b1190",
+        "0xc78557": "0x34b1190",
+        "0x34b11d2": "0x34b0c50"
+      },
+      "masked_at": {
+        "0xc784cf": "0x400"
+      }
+    },
+    "0xc78594": {
+      "positions": 17,
+      "calls": {
+        "0xc785d6": "0x34b2420"
+      },
+      "masked_at": {}
+    },
+    "0xd4173b": {
+      "positions": 41,
+      "calls": {
+        "0xd417e0": "0xd41c50"
+      },
+      "masked_at": {}
+    },
+    "0xe9da05": {
+      "positions": 37,
+      "calls": {
+        "0xe9da22": "0x34b1190",
+        "0x34b11d2": "0x34b0c50"
+      },
+      "masked_at": {
+        "0xe9da10": "0x400"
+      }
+    },
+    "0xe9dc0d": {
+      "positions": 17,
+      "calls": {
+        "0xe9dc53": "0x34b2420"
+      },
+      "masked_at": {}
+    }
+  },
+  "separate": [
+    "0xe9e77f",
+    "0xea5cc7",
+    "0xea5e17",
+    "0x104be4d",
+    "0x1ca7385",
+    "0x1ca763f"
+  ],
+  "nonindexed_candidates": {
+    "add": 3,
+    "and": 4,
+    "call": 8,
+    "cmp": 11,
+    "imul": 1,
+    "mov": 82,
+    "movsxd": 2,
+    "movups": 9,
+    "or": 3
+  },
+  "nonindexed_sites": [
+    "0xa2585e",
+    "0xa2acdb",
+    "0xa37e41",
+    "0xc21fd7",
+    "0xc2228d",
+    "0xc77941",
+    "0xcfc8d1",
+    "0xcfce76",
+    "0xd3723d",
+    "0xd41594",
+    "0xd4d42c",
+    "0xd4d457",
+    "0xd4f4f6",
+    "0xd50580",
+    "0xdff033",
+    "0xdff072",
+    "0xdff243",
+    "0xe15449",
+    "0xe16389",
+    "0xe7ccdd",
+    "0xe7db76",
+    "0xe7dc6e",
+    "0xe7de3b",
+    "0xe7de8f",
+    "0xe7deac",
+    "0xe7defe",
+    "0xe7df78",
+    "0xe7dfcd",
+    "0xe99447",
+    "0xe99451",
+    "0xe99458",
+    "0xf5b061",
+    "0xf5bff0",
+    "0xf5c5a2",
+    "0xf6f376",
+    "0x108ae8a",
+    "0x108aea0",
+    "0x108aeb2",
+    "0x1092c62",
+    "0x1092e24",
+    "0x10932d2",
+    "0x1093494",
+    "0x11375c4",
+    "0x11382f8",
+    "0x1138408",
+    "0x1146264",
+    "0x115fb77",
+    "0x115fb8a",
+    "0x1167a97",
+    "0x1167aaa",
+    "0x117d748",
+    "0x119ab22",
+    "0x11d3dd0",
+    "0x134da25",
+    "0x136691c",
+    "0x136b1f9",
+    "0x136b315",
+    "0x136bb6a",
+    "0x136bbdc",
+    "0x136f007",
+    "0x136f083",
+    "0x136f956",
+    "0x1371d37",
+    "0x1378e70",
+    "0x1439d87",
+    "0x1439de9",
+    "0x143a970",
+    "0x144035d",
+    "0x144059d",
+    "0x14408f3",
+    "0x144658a",
+    "0x146a620",
+    "0x146e4c6",
+    "0x146f40f",
+    "0x149a738",
+    "0x167bac7",
+    "0x16fd8fb",
+    "0x180012d",
+    "0x18025b0",
+    "0x1812b4f",
+    "0x187ce0d",
+    "0x1895f42",
+    "0x19a9e52",
+    "0x19aa2df",
+    "0x19acd97",
+    "0x19ace57",
+    "0x19bc4b8",
+    "0x19bcac3",
+    "0x19cd179",
+    "0x19de9a9",
+    "0x19f49f4",
+    "0x19f4a54",
+    "0x1a7f4f5",
+    "0x1a7f593",
+    "0x1a7f5c1",
+    "0x1ba88f5",
+    "0x1bd46be",
+    "0x1bd481f",
+    "0x1be3c8f",
+    "0x1be3cdd",
+    "0x1be3d38",
+    "0x1be3d80",
+    "0x1be3e14",
+    "0x1be3e5b",
+    "0x1be41e5",
+    "0x1c3a98a",
+    "0x1d09d1a",
+    "0x1d09fe9",
+    "0x1e64ede",
+    "0x222c627",
+    "0x222c68d",
+    "0x222cbfe",
+    "0x222cc64",
+    "0x2235e7a",
+    "0x2238c33",
+    "0x27401a5",
+    "0x27405c8",
+    "0x2740785",
+    "0x2740ba8",
+    "0x2740d66",
+    "0x27410c8",
+    "0x27411c6",
+    "0x2741528"
+  ],
+  "scope": "Direct indexed displacement on the four flag bytes in table-reference frames. Normal entries and direct transfers, no second app initialization, callbacks or alternate entries to the diagnostic routines after that phase. Nonindexed, rebased, implicit and indirectly passed addresses require separate arguments."
+}

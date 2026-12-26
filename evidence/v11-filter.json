@@ -1,0 +1,98 @@
+{
+ "append": "0x3829680",
+ "checks": 20,
+ "done": "0x5910c73",
+ "guard_end": "0x5910c11",
+ "guards": {
+  "copy": {
+   "comparisons": [
+    "headers/keys",
+    "headers/records"
+   ],
+   "end": 58889946,
+   "miss": 58889983,
+   "start": 58889876
+  },
+  "filter": {
+   "comparisons": [
+    "header1/keys",
+    "header2/keys",
+    "descriptor/keys",
+    "keys/table",
+    "keys/records",
+    "keys/source",
+    "header1/records",
+    "header2/records",
+    "descriptor/records",
+    "records/table",
+    "records/source",
+    "header1/source",
+    "header2/source",
+    "descriptor/source",
+    "source/table",
+    "descriptor/header1",
+    "descriptor/header2",
+    "descriptor/table",
+    "header1/table",
+    "header2/table"
+   ],
+   "end": 93391889,
+   "miss": 93391992,
+   "start": 93391405
+  },
+  "merge": {
+   "comparisons": [
+    "header1/keys",
+    "header2/keys",
+    "keys/source",
+    "keys/records",
+    "header1/records",
+    "header2/records",
+    "records/source",
+    "header1/source",
+    "header2/source"
+   ],
+   "end": 93392448,
+   "miss": 10714405,
+   "start": 93392197
+  }
+ },
+ "loop": "0x5910c30",
+ "order": "cheap-first",
+ "publish_blocks": 1,
+ "scalar": {
+  "copy": {
+   "amount_after_bytes": null,
+   "helpers": [
+    "0xa2b210",
+    "0xa2b3b0"
+   ],
+   "public_write_bytes": 28,
+   "stores": [
+    4,
+    4,
+    16,
+    4
+   ]
+  },
+  "merge": {
+   "amount_after_bytes": 8,
+   "helpers": [
+    "0xa2b210",
+    "0xa381c0"
+   ],
+   "public_write_bytes": 28,
+   "stores": [
+    4,
+    4,
+    8,
+    4,
+    4,
+    4
+   ]
+  }
+ },
+ "shift": "0x5910c11",
+ "slow": "0x5910c78",
+ "start": "0x5910a00"
+}

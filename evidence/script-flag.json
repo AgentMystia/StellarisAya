@@ -1,0 +1,50 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ],
+  "row": 284,
+  "token": "0x3847",
+  "category": "0x1407c",
+  "initial": 2,
+  "stock": {
+    "writes": 1,
+    "before": {
+      "word": "0x20000102",
+      "diagnostic": "0x27447e1",
+      "leaf": 0
+    },
+    "after": {
+      "word": "0x20000002",
+      "diagnostic": "0x27446dd",
+      "leaf": 2
+    }
+  },
+  "v9": {
+    "writes": 0,
+    "before": {
+      "word": "0x20000102",
+      "diagnostic": "0x27447e1",
+      "leaf": 0
+    },
+    "after": {
+      "word": "0x20000102",
+      "diagnostic": "0x27447e1",
+      "leaf": 0
+    }
+  },
+  "restored": {
+    "writes": 1,
+    "before": {
+      "word": "0x20000102",
+      "diagnostic": "0x27447e1",
+      "leaf": 0
+    },
+    "after": {
+      "word": "0x20000002",
+      "diagnostic": "0x27446dd",
+      "leaf": 2
+    }
+  },
+  "scope": "Preallocated native row, controlled value and caller inputs, modeled delayed publication, constructed economic ID list. Execution stops before logging. The leaf has no identified direct caller. No joint gameplay reachability claim."
+}

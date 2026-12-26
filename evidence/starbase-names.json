@@ -1,0 +1,214 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ],
+  "routes": {
+    "15CStarbaseModule": {
+      "loader": {
+        "allocation": [
+          "0x1185be4",
+          "0x1185e41"
+        ],
+        "size": 7008,
+        "append": "0x1176330",
+        "entries": [
+          "0x1183808",
+          "0x1183a48",
+          "0x1183f5f"
+        ],
+        "reset": "0x1183e40",
+        "tables": [
+          "0x4560798",
+          "0x4560928",
+          "0x4560c60"
+        ]
+      },
+      "fields": {
+        "0x3b8": [
+          "0x1165c52",
+          "0x1165bde",
+          "0x1165c39"
+        ],
+        "0x538": [
+          "0x1165d97",
+          "0x1165d46",
+          "0x1165d89"
+        ],
+        "0x6b8": [
+          "0x1165ec7",
+          "0x1165e76",
+          "0x1165eb9"
+        ],
+        "0x838": [
+          "0x1165ff7",
+          "0x1165fa6",
+          "0x1165fe9"
+        ],
+        "0x9b8": [
+          "0x1166127",
+          "0x11660d6",
+          "0x1166119"
+        ],
+        "0xb38": [
+          "0x1166257",
+          "0x1166206",
+          "0x1166249"
+        ],
+        "0xcb8": [
+          "0x1166387",
+          "0x1166336",
+          "0x1166379"
+        ],
+        "0xe38": [
+          "0x11664b7",
+          "0x1166466",
+          "0x11664a9"
+        ],
+        "0xfb8": [
+          "0x11665e5",
+          "0x116658c",
+          "0x11665cf"
+        ]
+      },
+      "post": {
+        "comparisons": [
+          "0x115faf0",
+          "0x115fb1d",
+          "0x115fb4a",
+          "0x115fb77",
+          "0x115fba4",
+          "0x115fbd1",
+          "0x115fbfe",
+          "0x115fc2b",
+          "0x115fc58"
+        ],
+        "children": [
+          "0x115fca7",
+          "0x115fce7",
+          "0x115fd27",
+          "0x115fd67",
+          "0x115fda7"
+        ],
+        "release": "0x116036f"
+      },
+      "table": "0x455fcf8",
+      "retain": "0x116f880",
+      "release": "0x116f840"
+    },
+    "17CStarbaseBuilding": {
+      "loader": {
+        "allocation": [
+          "0x115e574",
+          "0x115e7d1"
+        ],
+        "size": 7040,
+        "append": "0x115e1c0",
+        "entries": [
+          "0x115ca89",
+          "0x115d108",
+          "0x115d50f"
+        ],
+        "reset": "0x115d3f0",
+        "tables": [
+          "0x455f5b0",
+          "0x455f740",
+          "0x455fa30"
+        ]
+      },
+      "fields": {
+        "0x3b8": [
+          "0x116daa2",
+          "0x116da2e",
+          "0x116da89"
+        ],
+        "0x538": [
+          "0x116dbe7",
+          "0x116db96",
+          "0x116dbd9"
+        ],
+        "0x6b8": [
+          "0x116dd17",
+          "0x116dcc6",
+          "0x116dd09"
+        ],
+        "0x838": [
+          "0x116de47",
+          "0x116ddf6",
+          "0x116de39"
+        ],
+        "0x9b8": [
+          "0x116df77",
+          "0x116df26",
+          "0x116df69"
+        ],
+        "0xb38": [
+          "0x116e0a7",
+          "0x116e056",
+          "0x116e099"
+        ],
+        "0xcb8": [
+          "0x116e1d7",
+          "0x116e186",
+          "0x116e1c9"
+        ],
+        "0xe38": [
+          "0x116e307",
+          "0x116e2b6",
+          "0x116e2f9"
+        ],
+        "0xfb8": [
+          "0x116e435",
+          "0x116e3dc",
+          "0x116e41f"
+        ]
+      },
+      "post": {
+        "comparisons": [
+          "0x1167a10",
+          "0x1167a3d",
+          "0x1167a6a",
+          "0x1167a97",
+          "0x1167ac4",
+          "0x1167af1",
+          "0x1167b1e",
+          "0x1167b4b",
+          "0x1167b78"
+        ],
+        "children": [
+          "0x1167bc7",
+          "0x1167c07",
+          "0x1167c47",
+          "0x1167c87",
+          "0x1167cc7"
+        ],
+        "release": "0x116828f"
+      },
+      "table": "0x455fda0",
+      "retain": "0x11766d0",
+      "release": "0x1176690"
+    }
+  },
+  "frame_count": 26,
+  "frames": "2cea20646b162bf2e7a014662941ef1b4d6c60f0e2cdfa72515469444181ba8a",
+  "slots": [
+    952,
+    1336,
+    1720,
+    2104,
+    2488,
+    2872,
+    3256,
+    3640,
+    4024
+  ],
+  "arrays": [
+    4280,
+    4256,
+    4304,
+    4352,
+    4376
+  ],
+  "edges": 11,
+  "scope": "Normal post-read calls. Private stack slots, valid append at vector length, paired callbacks and stable live objects. Other database producers, reload lifetimes, aliases and arbitrary indirect entries are not inferred. Slot overlap requires the modifier vptr and row +8 value to coincide at the access, assuming eight-byte aligned addresses without wrap."
+}

@@ -1,0 +1,76 @@
+{
+ "evidence": {
+  "v11s-serial.json": "1a7da123e57dbb49cee5221a5d3ef26301409bb3e39f15b9e34225fa29908ab7",
+  "v11s-serialtime.json": "e3cd4e162be29f01ad55db5c656ab668bce266dc8bb538686b69caa2a4b98231",
+  "v11s-suite.json": "1d59e708fce68243c37ae9b8cc4a7e394f72827532b6e739f5b210923940d87f"
+ },
+ "images": {
+  "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v11s": "53359ab56f8ace3d5ef21d70cfe2d33460440117f4fc001f8a32c3254117e167",
+  "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+ },
+ "late_autosave": {
+  "archive": "autosave_2321.01.01",
+  "positions": {
+   "original": {
+    "bytes": 74057993,
+    "sha256": "36f0cb06f338979a4f28edcb7a79ae58762e06dfca24124a6b462414a69b78f9",
+    "tick": 2
+   },
+   "v11s": {
+    "bytes": 74057993,
+    "sha256": "36f0cb06f338979a4f28edcb7a79ae58762e06dfca24124a6b462414a69b78f9",
+    "tick": 2
+   },
+   "v9": {
+    "bytes": 74058107,
+    "sha256": "cb20dc5d0049701b937a94d1a31ac7ca9dadcf16cab6f41fd24a617bc7f4bebc",
+    "tick": 4
+   }
+  }
+ },
+ "matched_gain_vs_v9_pct": {
+  "2200.01.01": null,
+  "2274.03.07": -0.7221566278012403,
+  "2310.03.25": null,
+  "2320.03.25": null
+ },
+ "matching_original": {
+  "v11s": 7,
+  "v9": 4
+ },
+ "missing_matched": [
+  "2200.01.01",
+  "2320.03.25",
+  "2310.03.25"
+ ],
+ "opening_difference": {
+  "2201.01.01": {
+   "byte_offset": 12377875,
+   "bytes": 18315616,
+   "field": "order_id",
+   "fleet": 352,
+   "original": 19,
+   "v9": 18
+  },
+  "autosave_2201.01.01": {
+   "byte_offset": 12377875,
+   "bytes": 18315616,
+   "field": "order_id",
+   "fleet": 352,
+   "original": 19,
+   "v9": 18
+  }
+ },
+ "scope": "Serial AI with task workers off. Each timing median requires two matching rounds in opposite orders. Missing includes unmatched scenes. No v11 default-thread or decade results transferred to v11s.",
+ "serial_equal": {
+  "2200.01.01": true,
+  "2274.03.07": true,
+  "2310.03.25": true,
+  "2320.03.25": true
+ },
+ "slower": [
+  "2274.03.07"
+ ],
+ "timing_rounds": 8
+}

@@ -1,0 +1,104 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ],
+  "layout": {
+    "inline": [
+      [
+        32,
+        48
+      ],
+      [
+        72,
+        136
+      ]
+    ],
+    "delete_calls": [
+      "0xa25763",
+      "0xa257a8"
+    ],
+    "release_methods": [
+      "0xa27f10",
+      "0xa28160"
+    ]
+  },
+  "scope": {
+    "scalar": "normal non-growing tail insertions, private stack and metadata",
+    "grouped": "valid inline storage or individually owned live arrays",
+    "same_object": "equal lengths and matching keys at the unit merge loop",
+    "excluded": [
+      "concurrent observations",
+      "faults",
+      "transient borrowed headers"
+    ]
+  },
+  "same_object": {
+    "copy_skip": "0xa2afa8",
+    "unit_merge_hit": "0xa37de3",
+    "amount_bytes": [
+      0,
+      8
+    ],
+    "id_bytes": [
+      8,
+      12
+    ]
+  },
+  "scalar": {
+    "copy": {
+      "helpers": [
+        "0xa2b210",
+        "0xa2b3b0"
+      ],
+      "native_instructions": 82,
+      "v9_instructions": 19,
+      "native_stores": [
+        4,
+        4,
+        16,
+        4
+      ],
+      "v9_stores": [
+        4,
+        4,
+        16,
+        4
+      ],
+      "public_write_bytes": 28,
+      "amount_after_bytes": null
+    },
+    "merge": {
+      "helpers": [
+        "0xa2b210",
+        "0xa381c0"
+      ],
+      "native_instructions": 88,
+      "v9_instructions": 21,
+      "native_stores": [
+        4,
+        4,
+        8,
+        4,
+        4,
+        4
+      ],
+      "v9_stores": [
+        4,
+        4,
+        8,
+        8,
+        4
+      ],
+      "public_write_bytes": 28,
+      "amount_after_bytes": 8
+    }
+  },
+  "negative_control": {
+    "synthetic_invalid_ownership": true,
+    "scalar_equal": true,
+    "offset": 4,
+    "original": 2,
+    "grouped": 0
+  }
+}

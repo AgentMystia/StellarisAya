@@ -1,0 +1,401 @@
+{
+ "bounds": {
+  "2/1": {
+   "advance": "unsat",
+   "block": "unsat",
+   "lane": "unsat",
+   "tail": "unsat",
+   "without_first_bound": "sat"
+  },
+  "4/1": {
+   "advance": "unsat",
+   "block": "unsat",
+   "lane": "unsat",
+   "tail": "unsat",
+   "without_first_bound": "sat"
+  },
+  "4/4": {
+   "advance": "unsat",
+   "block": "unsat",
+   "lane": "unsat",
+   "tail": "unsat",
+   "without_first_bound": "sat"
+  }
+ },
+ "candidate": "5b51bd079444614fe9f156b0048b9048fcfc7a9a71d082cbb56dd51cfc00ef7f",
+ "direct_entries": {
+  "embedded": [
+   "0x1a85ccf",
+   "0x1a8597f",
+   "0x1c24b0c"
+  ],
+  "local_back_edges": [
+   "0x11e387c",
+   "0x148fd80",
+   "0xe9dffc",
+   "0x1730e7d",
+   "0x1a85cf0",
+   "0x13777fd",
+   "0x1436e8d",
+   "0x1802461",
+   "0x1a85860",
+   "0x1802d51",
+   "0xf6bb0d",
+   "0x1a859a0",
+   "0xde071c",
+   "0xfc3ecc",
+   "0x1c24b20",
+   "0xde93fc",
+   "0x1446540",
+   "0xdeafac",
+   "0xfc1cec",
+   "0x1a02cfc"
+  ],
+  "rel32": 0,
+  "relocation_addends": 0
+ },
+ "scope": "Compare each unrolled scalar search to the original at the same load bias.\n\nCheck every GP register and status flag on normal exits. On read faults,\ncompare the full memory access prefix, fault address and width. The two\ncursor registers are internal until a normal exit. Native signal unwind\nand the caller's saved registers are checked by native_frames.py.",
+ "sites": {
+  "scan_11e3870": {
+   "entry": "0x11e3870",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x591118a",
+    "0x5911144",
+    "0x591117a",
+    "0x591115c",
+    "0x59111d7",
+    "0x591115f",
+    "0x59111da"
+   ],
+   "normal": 391,
+   "step": 1,
+   "width": 4
+  },
+  "scan_13777f0": {
+   "entry": "0x13777f0",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911522",
+    "0x59114d4",
+    "0x5911510",
+    "0x59114ee",
+    "0x5911570",
+    "0x59114f1",
+    "0x5911573"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_1436e80": {
+   "entry": "0x1436e80",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x59115d2",
+    "0x5911584",
+    "0x59115c1",
+    "0x591159e",
+    "0x5911620",
+    "0x59115a2",
+    "0x5911623"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_1446530": {
+   "entry": "0x1446530",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911d32",
+    "0x5911cc4",
+    "0x5911d1a",
+    "0x5911ce4",
+    "0x5911d83",
+    "0x5911ceb",
+    "0x5911d86"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_148fd70": {
+   "entry": "0x148fd70",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x591123a",
+    "0x59111f4",
+    "0x591122a",
+    "0x591120c",
+    "0x5911287",
+    "0x591120f",
+    "0x591128a"
+   ],
+   "normal": 391,
+   "step": 1,
+   "width": 4
+  },
+  "scan_1730e70": {
+   "entry": "0x1730e70",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x59113a2",
+    "0x5911354",
+    "0x5911391",
+    "0x591136e",
+    "0x59113f0",
+    "0x5911372",
+    "0x59113f3"
+   ],
+   "normal": 391,
+   "step": 1,
+   "width": 2
+  },
+  "scan_1802450": {
+   "entry": "0x1802450",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911682",
+    "0x5911634",
+    "0x5911671",
+    "0x591164e",
+    "0x59116d0",
+    "0x5911652",
+    "0x59116d3"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_1802d40": {
+   "entry": "0x1802d40",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911802",
+    "0x59117b4",
+    "0x59117f1",
+    "0x59117ce",
+    "0x5911850",
+    "0x59117d2",
+    "0x5911853"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_1a02cf0": {
+   "entry": "0x1a02cf0",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911f3a",
+    "0x5911ef4",
+    "0x5911f2a",
+    "0x5911f0c",
+    "0x5911f87",
+    "0x5911f0f",
+    "0x5911f8a"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_1a85850": {
+   "entry": "0x1a85850",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911752",
+    "0x59116e4",
+    "0x591173a",
+    "0x5911704",
+    "0x59117a3",
+    "0x591170b",
+    "0x59117a6"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_1a85990": {
+   "entry": "0x1a85990",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911982",
+    "0x5911914",
+    "0x591196a",
+    "0x5911934",
+    "0x59119d3",
+    "0x591193b",
+    "0x59119d6"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_1a85ce0": {
+   "entry": "0x1a85ce0",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911472",
+    "0x5911404",
+    "0x591145a",
+    "0x5911424",
+    "0x59114c3",
+    "0x591142b",
+    "0x59114c6"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_1c24b10": {
+   "entry": "0x1c24b10",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911bb2",
+    "0x5911b44",
+    "0x5911b9a",
+    "0x5911b64",
+    "0x5911c03",
+    "0x5911b6b",
+    "0x5911c06"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_de0710": {
+   "entry": "0xde0710",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911a2a",
+    "0x59119e4",
+    "0x5911a1a",
+    "0x59119fc",
+    "0x5911a77",
+    "0x59119ff",
+    "0x5911a7a"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_de93f0": {
+   "entry": "0xde93f0",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911c5a",
+    "0x5911c14",
+    "0x5911c4a",
+    "0x5911c2c",
+    "0x5911ca7",
+    "0x5911c2f",
+    "0x5911caa"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_deafa0": {
+   "entry": "0xdeafa0",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911dda",
+    "0x5911d94",
+    "0x5911dca",
+    "0x5911dac",
+    "0x5911e27",
+    "0x5911daf",
+    "0x5911e2a"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_e9dff0": {
+   "entry": "0xe9dff0",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x59112ea",
+    "0x59112a4",
+    "0x59112da",
+    "0x59112bc",
+    "0x5911337",
+    "0x59112bf",
+    "0x591133a"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_f6bb00": {
+   "entry": "0xf6bb00",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x59118b2",
+    "0x5911864",
+    "0x59118a0",
+    "0x591187e",
+    "0x5911900",
+    "0x5911881",
+    "0x5911903"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_fc1ce0": {
+   "entry": "0xfc1ce0",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911e8a",
+    "0x5911e44",
+    "0x5911e7a",
+    "0x5911e5c",
+    "0x5911ed7",
+    "0x5911e5f",
+    "0x5911eda"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  },
+  "scan_fc3ec0": {
+   "entry": "0xfc3ec0",
+   "faults": 34,
+   "flags": 1,
+   "negative_sites": [
+    "0x5911ada",
+    "0x5911a94",
+    "0x5911aca",
+    "0x5911aac",
+    "0x5911b27",
+    "0x5911aaf",
+    "0x5911b2a"
+   ],
+   "normal": 391,
+   "step": 4,
+   "width": 4
+  }
+ },
+ "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1"
+}

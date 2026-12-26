@@ -1,0 +1,333 @@
+{
+  "images": [
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  ],
+  "facts_sha256": "342eacb99d8577c0a4dc87d73734cd1a2e81d41ca1ad49921f9e767fab432175",
+  "private": {
+    "positions": 354,
+    "low": [
+      "0x114d420"
+    ],
+    "overwrite": [
+      "0x114d393",
+      "0x114d428",
+      "0x114d68c"
+    ],
+    "padding": [
+      "0x163fe47",
+      "0x163ff1a"
+    ]
+  },
+  "seed_entries": [
+    "0x1248f30",
+    "0x124ae10",
+    "0x12e8050",
+    "0x12e85d0",
+    "0x1528d50",
+    "0x2d753c0",
+    "0xa2afc0",
+    "0xa37c90",
+    "0xde0a20",
+    "0xde1a70",
+    "0xe9d740"
+  ],
+  "first_calls": 2481,
+  "entries": 1061,
+  "direct": 5260,
+  "tails": 214,
+  "positions": 87427,
+  "outward_returns": 972,
+  "tracked_private": [
+    "0x10a8723",
+    "0x10c2703",
+    "0x10fcf46",
+    "0x11c5f77",
+    "0x13b0ff3",
+    "0x13ee833",
+    "0x148f21a",
+    "0x14df4f9",
+    "0x155c8c7",
+    "0x18b30da",
+    "0x18fe682",
+    "0x19796ca",
+    "0x19dde24",
+    "0x1aa2478",
+    "0x1aa2483",
+    "0x1b190ca",
+    "0x1baed53",
+    "0x1f4310a",
+    "0xe0d823",
+    "0xe0d89a",
+    "0xe0d8a8",
+    "0xe0d910",
+    "0xe1bdea",
+    "0xe3149a",
+    "0xe832d6"
+  ],
+  "identity_calls": 218,
+  "noreturn": [
+    "0x10f249a",
+    "0x1ca33e4",
+    "0x2138fa4",
+    "0x241be5a"
+  ],
+  "next_calls": 9192,
+  "pending_al": 436,
+  "pending_arguments": [
+    "0xb3754c",
+    "0xb375dc",
+    "0xd09831",
+    "0xd09855",
+    "0xd099a9",
+    "0xd78c4b",
+    "0x1042b39",
+    "0x123cc4c",
+    "0x123cc89",
+    "0x12b7039",
+    "0x136e4a4",
+    "0x138a967",
+    "0x138aa08",
+    "0x14a256a",
+    "0x14aa93a",
+    "0x176b79e",
+    "0x176b7de",
+    "0x17a84a7",
+    "0x18b3128",
+    "0x18b3163",
+    "0x18ff74b",
+    "0x1aadcb0",
+    "0x1aae18a",
+    "0x1aae2e3",
+    "0x1b32eb2",
+    "0x1b66d0a",
+    "0x1b66d20",
+    "0x1b698da",
+    "0x1b698f0",
+    "0x1de6b3b",
+    "0x2147053",
+    "0x214708e",
+    "0x2287f21",
+    "0x2288007",
+    "0x25b270c",
+    "0x25b272a"
+  ],
+  "relocation_entries": 130,
+  "relocations": 1506,
+  "extra": [],
+  "unaligned": 16,
+  "address_lea": 48,
+  "prefixes": {
+    "checked": 92,
+    "counts": {
+      "propagated": 215,
+      "dead": 134,
+      "jump+nested": 2,
+      "input": 87,
+      "indirect": 4,
+      "nested": 22,
+      "return": 1,
+      "jump": 4,
+      "nested+return": 3
+    },
+    "open": {
+      "jump+nested": [
+        "0xb375dc",
+        "0x138aa08"
+      ],
+      "input": [
+        "0xcb87e4",
+        "0xceec64",
+        "0xd23bd4",
+        "0xf51043",
+        "0xf5ea9d",
+        "0xf5ed16",
+        "0xf5ed2c",
+        "0xf5f155",
+        "0xf5f1a5",
+        "0xf5f375",
+        "0xfdc013",
+        "0xfdc163",
+        "0xfdc723",
+        "0xfdc894",
+        "0xfdcf73",
+        "0xfdd0e4",
+        "0xfe1162",
+        "0xfe1232",
+        "0xfe1303",
+        "0xfe13f2",
+        "0xfe14e2",
+        "0xfe15c2",
+        "0xffead7",
+        "0xffed57",
+        "0x1007894",
+        "0x1082e93",
+        "0x1082f93",
+        "0x109ae03",
+        "0x109b184",
+        "0x10d3743",
+        "0x10d38c3",
+        "0x10d3e48",
+        "0x10d3e5e",
+        "0x10d4018",
+        "0x10d4032",
+        "0x10d4423",
+        "0x10d45d3",
+        "0x10d4dc3",
+        "0x10d4f73",
+        "0x110b043",
+        "0x110b05e",
+        "0x11373ad",
+        "0x11378de",
+        "0x113799d",
+        "0x1137a19",
+        "0x1137b6a",
+        "0x1137be9",
+        "0x121a613",
+        "0x121a763",
+        "0x121aaa3",
+        "0x13668b6",
+        "0x13b6264",
+        "0x145d2e3",
+        "0x145d7a3",
+        "0x145da43",
+        "0x145dce3",
+        "0x146f33a",
+        "0x147181b",
+        "0x14f5bf4",
+        "0x163d434",
+        "0x16fd093",
+        "0x17008e3",
+        "0x1700af3",
+        "0x1732a2a",
+        "0x1759003",
+        "0x17596e3",
+        "0x19c8c78",
+        "0x1a6527b",
+        "0x1a7f1a2",
+        "0x1a7f1d4",
+        "0x1a7f3cd",
+        "0x1a7f3e6",
+        "0x1a7f402",
+        "0x1ba7b84",
+        "0x1bc20b3",
+        "0x1bc2403",
+        "0x1bc2713",
+        "0x1be2b1c",
+        "0x1be2b35",
+        "0x1be2b4e",
+        "0x2055837",
+        "0x21352f7",
+        "0x21355e7",
+        "0x21377a3",
+        "0x2137ad4",
+        "0x2137ec3",
+        "0x21df784"
+      ],
+      "indirect": [
+        "0xd099a9",
+        "0x18b3128",
+        "0x25b270c",
+        "0x25b272a"
+      ],
+      "nested": [
+        "0xd78c4b",
+        "0xe10ee3",
+        "0xf5edf4",
+        "0xf5ee13",
+        "0xf5ee32",
+        "0xf5ee51",
+        "0xf5ee70",
+        "0xf5ee82",
+        "0xf5ee9a",
+        "0x1042b39",
+        "0x123cc4c",
+        "0x123cc89",
+        "0x136e4a4",
+        "0x14aa93a",
+        "0x1a7f830",
+        "0x1aadcb0",
+        "0x1b66d0a",
+        "0x1b66d20",
+        "0x1b698da",
+        "0x1b698f0",
+        "0x1de6b3b",
+        "0x2288007"
+      ],
+      "return": [
+        "0xe1bdfa"
+      ],
+      "jump": [
+        "0x1137b92",
+        "0x1471850",
+        "0x1471875",
+        "0x19c8ca0"
+      ],
+      "nested+return": [
+        "0x175922f",
+        "0x175990f",
+        "0x1bd450f"
+      ]
+    }
+  },
+  "stops": [
+    {
+      "reason": "jump",
+      "pc": "0x10fd021",
+      "op": "jmp rax",
+      "sources": [
+        "0x10fd04e",
+        "0x10fd058"
+      ]
+    },
+    {
+      "reason": "jump",
+      "pc": "0x18b3183",
+      "op": "jmp rax",
+      "sources": [
+        "0x18b30cb"
+      ]
+    },
+    {
+      "reason": "jump",
+      "pc": "0x1a76793",
+      "op": "jmp rcx",
+      "sources": [
+        "0x1a7676c"
+      ]
+    },
+    {
+      "reason": "jump",
+      "pc": "0x1e7aa27",
+      "op": "jmp rax",
+      "sources": [
+        "0x1e7a9c5"
+      ]
+    },
+    {
+      "reason": "jump",
+      "pc": "0x2132571",
+      "op": "jmp rax",
+      "sources": [
+        "0x213252b"
+      ]
+    },
+    {
+      "reason": "jump",
+      "pc": "0x2138842",
+      "op": "jmp rax",
+      "sources": [
+        "0x21384bb"
+      ]
+    },
+    {
+      "reason": "jump",
+      "pc": "0x2711d5a",
+      "op": "jmp qword ptr [rcx]",
+      "sources": [
+        "0x2711d3c"
+      ]
+    }
+  ],
+  "scope": "Normal direct rel32 calls and rel8/rel32 unconditional tails to indexed frame entries. ABI calls, private stack bytes with no aliases or argument exposure, stable returns, no asynchronous reads. Open prefix, dispatch and unwind obligations are outside the normal-path conclusion."
+}

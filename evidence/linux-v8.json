@@ -1,0 +1,185 @@
+{
+  "candidate": "v8",
+  "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "sha256": "07628dd1c4abbec8f35a196a5d96ff3116126f3123a6ca5b827c686a6f5c223b",
+  "build": 27144646,
+  "manual_save_sha256": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+  "ten_years": {
+    "ticks": 36000,
+    "controllers": 2509980,
+    "sha256": "9e788e22c69dabf1e84f0b0718f3707e8dd814bcf91584ef5b20b98d732a742f",
+    "annual_saves": [
+      {
+        "date": "2311.03.25",
+        "tick": 0,
+        "global_count": 670228568,
+        "gamestate": "6c46b8ad17a84ecf4adba6ad6ac17dc04ae55f6bae909df0a5be6d3902ae166d",
+        "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      {
+        "date": "2312.03.25",
+        "tick": 0,
+        "global_count": 697504348,
+        "gamestate": "5b61fd9bd32d14d12f2b84e52592fd199073f9e3348b1c14eb3e20e894868fa6",
+        "meta": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+      },
+      {
+        "date": "2313.03.25",
+        "tick": 0,
+        "global_count": 725249592,
+        "gamestate": "7d71f1e4643682733200da793e2c8a8fd806e683e1daab4c0f73c3434d87807d",
+        "meta": "f2660296438d0c1a938a73e41ffce52e0d8d6715dd894431b5e5ff100557bfa2"
+      },
+      {
+        "date": "2314.03.25",
+        "tick": 0,
+        "global_count": 752747128,
+        "gamestate": "ab25d20222d4cd93e9a5a6fd922d914df58a83646a695446275231e277ebab4a",
+        "meta": "8f8e23c4cbebb65e9bec7436c6a16239182e67eb2dee0b87c77f1c66eb280c48"
+      },
+      {
+        "date": "2315.03.25",
+        "tick": 0,
+        "global_count": 780130569,
+        "gamestate": "7a9f51348ff1cf943c24c4b90de03565559a0d4ab3e9ed3df8548b8b4e86fe3b",
+        "meta": "c2c564a57724e56c3e5d0c0486774d5c05cf37eeb6e63182c3d827d660f1694f"
+      },
+      {
+        "date": "2316.03.25",
+        "tick": 0,
+        "global_count": 807339911,
+        "gamestate": "8e560d8ab39c494f247efec2a8bfc3548e42b8ca21e86915dcd5e593119d52e1",
+        "meta": "80cc5a095f9243b75333e31f7c4886e86c3272ce0a16d257c638f378076f7dec"
+      },
+      {
+        "date": "2317.03.25",
+        "tick": 0,
+        "global_count": 834731235,
+        "gamestate": "f204005dc3e6d29ed5576496166c345b38f1260b21fb612dca6b702d8eee759f",
+        "meta": "7c1c54802d847cb593377f4c354541d72af70b6cc84886fac457f14eef09824a"
+      },
+      {
+        "date": "2318.03.25",
+        "tick": 0,
+        "global_count": 861870092,
+        "gamestate": "41e943e8fcff2e91cd467547da1cbb6d22c5790631582d6a629d7ca1d9df41f5",
+        "meta": "442b06ebc31e0437b5e42bf03150c36f2150c0c7624c89422854e63fad25bac0"
+      },
+      {
+        "date": "2319.03.25",
+        "tick": 0,
+        "global_count": 889282351,
+        "gamestate": "bd2be084b6cadfe980c154934bc605d5bb419097e4e21c6354f4fe1f443dd8d8",
+        "meta": "5c3f6539f6dfce4b197a066cf6a95c10e23e24c60cfc0b83e5dd7f1d4dd12205"
+      },
+      {
+        "date": "2320.03.25",
+        "tick": 6,
+        "global_count": 916619403,
+        "gamestate": "767ed80eafcfd1c68689c6f4be6cb0d2e25a9c2282ac0050839912329552fddc",
+        "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+      }
+    ]
+  },
+  "dual_execution": {
+    "image": "a19a4986e11250d7fd05231a553fc68a362f5d196231f4f916d41cb1965beb18",
+    "checks": 48138138357,
+    "site_counts": {
+      "rarity": [
+        855400,
+        2566368,
+        0
+      ],
+      "econ_category": [
+        1638517,
+        529278258,
+        0
+      ],
+      "econ_resource": [
+        37622330,
+        185116085,
+        0
+      ],
+      "combine": [
+        279112761,
+        2589349175,
+        0
+      ],
+      "scale": [
+        72154369,
+        72940274,
+        0
+      ],
+      "ship_a": [
+        304019459,
+        997828035,
+        0
+      ],
+      "ship_b": [
+        7998486,
+        1293849008,
+        0
+      ],
+      "flag": [
+        23236109,
+        566223839,
+        0
+      ],
+      "cap_dd": [
+        379884,
+        2433622,
+        0
+      ],
+      "cap_de": [
+        829960,
+        1020901,
+        0
+      ],
+      "cap_fc": [
+        2800918,
+        12588,
+        0
+      ],
+      "cap_179": [
+        0,
+        2508849,
+        0
+      ],
+      "cost_1": [
+        1616,
+        17750295,
+        0
+      ],
+      "cost_2": [
+        270849,
+        297377,
+        0
+      ],
+      "cost_3": [
+        0,
+        5858589,
+        0
+      ],
+      "cost_4": [
+        87522,
+        4239261,
+        0
+      ],
+      "cost_5": [
+        404,
+        2096851,
+        0
+      ],
+      "append": [
+        20566880199,
+        0,
+        0
+      ],
+      "extract": [
+        20566880199,
+        0,
+        0
+      ]
+    }
+  }
+}
