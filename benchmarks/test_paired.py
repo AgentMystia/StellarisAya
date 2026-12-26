@@ -18,6 +18,8 @@ class Paired(unittest.TestCase):
         self.assertEqual(report["matched_pairs"], 2)
         self.assertAlmostEqual(report["matched_median_pct"], -22.5)
         self.assertEqual(report["matched_median_pct"], report["all_median_pct"])
+        self.assertEqual(report["baseline"]["range_pct"], 40)
+        self.assertEqual(report["trial"]["slowest_seconds"], 24)
 
     def test_mismatched_pair_keeps_its_control(self):
         for field in ("start", "end", "autosaves", "logs", "inputs"):
@@ -28,6 +30,7 @@ class Paired(unittest.TestCase):
             self.assertIsNone(report["matched_median_pct"])
             self.assertEqual(report["pairs"][1]["differences"], [field])
             self.assertEqual(report["all_pairs"], 1 if field == "inputs" else 2)
+            self.assertEqual(report["trial"] is None, field == "inputs")
             self.assertEqual(len(report["runs"]), 4)
 
     def test_incomplete_or_reused_control(self):

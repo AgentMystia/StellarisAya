@@ -20,6 +20,12 @@ SERIAL_SIMD = {
     "ship_b", "cap_dd", "cap_de", "cap_fc", "cap_179", "cost_1", "cost_2",
     "cost_3", "cost_4", "cost_5", "scan_11e3870", "scan_1730e70",
 }
+
+
+def simd_sites(version):
+    return SERIAL_SIMD - {"flag"} if version == "v19" else SERIAL_SIMD
+
+
 PER_SITE = {
     'extract': ('xmm1',)*2,
     'append': (CALLER, 'rdx xmm1'),

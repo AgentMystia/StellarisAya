@@ -21,6 +21,7 @@ V12U_OUTPUT = ROOT / "build" / "v12u" / "stellaris"
 V13_OUTPUT = ROOT / "build" / "v13" / "stellaris"
 V17_OUTPUT = ROOT / "build" / "v17" / "stellaris"
 V18_OUTPUT = ROOT / "build" / "v18" / "stellaris"
+V19_OUTPUT = ROOT / "build" / "v19" / "stellaris"
 BACKUP = Path.home() / ".local" / "state" / "StellarisAya" / ORIGINAL / "stellaris"
 
 
@@ -29,7 +30,8 @@ def _variant(v10, v11):
         raise ValueError("Choose at most one version.")
     variants = {"v11s": (STACK_OUTPUT, V11S), "v12": (V12_OUTPUT, V12),
                 "v12u": (V12U_OUTPUT, V12U), "v13": (V13_OUTPUT, V13),
-                "v17": (V17_OUTPUT, V17), "v18": (V18_OUTPUT, patcher.V18)}
+                "v17": (V17_OUTPUT, V17), "v18": (V18_OUTPUT, patcher.V18),
+                "v19": (V19_OUTPUT, patcher.V19)}
     if v11 in variants:
         return *variants[v11], v11, False
     if v11:
@@ -125,7 +127,7 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
                 build.make(prior,raw,v11="v12u")
                 result = v13.verify(raw, v9, ordered, previous, stack_data,
                                     (prior / "stellaris").read_bytes(), data, version=is_v11)
-                if is_v11 == "v18":
+                if is_v11 in patcher.SINGLE_PASS_BUILDS:
                     from verification import scan_interference
                     control = folder / "v17"
                     control.mkdir()
@@ -165,7 +167,7 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
 
 
 def switch(action, target, *, v10=False, v11=False):
-    if v11 in ("v11s", "v12", "v12u", "v18"):
+    if v11 in ("v11s", "v12", "v12u", "v18", "v19"):
         raise ValueError(f"{v11} is for isolated trials only.")
     output, expected, _, _ = _variant(v10, v11)
     digest, st = install.identity(target)
@@ -219,6 +221,8 @@ def main():
             choice.add_argument("--v17", dest="v11", action="store_const", const="v17",
                                 help="Select the serial SIMD v17 in build/v17/.")
             if action != "install":
+                choice.add_argument("--v19", dest="v11", action="store_const", const="v19",
+                                    help="Check the experiment with ordered global-flag reads.")
                 choice.add_argument("--v18", dest="v11", action="store_const", const="v18",
                                     help="Build or check the single-pass SIMD experiment.")
                 choice.add_argument("--v11s", dest="v11", action="store_const", const="v11s",

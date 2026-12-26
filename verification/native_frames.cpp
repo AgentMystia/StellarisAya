@@ -251,7 +251,7 @@ int main(int argc, char** argv) {
     // Removing the inline extract site in v11s leaves the FDE count unchanged.
     const bool stack = std::strcmp(argv[2], "v11s") == 0;
     const bool precise = std::strcmp(argv[2], "v13") == 0 || std::strcmp(argv[2], "v17") == 0 ||
-                         std::strcmp(argv[2], "v18") == 0;
+                         std::strcmp(argv[2], "v18") == 0 || std::strcmp(argv[2], "v19") == 0;
     const bool serial = precise || std::strcmp(argv[2], "v12u") == 0;
     const bool current = serial || std::strcmp(argv[2], "v12") == 0;
     const bool ordered = stack || current || std::strcmp(argv[2], "ordered") == 0 ||

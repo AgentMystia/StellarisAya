@@ -64,6 +64,9 @@ def observation(run, version):
     if end["date"] != f"{int(y)+1}.{m}.{d}" or end["tick"] != 0:
         raise ValueError(f"unexpected end of year in {run.name}")
     auto = {p.stem: checkpoint(p) for p in sorted(source.parent.glob("autosave*.sav"))}
+    system = (profile / "logs/system.log").read_bytes()
+    renderer, = re.findall(rb"^OpenGL Renderer: (.+?)[\r]*$", system, re.M)
+    settings["renderer"] = renderer.decode()
     return dict(id=run.name, image=image, inputs=settings, seconds=seconds(line),
                 cgroup=cgroup(run), start=start, end=end, autosaves=auto, logs=logs(profile))
 
@@ -87,6 +90,16 @@ def pairs(rows):
     return out
 
 
+def spread(rows):
+    """Within-image range for the two launches, without estimating a CI."""
+    if rows[0]["inputs"] != rows[1]["inputs"]:
+        return None
+    samples = [r["seconds"] for r in rows]
+    midpoint = median(samples)
+    return dict(median_seconds=midpoint, slowest_seconds=max(samples),
+                range_pct=100 * (max(samples) - min(samples)) / midpoint)
+
+
 def summary(rows):
     comparisons = pairs(rows)
     matched = [p["time_change_pct"] for p in comparisons if not p["differences"]]
@@ -94,6 +107,10 @@ def summary(rows):
     return dict(pairs=comparisons, all_pairs=len(changes), matched_pairs=len(matched),
                 all_median_pct=median(changes) if len(changes) >= 2 else None,
                 matched_median_pct=median(matched) if len(matched) >= 2 else None,
+                baseline=spread([rows[0], rows[3]]), trial=spread(rows[1:3]),
+                scope="Matched means equal recorded inputs, checkpoints and normalized logs. "
+                      "The logs do not provide a complete history of decisions and effects. "
+                      "Two pairs describe this host only.",
                 runs=rows)
 
 

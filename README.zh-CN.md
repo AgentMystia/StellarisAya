@@ -2,17 +2,17 @@
 
 [English](README.md) · [v17 实测](docs/v17.zh-CN.md) · [开发方法](docs/methodology.zh-CN.md) · [v9 技术报告](docs/engineering.zh-CN.md) · [v9 逐轮数据](benchmarks/README.zh-CN.md)
 
-**最新研究候选为 v17，默认安装仍选 v9。** 保留 AI、关闭任务线程时，v17 在两份存档上的年度耗时相对原版分别下降 10.192% 和 16.075%（每档两对，取配对变化中位数）。在第一份存档上，v17 相对 v13 再下降 1.123%。默认调度下的稳定收益和长期行为等价仍待验证。
+**最新研究候选为 v19，默认安装仍选 v9。** [v19](docs/v19.zh-CN.md) 修复 [v18](docs/v18.zh-CN.md) 在删除并追加标志实验中暴露的读取顺序差异。其余 17 处 SIMD 查找保留单次探测。[v17 受控计时](docs/v17.zh-CN.md)只对应当时的映像。默认调度下的稳定收益和任意 DLC 组合的长期行为等价仍待验证。
 
 按[构建和验证](#构建和验证)准备环境，在含有 `aya.py` 的目录执行。第一条命令只用公开的测量数据。后两条命令读取你提供的原版 Linux 程序，不安装也不启动游戏。
 
 ```bash
 python -m benchmarks.v17
-python aya.py verify "$GAME" --v17
-python aya.py build "$GAME" --v17
+python aya.py verify "$GAME" --v19
+python aya.py build "$GAME" --v19
 ```
 
-v17 核验覆盖全部 51 处改写。加上 `--native-unwind` 可检查系统异常展开。[离线回执](evidence/proof-receipt-v17.json)汇总了查找证明、原版差分、调用链和历史反例。[技术报告](docs/v17.zh-CN.md#对任意长度的归纳)说明这些结论对并发读取和对象存活的要求。
+v19 核验覆盖全部 51 处改写。加上 `--native-unwind` 可检查系统异常展开。[离线回执](evidence/proof-receipt-v19.json)汇总了查找证明、原版差分、调用链和历史反例。[v17 技术报告](docs/v17.zh-CN.md#对任意长度的归纳)说明查找的原始契约。
 
 早期工作见[有序写入](docs/ordered.zh-CN.md)、[重叠检查](docs/v11.zh-CN.md)、[栈别名](docs/v11s.zh-CN.md)和 [v13 函数契约](docs/v13.zh-CN.md)。下面的性能图表、成品摘要和无版本参数的命令均对应 v9。
 

@@ -14,17 +14,18 @@ import shutil
 import subprocess
 import time
 
-from patcher import ORIGINAL, RELEASE, V17, V18, install
+from patcher import ORIGINAL, RELEASE, V17, V18, V19, install
+from . import content
 from .snapshots import digest, read_save
 
-IMAGES = {"stock": ORIGINAL, "v9": RELEASE, "v17": V17, "v18": V18}
+IMAGES = {"stock": ORIGINAL, "v9": RELEASE, "v17": V17, "v18": V18, "v19": V19}
 OPTIONS = ("-loadrandomseed", "-nointro", "-nosound", "-debug_mode", "-continuelastsave")
 PROFILE = Path("home/.local/share/Paradox Interactive/Stellaris")
 CPU_STAT = Path("/sys/fs/cgroup/cpu.stat")
 
 
 def timings(profile):
-    logs = list((profile / "logs").glob("*.log"))
+    logs = (profile / "logs").glob("*.log")
     return [line for log in logs for line in log.read_bytes().splitlines()
             if b"Performance run took" in line]
 
@@ -95,7 +96,7 @@ class Window:
                 self.press("minus")
                 self.event(X.KeyRelease, shift)
             else:
-                self.press(char)
+                self.press({" ": "space", ".": "period"}.get(char, char))
             time.sleep(.02)
         time.sleep(1)
 
@@ -113,8 +114,7 @@ class Window:
 
     def load(self, profile, date):
         log = profile / "logs/time.log"
-        wait(self.process, lambda: log.exists() and b"Startup real time" in log.read_bytes(),
-             "application startup")
+
         def version_label():
             return re.search(r"4\.6\.2 \(9281\)", self.text("300x26+351+745", 7))
 
@@ -165,6 +165,19 @@ class Window:
         time.sleep(2)
         self.click(666, 431)  # Run Finished, OK
 
+    def observe_content(self, root, profile):
+        packages = content.catalog(root)
+        (profile / "ayadlc.txt").write_text(content.script(packages))
+        self.press("grave")
+        time.sleep(2)
+        self.type_text("run ayadlc.txt")
+        self.press("Return")
+        log = profile / "logs/game.log"
+        wait(self.process, lambda: b"AYA_DLC_END" in log.read_bytes(), "DLC diagnostics")
+        self.press("grave")
+        time.sleep(2)
+        return content.parse(log.read_bytes(), (profile / "logs/error.log").read_bytes(), packages)
+
     def quit(self):
         self.press("Escape")
         time.sleep(2)
@@ -174,7 +187,7 @@ class Window:
         self.display.close()
 
 
-def launch(game, version, fixture, run, *, platform=False):
+def launch(game, version, fixture, run, *, platform=False, diagnose=False):
     source = read_save(fixture / "ayabase.sav")
     install.checked(game, ORIGINAL)
     run.mkdir(mode=0o700, parents=True)
@@ -188,9 +201,9 @@ def launch(game, version, fixture, run, *, platform=False):
     shutil.copyfile(fixture / "ayabase.sav", target)
     for filename in ("settings.txt", "continue_game.json"):
         shutil.copyfile(fixture / filename, profile / filename)
-    content = fixture / "dlc_load.json"
-    if content.exists():
-        shutil.copyfile(content, profile / "dlc_load.json")
+    dlc_load = fixture / "dlc_load.json"
+    if dlc_load.exists():
+        shutil.copyfile(dlc_load, profile / "dlc_load.json")
     else:
         (profile / "dlc_load.json").write_text('{"disabled_dlcs":[],"enabled_mods":[]}')
     home = run / "home"
@@ -215,6 +228,11 @@ def launch(game, version, fixture, run, *, platform=False):
                               stdout=output, stderr=subprocess.STDOUT) as process:
             try:
                 (run / "pid").write_text(str(process.pid))
+                # SDL can replace its temporary window during initialization.
+                # Bind the controller only after the final one is present.
+                startup = profile / "logs/time.log"
+                wait(process, lambda: startup.exists() and b"Startup real time" in startup.read_bytes(),
+                     "application startup")
                 window = Window(process)
                 version_label = window.load(profile, source.date)
                 start = window.save(profile, "ayastart")
@@ -227,6 +245,12 @@ def launch(game, version, fixture, run, *, platform=False):
                             settings=digest((fixture / "settings.txt").read_bytes()))
                 (run / "inputs.json").write_text(json.dumps(meta, indent=2))
                 print("Loaded", version, start.state, flush=True)
+                if diagnose:
+                    enabled = window.observe_content(game.parent, profile)
+                    (run / "enabled.json").write_text(json.dumps(enabled, indent=2))
+                    print("Enabled", enabled["host"], enabled["local"], flush=True)
+                    window.quit()
+                    return
                 window.measure(profile, run)
                 end = window.save(profile, "ayaend")
                 print("Saved", end.date, end.tick, end.state, flush=True)
@@ -234,6 +258,10 @@ def launch(game, version, fixture, run, *, platform=False):
             finally:
                 if process.poll() is None:
                     process.terminate()
+                    try:
+                        process.wait(timeout=15)
+                    except subprocess.TimeoutExpired:
+                        process.kill()
 
 
 if __name__ == "__main__":
@@ -243,7 +271,8 @@ if __name__ == "__main__":
     parser.add_argument("fixture", type=Path)
     parser.add_argument("run", type=Path)
     parser.add_argument("--platform", action="store_true", help="Use an existing platform client")
+    parser.add_argument("--diagnose", action="store_true", help="Probe DLC instead of timing")
     args = parser.parse_args()
     os.environ["OMP_THREAD_LIMIT"] = "1"
     launch(args.game.resolve(), args.version, args.fixture.resolve(), args.run.resolve(),
-           platform=args.platform)
+           platform=args.platform, diagnose=args.diagnose)

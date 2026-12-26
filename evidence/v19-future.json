@@ -1,0 +1,373 @@
+{
+ "loops": {
+  "hint_vectors": 320,
+  "retain_chain": 384,
+  "retain_vectors": 320,
+  "update_vectors": 768
+ },
+ "scope": "Check the first native callback with and without a mapped future slot.\n\nThe declared array contains 17 rows, of which only the current prefix\nis readable. This is a counterexample to using the length alone to prove\nimmediate readability. It does not establish that such storage occurs in\na game. Positive controls use 16 and 17 fully readable rows. No callback\nis substituted or run in the prefix test. Whole-loop tests use year.py.",
+ "sha256": {
+  "candidate": "3de2d3b5e639b466282dccb1ba1da026d64e0e42202a565374b2c15b2fcf52b7",
+  "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v11s": "53359ab56f8ace3d5ef21d70cfe2d33460440117f4fc001f8a32c3254117e167"
+ },
+ "sites": [
+  {
+   "call": "0xe9d77a",
+   "images": {
+    "candidate": {
+     "callbacks": 18,
+     "early_reads": 0,
+     "faults": []
+    },
+    "original": {
+     "callbacks": 18,
+     "early_reads": 0,
+     "faults": []
+    },
+    "v11s": {
+     "callbacks": 2,
+     "early_reads": 1,
+     "faults": [
+      [
+       1,
+       "0x5910d73",
+       "0x20f0001e0",
+       8
+      ],
+      [
+       2,
+       "0x5910d73",
+       "0x20f0001c0",
+       8
+      ],
+      [
+       3,
+       "0x5910d73",
+       "0x20f0001a0",
+       8
+      ],
+      [
+       4,
+       "0x5910d73",
+       "0x20f000180",
+       8
+      ],
+      [
+       5,
+       "0x5910d73",
+       "0x20f000160",
+       8
+      ],
+      [
+       6,
+       "0x5910d73",
+       "0x20f000140",
+       8
+      ],
+      [
+       7,
+       "0x5910d73",
+       "0x20f000120",
+       8
+      ],
+      [
+       8,
+       "0x5910d73",
+       "0x20f000100",
+       8
+      ],
+      [
+       9,
+       "0x5910d73",
+       "0x20f0000e0",
+       8
+      ],
+      [
+       10,
+       "0x5910d73",
+       "0x20f0000c0",
+       8
+      ],
+      [
+       11,
+       "0x5910d73",
+       "0x20f0000a0",
+       8
+      ],
+      [
+       12,
+       "0x5910d73",
+       "0x20f000080",
+       8
+      ],
+      [
+       13,
+       "0x5910d73",
+       "0x20f000060",
+       8
+      ],
+      [
+       14,
+       "0x5910d73",
+       "0x20f000040",
+       8
+      ],
+      [
+       15,
+       "0x5910d73",
+       "0x20f000020",
+       8
+      ],
+      [
+       16,
+       "0x5910d73",
+       "0x20f000000",
+       8
+      ]
+     ]
+    }
+   },
+   "site": "release_hint",
+   "stride": 32
+  },
+  {
+   "call": "0xa2b0eb",
+   "images": {
+    "candidate": {
+     "callbacks": 18,
+     "early_reads": 0,
+     "faults": []
+    },
+    "original": {
+     "callbacks": 18,
+     "early_reads": 0,
+     "faults": []
+    },
+    "v11s": {
+     "callbacks": 2,
+     "early_reads": 1,
+     "faults": [
+      [
+       1,
+       "0x5911002",
+       "0x20f0001e0",
+       8
+      ],
+      [
+       2,
+       "0x5911002",
+       "0x20f0001c0",
+       8
+      ],
+      [
+       3,
+       "0x5911002",
+       "0x20f0001a0",
+       8
+      ],
+      [
+       4,
+       "0x5911002",
+       "0x20f000180",
+       8
+      ],
+      [
+       5,
+       "0x5911002",
+       "0x20f000160",
+       8
+      ],
+      [
+       6,
+       "0x5911002",
+       "0x20f000140",
+       8
+      ],
+      [
+       7,
+       "0x5911002",
+       "0x20f000120",
+       8
+      ],
+      [
+       8,
+       "0x5911002",
+       "0x20f000100",
+       8
+      ],
+      [
+       9,
+       "0x5911002",
+       "0x20f0000e0",
+       8
+      ],
+      [
+       10,
+       "0x5911002",
+       "0x20f0000c0",
+       8
+      ],
+      [
+       11,
+       "0x5911002",
+       "0x20f0000a0",
+       8
+      ],
+      [
+       12,
+       "0x5911002",
+       "0x20f000080",
+       8
+      ],
+      [
+       13,
+       "0x5911002",
+       "0x20f000060",
+       8
+      ],
+      [
+       14,
+       "0x5911002",
+       "0x20f000040",
+       8
+      ],
+      [
+       15,
+       "0x5911002",
+       "0x20f000020",
+       8
+      ],
+      [
+       16,
+       "0x5911002",
+       "0x20f000000",
+       8
+      ]
+     ]
+    }
+   },
+   "site": "retain",
+   "stride": 32
+  },
+  {
+   "call": "0x360da54",
+   "images": {
+    "candidate": {
+     "callbacks": 18,
+     "early_reads": 0,
+     "faults": []
+    },
+    "original": {
+     "callbacks": 18,
+     "early_reads": 0,
+     "faults": []
+    },
+    "v11s": {
+     "callbacks": 2,
+     "early_reads": 1,
+     "faults": [
+      [
+       1,
+       "0x382979c",
+       "0x20f000078",
+       8
+      ],
+      [
+       2,
+       "0x382979c",
+       "0x20f000070",
+       8
+      ],
+      [
+       3,
+       "0x382979c",
+       "0x20f000068",
+       8
+      ],
+      [
+       4,
+       "0x382979c",
+       "0x20f000060",
+       8
+      ],
+      [
+       5,
+       "0x382979c",
+       "0x20f000058",
+       8
+      ],
+      [
+       6,
+       "0x382979c",
+       "0x20f000050",
+       8
+      ],
+      [
+       7,
+       "0x382979c",
+       "0x20f000048",
+       8
+      ],
+      [
+       8,
+       "0x382979c",
+       "0x20f000040",
+       8
+      ],
+      [
+       9,
+       "0x382979c",
+       "0x20f000038",
+       8
+      ],
+      [
+       10,
+       "0x382979c",
+       "0x20f000030",
+       8
+      ],
+      [
+       11,
+       "0x382979c",
+       "0x20f000028",
+       8
+      ],
+      [
+       12,
+       "0x382979c",
+       "0x20f000020",
+       8
+      ],
+      [
+       13,
+       "0x382979c",
+       "0x20f000018",
+       8
+      ],
+      [
+       14,
+       "0x382979c",
+       "0x20f000010",
+       8
+      ],
+      [
+       15,
+       "0x382979c",
+       "0x20f000008",
+       8
+      ],
+      [
+       16,
+       "0x382979c",
+       "0x20f000000",
+       8
+      ]
+     ]
+    }
+   },
+   "site": "update_hint",
+   "stride": 8
+  }
+ ]
+}

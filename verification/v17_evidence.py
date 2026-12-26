@@ -1,4 +1,4 @@
-"""Rebuild v17 or v18 and write the offline reports and receipt under build/VERSION."""
+"""Rebuild a SIMD image and write the offline reports and receipt under build/VERSION."""
 
 import argparse
 from hashlib import sha256
@@ -6,11 +6,12 @@ import json
 from pathlib import Path
 
 import aya
-from patcher import ORIGINAL, V17, V18
+from patcher import ORIGINAL, RESEARCH, SINGLE_PASS_BUILDS, SIMD_BUILDS
+from .contracts import SERIAL_SIMD
 
 COUNT, SEED = 8192, 462202612
 PARTS = ("suite", "scans", "first_match", "future", "stores", "visibility")
-IMAGES = {"v17": V17, "v18": V18}
+IMAGES = {v: RESEARCH[v] for v in sorted(SIMD_BUILDS)}
 
 
 def coverage(result, version="v17"):
@@ -46,11 +47,17 @@ def coverage(result, version="v17"):
         protected_stores_and_loads=sum(len(rows) - 1 for rows in result["stores"]["prefixes"].values()),
         v12u_first_match=len(result["first_match"]),
     )
-    if version == "v18":
+    if version in SINGLE_PASS_BUILDS:
         cases = result["interference"]
-        assert set(cases) == set(scans["simd"])
+        assert set(cases) == SERIAL_SIMD
         counts["v17_interference"] = {key: sum(row[key] for row in cases.values())
                                      for key in ("controls", "changed_exit", "changed_flags")}
+    if version == "v19":
+        groups = list(scans["ordered_reads"].values())
+        assert sorted(site for group in groups for site in group["sites"]) == scans["scalar"]
+        counts["ordered_reads"] = {
+            answer: sum(list(g["obligations"].values()).count(answer) for g in groups)
+            for answer in ("unsat", "sat")}
     return counts
 
 
@@ -60,7 +67,7 @@ def encode(data):
 
 def write(result, folder, version="v17"):
     counts = coverage(result, version)
-    parts = PARTS + ("interference",) if version == "v18" else PARTS
+    parts = PARTS + ("interference",) if version in SINGLE_PASS_BUILDS else PARTS
     files = {f"{version}-{part}.json": encode(result[part]) for part in parts}
     receipt = dict(
         build=27144646, original=ORIGINAL, candidate=IMAGES[version], count=COUNT, seed=SEED,

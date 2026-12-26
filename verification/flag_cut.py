@@ -12,7 +12,7 @@ import struct
 
 import unicorn as uc
 
-from patcher import ORIGINAL, V13, V17, V18, build
+from patcher import ORIGINAL, V13, V17, V18, V19, build
 from . import decision_effects_paths as paths, random_event_fixture as sim
 
 GAME = sim.HEAP
@@ -110,11 +110,11 @@ def outcomes(image, stock):
 
 
 def compare(stock, products):
-    expected = {"stock": ORIGINAL, "v13": V13, "v17": V17, "v18": V18}
+    expected = {"stock": ORIGINAL, "v13": V13, "v17": V17, "v18": V18, "v19": V19}
     images = {"stock": stock, **products}
     assert {k: build.digest(v) for k, v in images.items()} == expected
     cases = {name: outcomes(image, stock) for name, image in images.items()}
-    assert cases["stock"] == cases["v13"]
+    assert cases["stock"] == cases["v13"] == cases["v19"]
     for name, results in cases.items():
         for layout in ("same_page", "cross_page"):
             assert set(results[layout + "/remove_last"]) == {0, 1}
@@ -130,5 +130,5 @@ if __name__ == "__main__":
     parser.add_argument("game", type=Path)
     args = parser.parse_args()
     folder = Path(__file__).resolve().parents[1] / "build"
-    products = {v: (folder / v / "stellaris").read_bytes() for v in ("v13", "v17", "v18")}
+    products = {v: (folder / v / "stellaris").read_bytes() for v in ("v13", "v17", "v18", "v19")}
     print(json.dumps(compare(args.game.read_bytes(), products), indent=1, sort_keys=True))

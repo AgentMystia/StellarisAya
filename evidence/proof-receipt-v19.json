@@ -1,0 +1,64 @@
+{
+ "build": 27144646,
+ "candidate": "3de2d3b5e639b466282dccb1ba1da026d64e0e42202a565374b2c15b2fcf52b7",
+ "count": 8192,
+ "coverage": {
+  "block_masks": 4352,
+  "copies": 571,
+  "dynamic_controls": 89,
+  "faults": 2276,
+  "getter_prefixes": 386,
+  "marker_schedules": {
+   "blocks": 132,
+   "pairs": 168,
+   "v9_text_differences": 42
+  },
+  "maximum_count_hit": 17,
+  "normal": 40734,
+  "ordered_reads": {
+   "sat": 9,
+   "unsat": 24
+  },
+  "other": 15,
+  "page_edges": 102,
+  "protected_stores_and_loads": 17,
+  "search_mutations": 358,
+  "search_obligations": {
+   "sat": 21,
+   "unsat": 63
+  },
+  "searches": 36,
+  "shared": [
+   "country_prefix",
+   "country_rolls",
+   "coupled_flags",
+   "decision_effects",
+   "hint_reads",
+   "negated_logic",
+   "random_contract",
+   "vector_lifetime",
+   "weight_cases"
+  ],
+  "unreadable_first": 34,
+  "v12u_first_match": 16,
+  "v17_interference": {
+   "changed_exit": 72,
+   "changed_flags": 72,
+   "controls": 216
+  }
+ },
+ "evidence": {
+  "v19-first_match.json": "aa6f6c6254124d0701d0cc2380b6c63e9b246cee470610219da9a70530fc9443",
+  "v19-future.json": "05ef77b5bc2b1fab6d287b7aab14088890a91a269859aecc400cfaa5cd109cdc",
+  "v19-interference.json": "ebab090d47dc8f9b028306bc2c28170bbfeee0bbcbab0459677d4cab09fc8248",
+  "v19-scans.json": "bec78734ab7ccacfc2d2b2fe2c3d9b3ddd28295e15d2b77612bbe8a43007213f",
+  "v19-stores.json": "029c20eec2693d63ac3987ae298fba34199399bbe03fe29411a8bf2e9a9edc0d",
+  "v19-suite.json": "7bb2adff1b90ec33370f3df05b28429e611d86ecd0474847d2c085d31b9104f5",
+  "v19-visibility.json": "2ea2057fc83301eec6727944639b0a340fe34b17363c50144f96468bdf17b136"
+ },
+ "native_unwind": true,
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "scope": "Offline checks on the linked ELF under the documented function contracts. Normal and fault counts exclude the separately reported SIMD extensions. No live release decision or universal scheduling claim.",
+ "seed": 462202612,
+ "sites": 51
+}

@@ -520,7 +520,13 @@ lookup_\site:
 #ifdef PRECISE_READS
 /* No wider loads or re-reading of a tail, even when the requested
    element precedes an inaccessible byte. Keep the stock miss edges. */
+#ifdef ORDERED_FLAG
+/* A swap-remove followed by append may move a global flag past a
+   reader. Preserve the original instruction boundary between keys. */
+serial_scan flag, word, rdx, bx, rax, rcx, 2, 1, simd=0
+#else
 serial_scan flag, word, rdx, bx, rax, rcx, 2, 1
+#endif
 serial_scan econ_category, dword, rsi, ebp, rdx, rcx, 1, 4
 serial_scan econ_resource, dword, rsi, ebp, rdi, rcx, 1, 4
 serial_scan combine, dword, rdi, ecx, rdx, rbx, 1, 4

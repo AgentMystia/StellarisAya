@@ -11,11 +11,14 @@ V12U = "5b51bd079444614fe9f156b0048b9048fcfc7a9a71d082cbb56dd51cfc00ef7f"
 V13 = "0bbae4c52cdc34c4b0643a8c0bff0b3e274d17eb360606c12ce2579f61cc7984"
 V17 = "8e2d16ff1b72945fb75221fda0e12a5b9ee439e89b80c49810fffe710930d244"
 V18 = "bbce49f15164a9fd79f33c149738c597af97423f22e2839bc19113868ced98cf"
+V19 = "3de2d3b5e639b466282dccb1ba1da026d64e0e42202a565374b2c15b2fcf52b7"
 AUDIT = "6bf5cb19171c5d96176c773305deacd57806f7b3e14fea5a82806e6d472504d7"
 
 # Image families, also used by the independent ELF and caller checks.
-RESEARCH = {"v11s": V11S, "v12": V12, "v12u": V12U, "v13": V13, "v17": V17, "v18": V18}
-SIMD_BUILDS = frozenset({"v17", "v18"})
+RESEARCH = {"v11s": V11S, "v12": V12, "v12u": V12U, "v13": V13, "v17": V17,
+            "v18": V18, "v19": V19}
+SINGLE_PASS_BUILDS = frozenset({"v18", "v19"})
+SIMD_BUILDS = SINGLE_PASS_BUILDS | {"v17"}
 PRECISE_BUILDS = SIMD_BUILDS | {"v13"}
 SERIAL_BUILDS = PRECISE_BUILDS | {"v12u"}
 CURRENT_BUILDS = SERIAL_BUILDS | {"v12"}

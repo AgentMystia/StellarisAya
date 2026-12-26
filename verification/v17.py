@@ -16,7 +16,7 @@ from pathlib import Path
 import unicorn as uc
 from capstone.x86_const import X86_OP_REG
 
-from patcher import ORIGINAL, V17, V18, build
+from patcher import ORIGINAL, RESEARCH, SIMD_BUILDS, SINGLE_PASS_BUILDS, build
 from . import blocks, contracts, search, serial_vectors
 from .simd_proof import SHAPES, induction as block_proof
 
@@ -206,19 +206,22 @@ def simd_negatives(stock, new, name, site, damaged, controls, loop):
     return [hex(pc) for pc in changes]
 
 
-def verify(stock, new, *, single_pass=False):
+def verify(stock, new, *, version="v17"):
     """Use the original image as the oracle and report the measured digest."""
     if not __debug__:
         raise RuntimeError("Assertions are required")
-    candidate = V18 if single_pass else V17
+    assert version in SIMD_BUILDS
+    candidate = RESEARCH[version]
+    single_pass = version in SINGLE_PASS_BUILDS
+    simd = contracts.simd_sites(version)
     assert build.digest(stock) == ORIGINAL and build.digest(new) == candidate
     scans = build.PRECISE_SCANS
-    assert len(scans) == 36 and SIMD | SCALAR == set(scans) and not SIMD & SCALAR
+    assert len(scans) == 36 and simd <= scans.keys()
     loops = {site[1]: search.verify(serial_vectors.dis, stock, new, site, precise=True)
              for site in scans.values()}
-    assert {name for name, site in scans.items() if loops[site[1]].simd} == SIMD
+    assert {name for name, site in scans.items() if loops[site[1]].simd} == simd
     assert all(loop.single_pass == (single_pass and loop.simd) for loop in loops.values())
-    scalar = {name: site for name, site in scans.items() if name in SCALAR}
+    scalar = {name: site for name, site in scans.items() if name not in simd}
     report, scalar_proofs = serial_vectors.scalar_sites(stock, new, scalar, loops, precise=True)
     reference, trial = serial_vectors.guest(stock, scans), serial_vectors.guest(new, scans)
     controls = {k: serial_vectors.guest(new, scans) for k in ("page", "order", "flags")}
@@ -226,7 +229,7 @@ def verify(stock, new, *, single_pass=False):
     rng = random.Random(27144646)
     proofs, negatives = {}, {}
     for name, site in scans.items():
-        if name not in SIMD:
+        if name not in simd:
             continue
         loop = loops[site[1]]
         for image in (stock, new):
@@ -241,12 +244,18 @@ def verify(stock, new, *, single_pass=False):
     edges = serial_vectors.entries(stock, new, scans, loops, precise=True)
     scope = __doc__.strip()
     if single_pass:
-        scope = ("v18 consumes one probe then whole blocks of eight, reconstructs equality "
+        scope = (f"{version} consumes one probe then whole blocks of eight, reconstructs equality "
                  "flags and never rereads a key. The proof assumes live, ordinary mapped "
                  "memory, corresponding lane observations and dead scratch registers.")
-    return dict(stock=ORIGINAL, candidate=candidate, simd=sorted(SIMD), scalar=sorted(SCALAR),
+    extra = {}
+    if version == "v19":
+        from . import ordered_reads
+        by_name = {name: loops[site[1]] for name, site in scans.items()}
+        extra["ordered_reads"] = ordered_reads.verify(by_name)
+    return dict(stock=ORIGINAL, candidate=candidate, simd=sorted(simd), scalar=sorted(scalar),
                 sites=report, proofs={str(k): v for k, v in proofs.items()},
-                scalar_proofs=scalar_proofs, negative_sites=negatives, direct_entries=edges, scope=scope)
+                scalar_proofs=scalar_proofs, negative_sites=negatives, direct_entries=edges,
+                scope=scope, **extra)
 
 
 if __name__ == "__main__":

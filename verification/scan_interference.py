@@ -9,7 +9,7 @@ from random import Random
 
 import unicorn as uc
 
-from patcher import ORIGINAL, V17, V18, build
+from patcher import ORIGINAL, V17, V18, V19, build
 from . import blocks, contracts, search, serial_vectors
 
 
@@ -41,7 +41,7 @@ def observe(machine, site, state, base, values, lane, replacement):
 def compare(stock, previous, candidate=None):
     """Insert at the missed probe, or erase a hit before a possible re-read."""
     assert (build.digest(stock), build.digest(previous)) == (ORIGINAL, V17)
-    assert candidate is None or build.digest(candidate) == V18
+    assert candidate is None or build.digest(candidate) in (V18, V19)
     images = (stock, previous) if candidate is None else (stock, previous, candidate)
     scans = {name: build.PRECISE_SCANS[name] for name in sorted(contracts.SERIAL_SIMD)}
     machines = [serial_vectors.guest(image, scans) for image in images]

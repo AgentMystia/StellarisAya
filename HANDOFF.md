@@ -1,18 +1,18 @@
 # Development handoff · 4.6.2 (9281)
 
-[中文测量报告](docs/v17.zh-CN.md) · [中文开发方法](docs/methodology.zh-CN.md) · [English results](docs/v17.md) · [English method](docs/methodology.md)
+[v19 证明](docs/v19.zh-CN.md) · [v18 实验](docs/v18.zh-CN.md) · [v17 计时](docs/v17.zh-CN.md) · [开发方法](docs/methodology.zh-CN.md) · [English method](docs/methodology.md)
 
-The latest research image is v17. Keep v9 as the default. For a source-only review run `python -B -m unittest discover` and `python -B -m benchmarks.v17`. With the original Linux build 27144646, run `python -B aya.py verify "$GAME" --v17 --native-unwind` or reproduce the [offline receipt](evidence/proof-receipt-v17.json) with `python -B -m verification.v17_evidence "$GAME"`. See [setup](README.md#build-and-verify). Supply your own executable and saves.
+The latest research image is v19. The default is v9. Use `python -B -m unittest discover` for source-only checks. Rebuild the [offline receipt](evidence/proof-receipt-v19.json) with `python -B -m verification.v17_evidence "$GAME" --version v19`. See [setup](README.md#build-and-verify). Supply the original Linux build 27144646 and keep the installation and private saves outside the repository.
 
-v17 现在用实际映像复核全部 51 处改写、九组共享调用链、原生展开和历史反例。[查找证明](docs/v17.zh-CN.md#对任意长度的归纳)依赖普通映射、对象存活和读取稳定。下一步优先核实真实调用者在任务调度、回调和对象释放期间如何保证这些前提。实机计时前先核对 DLC 集、游戏校验码和加载后快照。
+v18 消除了 v17 的首项复读和命中复读。v19 只把全局标志查询改回有序标量读取。该查询在[移位后追加实验](evidence/v19-flag-cut.json)的全部截点恢复原版结果。19 处标量查找有逐读取归纳，17 处 SIMD 仍依赖对应的逐项观察。完整的 51 处离线检查和九条共享调用链都不能替代实际调度下的验证。
 
-## 下一轮从哪里开始
+## 继续开发
 
-1. 从[逐次数据](benchmarks/v17-runs.json)和[查找报告](evidence/v17-scans.json)核对同批对照及候选摘要。默认调度的机制、任意输入下的等价、Mod 与联机仍待验证。旧版十年检查只属于当时的映像。
-2. 在不同工作负载上重做年度剖析，记录采样窗口、实际加载的库、线程和分母。v17 已改变主要查找路径的成本分布。优先验证能覆盖足够关键路径时间且有明确契约的单一假设。
-3. 用原版作为行为对照。最小反例、边界、调用链和负对照验证通过后，再比较完整候选与上一个基准。保留失败和未匹配记录，避免复用同一对照把两轮当作独立样本。
-4. 区分局部证明、受控计时和默认发布。现有默认线程的分叉、跨日调度、活动标志、对象生命周期和间接入口仍需独立证据。历史实机回执依赖独立实验环境，见[发布条件](verification/v11_evidence.py)。
+1. 先核对[内容诊断](evidence/v19-dlc.json)。安装目录内有 33 份描述符。游戏对其中 4 个名称报 unknown，另外 29 项在本批原版及 v19 中均关闭。六份历史存档均要求这 29 项。新本体局、全 DLC 旧档和部分 DLC 新局必须分开。对同一枚举的不同子集，原版与候选各自从同一兼容输入独立启动。
+2. [布尔条件实验](evidence/v19-content-paths.json)覆盖两个固定事件结构的所有短路前缀，包含下一事件的写入与随机流。不要将这些离线条件当成平台实际启用的 DLC，也不要把 v17 的历史收益归给 v19。
+3. 对 17 个宽读取站点，优先核对各真实调用者是否允许写入在同一块的两次原版读之间发生。找出足以改变首个匹配或回调的写入，并证明排除或保留其观察。继续核对释放、间接入口、异常及跨日调度。
+4. 复核[验收函数](verification/v11_evidence.py)的四个起点、晚期历史、默认线程年度和十年、相对 v9 全部与匹配样本。每轮保留日志顺序、失败和缺测。云端和本地配置分组，使用同机独立进程的配对结果与同版本噪声。
 
 ## Evidence limits
 
-The original and v13 each produced more than one outcome in the 2311 scenario. The two default-thread comparisons of v13 differed in event choices or effects. Preserve these uncertainties when assessing v17. See the [v13 report](docs/v13.zh-CN.md) and [v17 paired observations](docs/v17.md). A successful offline check alone does not establish multiplayer compatibility, full equivalence or a speed improvement with ordinary scheduling.
+The original and v13 each produced multiple outcomes in the 2311 scenario. The two default-thread comparisons of v13 differed in event choices or effects. See the [v13 report](docs/v13.zh-CN.md) and [v17 observations](docs/v17.md). Keep the separate questions of observable equivalence, scheduling, multiplayer compatibility and normal-play speed explicit.

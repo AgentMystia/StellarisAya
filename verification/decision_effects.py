@@ -135,14 +135,14 @@ class Chain(sim.Events):
             check(self.get(desc)==p and self.state(desc+8)==(LIMIT,n),"parallel vectors")
         return [tuple(self.get(p+w*i,w) for p,w in zip(self.arrays,WIDTH)) for i in range(n)]
 
-    def one(self,start,put,erase,weights=(100000,),carry=False):
+    def one(self,start,put,erase,weights=(100000,),carry=False,*,eligible=True):
         before = self.snapshot()
         check(0<len(weights)<=4 and min(weights)>=0 and sum(weights)==100000,"fixture weights")
         vector = (*start,len(weights),0,0,0,0,*weights,*([0]*(4-len(weights))),put,erase,0)
         self.preserve = carry
         result,log,visits = self.event_run(vector)
         self.preserve = False
-        prediction = decide(before,start,put,erase,weights)
+        prediction = decide(before,start,put,erase,weights,eligible=eligible)
         final = self.snapshot()
         check(final==prediction["final"],"live flag rows",final,prediction["final"])
         def rows(kind):
@@ -168,7 +168,7 @@ class Chain(sim.Events):
         return summary,log,visits
 
 
-def decide(before,start,put,erase,weights):
+def decide(before,start,put,erase,weights,*,eligible=True):
     """Independent transition on three aligned columns and two streams."""
     rows,writes,comparisons,choices = list(before),[],[],[]
     counter,stream = start
@@ -197,9 +197,13 @@ def decide(before,start,put,erase,weights):
         else:
             rows[pos] = replacement
             writes.extend([(1,pos,DATE),(2,pos,MASK)])
-    hit = find()
+    # A preceding condition may short-circuit the flag query on both
+    # passes. An earlier flag SET is still visible to the next event.
+    hit = find() if eligible else -1
     check(len(weights)==1 or hit>=0,"multiple-option fixture requires all options")
     indices = [hit] if hit>=0 else [-1,-1]
+    if not eligible:
+        indices = []
     fallback = hit<0
     draw,selected,removed = -1,-1,False
     lines = [6838]

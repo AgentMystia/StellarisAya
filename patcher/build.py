@@ -12,7 +12,7 @@ from capstone import CS_ARCH_X86, CS_MODE_64, Cs
 from elftools.elf.elffile import ELFFile
 
 from . import ORIGINAL as SHA
-from . import CURRENT_BUILDS, PRECISE_BUILDS, SERIAL_BUILDS, SIMD_BUILDS, STACK_BUILDS
+from . import CURRENT_BUILDS, PRECISE_BUILDS, SERIAL_BUILDS, SIMD_BUILDS, SINGLE_PASS_BUILDS, STACK_BUILDS
 from . import trigger_slots, unwind
 
 PATCHES = Path(__file__).resolve().parents[1] / "patches"
@@ -199,8 +199,10 @@ def make(folder, raw, *, ordered=False, v11=False, merge_prefetch=False, ui_pref
         options = (options - {"child_prefetch","direct_merge"}) | {"precise_reads"}
     if v11 in SIMD_BUILDS:
         options = options | {"simd_scans"}
-    if v11 == "v18":
+    if v11 in SINGLE_PASS_BUILDS:
         options = options | {"single_pass"}
+    if v11 == "v19":
+        options = options | {"ordered_flag"}
     if merge_prefetch:
         options = options | {"MERGE_PREFETCH"}
     if ui_prefetch:
