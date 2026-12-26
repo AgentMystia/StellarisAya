@@ -3,6 +3,8 @@
 import bisect
 import io
 
+import patcher
+
 from capstone import CS_GRP_CALL, CS_GRP_JUMP, CS_GRP_RET
 from capstone.x86_const import X86_OP_IMM, X86_REG_RSP
 from elftools.dwarf.callframe import CallFrameInfo, FDE
@@ -104,7 +106,7 @@ def verify(dis, original, elf, actual, sites, unwind, old, new, *, strict=False,
             _, at = old[bisect.bisect_right(old, (begin, 1 << 40)) - 1]
             rule = unwind._state(stock._parse_entry_at(at - addr), begin)
             exits = {yes, no}
-            if strict and name == "combine" and v11 not in ("v13","v17"):
+            if strict and name == "combine" and v11 not in patcher.PRECISE_BUILDS:
                 # Direct misses bypass exactly one unconditional jump. The
                 # receiving FDE is checked separately under the same rule.
                 assert no == sites["merge_append"][1] == 0xA37D20

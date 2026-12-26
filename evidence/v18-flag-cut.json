@@ -1,0 +1,268 @@
+{
+ "answers": {
+  "stock": {
+   "cross_page/move_only": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cross_page/move_then_append": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "cross_page/remove_last": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "same_page/move_only": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "same_page/move_then_append": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "same_page/remove_last": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "v13": {
+   "cross_page/move_only": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cross_page/move_then_append": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "cross_page/remove_last": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "same_page/move_only": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "same_page/move_then_append": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "same_page/remove_last": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "v17": {
+   "cross_page/move_only": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cross_page/move_then_append": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "cross_page/remove_last": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "same_page/move_only": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "same_page/move_then_append": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "same_page/remove_last": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  "v18": {
+   "cross_page/move_only": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cross_page/move_then_append": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "cross_page/remove_last": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "same_page/move_only": [
+    1,
+    1,
+    1
+   ],
+   "same_page/move_then_append": [
+    1,
+    1,
+    1
+   ],
+   "same_page/remove_last": [
+    0,
+    1,
+    1
+   ]
+  }
+ },
+ "images": {
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v13": "0bbae4c52cdc34c4b0643a8c0bff0b3e274d17eb360606c12ce2579f61cc7984",
+  "v17": "8e2d16ff1b72945fb75221fda0e12a5b9ee439e89b80c49810fffe710930d244",
+  "v18": "bbce49f15164a9fd79f33c149738c597af97423f22e2839bc19113868ced98cf"
+ },
+ "scope": "Compose the literal global-flag reader with the linked erase and set helpers.\n\nOne other participant may finish an entire update between two reader\ninstructions. Storage is fixed and has spare capacity. A vector read is\none instruction here, even if Unicorn emits two memory hooks. No claim\nabout torn loads, permitted game schedules, or how often a race happens."
+}

@@ -4,7 +4,7 @@ At a block boundary, i elements have missed. first is the first equal
 index in a stable array, or n if there is none. The remaining elements
 after first are unconstrained. Scalar fallback uses Loop.scalar verbatim.
 """
-from .fixed_predicates import Solver, extract
+from .fixed_predicates import Solver, cmp_flags, extract
 from .serial_vectors import bounds
 
 SHAPES = {(2, 1, 2), (4, 1, 4), (4, 4, 1)}
@@ -52,7 +52,42 @@ def _lanes(width, step):
     return "\n".join(code)
 
 
-def induction(width, step, scale):
+def _single_pass(width, step, scale):
+    """Prove the transition from a missed probe to disjoint blocks.
+
+    A lane represents its observed value, even if a later load of the
+    same location would differ. Matching a stock history still requires
+    a compatible observation for every lane through the first hit.
+    """
+    threshold = _u64(9 * step)
+    stock = cmp_flags("key", "key", width * 8)
+    restored = cmp_flags("matched", "matched", 64)
+    later = cmp_flags("reloaded", "key", width * 8)
+
+    def changed(flags):
+        return "(or " + " ".join(f"(xor {stock[k]} {flags[k]})" for k in stock) + ")"
+
+    return {
+        "probe_threshold": f"""(xor (bvuge end {threshold})
+                                     (bvule (bvadd stride block) end))""",
+        "probe_progress": f"""(and (bvuge end {threshold}) (bvugt first {_u64(0)})
+            (or (bvugt stride (bvmul first stride)) (bvugt stride limit)
+                (distinct (bvmul stride {_u64(scale)}) {_u64(width)})))""",
+        # Compare offsets. The independent wide_byte lemma proves that
+        # adding base to all these bytes preserves order and page number.
+        "disjoint_reads": f"""(and full (bvuge i {_u64(1)})
+            (let ((start (bvmul off {_u64(scale)}))
+                  (stop (bvmul advance {_u64(scale)})))
+              (or (bvult start {_u64(width)}) (bvult (bvadd start byte) start)
+                  (distinct stop (bvadd start {_u64(8 * width)}))
+                  (bvuge (bvadd start byte) stop))))""",
+        "equality_flags": f"(and full found {changed(restored)})",
+        "without_extra_lane": f"(and (bvuge end block) (bvugt stride limit))",
+        "without_captured_equality": f"(and full found {changed(later)})",
+    }
+
+
+def induction(width, step, scale, *, single_pass=False):
     """Prove safety, first hit, progress and exhaustion, then break premises."""
     assert (width, step, scale) in SHAPES
     # The stock predecessor zero-extends a positive signed 32-bit count.
@@ -104,10 +139,13 @@ def induction(width, step, scale):
         "without_index_conversion": """(and full found (distinct (bvadd off bsf)
                                                       (bvmul first stride)))""",
     }
+    if single_pass:
+        scan.update(_single_pass(width, step, scale))
     solver = Solver()
     results = {}
     try:
-        for prefix, claims in ((domain, address), (domain + _lanes(width, step), scan)):
+        reload = f"(declare-const reloaded (_ BitVec {width * 8}))" if single_pass else ""
+        for prefix, claims in ((domain, address), (domain + _lanes(width, step) + reload, scan)):
             for name, expr in claims.items():
                 query = f"{prefix}\n(assert {expr}) (check-sat)"
                 status = solver.run(solver.ctx, query.encode()).decode().strip()

@@ -19,14 +19,10 @@ from elftools.elf.elffile import ELFFile
 SOURCE = Path(__file__).resolve().parent
 sys.path.insert(0,str(SOURCE))
 import native_samples
-from patcher import V11S, V12, V12U, V13, V17
+import patcher
 
 IMAGES = {
-    "v11s": V11S,
-    "v12": V12,
-    "v12u": V12U,
-    "v13": V13,
-    "v17": V17,
+    **patcher.RESEARCH,
     "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
     "release": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
     "ordered": "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf",
@@ -221,8 +217,8 @@ def verify(original, release):
         tag = product_mode(candidate)
         for mode,data in (("original",raw),(tag,candidate)):
             tables = metadata(data,mode)
-            groups = (native_samples.batches(raw,data,serial=mode in ("v12u","v13","v17"),
-                                             current=mode in ("v12","v12u","v13","v17"),ordered=mode!="release")
+            groups = (native_samples.batches(raw,data,serial=mode in patcher.SERIAL_BUILDS,
+                                             current=mode in patcher.CURRENT_BUILDS,ordered=mode!="release")
                       if mode!="original" else [[]])
             for group in groups:
                 link_fixture(directory,tables,group)

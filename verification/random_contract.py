@@ -609,7 +609,9 @@ def execute(g):
 
 
 def verify(stock,v9,candidate):
-    from patcher import V12U,V13,V17
+    from patcher import RESEARCH, SERIAL_BUILDS, PRECISE_BUILDS
+    serial = {RESEARCH[v] for v in SERIAL_BUILDS}
+    precise = {RESEARCH[v] for v in PRECISE_BUILDS}
     images = dict(stock=stock,v9=v9,candidate=candidate)
     sha = {k:digest(v) for k,v in images.items()}
     check(sha["stock"]==patch.SHA and sha["v9"]==V9,"wrong stock or baseline")
@@ -619,8 +621,8 @@ def verify(stock,v9,candidate):
     for key,image in images.items():
         if key!="stock":
             check(core(stock,image)==rng and chance(image)==comparison,"changed RNG interface")
-            coverage[key] = replacements(stock,image,key=="candidate",serial=sha[key] in (V12U,V13,V17),
-                                         precise=sha[key] in (V13,V17))
+            coverage[key] = replacements(stock,image,key=="candidate",serial=sha[key] in serial,
+                                         precise=sha[key] in precise)
         with sim.Guest(image) as g:
             logical = logic(image,g,key!="stock")
             boundary = exercise_core(g)

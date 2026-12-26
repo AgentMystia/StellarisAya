@@ -138,6 +138,7 @@ def scenario(image):
 
 
 def verify(stock,v9,new,v11=False,paths=None):
+    import patcher
     from patcher import ORDERED, ORIGINAL, RELEASE
     images = list(map(ordered_delta.digest,(stock,v9,new)))
     check(images==([ORIGINAL,RELEASE,ordered_delta.candidate_hash(v11)] if v11 else
@@ -164,7 +165,7 @@ def verify(stock,v9,new,v11=False,paths=None):
                     actual = copy(new,cand,live,size=size,paths=paths)
                     check(actual == expected, ("overlay", size, live))
                     a[f"copy_{size}_live_{int(live)}"] = expected
-    label = v11 if v11 in ("v11s", "v12", "v12u", "v13", "v17") else "v11" if v11 else "v10"
+    label = v11 if v11 in patcher.STACK_BUILDS else "v11" if v11 else "v10"
     return dict(images=images, **{"original_and_"+label: a},v9=b,
                 scope="Artificial observer on ID and padding bytes as RNG state. Only the draw on "
                       "the second input during the interleaving updates guest memory. Unpublished "

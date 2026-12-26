@@ -33,25 +33,8 @@ V9 = "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
 
 
 def candidate_hash(v11):
-    if v11 == "v17":
-        from patcher import V17
-        return V17
-    if v11 == "v13":
-        from patcher import V13
-        return V13
-    if v11 == "v12u":
-        from patcher import V12U
-        return V12U
-    if v11 == "v12":
-        from patcher import V12
-        return V12
-    if v11 == "v11s":
-        from patcher import V11S
-        return V11S
-    if v11:
-        from patcher import V11
-        return V11
-    return CANDIDATE
+    from patcher import RESEARCH, V11
+    return RESEARCH.get(v11, V11 if v11 else CANDIDATE)
 
 
 def digest(data):

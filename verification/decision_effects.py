@@ -64,7 +64,7 @@ class Chain(sim.Events):
         self.group = None
         self.group_kind = "vector"
         if entry:
-            if paths.decode(image,entry).op_str == "rcx, 8":
+            if paths.decode(image,entry).op_str in ("rcx, 8", "rcx, 9"):
                 # Observe the first load of each eight-key group. The SIMD
                 # probe and the final scalar recompare are not group visits.
                 loads = {("cmp", "word ptr [rdx + rax*2], bx"): "serial_group",

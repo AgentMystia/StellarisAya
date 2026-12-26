@@ -16,6 +16,8 @@ from pathlib import Path
 import struct
 import sys
 
+import patcher
+
 from capstone import CS_ARCH_X86, CS_GRP_JUMP, CS_MODE_64, Cs
 from capstone.x86_const import X86_OP_IMM, X86_OP_MEM, X86_OP_REG
 from elftools.elf.elffile import ELFFile
@@ -302,7 +304,7 @@ def callers(data,patched,v11=False):
              "mov dword ptr [rbp + 0x1c], 0")
     sequence(data,0xA2AD77,"lea rax, [rbp + 0x30]","mov qword ptr [rsp + 0x38], rax",
              "mov dword ptr [rbp + 0x44], 0")
-    extract = (["movhlps xmm1, xmm0","movd ecx, xmm1","movsxd rcx, ecx"] if patched and v11 not in ("v11s", "v12", "v12u", "v13", "v17") else
+    extract = (["movhlps xmm1, xmm0","movd ecx, xmm1","movsxd rcx, ecx"] if patched and v11 not in patcher.STACK_BUILDS else
                ["movaps xmmword ptr [rsp + 0x10], xmm0","movsxd rcx, dword ptr [rsp + 0x18]"])
     after = sequence(data,0xA2AE0D,"mov rcx, qword ptr [r14 + 0x38]",
                      "movups xmm0, xmmword ptr [rcx + r13]",*extract,
@@ -563,7 +565,7 @@ def static_checks(original,product,*,ordered=False,v11=False):
                                     "valid inline storage or individually owned live arrays"),
                            same_object="equal lengths and matching keys at the unit merge loop",
                            excluded=["concurrent observations","faults","transient borrowed headers"]),
-                same_object=same_object(original,product,precise=v11 in ("v13","v17")),
+                same_object=same_object(original,product,precise=v11 in patcher.PRECISE_BUILDS),
                 scalar=guarded["scalar"] if v11 else {mode:scalar(original,product,mode) for mode in SITES})
 
 

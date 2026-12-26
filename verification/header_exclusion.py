@@ -222,9 +222,10 @@ def witness(data,offset,*,key_offset=32):
 
 
 def verify(stock,v9,new, *, v10=None, v11=False):
+    import patcher
     from patcher import ORDERED, ORIGINAL, RELEASE
     inputs = (stock,v9,v10,new) if v11 else (stock,v9,new)
-    names = ("stock","v9","v10",v11 if v11 in ("v11s", "v12", "v12u", "v13", "v17") else "v11") if v11 else ("stock","v9","v10")
+    names = ("stock","v9","v10",v11 if v11 in patcher.STACK_BUILDS else "v11") if v11 else ("stock","v9","v10")
     images = [delta.digest(x) for x in inputs]
     expected = ([ORIGINAL,RELEASE,ORDERED,delta.candidate_hash(v11)] if v11 else
                 [delta.blocks.patch.SHA,delta.V9,delta.CANDIDATE])

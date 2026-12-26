@@ -10,7 +10,7 @@ import json
 
 import unicorn as uc
 
-from patcher import ORIGINAL, RELEASE, V17, build
+from patcher import ORIGINAL, RELEASE, V17, V18, build
 from . import marker_visibility as marker, ordered_delta, search, serial_vectors
 
 PREFIXES = (0, 7, 8, 9, 15, 16, 17)
@@ -31,7 +31,9 @@ def block_entries(stock, new):
 
 def verify(stock, v9, new):
     images = (stock, v9, new)
-    assert list(map(build.digest, images)) == [ORIGINAL, RELEASE, V17]
+    assert list(map(build.digest, images[:2])) == [ORIGINAL, RELEASE]
+    candidate = build.digest(new)
+    assert candidate in (V17, V18)
     ordered_delta.markers(*images)
     machines = [marker.Schedule(image) for image in images]
     visited = []
@@ -57,7 +59,8 @@ def verify(stock, v9, new):
                     marker.validate(ref, old, mode)
                     assert actual == ref, (prefix, scale, index, mode)
                     count = prefix + int(mode == "existing_key")
-                    assert visited == [scale] * (count // 8), (prefix, scale, mode, visited)
+                    blocks_expected = max(0, count - int(candidate == V18)) // 8
+                    assert visited == [scale] * blocks_expected, (prefix, scale, mode, visited)
                     blocks += len(visited)
                     differences += old["late"]["text"] != ref["late"]["text"]
                     traces.append((index, mode, ref, old, actual))

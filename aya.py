@@ -7,6 +7,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+import patcher
 from patcher import AUDIT, ORIGINAL, PREVIOUS, RELEASE, ORDERED, V11, V11S, V12, V12U, V13, V17, install
 
 ROOT = Path(__file__).resolve().parent
@@ -19,22 +20,18 @@ V12_OUTPUT = ROOT / "build" / "v12" / "stellaris"
 V12U_OUTPUT = ROOT / "build" / "v12u" / "stellaris"
 V13_OUTPUT = ROOT / "build" / "v13" / "stellaris"
 V17_OUTPUT = ROOT / "build" / "v17" / "stellaris"
+V18_OUTPUT = ROOT / "build" / "v18" / "stellaris"
 BACKUP = Path.home() / ".local" / "state" / "StellarisAya" / ORIGINAL / "stellaris"
 
 
 def _variant(v10, v11):
     if v10 and v11:
         raise ValueError("Choose at most one version.")
-    if v11 == "v13":
-        return V13_OUTPUT, V13, v11, False
-    if v11 == "v17":
-        return V17_OUTPUT, V17, v11, False
-    if v11 == "v12u":
-        return V12U_OUTPUT, V12U, v11, False
-    if v11 == "v12":
-        return V12_OUTPUT, V12, v11, False
-    if v11 == "v11s":
-        return STACK_OUTPUT, V11S, v11, False
+    variants = {"v11s": (STACK_OUTPUT, V11S), "v12": (V12_OUTPUT, V12),
+                "v12u": (V12U_OUTPUT, V12U), "v13": (V13_OUTPUT, V13),
+                "v17": (V17_OUTPUT, V17), "v18": (V18_OUTPUT, patcher.V18)}
+    if v11 in variants:
+        return *variants[v11], v11, False
     if v11:
         return V11_OUTPUT, V11, True, False
     if v10:
@@ -107,7 +104,7 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
             install.checked(v9dir / "stellaris", RELEASE)
             install.checked(v10dir / "stellaris", ORDERED)
             previous = None
-            current = is_v11 in ("v12","v12u","v13","v17")
+            current = is_v11 in patcher.CURRENT_BUILDS
             if is_v11 == "v11s" or current:
                 control = folder / "v11"
                 control.mkdir()
@@ -121,13 +118,20 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
                 stack.mkdir()
                 build.make(stack,raw,v11="v11s")
                 stack_data = (stack / "stellaris").read_bytes()
-            if is_v11 in ("v13", "v17"):
+            if is_v11 in patcher.PRECISE_BUILDS:
                 from verification import v13
                 prior = folder / "v12u"
                 prior.mkdir()
                 build.make(prior,raw,v11="v12u")
                 result = v13.verify(raw, v9, ordered, previous, stack_data,
                                     (prior / "stellaris").read_bytes(), data, version=is_v11)
+                if is_v11 == "v18":
+                    from verification import scan_interference
+                    control = folder / "v17"
+                    control.mkdir()
+                    build.make(control, raw, v11="v17")
+                    result["interference"] = scan_interference.compare(
+                        raw, (control / "stellaris").read_bytes(), data)
                 print("Offline", is_v11, "verification passed.")
                 return result
             v11_suite.verify(raw, v9, ordered, data, previous=previous,
@@ -161,7 +165,7 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
 
 
 def switch(action, target, *, v10=False, v11=False):
-    if v11 in ("v11s","v12","v12u"):
+    if v11 in ("v11s", "v12", "v12u", "v18"):
         raise ValueError(f"{v11} is for isolated trials only.")
     output, expected, _, _ = _variant(v10, v11)
     digest, st = install.identity(target)
@@ -215,6 +219,8 @@ def main():
             choice.add_argument("--v17", dest="v11", action="store_const", const="v17",
                                 help="Select the serial SIMD v17 in build/v17/.")
             if action != "install":
+                choice.add_argument("--v18", dest="v11", action="store_const", const="v18",
+                                    help="Build or check the single-pass SIMD experiment.")
                 choice.add_argument("--v11s", dest="v11", action="store_const", const="v11s",
                                     help="Select the experimental stack guards in build/v11s/.")
                 choice.add_argument("--v12", dest="v11", action="store_const", const="v12",

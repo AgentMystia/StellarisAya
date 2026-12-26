@@ -39,7 +39,7 @@ def flag_leaf(data,g,modified,stock=None):
            "mov ecx, dword ptr [rax + 0x1c]","test ecx, ecx","jle 0x2d7f2ff",
            "mov rdx, qword ptr [rax + 0x10]","xor eax, eax","nop dword ptr [rax]")
     scalar = ("cmp word ptr [rdx + rax*2], bx","je 0x2d7f307","add rax, 1","cmp rcx, rax")
-    if modified and decode(data,flag_entry(data)).op_str=="rcx, 8":
+    if modified and decode(data,flag_entry(data)).op_str in ("rcx, 8", "rcx, 9"):
         from . import random_contract as rng, search
         search.serial_loop(rng.DIS, stock, data, rng.patch.SITES["flag"])
     elif modified:

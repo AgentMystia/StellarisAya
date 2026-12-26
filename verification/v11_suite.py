@@ -347,7 +347,9 @@ def shared_contracts(stock, v9, new, version=True):
     return results
 
 
-def verify(stock, v9, v10, new, *, previous=None, current=False, serial=False, precise=False, simd=False):
+def verify(stock, v9, v10, new, *, previous=None, current=False, serial=False, precise=False,
+           simd=False, single_pass=False):
+    check(not single_pass or simd, "single-pass blocks require SIMD")
     version = True if previous is None else "v11s"
     if current or serial:
         check(previous is not None, "missing v11 control")
@@ -355,6 +357,8 @@ def verify(stock, v9, v10, new, *, previous=None, current=False, serial=False, p
     if precise or simd:
         check(current and serial and precise, "precise searches require current rows and serial loops")
         version = "v17" if simd else "v13"
+        if single_pass:
+            version = "v18"
     images = [blocks.patch.digest(x) for x in (stock, v9, v10, new)]
     check(images == [ORIGINAL, RELEASE, ORDERED, ordered_suite.ordered_delta.candidate_hash(version)], "input versions")
     extra = {}

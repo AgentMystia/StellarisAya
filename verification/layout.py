@@ -8,6 +8,7 @@ from capstone import CS_ARCH_X86, CS_GRP_JUMP, CS_MODE_64, Cs
 from capstone.x86_const import X86_OP_IMM
 from elftools.elf.elffile import ELFFile
 
+import patcher
 from patcher import build, unwind
 from . import append_alias, call_equivalence, contracts, frames, observer_flow, ordered_flow
 from . import postcall, retain_flow, root_flow, search, trigger_flow
@@ -44,7 +45,7 @@ def verify(folder, raw, *, ordered=False, v11=False):
     assert fast["p_vaddr"] == fast["p_offset"] == unwind.FAST == man["fast"]["address"]
     assert not any(actual[meta["p_offset"] + meta["p_filesz"]:fast["p_offset"]])
     assert fast["p_filesz"] == fast["p_memsz"] == man["fast"]["size"] <= (
-        16384 if v11 == "v17" else 8192 if v11 else 4096)
+        16384 if v11 in patcher.SIMD_BUILDS else 8192 if v11 else 4096)
     assert fast.data() == elf.get_section_by_name(".text.aya").data()
     assert build.digest(fast.data()) == man["fast"]["sha256"]
     notes = [s for s in before if s["p_type"] == "PT_NOTE"]
@@ -78,13 +79,13 @@ def verify(folder, raw, *, ordered=False, v11=False):
         assert build.CODE <= pc < build.LIMIT or unwind.FAST <= pc < unwind.FAST + fast["p_memsz"]
         assert unwind.META <= fde < unwind.META + meta["p_filesz"]
     sites = {k:v for k,v in build.SITES.items() if not (ordered or v11) or v[0] != "mark"}
-    current = v11 in ("v12", "v12u", "v13", "v17")
-    precise = v11 in ("v13", "v17")
+    current = v11 in patcher.CURRENT_BUILDS
+    precise = v11 in patcher.PRECISE_BUILDS
     if v11 == "v11s" or current:
         del sites["extract"]
     if current:
         del sites["update_hint"]
-    if v11 in ("v12u", "v13", "v17"):
+    if v11 in patcher.SERIAL_BUILDS:
         sites.update(build.SERIAL_SCANS)
     expected = set(sites)
     frames.verify(dis, original, elf, actual, sites, unwind, old, new,
@@ -98,8 +99,10 @@ def verify(folder, raw, *, ordered=False, v11=False):
         if precise:
             options.difference_update(("child_prefetch","direct_merge"))
             options.add("precise_reads")
-        if v11 == "v17":
+        if v11 in patcher.SIMD_BUILDS:
             options.add("simd_scans")
+        if v11 == "v18":
+            options.add("single_pass")
         assert set(man["options"]) == options
     elif ordered:
         assert set(man["options"]) == build.ORDERED
@@ -161,10 +164,11 @@ def verify(folder, raw, *, ordered=False, v11=False):
             if ins.group(CS_GRP_JUMP) and ins.operands[0].type == X86_OP_IMM:
                 target = ins.operands[0].imm
                 assert not (a < target < b and not a <= ins.address < b), (name, hex(ins.address))
-        simd = v11 == "v17" and name in contracts.SERIAL_SIMD
+        simd = v11 in patcher.SIMD_BUILDS and name in contracts.SERIAL_SIMD
         if name not in contracts.PER_SITE and kind not in contracts.SCRATCH:
             loop = search.verify(dis, raw, actual, sites[name], precise=precise)
             assert loop.simd == simd, name
+            assert loop.single_pass == (simd and v11 == "v18"), name
             search.verify_entry(dis.disasm(raw[lo:hi], lo), a, loop)
         site = ("serial_scans", *sites[name][1:]) if precise and name in build.PRECISE_SCANS else sites[name]
         contracts.verify(dis, raw, actual, name, site, simd=simd)

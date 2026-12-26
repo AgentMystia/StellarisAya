@@ -16,7 +16,7 @@ from pathlib import Path
 import unicorn as uc
 from capstone.x86_const import X86_OP_REG
 
-from patcher import ORIGINAL, V17, build
+from patcher import ORIGINAL, V17, V18, build
 from . import blocks, contracts, search, serial_vectors
 from .simd_proof import SHAPES, induction as block_proof
 
@@ -25,11 +25,11 @@ SCALAR = frozenset(build.PRECISE_SCANS) - SIMD
 SCRATCH = frozenset(contracts.SERIAL_SCRATCH.split())
 
 
-def read_trace(base, width, n, hit):
+def read_trace(base, width, n, hit, *, single_pass=False):
     """Predict every Unicorn memory event independently of the candidate.
 
     Unicorn 2.1.0 reports a MOVDQU as two consecutive eight-byte reads.
-    The first scalar probe is repeated in block zero on a probe miss.
+    Only v17 repeats the first scalar probe in block zero on a miss.
     """
     last = base + n * width - 1
     stop = hit + 1 if hit >= 0 else n
@@ -37,16 +37,17 @@ def read_trace(base, width, n, hit):
         return (uc.UC_MEM_READ, base + i * width, width)
     reads = []
     cursor = 0
-    if n >= 8 and base >> 12 == last >> 12:
+    if n >= 8 + single_pass and base >> 12 == last >> 12:
         reads.append(scalar(0))
         if hit == 0:
             return reads
+        cursor = int(single_pass)
         while cursor + 8 <= n:
             start = base + cursor * width
             reads.extend((uc.UC_MEM_READ, start + j, 8) for j in range(0, 8 * width, 8))
             cursor += 8
             if 0 <= hit < cursor:
-                return reads + [scalar(hit)]
+                return reads if single_pass else reads + [scalar(hit)]
     return reads + [scalar(i) for i in range(cursor, stop)]
 
 
@@ -103,12 +104,12 @@ def simd_verify(stock, name, site, loop, reference, trial, rng, controls):
         assert actual[0] == expected[0] == (found if hit >= 0 else absent), detail
         assert {k: v for k, v in expected[2].items() if k not in SCRATCH} == {
             k: v for k, v in actual[2].items() if k not in SCRATCH}, detail
-        if n < 8 or base >> 12 != (base + n * width - 1) >> 12:
+        if n < 8 + loop.single_pass or base >> 12 != (base + n * width - 1) >> 12:
             # Unicorn reports two extra aligned reads for an unaligned
             # operand spanning pages. Use the stock trace, including both.
             assert actual[1] == expected[1], detail
         else:
-            assert actual[1] == read_trace(base, width, n, hit), detail
+            assert actual[1] == read_trace(base, width, n, hit, single_pass=loop.single_pass), detail
         if control:
             wrong = serial_vectors.run(controls[control], state, base, values)
             if control == "page":
@@ -133,9 +134,10 @@ def simd_verify(stock, name, site, loop, reference, trial, rng, controls):
                 faulted += 1
 
     # Put every mask in block two, so bit zero cannot hit the scalar probe.
+    start = 8 + loop.single_pass
     for pattern in range(256):
-        hits = {8 + j for j in range(8) if pattern & (1 << j)}
-        assert compare(16, 16, hits, 0)
+        hits = {start + j for j in range(8) if pattern & (1 << j)}
+        assert compare(start + 8, start + 8, hits, 0)
     # The page edge belongs to the last byte, not the exclusive end.
     # Move a full page by one byte and the entire search must be scalar.
     page = 4096 // width
@@ -145,21 +147,32 @@ def simd_verify(stock, name, site, loop, reference, trial, rng, controls):
     for n in (8, 0x7fffffff):
         assert not compare(n, 0, set(), 0)
     assert compare(0x7fffffff, 8, {7}, 0)
-    assert compare(8, 2, {1}, 0, "page")
-    assert compare(8, 8, {2, 5}, 0, "order")
-    assert compare(8, 8, {3}, 0, "flags")
+    assert compare(start, 2, {1}, 0, "page")
+    assert compare(start, start, {2, 5}, 0, "order")
+    assert compare(start, start, {3}, 0, "flags")
     return dict(width=width, step=loop.step, scale=loop.scale, normal=normal, faults=faulted,
                 block_masks=256, page_edges=6, unreadable_first=2, maximum_count_hit=1,
                 dynamic_controls=sorted(controls))
 
 
-def simd_negatives(stock, new, name, site, damaged, controls):
+def simd_negatives(stock, new, name, site, damaged, controls, loop):
     """Damage each SIMD loop and require the shape verifier to reject it."""
     start = search.Reader(serial_vectors.dis, new, site[1]).target("jmp")
     seq = list(serial_vectors.dis.disasm(new[start:start + 256], start))
     stop = next(i for i in seq if i.mnemonic == "jmp" and i.operands[0].imm == site[3])
     code = [i for i in seq if i.address < stop.address]
     changes = {}
+    if loop.single_pass:
+        # Keep the loop body but admit one fewer element, fail to advance
+        # past the probe, or compare the cursor with a different register.
+        threshold = seq[0]
+        advance = next(i for i in code if i.mnemonic == "add")
+        equality = code[-2]
+        assert equality.mnemonic == "cmp" and equality.operands[0].reg == equality.operands[1].reg
+        assert threshold.imm_size == advance.imm_size == 1
+        changes[threshold.address + threshold.imm_offset] = bytes([8 * loop.step])
+        changes[advance.address + advance.imm_offset] = b"\x00"
+        changes[equality.address + equality.modrm_offset] = bytes([equality.modrm ^ 1])
     # Loop back edge, match branch, BSF shift and the final stock CMP.
     for ins in code:
         if ins.mnemonic in ("jbe", "jne") and ins.address not in changes:
@@ -193,16 +206,18 @@ def simd_negatives(stock, new, name, site, damaged, controls):
     return [hex(pc) for pc in changes]
 
 
-def verify(stock, new):
+def verify(stock, new, *, single_pass=False):
     """Use the original image as the oracle and report the measured digest."""
     if not __debug__:
         raise RuntimeError("Assertions are required")
-    assert build.digest(stock) == ORIGINAL and build.digest(new) == V17
+    candidate = V18 if single_pass else V17
+    assert build.digest(stock) == ORIGINAL and build.digest(new) == candidate
     scans = build.PRECISE_SCANS
     assert len(scans) == 36 and SIMD | SCALAR == set(scans) and not SIMD & SCALAR
     loops = {site[1]: search.verify(serial_vectors.dis, stock, new, site, precise=True)
              for site in scans.values()}
     assert {name for name, site in scans.items() if loops[site[1]].simd} == SIMD
+    assert all(loop.single_pass == (single_pass and loop.simd) for loop in loops.values())
     scalar = {name: site for name, site in scans.items() if name in SCALAR}
     report, scalar_proofs = serial_vectors.scalar_sites(stock, new, scalar, loops, precise=True)
     reference, trial = serial_vectors.guest(stock, scans), serial_vectors.guest(new, scans)
@@ -217,16 +232,21 @@ def verify(stock, new):
         for image in (stock, new):
             for pc in (loop.hit, loop.miss):
                 contracts.inspect(serial_vectors.dis, image, pc, contracts.SERIAL_SCRATCH, name)
-        negatives[name] = simd_negatives(stock, new, name, site, damaged, controls)
+        negatives[name] = simd_negatives(stock, new, name, site, damaged, controls, loop)
         report[name] = simd_verify(stock, name, site, loop, reference, trial, rng, controls)
         shape = (loop.size, loop.step, loop.scale)
         if shape not in proofs:
-            proofs[shape] = block_proof(*shape)
+            proofs[shape] = block_proof(*shape, single_pass=single_pass)
     assert set(proofs) == SHAPES and report.keys() == scans.keys()
     edges = serial_vectors.entries(stock, new, scans, loops, precise=True)
-    return dict(stock=ORIGINAL, candidate=V17, simd=sorted(SIMD), scalar=sorted(SCALAR),
+    scope = __doc__.strip()
+    if single_pass:
+        scope = ("v18 consumes one probe then whole blocks of eight, reconstructs equality "
+                 "flags and never rereads a key. The proof assumes live, ordinary mapped "
+                 "memory, corresponding lane observations and dead scratch registers.")
+    return dict(stock=ORIGINAL, candidate=candidate, simd=sorted(SIMD), scalar=sorted(SCALAR),
                 sites=report, proofs={str(k): v for k, v in proofs.items()},
-                scalar_proofs=scalar_proofs, negative_sites=negatives, direct_entries=edges, scope=__doc__.strip())
+                scalar_proofs=scalar_proofs, negative_sites=negatives, direct_entries=edges, scope=scope)
 
 
 if __name__ == "__main__":

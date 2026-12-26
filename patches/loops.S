@@ -394,13 +394,13 @@ lookup_\site:
     .endif
 #ifdef SIMD_SCANS
     .if \simd
-    /* Full eight-element blocks use one SSE2 comparison and one branch.
-       Every load in a full block ends at or before the block's exclusive
-       end, so no byte beyond the array is read; the remainder keeps the
-       stock one-at-a-time loop and its exact miss edges. On a match the
-       matched element is compared again so the hit sees the stock CMP
-       flags, then both cursors are restored with LEA. */
+    /* A full block consumes eight keys. In v18 the probe consumes a
+       separate key, leaving eight or more for the first vector load. */
+#ifdef SINGLE_PASS
+    cmp \end, 9*\step
+#else
     cmp \end, 8*\step
+#endif
     jb 7f
     /* Use the wide loads only when the whole declared range stays in one
        page. The first element is read with the stock compare: a hit keeps
@@ -414,6 +414,9 @@ lookup_\site:
     jnz 7f
     cmp \size ptr [\base], \key
     je \site\()_hit
+#ifdef SINGLE_PASS
+    add \off, \step
+#endif
     sub \end, 8*\step
     .ifc \size,word
         movzx r10d, \key
@@ -466,7 +469,13 @@ lookup_\site:
             lea \off, [\off + r10*2]
         .endif
     .endif
+#ifdef SINGLE_PASS
+    /* The selected lane compared equal. Subtracting equal operands
+       gives the same six arithmetic flags at every operand width. */
+    cmp \off, \off
+#else
     cmp \size ptr [\base + \off*\scale], \key
+#endif
     lea \end, [\end + 8*\step]
     jmp \site\()_hit
 .else

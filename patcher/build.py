@@ -12,6 +12,7 @@ from capstone import CS_ARCH_X86, CS_MODE_64, Cs
 from elftools.elf.elffile import ELFFile
 
 from . import ORIGINAL as SHA
+from . import CURRENT_BUILDS, PRECISE_BUILDS, SERIAL_BUILDS, SIMD_BUILDS, STACK_BUILDS
 from . import trigger_slots, unwind
 
 PATCHES = Path(__file__).resolve().parents[1] / "patches"
@@ -183,21 +184,23 @@ def make(folder, raw, *, ordered=False, v11=False, merge_prefetch=False, ui_pref
     if digest(raw) != SHA:
         raise ValueError("Unsupported original SHA-256")
     sites = {k:v for k,v in SITES.items() if not (ordered or v11) or v[0] != "mark"}
-    if v11 in ("v12u","v13","v17"):
+    if v11 in SERIAL_BUILDS:
         sites.update(SERIAL_SCANS)
     active = {site[0] for site in sites.values()}
     options = V11 if v11 else ORDERED if ordered else frozenset()
-    if v11 in ("v11s", "v12", "v12u", "v13", "v17"):
+    if v11 in STACK_BUILDS:
         del sites["extract"]  # leave the original stack snapshot intact
         options = options | {"stack_guard"}
-    if v11 in ("v12", "v12u", "v13", "v17"):
+    if v11 in CURRENT_BUILDS:
         del sites["update_hint"]
         active.remove("ui_hint")
         options = options | {"current_rows"}
-    if v11 in ("v13", "v17"):
+    if v11 in PRECISE_BUILDS:
         options = (options - {"child_prefetch","direct_merge"}) | {"precise_reads"}
-    if v11 == "v17":
+    if v11 in SIMD_BUILDS:
         options = options | {"simd_scans"}
+    if v11 == "v18":
+        options = options | {"single_pass"}
     if merge_prefetch:
         options = options | {"MERGE_PREFETCH"}
     if ui_prefetch:
@@ -207,7 +210,7 @@ def make(folder, raw, *, ordered=False, v11=False, merge_prefetch=False, ui_pref
         sites.update(UI_PREFETCH)
         active.add("ui_prefetch")
         options = options | {"UI_PREFETCH", f"PREFETCH_ROWS={ui_prefetch}"}
-    fast_limit = 16384 if v11 == "v17" else 8192 if v11 else 4096
+    fast_limit = 16384 if v11 in SIMD_BUILDS else 8192 if v11 else 4096
     elf = ELFFile(io.BytesIO(raw))
     frames = unwind.directives(elf, sites, folder / "frames.inc")
     trigger_slots.write(raw, folder)

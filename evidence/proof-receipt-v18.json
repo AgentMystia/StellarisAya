@@ -1,0 +1,60 @@
+{
+ "build": 27144646,
+ "candidate": "bbce49f15164a9fd79f33c149738c597af97423f22e2839bc19113868ced98cf",
+ "count": 8192,
+ "coverage": {
+  "block_masks": 4608,
+  "copies": 571,
+  "dynamic_controls": 90,
+  "faults": 2336,
+  "getter_prefixes": 386,
+  "marker_schedules": {
+   "blocks": 132,
+   "pairs": 168,
+   "v9_text_differences": 42
+  },
+  "maximum_count_hit": 18,
+  "normal": 42304,
+  "other": 15,
+  "page_edges": 108,
+  "protected_stores_and_loads": 17,
+  "search_mutations": 363,
+  "search_obligations": {
+   "sat": 19,
+   "unsat": 55
+  },
+  "searches": 36,
+  "shared": [
+   "country_prefix",
+   "country_rolls",
+   "coupled_flags",
+   "decision_effects",
+   "hint_reads",
+   "negated_logic",
+   "random_contract",
+   "vector_lifetime",
+   "weight_cases"
+  ],
+  "unreadable_first": 36,
+  "v12u_first_match": 16,
+  "v17_interference": {
+   "changed_exit": 72,
+   "changed_flags": 72,
+   "controls": 216
+  }
+ },
+ "evidence": {
+  "v18-first_match.json": "eae6efe044c91c3bc613b71f06e156ce74a3b5096a5f251ff1c454111817d6b6",
+  "v18-future.json": "cbb99fea5122ff7450f246d37c82391520742890eb93fd6fd1e2020b84951cd7",
+  "v18-interference.json": "ebab090d47dc8f9b028306bc2c28170bbfeee0bbcbab0459677d4cab09fc8248",
+  "v18-scans.json": "deee11cd85f6f822ac0268fb224b66653e378bc42f7156245200bcf7915283a5",
+  "v18-stores.json": "029c20eec2693d63ac3987ae298fba34199399bbe03fe29411a8bf2e9a9edc0d",
+  "v18-suite.json": "4b89f5f6d08a3aac1647d871e49bd6ecc6c68bf78c99c54b973a987b86bc31ff",
+  "v18-visibility.json": "2ea2057fc83301eec6727944639b0a340fe34b17363c50144f96468bdf17b136"
+ },
+ "native_unwind": true,
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "scope": "Offline checks on the linked ELF under the documented function contracts. Normal and fault counts exclude the separately reported SIMD extensions. No live release decision or universal scheduling claim.",
+ "seed": 462202612,
+ "sites": 51
+}

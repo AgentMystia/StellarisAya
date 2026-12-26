@@ -1,8 +1,8 @@
-"""Function-level checks shared by the v13 and v17 images."""
+"""Function-level checks shared by the precise search images."""
 from random import Random
 import unicorn as uc
 
-from patcher import ORIGINAL, V12U, V13, V17, build
+from patcher import ORIGINAL, V12U, V13, V17, V18, SIMD_BUILDS, build
 from . import blocks, future_rows, serial_vectors, store_contract, visibility_contract, v11_suite
 
 
@@ -44,13 +44,14 @@ def verify(stock, baseline, ordered, previous, stack, prior, new, *, version="v1
     """Use the original image as oracle, older patches as negative controls."""
     if not __debug__:
         raise RuntimeError("Assertions are required")
-    candidate = {"v13": V13, "v17": V17}[version]
+    candidate = {"v13": V13, "v17": V17, "v18": V18}[version]
     assert [build.digest(x) for x in (stock,prior,new)]==[ORIGINAL,V12U,candidate]
     suite = v11_suite.verify(stock,baseline,ordered,new,previous=previous,
-                             current=True,serial=True,precise=True,simd=version=="v17")
-    if version == "v17":
+                             current=True,serial=True,precise=True,simd=version in SIMD_BUILDS,
+                             single_pass=version=="v18")
+    if version in SIMD_BUILDS:
         from . import v17
-        scans = v17.verify(stock, new)
+        scans = v17.verify(stock, new, single_pass=version == "v18")
     else:
         scans = serial_vectors.verify(stock,new,precise=True)
     stores = store_contract.verify(stock,new)

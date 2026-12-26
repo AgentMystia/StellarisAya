@@ -8,6 +8,8 @@ import json
 from pathlib import Path
 import sys
 
+import patcher
+
 if __package__:
     from . import fixed_predicates as fp,observer_flow,ordered_delta as od,retain_flow
 else:
@@ -96,8 +98,8 @@ def verify(stock,v9,candidate, *, v11=False):
     for image,strict in ((v9,False),(candidate,True)):
         # Check the actual loop-entry and exit guards, re-reads after callbacks,
         # assignment to the saved current sibling and discard of hinted data.
-        current = strict and v11 in ("v12","v12u","v13","v17")
-        precise = strict and v11 in ("v13","v17")
+        current = strict and v11 in patcher.CURRENT_BUILDS
+        precise = strict and v11 in patcher.PRECISE_BUILDS
         observed = observer_flow.verify(stock,image,strict=strict,child=v11 and strict and not precise,
                                         current=current,precise=precise)
         retain_flow.native(stock)

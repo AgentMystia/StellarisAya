@@ -71,6 +71,7 @@ class Loop:
     scale: int = 1
     size: int = 4
     simd: bool = False
+    single_pass: bool = False
 
     @property
     def word(self):
@@ -232,10 +233,12 @@ def serial_loop(dis, raw, image, site):
     def val(i):
         return str(i) if i < 10 else hex(i)
     width = val(step * 8)
-    r.take("cmp", f"{end}, {width}")
+    single_pass = r.peek().op_str == f"{end}, {val(step * 9)}"
+    r.take("cmp", f"{end}, {val(step * (9 if single_pass else 8))}")
     tail = r.target("jb")
     if r.peek().mnemonic == "lea" and r.peek().op_str.split(",")[0].strip() == "r10":
-        return serial_simd_body(r, loop, tail, width)
+        return serial_simd_body(r, replace(loop, single_pass=single_pass), tail, width)
+    require(not single_pass, "unexpected scalar threshold")
     r.take("sub", f"{end}, {width}")
     r.align()
     top = r.pc
@@ -273,9 +276,9 @@ def serial_simd_body(r, loop, tail, width):
     a hit keeps the stock flags and cursors, a miss proves the page is
     readable. A range that crosses a page keeps the stock scalar loop. A
     full block ends at or before the reduced limit, so every wider load
-    stays inside the array. A match is resolved by BSF on the packed mask,
-    then the matched element is compared again so the hit sees the stock
-    CMP flags. The scalar tail is the verified stock loop.
+    stays inside the array. A match is resolved by BSF on the packed mask.
+    v17 re-reads the matched key. v18 consumes the probe and reconstructs
+    equality flags from the cursor. The scalar tail is the stock loop.
     """
     key = loop.key
     require("r10" not in (loop.base, loop.limit, loop.offset, register(key)), "SIMD scratch alias")
@@ -288,6 +291,8 @@ def serial_simd_body(r, loop, tail, width):
     probe = f"{'word' if loop.word else 'dword'} ptr [{loop.base}], {key}"
     r.take("cmp", probe)
     require(r.target("je") == loop.hit, hex(r.pc), hex(loop.hit), "simd probe hit")
+    if loop.single_pass:
+        r.take("add", f"{loop.offset}, {loop.step}")
     r.take("sub", f"{loop.limit}, {width}")
     if key.startswith("0x"):
         r.take("mov", f"r10d, {key}")
@@ -328,7 +333,7 @@ def serial_simd_body(r, loop, tail, width):
         r.take("add", f"{loop.offset}, r10")
     else:
         r.take("lea", f"{loop.offset}, [{loop.offset} + r10*2]")
-    r.take("cmp", loop.comparison)
+    r.take("cmp", f"{loop.offset}, {loop.offset}" if loop.single_pass else loop.comparison)
     r.take("lea", f"{loop.limit}, [{loop.limit} + {width}]")
     r.target("jmp", loop.hit)
     return replace(loop, simd=True)

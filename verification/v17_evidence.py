@@ -1,4 +1,4 @@
-"""Rebuild v17 and write the six offline reports and their receipt under build/v17."""
+"""Rebuild v17 or v18 and write the offline reports and receipt under build/VERSION."""
 
 import argparse
 from hashlib import sha256
@@ -6,25 +6,26 @@ import json
 from pathlib import Path
 
 import aya
-from patcher import ORIGINAL, V17
+from patcher import ORIGINAL, V17, V18
 
 COUNT, SEED = 8192, 462202612
 PARTS = ("suite", "scans", "first_match", "future", "stores", "visibility")
+IMAGES = {"v17": V17, "v18": V18}
 
 
-def coverage(result):
+def coverage(result, version="v17"):
     scans = result["scans"]
     suite = result["suite"]
     assert scans["stock"] == suite["images"][0] == ORIGINAL
-    assert scans["candidate"] == suite["images"][-1] == suite["incoming"]["image"] == V17
-    assert result["future"]["sha256"]["candidate"] == V17
+    assert scans["candidate"] == suite["images"][-1] == suite["incoming"]["image"] == IMAGES[version]
+    assert result["future"]["sha256"]["candidate"] == IMAGES[version]
     sites = scans["sites"]
     simd = [sites[k] for k in scans["simd"]]
     scalar = [sites[k] for k in scans["scalar"]]
     others = scans["direct_entries"]["other_sites"]
     markers = suite["marker_schedules"]["cases"]
     proofs = list(scans["proofs"].values()) + list(scans["scalar_proofs"].values())
-    return dict(
+    counts = dict(
         searches=len(sites), other=len(others),
         normal=sum(s["normal"] for s in sites.values()),
         faults=sum(s["faults"] for s in sites.values()),
@@ -45,17 +46,24 @@ def coverage(result):
         protected_stores_and_loads=sum(len(rows) - 1 for rows in result["stores"]["prefixes"].values()),
         v12u_first_match=len(result["first_match"]),
     )
+    if version == "v18":
+        cases = result["interference"]
+        assert set(cases) == set(scans["simd"])
+        counts["v17_interference"] = {key: sum(row[key] for row in cases.values())
+                                     for key in ("controls", "changed_exit", "changed_flags")}
+    return counts
 
 
 def encode(data):
     return (json.dumps(data, indent=1, sort_keys=True) + "\n").encode()
 
 
-def write(result, folder):
-    counts = coverage(result)
-    files = {f"v17-{part}.json": encode(result[part]) for part in PARTS}
+def write(result, folder, version="v17"):
+    counts = coverage(result, version)
+    parts = PARTS + ("interference",) if version == "v18" else PARTS
+    files = {f"{version}-{part}.json": encode(result[part]) for part in parts}
     receipt = dict(
-        build=27144646, original=ORIGINAL, candidate=V17, count=COUNT, seed=SEED,
+        build=27144646, original=ORIGINAL, candidate=IMAGES[version], count=COUNT, seed=SEED,
         native_unwind=True, sites=counts["searches"] + counts["other"], coverage=counts,
         evidence={name: sha256(data).hexdigest() for name, data in files.items()},
         scope="Offline checks on the linked ELF under the documented function contracts. "
@@ -65,7 +73,7 @@ def write(result, folder):
     folder.mkdir(parents=True, exist_ok=True)
     for name, data in files.items():
         (folder / name).write_bytes(data)
-    path = folder / "proof-receipt-v17.json"
+    path = folder / f"proof-receipt-{version}.json"
     path.write_bytes(encode(receipt))
     return path
 
@@ -73,7 +81,8 @@ def write(result, folder):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("executable", type=Path)
+    parser.add_argument("--version", choices=IMAGES, default="v17")
     args = parser.parse_args()
     result = aya.compile_and_check(args.executable.expanduser().absolute(), True, COUNT, SEED,
-                                   native_unwind=True, v11="v17")
-    print(write(result, aya.V17_OUTPUT.parent / "evidence"))
+                                   native_unwind=True, v11=args.version)
+    print(write(result, aya.ROOT / "build" / args.version / "evidence", args.version))
