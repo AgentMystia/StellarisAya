@@ -1,0 +1,207 @@
+{
+ "cohort": {
+  "N": {
+   "calls": 50,
+   "delay_ms": 125,
+   "events": [
+    "2310.08.24"
+   ],
+   "fields": [
+    4500,
+    20
+   ],
+   "first_shuffle": null,
+   "log": "78e42d4575455f519b1f38b665d5bc04f636b02fa8420ea0e1e44f29d843e007",
+   "missing_shuffle_values": 0,
+   "observed_in_stock_replay": "eq12pAN",
+   "outcome": {
+    "counter": 1835148935,
+    "draw": 751314783,
+    "next_count": 1835148936,
+    "passed": false,
+    "remainder": 3783
+   },
+   "passed": [],
+   "request": [
+    408,
+    1798313372,
+    16777225,
+    167772230
+   ],
+   "seconds": "061e19521f066c914494e26d22c22f6991addcab4187e0b1c52432ef25ad7ae1",
+   "tag": "eq06bA",
+   "tick_prefix": "887308b12df6d3748439a9fa4c8c19396beac0ca23272eb8d6d68a4733fc4d10",
+   "workers": 0
+  },
+  "O": {
+   "calls": 53,
+   "delay_ms": null,
+   "events": [
+    "2310.08.24"
+   ],
+   "fields": [
+    4500,
+    20
+   ],
+   "first_shuffle": null,
+   "log": "0c1219af5ed1936ab7b56630c92ce2d228057fb931f9de707d1434e520ae4599",
+   "missing_shuffle_values": 0,
+   "observed_in_stock_replay": "eq12pAO",
+   "outcome": {
+    "counter": 2683807493,
+    "draw": 253342236,
+    "next_count": 2683807494,
+    "passed": false,
+    "remainder": 1236
+   },
+   "passed": [],
+   "request": [
+    408,
+    1798177298,
+    16777225,
+    167772230
+   ],
+   "seconds": "d05f1808f4c23e740e17ed3a08f0325ed6b49c76af8838e3ada2a3e4ddb3d9b0",
+   "tag": "wall25y2310",
+   "tick_prefix": "a9e308be2f9277ca82d97fd838da47f30385f094245368c6dd324c1261ea28b6",
+   "workers": 0
+  },
+  "Q": {
+   "calls": 50,
+   "delay_ms": null,
+   "events": [
+    "2310.08.24",
+    "2311.03.11"
+   ],
+   "fields": [
+    4500,
+    20
+   ],
+   "first_shuffle": 21148,
+   "log": "f0e5729107279d1c50a9aa671d3e8f84400405b396649c5594604617d21a85a6",
+   "missing_shuffle_values": 21,
+   "observed_in_stock_replay": null,
+   "outcome": {
+    "counter": 2955363088,
+    "draw": 849415512,
+    "next_count": 2955363089,
+    "passed": true,
+    "remainder": 12
+   },
+   "passed": [
+    12
+   ],
+   "request": [
+    408,
+    1798178248,
+    16777225,
+    167772230
+   ],
+   "seconds": "67090a7867f0b4f20e8669c00190f8a01eff2e4c30c11cd34f66354c494140a7",
+   "tag": "wall25ten",
+   "tick_prefix": "aceddc7f9709f00650e162fdc0ae29fcda9f723d377211ca832aa2160da6fe06",
+   "workers": 1
+  }
+ },
+ "default_comparison": {
+  "eq25dA": {
+   "first_incompatible": 831930,
+   "lower": 253566
+  },
+  "eq25dM": {
+   "first_incompatible": 831868,
+   "lower": 247601
+  }
+ },
+ "first": {
+  "after": [
+   16864981,
+   16864980
+  ],
+  "before": 16864877,
+  "changed_request": 19,
+  "day": 831725,
+  "different_keys": [
+   [
+    728,
+    16777223,
+    167772230
+   ],
+   [
+    708,
+    16777225,
+    167772230
+   ]
+  ],
+  "first_global": [
+   618,
+   831746,
+   4,
+   647395823,
+   647395817
+  ],
+  "global_count": 645773651,
+  "index": 408,
+  "request": 12,
+  "source": 16777225,
+  "tick": 4
+ },
+ "history": "7249d8a5cfc7d2599dcc5142688fed2602005c34bcc0f9b5df37ec5c74ee9879",
+ "sensitivity": [
+  {
+   "counter": 2955363088,
+   "draw": 849415512,
+   "fields": [
+    2500,
+    20
+   ],
+   "next_count": 2955363089,
+   "passed": false,
+   "remainder": 512
+  },
+  {
+   "counter": 2955363088,
+   "draw": 849415512,
+   "fields": [
+    2500,
+    100
+   ],
+   "next_count": 2955363089,
+   "passed": false,
+   "remainder": 512
+  },
+  {
+   "counter": 2955363088,
+   "draw": 849415512,
+   "fields": [
+    3500,
+    20
+   ],
+   "next_count": 2955363089,
+   "passed": false,
+   "remainder": 512
+  },
+  {
+   "counter": 2955363088,
+   "draw": 849415512,
+   "fields": [
+    3500,
+    100
+   ],
+   "next_count": 2955363089,
+   "passed": false,
+   "remainder": 512
+  },
+  {
+   "counter": 2955363088,
+   "draw": 849415512,
+   "fields": [
+    4500,
+    20
+   ],
+   "next_count": 2955363089,
+   "passed": true,
+   "remainder": 12
+  }
+ ]
+}

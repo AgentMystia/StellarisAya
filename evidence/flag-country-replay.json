@@ -1,0 +1,182 @@
+{
+ "observations": {
+  "eq24cO": "b0fc7c3f6d8c8c95a6f12cdec2d7ce19f92423044f4b2077d97583f7557fac51",
+  "eq24cRA": "f00cc4442f5a18d48e17c115d210f04bb5a11cc48a7a91e74dbdb585e0b8c601"
+ },
+ "per_program": {
+  "controls": {
+   "absent": {
+    "calls": 18,
+    "final": "ac65f91902785e999e83eab8960a984c50cb75230d715b1edd52e1ed20928ad5",
+    "reads": 1712
+   },
+   "bounds": {
+    "calls": 18,
+    "final": "ddb5f7bca30b6ec836e20b4bda4c57b72611de097d7cdf9a302f30d0cf130ac9",
+    "reads": 1712
+   },
+   "cache": {
+    "calls": 18,
+    "final": "2272a437ce361c8abd743513d3b2323a5fe1ebd49c8b3d5f4b42c12962d8d2a9",
+    "reads": 1712
+   },
+   "empty": {
+    "calls": 18,
+    "final": "49e2f298c2bbfaabd812f0f02cf96cae56e41b5688b3307e830b4f771cc72829",
+    "reads": 1712
+   },
+   "stale": {
+    "calls": 18,
+    "final": "e7ba31c3772a32c45df6a45fd0478cd078065274266e30af7b3cb831830f6f5f",
+    "reads": 1712
+   },
+   "valid": {
+    "calls": 18,
+    "final": "f48c57a261f621df37ec641c6535bbb31aa400a980d1a3239ca6780a9201a14e",
+    "reads": 1712
+   }
+  },
+  "histories": {
+   "eq24cO": {
+    "extension": {
+     "after_expression": {
+      "calls": 0,
+      "events": 0,
+      "final": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "hits": 0,
+      "reads": 0
+     },
+     "literal": {
+      "calls": 67,
+      "events": 21641,
+      "final": "2b5769bed5ab4eb632e9cdc60d9720f6f18eccc59183389e7aebc904531ac7ad",
+      "hits": 0,
+      "reads": 19899
+     }
+    },
+    "windows": [
+     {
+      "after_expression": {
+       "calls": 67,
+       "events": 13700,
+       "final": "9ce80345e0ec8f2a2f5bccad966c186a4ab322ff4d9ffe2e66c66a9a59ae57cc",
+       "hits": 0,
+       "reads": 12293
+      },
+      "literal": {
+       "calls": 445,
+       "events": 143579,
+       "final": "528632ab0b368bcadf46511d61225fa56d51922a5cf42e318a220280f712b1e9",
+       "hits": 1,
+       "reads": 132009
+      }
+     },
+     {
+      "after_expression": {
+       "calls": 88,
+       "events": 18584,
+       "final": "850b5716f55627f5cf8452d3280f0053804a204db9ab394cf72e9c58a3c5c466",
+       "hits": 0,
+       "reads": 16736
+      },
+      "literal": {
+       "calls": 424,
+       "events": 137219,
+       "final": "93a615e9042d18817fb041192e3d1e86c7f97b7b219306680e77590af319d02a",
+       "hits": 1,
+       "reads": 126195
+      }
+     },
+     {
+      "after_expression": {
+       "calls": 88,
+       "events": 22921,
+       "final": "f41f1c8b85d70ae7e10336fb01f29bab999cd448c865dd02a0cb433fec29441e",
+       "hits": 0,
+       "reads": 21073
+      },
+      "literal": {
+       "calls": 424,
+       "events": 136373,
+       "final": "64045515675fe7d18ba2ae968df76bd9a102a56c9c15d3746dc3b2eef2586544",
+       "hits": 1,
+       "reads": 125349
+      }
+     }
+    ]
+   },
+   "eq24cRA": {
+    "extension": {
+     "after_expression": {
+      "calls": 67,
+      "events": 13700,
+      "final": "d85a95d781fc1651071d3e96801204bc2aa4194caff5663389dce8ee4195056d",
+      "hits": 0,
+      "reads": 12293
+     },
+     "literal": {
+      "calls": 1541,
+      "events": 497587,
+      "final": "9cee07eb2b7a347f1ecf4e4a8fe5c485d7e940162294bd43809e0f8db39905b7",
+      "hits": 1,
+      "reads": 457521
+     }
+    },
+    "windows": [
+     {
+      "after_expression": {
+       "calls": 0,
+       "events": 0,
+       "final": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+       "hits": 0,
+       "reads": 0
+      },
+      "literal": {
+       "calls": 512,
+       "events": 165220,
+       "final": "19b31bdb267116bc61e00fd8c2281aeec3d1a52e678a2bb2e4b022be7e2dd077",
+       "hits": 1,
+       "reads": 151908
+      }
+     },
+     {
+      "after_expression": {
+       "calls": 88,
+       "events": 18584,
+       "final": "9272b66a5184451f5f9ac37a378234195142c8b8066e621a3e8f3ad0bd782cc2",
+       "hits": 0,
+       "reads": 16736
+      },
+      "literal": {
+       "calls": 424,
+       "events": 137219,
+       "final": "6fbd249a5d4ec9eadab9fe368981674f805fe15d0c96a973eee4be1d8c9515af",
+       "hits": 1,
+       "reads": 126195
+      }
+     },
+     {
+      "after_expression": {
+       "calls": 88,
+       "events": 22921,
+       "final": "0fe0292f887160d6166939a868758dbc500eff6e1981f031280a70e66a4f347a",
+       "hits": 0,
+       "reads": 21073
+      },
+      "literal": {
+       "calls": 424,
+       "events": 136373,
+       "final": "8247f83bd0df6f513158ba03fe02df8154bdc116ac9d30233443be5114a79adb",
+       "hits": 1,
+       "reads": 125349
+      }
+     }
+    ]
+   }
+  }
+ },
+ "programs": [
+  "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc"
+ ]
+}

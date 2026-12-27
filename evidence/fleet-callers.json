@@ -1,0 +1,2082 @@
+{
+ "code": {
+  "0x1a7fcc0": "7ca6b02e5f6fe7a33c32d7bdb8d82f0787219bfd9e4998bfb20d863408de750f",
+  "0x1a80670": "00a6b83c5f60bc42dac594bebde853de59eb0059ab969af04d89f2f6d60eefa2",
+  "0x1a8acf0": "c376d95e1c388fdceb77fbb7c22fd6f79d74b761c632644dc8cf53a1caca66ff",
+  "0x1b05d00": "4e8eb26c11b5d215e3f9fd4f484bd7932f86dc9af5d8d228e012b8d04856abdd",
+  "0x1b05dc0": "27b61836d844889b93868448daf52ae3fc813e26edfef10902f27e4965fa9ed9"
+ },
+ "date": "2311.01.01",
+ "dlc": {
+  "controllers": 68,
+  "date": "2310.03.25",
+  "descriptors": 33,
+  "global_count": 642627511,
+  "host": {
+   "disabled": [],
+   "enabled": [
+    "Plantoids Species Pack",
+    "Leviathans Story Pack",
+    "Horizon Signal",
+    "Anniversary Portraits",
+    "Apocalypse",
+    "Distant Stars Story Pack",
+    "Megacorp",
+    "Ancient Relics Story Pack",
+    "Lithoids Species Pack",
+    "Federations",
+    "Necroids Species Pack",
+    "Nemesis",
+    "Aquatics Species Pack",
+    "Overlord",
+    "Toxoids Species Pack",
+    "First Contact Story Pack",
+    "Galactic Paragons",
+    "Astral Planes",
+    "The Machine Age",
+    "Cosmic Storms",
+    "Grand Archive",
+    "Rick The Cube Species Portrait",
+    "BioGenesis",
+    "Shadows of the Shroud",
+    "Infernals Species Pack",
+    "Stargazer Species Portrait",
+    "Nomads",
+    "Willpower",
+    "Vipra the Vapor Species Portrait"
+   ],
+   "unknown": [
+    "Arachnoid Portrait Pack",
+    "Utopia",
+    "Synthetic Dawn Story Pack",
+    "Humanoids Species Pack"
+   ]
+  },
+  "images": [
+   {
+    "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "probe": "295991472e9041fd21e3de9d9ef03e927c55c7ade14d0c146af767bb0d0f049a",
+    "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+    "tag": "eq01dlcA"
+   },
+   {
+    "image": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc",
+    "probe": "295991472e9041fd21e3de9d9ef03e927c55c7ade14d0c146af767bb0d0f049a",
+    "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+    "tag": "eq15dlcRA"
+   }
+  ],
+  "local": {
+   "disabled": [],
+   "enabled": [
+    "Plantoids Species Pack",
+    "Leviathans Story Pack",
+    "Horizon Signal",
+    "Anniversary Portraits",
+    "Apocalypse",
+    "Distant Stars Story Pack",
+    "Megacorp",
+    "Ancient Relics Story Pack",
+    "Lithoids Species Pack",
+    "Federations",
+    "Necroids Species Pack",
+    "Nemesis",
+    "Aquatics Species Pack",
+    "Overlord",
+    "Toxoids Species Pack",
+    "First Contact Story Pack",
+    "Galactic Paragons",
+    "Astral Planes",
+    "The Machine Age",
+    "Cosmic Storms",
+    "Grand Archive",
+    "Rick The Cube Species Portrait",
+    "BioGenesis",
+    "Shadows of the Shroud",
+    "Infernals Species Pack",
+    "Stargazer Species Portrait",
+    "Nomads",
+    "Willpower",
+    "Vipra the Vapor Species Portrait"
+   ],
+   "unknown": [
+    "Arachnoid Portrait Pack",
+    "Utopia",
+    "Synthetic Dawn Story Pack",
+    "Humanoids Species Pack"
+   ]
+  },
+  "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+  "script": "c09bc84d61a58fecfedbaee5cf0c629c4e687bcbd240da6a38a34f4a0cd81088",
+  "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+  "tick": 6,
+  "unresolved_members": {
+   "Arachnoid Portrait Pack": {},
+   "Humanoids Species Pack": {
+    "music": 5,
+    "sound": 239
+   },
+   "Synthetic Dawn Story Pack": {
+    "music": 7
+   },
+   "Utopia": {
+    "music": 10
+   }
+  }
+ },
+ "first_caller_difference": null,
+ "generations": {
+  "histories": {
+   "ee8269b4f7dab23cee235c0650aa3462ea409a573d332d4c6d8e86415dc20ab4": {
+    "labels": [
+     "eq22bO1",
+     "eq22bRA1"
+    ],
+    "previous": [
+     "eq17O1",
+     "eq17RA1"
+    ]
+   }
+  },
+  "pairs": [
+   {
+    "objects": {
+     "117441763": {
+      "assignment": null,
+      "call": null,
+      "differing_steps": 0,
+      "slot": 1251,
+      "slot_state": null,
+      "totals": [
+       3,
+       3
+      ]
+     },
+     "268436558": {
+      "assignment": null,
+      "call": null,
+      "differing_steps": 0,
+      "slot": 1102,
+      "slot_state": null,
+      "totals": [
+       5,
+       5
+      ]
+     }
+    },
+    "same_history": true,
+    "same_sign": true,
+    "tags": [
+     "eq22bO1",
+     "eq22bRA1"
+    ]
+   }
+  ],
+  "within_variation": false
+ },
+ "observed": [
+  {
+   "calls": [
+    {
+     "assignment": 0,
+     "fleet": 268436558,
+     "next": {
+      "counter": 1,
+      "current": {
+       "flag": 0,
+       "number": 0,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 0,
+     "returned": 0,
+     "site": "0x2f08547",
+     "step": 1232
+    },
+    {
+     "assignment": 1,
+     "fleet": 268436558,
+     "next": {
+      "counter": 2,
+      "current": {
+       "flag": 0,
+       "number": 1,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 1,
+     "returned": 1,
+     "site": "0x2f08547",
+     "step": 1302
+    },
+    {
+     "assignment": 2,
+     "fleet": 268436558,
+     "next": {
+      "counter": 3,
+      "current": {
+       "flag": 0,
+       "number": 2,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 2,
+     "returned": 2,
+     "site": "0x2f08547",
+     "step": 1372
+    },
+    {
+     "assignment": 3,
+     "fleet": 268436558,
+     "next": {
+      "counter": 4,
+      "current": {
+       "flag": 0,
+       "number": 3,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 3,
+     "returned": 3,
+     "site": "0x2f08547",
+     "step": 1442
+    },
+    {
+     "assignment": 4,
+     "fleet": 268436558,
+     "next": {
+      "counter": 5,
+      "current": {
+       "flag": 0,
+       "number": 4,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 4,
+     "returned": 4,
+     "site": "0x2f08547",
+     "step": 1512
+    },
+    {
+     "assignment": 0,
+     "fleet": 117441763,
+     "next": {
+      "counter": 1,
+      "current": {
+       "flag": 0,
+       "number": 0,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 117441763
+     },
+     "ordinal": 5,
+     "returned": 0,
+     "site": "0x2f08547",
+     "step": 2512
+    },
+    {
+     "assignment": 1,
+     "fleet": 117441763,
+     "next": {
+      "counter": 2,
+      "current": {
+       "flag": 0,
+       "number": 1,
+       "type": 11534
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 117441763
+     },
+     "ordinal": 6,
+     "returned": 1,
+     "site": "0x1a8860a",
+     "step": 3148
+    },
+    {
+     "assignment": 2,
+     "fleet": 117441763,
+     "next": {
+      "counter": 3,
+      "current": {
+       "flag": 0,
+       "number": 2,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 117441763
+     },
+     "ordinal": 7,
+     "returned": 2,
+     "site": "0x2f08547",
+     "step": 3192
+    }
+   ],
+   "forecast": {
+    "archives": {
+     "2312.01.01": {
+      "117441763": [
+       [
+        2,
+        3
+       ]
+      ],
+      "268436558": [
+       [
+        2,
+        5
+       ],
+       [
+        4,
+        4
+       ]
+      ]
+     },
+     "autosave_2311.07.01": {
+      "67110115": [
+       [
+        2,
+        433
+       ]
+      ],
+      "268436558": [
+       [
+        2,
+        5
+       ],
+       [
+        4,
+        4
+       ]
+      ]
+     },
+     "autosave_2312.01.01": {
+      "117441763": [
+       [
+        2,
+        3
+       ]
+      ],
+      "268436558": [
+       [
+        2,
+        5
+       ],
+       [
+        4,
+        4
+       ]
+      ]
+     }
+    },
+    "assignments": {
+     "117441763": {
+      "adjacent": [],
+      "assigned_before_observation": [],
+      "before": 0,
+      "count": 3,
+      "enter": [
+       2512,
+       3148,
+       3192
+      ],
+      "from_zero": true,
+      "other": [],
+      "sentinel": []
+     },
+     "268436558": {
+      "adjacent": [],
+      "assigned_before_observation": [],
+      "before": 5,
+      "count": 5,
+      "enter": [
+       1232,
+       1302,
+       1372,
+       1442,
+       1512
+      ],
+      "from_zero": true,
+      "other": [],
+      "sentinel": []
+     }
+    },
+    "bad": [],
+    "checks": {
+     "counters": true,
+     "first_match": true,
+     "july_second_tick": true,
+     "known": true,
+     "positive_counts": true,
+     "recurrence": true,
+     "sign": true,
+     "winter_same": true,
+     "x_by_july": true,
+     "x_saved": true,
+     "y_after_july": true,
+     "y_saved": true
+    },
+    "july": {
+     "around": [
+      {
+       "count": 35848729,
+       "index": 1799,
+       "objects": [
+        {
+         "counter": 5,
+         "current": {
+          "flag": 0,
+          "number": 4,
+          "type": 13579
+         },
+         "present": true,
+         "queued": 0,
+         "slot": 268436558
+        },
+        {
+         "present": false,
+         "slot": 67110115
+        }
+       ]
+      },
+      {
+       "count": 35856466,
+       "index": 1800,
+       "objects": [
+        {
+         "counter": 5,
+         "current": {
+          "flag": 0,
+          "number": 4,
+          "type": 13579
+         },
+         "present": true,
+         "queued": 0,
+         "slot": 268436558
+        },
+        {
+         "present": false,
+         "slot": 67110115
+        }
+       ]
+      },
+      {
+       "count": 35864169,
+       "index": 1801,
+       "objects": [
+        {
+         "counter": 5,
+         "current": {
+          "flag": 0,
+          "number": 4,
+          "type": 13579
+         },
+         "present": true,
+         "queued": 0,
+         "slot": 268436558
+        },
+        {
+         "present": false,
+         "slot": 67110115
+        }
+       ]
+      }
+     ],
+     "index": 1800,
+     "random_count": 35856466,
+     "random_seed": 828326330,
+     "saved_at_sync": true,
+     "tick": 2,
+     "tick_count": 35856466
+    },
+    "kind": "L"
+   },
+   "normalized": "c64be509994cf3cfab90b741a8fd67eea5915349b35a3d21f0f7204a85da58c3",
+   "predicted_positive": true,
+   "tag": "eq22bO1"
+  },
+  {
+   "calls": [
+    {
+     "assignment": 0,
+     "fleet": 268436558,
+     "next": {
+      "counter": 1,
+      "current": {
+       "flag": 0,
+       "number": 0,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 0,
+     "returned": 0,
+     "site": "0x2f08547",
+     "step": 1232
+    },
+    {
+     "assignment": 1,
+     "fleet": 268436558,
+     "next": {
+      "counter": 2,
+      "current": {
+       "flag": 0,
+       "number": 1,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 1,
+     "returned": 1,
+     "site": "0x2f08547",
+     "step": 1302
+    },
+    {
+     "assignment": 2,
+     "fleet": 268436558,
+     "next": {
+      "counter": 3,
+      "current": {
+       "flag": 0,
+       "number": 2,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 2,
+     "returned": 2,
+     "site": "0x2f08547",
+     "step": 1372
+    },
+    {
+     "assignment": 3,
+     "fleet": 268436558,
+     "next": {
+      "counter": 4,
+      "current": {
+       "flag": 0,
+       "number": 3,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 3,
+     "returned": 3,
+     "site": "0x2f08547",
+     "step": 1442
+    },
+    {
+     "assignment": 4,
+     "fleet": 268436558,
+     "next": {
+      "counter": 5,
+      "current": {
+       "flag": 0,
+       "number": 4,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 268436558
+     },
+     "ordinal": 4,
+     "returned": 4,
+     "site": "0x2f08547",
+     "step": 1512
+    },
+    {
+     "assignment": 0,
+     "fleet": 117441763,
+     "next": {
+      "counter": 1,
+      "current": {
+       "flag": 0,
+       "number": 0,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 117441763
+     },
+     "ordinal": 5,
+     "returned": 0,
+     "site": "0x2f08547",
+     "step": 2512
+    },
+    {
+     "assignment": 1,
+     "fleet": 117441763,
+     "next": {
+      "counter": 2,
+      "current": {
+       "flag": 0,
+       "number": 1,
+       "type": 11534
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 117441763
+     },
+     "ordinal": 6,
+     "returned": 1,
+     "site": "0x1a8860a",
+     "step": 3148
+    },
+    {
+     "assignment": 2,
+     "fleet": 117441763,
+     "next": {
+      "counter": 3,
+      "current": {
+       "flag": 0,
+       "number": 2,
+       "type": 13579
+      },
+      "present": true,
+      "queued": 0,
+      "slot": 117441763
+     },
+     "ordinal": 7,
+     "returned": 2,
+     "site": "0x2f08547",
+     "step": 3192
+    }
+   ],
+   "forecast": {
+    "archives": {
+     "2312.01.01": {
+      "117441763": [
+       [
+        2,
+        3
+       ]
+      ],
+      "268436558": [
+       [
+        2,
+        5
+       ],
+       [
+        4,
+        4
+       ]
+      ]
+     },
+     "autosave_2311.07.01": {
+      "67110115": [
+       [
+        2,
+        433
+       ]
+      ],
+      "268436558": [
+       [
+        2,
+        5
+       ],
+       [
+        4,
+        4
+       ]
+      ]
+     },
+     "autosave_2312.01.01": {
+      "117441763": [
+       [
+        2,
+        3
+       ]
+      ],
+      "268436558": [
+       [
+        2,
+        5
+       ],
+       [
+        4,
+        4
+       ]
+      ]
+     }
+    },
+    "assignments": {
+     "117441763": {
+      "adjacent": [],
+      "assigned_before_observation": [],
+      "before": 0,
+      "count": 3,
+      "enter": [
+       2512,
+       3148,
+       3192
+      ],
+      "from_zero": true,
+      "other": [],
+      "sentinel": []
+     },
+     "268436558": {
+      "adjacent": [],
+      "assigned_before_observation": [],
+      "before": 5,
+      "count": 5,
+      "enter": [
+       1232,
+       1302,
+       1372,
+       1442,
+       1512
+      ],
+      "from_zero": true,
+      "other": [],
+      "sentinel": []
+     }
+    },
+    "bad": [],
+    "checks": {
+     "counters": true,
+     "first_match": true,
+     "july_second_tick": true,
+     "known": true,
+     "positive_counts": true,
+     "recurrence": true,
+     "sign": true,
+     "winter_same": true,
+     "x_by_july": true,
+     "x_saved": true,
+     "y_after_july": true,
+     "y_saved": true
+    },
+    "july": {
+     "around": [
+      {
+       "count": 35848729,
+       "index": 1799,
+       "objects": [
+        {
+         "counter": 5,
+         "current": {
+          "flag": 0,
+          "number": 4,
+          "type": 13579
+         },
+         "present": true,
+         "queued": 0,
+         "slot": 268436558
+        },
+        {
+         "present": false,
+         "slot": 67110115
+        }
+       ]
+      },
+      {
+       "count": 35856466,
+       "index": 1800,
+       "objects": [
+        {
+         "counter": 5,
+         "current": {
+          "flag": 0,
+          "number": 4,
+          "type": 13579
+         },
+         "present": true,
+         "queued": 0,
+         "slot": 268436558
+        },
+        {
+         "present": false,
+         "slot": 67110115
+        }
+       ]
+      },
+      {
+       "count": 35864169,
+       "index": 1801,
+       "objects": [
+        {
+         "counter": 5,
+         "current": {
+          "flag": 0,
+          "number": 4,
+          "type": 13579
+         },
+         "present": true,
+         "queued": 0,
+         "slot": 268436558
+        },
+        {
+         "present": false,
+         "slot": 67110115
+        }
+       ]
+      }
+     ],
+     "index": 1800,
+     "random_count": 35856466,
+     "random_seed": 828326330,
+     "saved_at_sync": true,
+     "tick": 2,
+     "tick_count": 35856466
+    },
+    "kind": "L"
+   },
+   "normalized": "c64be509994cf3cfab90b741a8fd67eea5915349b35a3d21f0f7204a85da58c3",
+   "predicted_positive": true,
+   "tag": "eq22bRA1"
+  }
+ ],
+ "order_names": {
+  "11534": "orbit_planet_order",
+  "13001": "return_fleet_order",
+  "13579": "merge_fleet_order"
+ },
+ "pairs": [
+  {
+   "calendar": {
+    "ai_changes": 0,
+    "first": null,
+    "global_changes": 0,
+    "ticks": 3598
+   },
+   "differences": [],
+   "objects": {
+    "117441763": {
+     "different": 0,
+     "first": null,
+     "first_both_gone": 0,
+     "first_present_equal": 2468,
+     "last": null
+    },
+    "268436558": {
+     "different": 0,
+     "first": null,
+     "first_both_gone": 0,
+     "first_present_equal": 1148,
+     "last": null
+    }
+   },
+   "same_calls": true,
+   "same_history": true,
+   "same_source": true,
+   "same_start": true,
+   "same_track": true,
+   "same_transition": true,
+   "tags": [
+    "O1",
+    "RA1"
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "actions": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+   "archives": {
+    "2311.01.01": [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 3,
+        "offset": 49136424,
+        "value": 410
+       }
+      ],
+      "handle": 67110115,
+      "slot": 1251
+     }
+    ],
+    "2312.01.01": [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49445331,
+        "value": 5
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49445977,
+        "value": 4
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49773102,
+        "value": 3
+       }
+      ],
+      "handle": 117441763,
+      "slot": 1251
+     }
+    ],
+    "autosave_2311.07.01": [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49691138,
+        "value": 5
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49691784,
+        "value": 4
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 3,
+        "offset": 50020148,
+        "value": 433
+       }
+      ],
+      "handle": 67110115,
+      "slot": 1251
+     }
+    ],
+    "autosave_2312.01.01": [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49445331,
+        "value": 5
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49445977,
+        "value": 4
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49773102,
+        "value": 3
+       }
+      ],
+      "handle": 117441763,
+      "slot": 1251
+     }
+    ]
+   },
+   "as_expected": true,
+   "automatic": {
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "bytes": 69315926,
+      "sha256": "143a85b9ddef7715c78087c4b7fc2256378ae8cfe1a48f71ab3bfa211a8f3338"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "bytes": 68147101,
+      "sha256": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+     }
+    }
+   },
+   "calls": [
+    {
+     "after": 31370777,
+     "count": 31370777,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 0,
+      "type": 13579
+     },
+     "ordinal": 0,
+     "previous": 0,
+     "queued": 0,
+     "returned": 0,
+     "step": 1232,
+     "value": 1
+    },
+    {
+     "after": 31922646,
+     "count": 31922646,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 1,
+      "type": 13579
+     },
+     "ordinal": 1,
+     "previous": 1,
+     "queued": 0,
+     "returned": 1,
+     "step": 1302,
+     "value": 2
+    },
+    {
+     "after": 32472903,
+     "count": 32472903,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 2,
+      "type": 13579
+     },
+     "ordinal": 2,
+     "previous": 2,
+     "queued": 0,
+     "returned": 2,
+     "step": 1372,
+     "value": 3
+    },
+    {
+     "after": 33024252,
+     "count": 33024252,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 3,
+      "type": 13579
+     },
+     "ordinal": 3,
+     "previous": 3,
+     "queued": 0,
+     "returned": 3,
+     "step": 1442,
+     "value": 4
+    },
+    {
+     "after": 33579862,
+     "count": 33579862,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 4,
+      "type": 13579
+     },
+     "ordinal": 4,
+     "previous": 4,
+     "queued": 0,
+     "returned": 4,
+     "step": 1512,
+     "value": 5
+    },
+    {
+     "after": 41560663,
+     "count": 41560663,
+     "depth": 0,
+     "fleet": 117441763,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 0,
+      "type": 13579
+     },
+     "ordinal": 5,
+     "previous": 0,
+     "queued": 0,
+     "returned": 0,
+     "step": 2512,
+     "value": 1
+    },
+    {
+     "after": 46650971,
+     "count": 46650971,
+     "depth": 0,
+     "fleet": 117441763,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 1,
+      "type": 11534
+     },
+     "ordinal": 6,
+     "previous": 1,
+     "queued": 0,
+     "returned": 1,
+     "step": 3148,
+     "value": 2
+    },
+    {
+     "after": 47050533,
+     "count": 47050533,
+     "depth": 0,
+     "fleet": 117441763,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 2,
+      "type": 13579
+     },
+     "ordinal": 7,
+     "previous": 2,
+     "queued": 0,
+     "returned": 2,
+     "step": 3192,
+     "value": 3
+    }
+   ],
+   "controller_rows": 250762,
+   "decisions": "5d7ee992159a47712e7c329d307c5a6bd55b6d910aaed675b009cc622c8b76b0",
+   "effects": "00c003e931a777485f4a59b1118ca6bf3f90c7f9154a5ace78c80113daa3f254",
+   "end": {
+    "ai_count": 68,
+    "ai_sha256": "c431270b520e2af2ea441952d40db3aac98797e9b02d908e49cfade812d8b3e0",
+    "archive": {
+     "gamestate": {
+      "bytes": 68147101,
+      "sha256": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+     }
+    },
+    "count": 50475419,
+    "date": "2312.01.01",
+    "paused_sha256": "0c1ec23a408ab1fcdef18f0fc4d648a4f63041278720413efb8b02237ccb9939"
+   },
+   "errors": "fa7829260af7dcf51705a3b002a67f4a8ff49a9a30c6527a17d86dc92dddc3d7",
+   "game_log": "5a9df64bd5a0f5f4d94eaac5056302369c6b2009a87dc5b6a6c505d514700896",
+   "identity": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "initial": [
+    {
+     "present": false,
+     "slot": null
+    },
+    {
+     "present": false,
+     "slot": 67110115
+    }
+   ],
+   "joint": "ee8269b4f7dab23cee235c0650aa3462ea409a573d332d4c6d8e86415dc20ab4",
+   "kept": {
+    "117441763": {
+     "allocations": 3,
+     "changes": [
+      {
+       "index": 0,
+       "present": false,
+       "slot": 67110115
+      },
+      {
+       "index": 1918,
+       "present": false,
+       "slot": null
+      },
+      {
+       "index": 1928,
+       "present": false,
+       "slot": 83887331
+      },
+      {
+       "index": 2038,
+       "present": false,
+       "slot": null
+      },
+      {
+       "index": 2048,
+       "present": false,
+       "slot": 100664547
+      },
+      {
+       "index": 2428,
+       "present": false,
+       "slot": null
+      },
+      {
+       "counter": 0,
+       "current": {
+        "flag": 0,
+        "number": 4294967295,
+        "type": 0
+       },
+       "index": 2468,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 1,
+       "current": {
+        "flag": 0,
+        "number": 0,
+        "type": 13579
+       },
+       "index": 2512,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 1,
+       "current": {
+        "flag": 0,
+        "number": 4294967295,
+        "type": 0
+       },
+       "index": 2632,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 2,
+       "current": {
+        "flag": 0,
+        "number": 1,
+        "type": 11534
+       },
+       "index": 3148,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 3,
+       "current": {
+        "flag": 0,
+        "number": 2,
+        "type": 13579
+       },
+       "index": 3192,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 3,
+       "current": {
+        "flag": 0,
+        "number": 4294967295,
+        "type": 0
+       },
+       "index": 3332,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      }
+     ],
+     "first": 2468,
+     "last": 3597,
+     "observations": 1130,
+     "other_results": 0,
+     "projection": {
+      "bracketed": 1129,
+      "linked": 3,
+      "mismatches": [],
+      "predictions": "aed8a1531dd273d6b5fcd38fd0fd80233519f3576cf8d4c938fda81e24a9d04f",
+      "stationary": 1126,
+      "unpaired": [
+       {
+        "calls": 0,
+        "index": 2467,
+        "next": true,
+        "present": false
+       },
+       {
+        "calls": 0,
+        "index": 3597,
+        "next": null,
+        "present": true
+       }
+      ]
+     },
+     "sentinel_returns": 0
+    },
+    "268436558": {
+     "allocations": 5,
+     "changes": [
+      {
+       "index": 0,
+       "present": false,
+       "slot": null
+      },
+      {
+       "index": 932,
+       "present": false,
+       "slot": 251659342
+      },
+      {
+       "index": 1128,
+       "present": false,
+       "slot": null
+      },
+      {
+       "counter": 0,
+       "current": {
+        "flag": 0,
+        "number": 4294967295,
+        "type": 0
+       },
+       "index": 1148,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 1,
+       "current": {
+        "flag": 0,
+        "number": 0,
+        "type": 13579
+       },
+       "index": 1232,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 2,
+       "current": {
+        "flag": 0,
+        "number": 1,
+        "type": 13579
+       },
+       "index": 1302,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 3,
+       "current": {
+        "flag": 0,
+        "number": 2,
+        "type": 13579
+       },
+       "index": 1372,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 4,
+       "current": {
+        "flag": 0,
+        "number": 3,
+        "type": 13579
+       },
+       "index": 1442,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 5,
+       "current": {
+        "flag": 0,
+        "number": 4,
+        "type": 13579
+       },
+       "index": 1512,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      }
+     ],
+     "first": 1148,
+     "last": 3597,
+     "observations": 2450,
+     "other_results": 0,
+     "projection": {
+      "bracketed": 2449,
+      "linked": 5,
+      "mismatches": [],
+      "predictions": "cd8e915367a0b1c114994755f1d2b4a0762304e9afb46d7497cfe31a227e79e8",
+      "stationary": 2444,
+      "unpaired": [
+       {
+        "calls": 0,
+        "index": 1147,
+        "next": true,
+        "present": false
+       },
+       {
+        "calls": 0,
+        "index": 3597,
+        "next": null,
+        "present": true
+       }
+      ]
+     },
+     "sentinel_returns": 0
+    }
+   },
+   "loaded": "b88fbe67d446757cb211cfefd7fb726af1d9e9c20d28d8c9ef84b4d7d8b117c3",
+   "sign": true,
+   "source": "S",
+   "tag": "eq22bO1",
+   "ticks": 3598,
+   "track": "a8bdf47d68793fe864b387e9f79d4334215a7d8a20e5e4fbe305835501952470",
+   "transition": null
+  },
+  {
+   "actions": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+   "archives": {
+    "2311.01.01": [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 3,
+        "offset": 49136424,
+        "value": 410
+       }
+      ],
+      "handle": 67110115,
+      "slot": 1251
+     }
+    ],
+    "2312.01.01": [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49445331,
+        "value": 5
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49445977,
+        "value": 4
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49773102,
+        "value": 3
+       }
+      ],
+      "handle": 117441763,
+      "slot": 1251
+     }
+    ],
+    "autosave_2311.07.01": [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49691138,
+        "value": 5
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49691784,
+        "value": 4
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 3,
+        "offset": 50020148,
+        "value": 433
+       }
+      ],
+      "handle": 67110115,
+      "slot": 1251
+     }
+    ],
+    "autosave_2312.01.01": [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49445331,
+        "value": 5
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49445977,
+        "value": 4
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49773102,
+        "value": 3
+       }
+      ],
+      "handle": 117441763,
+      "slot": 1251
+     }
+    ]
+   },
+   "as_expected": true,
+   "automatic": {
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "bytes": 69315926,
+      "sha256": "143a85b9ddef7715c78087c4b7fc2256378ae8cfe1a48f71ab3bfa211a8f3338"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "bytes": 68147101,
+      "sha256": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+     }
+    }
+   },
+   "calls": [
+    {
+     "after": 31370777,
+     "count": 31370777,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 0,
+      "type": 13579
+     },
+     "ordinal": 0,
+     "previous": 0,
+     "queued": 0,
+     "returned": 0,
+     "step": 1232,
+     "value": 1
+    },
+    {
+     "after": 31922646,
+     "count": 31922646,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 1,
+      "type": 13579
+     },
+     "ordinal": 1,
+     "previous": 1,
+     "queued": 0,
+     "returned": 1,
+     "step": 1302,
+     "value": 2
+    },
+    {
+     "after": 32472903,
+     "count": 32472903,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 2,
+      "type": 13579
+     },
+     "ordinal": 2,
+     "previous": 2,
+     "queued": 0,
+     "returned": 2,
+     "step": 1372,
+     "value": 3
+    },
+    {
+     "after": 33024252,
+     "count": 33024252,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 3,
+      "type": 13579
+     },
+     "ordinal": 3,
+     "previous": 3,
+     "queued": 0,
+     "returned": 3,
+     "step": 1442,
+     "value": 4
+    },
+    {
+     "after": 33579862,
+     "count": 33579862,
+     "depth": 0,
+     "fleet": 268436558,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 4,
+      "type": 13579
+     },
+     "ordinal": 4,
+     "previous": 4,
+     "queued": 0,
+     "returned": 4,
+     "step": 1512,
+     "value": 5
+    },
+    {
+     "after": 41560663,
+     "count": 41560663,
+     "depth": 0,
+     "fleet": 117441763,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 0,
+      "type": 13579
+     },
+     "ordinal": 5,
+     "previous": 0,
+     "queued": 0,
+     "returned": 0,
+     "step": 2512,
+     "value": 1
+    },
+    {
+     "after": 46650971,
+     "count": 46650971,
+     "depth": 0,
+     "fleet": 117441763,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 1,
+      "type": 11534
+     },
+     "ordinal": 6,
+     "previous": 1,
+     "queued": 0,
+     "returned": 1,
+     "step": 3148,
+     "value": 2
+    },
+    {
+     "after": 47050533,
+     "count": 47050533,
+     "depth": 0,
+     "fleet": 117441763,
+     "initial": 4294967295,
+     "order": {
+      "flag": 0,
+      "number": 2,
+      "type": 13579
+     },
+     "ordinal": 7,
+     "previous": 2,
+     "queued": 0,
+     "returned": 2,
+     "step": 3192,
+     "value": 3
+    }
+   ],
+   "controller_rows": 250762,
+   "decisions": "5d7ee992159a47712e7c329d307c5a6bd55b6d910aaed675b009cc622c8b76b0",
+   "effects": "00c003e931a777485f4a59b1118ca6bf3f90c7f9154a5ace78c80113daa3f254",
+   "end": {
+    "ai_count": 68,
+    "ai_sha256": "c431270b520e2af2ea441952d40db3aac98797e9b02d908e49cfade812d8b3e0",
+    "archive": {
+     "gamestate": {
+      "bytes": 68147101,
+      "sha256": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+     }
+    },
+    "count": 50475419,
+    "date": "2312.01.01",
+    "paused_sha256": "0c1ec23a408ab1fcdef18f0fc4d648a4f63041278720413efb8b02237ccb9939"
+   },
+   "errors": "fa7829260af7dcf51705a3b002a67f4a8ff49a9a30c6527a17d86dc92dddc3d7",
+   "game_log": "5a9df64bd5a0f5f4d94eaac5056302369c6b2009a87dc5b6a6c505d514700896",
+   "identity": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc",
+   "initial": [
+    {
+     "present": false,
+     "slot": null
+    },
+    {
+     "present": false,
+     "slot": 67110115
+    }
+   ],
+   "joint": "ee8269b4f7dab23cee235c0650aa3462ea409a573d332d4c6d8e86415dc20ab4",
+   "kept": {
+    "117441763": {
+     "allocations": 3,
+     "changes": [
+      {
+       "index": 0,
+       "present": false,
+       "slot": 67110115
+      },
+      {
+       "index": 1918,
+       "present": false,
+       "slot": null
+      },
+      {
+       "index": 1928,
+       "present": false,
+       "slot": 83887331
+      },
+      {
+       "index": 2038,
+       "present": false,
+       "slot": null
+      },
+      {
+       "index": 2048,
+       "present": false,
+       "slot": 100664547
+      },
+      {
+       "index": 2428,
+       "present": false,
+       "slot": null
+      },
+      {
+       "counter": 0,
+       "current": {
+        "flag": 0,
+        "number": 4294967295,
+        "type": 0
+       },
+       "index": 2468,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 1,
+       "current": {
+        "flag": 0,
+        "number": 0,
+        "type": 13579
+       },
+       "index": 2512,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 1,
+       "current": {
+        "flag": 0,
+        "number": 4294967295,
+        "type": 0
+       },
+       "index": 2632,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 2,
+       "current": {
+        "flag": 0,
+        "number": 1,
+        "type": 11534
+       },
+       "index": 3148,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 3,
+       "current": {
+        "flag": 0,
+        "number": 2,
+        "type": 13579
+       },
+       "index": 3192,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      },
+      {
+       "counter": 3,
+       "current": {
+        "flag": 0,
+        "number": 4294967295,
+        "type": 0
+       },
+       "index": 3332,
+       "present": true,
+       "queued": 0,
+       "slot": 117441763
+      }
+     ],
+     "first": 2468,
+     "last": 3597,
+     "observations": 1130,
+     "other_results": 0,
+     "projection": {
+      "bracketed": 1129,
+      "linked": 3,
+      "mismatches": [],
+      "predictions": "aed8a1531dd273d6b5fcd38fd0fd80233519f3576cf8d4c938fda81e24a9d04f",
+      "stationary": 1126,
+      "unpaired": [
+       {
+        "calls": 0,
+        "index": 2467,
+        "next": true,
+        "present": false
+       },
+       {
+        "calls": 0,
+        "index": 3597,
+        "next": null,
+        "present": true
+       }
+      ]
+     },
+     "sentinel_returns": 0
+    },
+    "268436558": {
+     "allocations": 5,
+     "changes": [
+      {
+       "index": 0,
+       "present": false,
+       "slot": null
+      },
+      {
+       "index": 932,
+       "present": false,
+       "slot": 251659342
+      },
+      {
+       "index": 1128,
+       "present": false,
+       "slot": null
+      },
+      {
+       "counter": 0,
+       "current": {
+        "flag": 0,
+        "number": 4294967295,
+        "type": 0
+       },
+       "index": 1148,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 1,
+       "current": {
+        "flag": 0,
+        "number": 0,
+        "type": 13579
+       },
+       "index": 1232,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 2,
+       "current": {
+        "flag": 0,
+        "number": 1,
+        "type": 13579
+       },
+       "index": 1302,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 3,
+       "current": {
+        "flag": 0,
+        "number": 2,
+        "type": 13579
+       },
+       "index": 1372,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 4,
+       "current": {
+        "flag": 0,
+        "number": 3,
+        "type": 13579
+       },
+       "index": 1442,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      },
+      {
+       "counter": 5,
+       "current": {
+        "flag": 0,
+        "number": 4,
+        "type": 13579
+       },
+       "index": 1512,
+       "present": true,
+       "queued": 0,
+       "slot": 268436558
+      }
+     ],
+     "first": 1148,
+     "last": 3597,
+     "observations": 2450,
+     "other_results": 0,
+     "projection": {
+      "bracketed": 2449,
+      "linked": 5,
+      "mismatches": [],
+      "predictions": "cd8e915367a0b1c114994755f1d2b4a0762304e9afb46d7497cfe31a227e79e8",
+      "stationary": 2444,
+      "unpaired": [
+       {
+        "calls": 0,
+        "index": 1147,
+        "next": true,
+        "present": false
+       },
+       {
+        "calls": 0,
+        "index": 3597,
+        "next": null,
+        "present": true
+       }
+      ]
+     },
+     "sentinel_returns": 0
+    }
+   },
+   "loaded": "b88fbe67d446757cb211cfefd7fb726af1d9e9c20d28d8c9ef84b4d7d8b117c3",
+   "sign": true,
+   "source": "S",
+   "tag": "eq22bRA1",
+   "ticks": 3598,
+   "track": "a8bdf47d68793fe864b387e9f79d4334215a7d8a20e5e4fbe305835501952470",
+   "transition": null
+  }
+ ],
+ "same_call_records": true,
+ "settings": {
+  "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+  "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+  "settings.txt": "22b37f22e13eca73ec96346c2f419e733f7ca6a516732bb208be3e17fa33d3c1"
+ },
+ "sites": {
+  "0x1a8860a": {
+   "digest": "30c01387174417e36cd4cf7b12bb89c9b60a8312ce31c9e2632fef610f1aa05f",
+   "entry": "0x1a88605",
+   "equal_two": "return_rax",
+   "kind": "direct",
+   "next": "cmp_rbp_1070",
+   "other": "load_rax_r14",
+   "position": "0x1a8860a"
+  },
+  "0x2f08547": {
+   "digest": "d7b7ba35de708a360dd98cc567d82c9918ae5b67e749a7e7ec5b7f2668119884",
+   "entry": "0x2f08544",
+   "kind": "indirect",
+   "next": "load_rax_r14_a00",
+   "position": "0x2f08547",
+   "slot": 80
+  }
+ }
+}

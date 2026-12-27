@@ -1,0 +1,109 @@
+{
+ "active": {
+  "visibility": "0x5910060"
+ },
+ "candidate": "f93568d019fd72d1694921781f17d0e37d848c15652e14a5bc633329209811e6",
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "recursive_ui": 16,
+ "rejected_static_and_dynamic": {
+  "cross_page": "0x5910076",
+  "ignore_slot": "0x5910096",
+  "reread_object": "0x59100c0",
+  "stale_flags": "0x59100a9",
+  "wrong_byte": "0x59100ae",
+  "wrong_continuation": "0x591009b",
+  "wrong_stack_word": "0x59100a3"
+ },
+ "stable_cases": 284,
+ "state": {
+  "and_child": {
+   "probe": "0x2d83ec0",
+   "registers": {},
+   "residue_bytes": 0,
+   "stack_writes": [
+    25,
+    25
+   ],
+   "vptr_reads": [
+    4,
+    4
+   ]
+  },
+  "or_head": {
+   "probe": "0x2d83ec0",
+   "registers": {},
+   "residue_bytes": 0,
+   "stack_writes": [
+    22,
+    22
+   ],
+   "vptr_reads": [
+    4,
+    4
+   ]
+  },
+  "or_next": {
+   "probe": "0x2d83ec0",
+   "registers": {},
+   "residue_bytes": 0,
+   "stack_writes": [
+    44,
+    44
+   ],
+   "vptr_reads": [
+    4,
+    4
+   ]
+  },
+  "validate": {
+   "probe": "0x2d83ec0",
+   "registers": {},
+   "residue_bytes": 0,
+   "stack_writes": [
+    16,
+    16
+   ],
+   "vptr_reads": [
+    3,
+    3
+   ]
+  },
+  "visibility": {
+   "probe": "0x3613747",
+   "registers": {},
+   "residue_bytes": 0,
+   "stack_writes": [
+    14,
+    14
+   ],
+   "vptr_reads": [
+    1,
+    1
+   ]
+  }
+ },
+ "structure": {
+  "bodies": 85,
+  "call_sites": 40,
+  "graphical_classes": 22,
+  "ordinary_getters": 21,
+  "rtti": 17531,
+  "triggers": 122,
+  "visibility": "exact"
+ },
+ "ui_edges": {
+  "getter_bytes": 256,
+  "prefixes": 187,
+  "unmapped_receiver": {
+   "eflags": [
+    "0x206",
+    "0x293"
+   ],
+   "rip": [
+    "0x55bc0da1373e",
+    "0x55bc0fd10085"
+   ]
+  }
+ },
+ "witnesses": {}
+}

@@ -1,0 +1,600 @@
+{
+ "annual": [
+  {
+   "archive": false,
+   "controllers": true,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  },
+  {
+   "archive": false,
+   "controllers": false,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  },
+  {
+   "archive": false,
+   "controllers": false,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  },
+  {
+   "archive": false,
+   "controllers": false,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  },
+  {
+   "archive": false,
+   "controllers": true,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  },
+  {
+   "archive": false,
+   "controllers": false,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  },
+  {
+   "archive": false,
+   "controllers": false,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  },
+  {
+   "archive": false,
+   "controllers": true,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  },
+  {
+   "archive": false,
+   "controllers": true,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  },
+  {
+   "archive": false,
+   "controllers": true,
+   "date": true,
+   "global_count": false,
+   "paused": false
+  }
+ ],
+ "content": {
+  "disabled": [],
+  "enabled": [
+   "Plantoids Species Pack",
+   "Leviathans Story Pack",
+   "Horizon Signal",
+   "Anniversary Portraits",
+   "Apocalypse",
+   "Distant Stars Story Pack",
+   "Megacorp",
+   "Ancient Relics Story Pack",
+   "Lithoids Species Pack",
+   "Federations",
+   "Necroids Species Pack",
+   "Nemesis",
+   "Aquatics Species Pack",
+   "Overlord",
+   "Toxoids Species Pack",
+   "First Contact Story Pack",
+   "Galactic Paragons",
+   "Astral Planes",
+   "The Machine Age",
+   "Cosmic Storms",
+   "Grand Archive",
+   "Rick The Cube Species Portrait",
+   "BioGenesis",
+   "Shadows of the Shroud",
+   "Infernals Species Pack",
+   "Stargazer Species Portrait",
+   "Nomads",
+   "Willpower",
+   "Vipra the Vapor Species Portrait"
+  ],
+  "unknown": [
+   "Arachnoid Portrait Pack",
+   "Utopia",
+   "Synthetic Dawn Story Pack",
+   "Humanoids Species Pack"
+  ]
+ },
+ "different": [
+  "checkpoints",
+  "retained_autosaves",
+  "inputs",
+  "decisions_sha256",
+  "effects_sha256",
+  "errors_sha256",
+  "game_log"
+ ],
+ "runs": [
+  {
+   "checkpoints": [
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 67280529,
+       "sha256": "682e4e6822faa59b3bdd8a46cafdc50a079f592bf7d39f383f08fdbeaf048eca"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      }
+     },
+     "controllers": 68,
+     "date": "2311.03.25",
+     "global_count": 670583281,
+     "paused": "691f52ea67ea4057c6782a9340d3d1ba80d7564127953d883eb0b9620589f5dc"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 68575043,
+       "sha256": "26a06d98f7211034acf055ef0bf137f94510083c19f678105511f6ccc5a9015f"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+      }
+     },
+     "controllers": 67,
+     "date": "2312.03.25",
+     "global_count": 699292642,
+     "paused": "ad1a1c0834a5b32775f289f8c0fd01e5dfa9191c28c8f1171e120c3550beef96"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 69369869,
+       "sha256": "35f34bbe04a2e3d2fcfcad890c6d58b23176bee643f96922cd39373ce88066ac"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "f2660296438d0c1a938a73e41ffce52e0d8d6715dd894431b5e5ff100557bfa2"
+      }
+     },
+     "controllers": 68,
+     "date": "2313.03.25",
+     "global_count": 728167337,
+     "paused": "3de8c7fba2496f2a189c836097f54df071f1f968a1fea4b6c86f461feb285e91"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 70101732,
+       "sha256": "02697bf6d5fa447fa7e7f9fe4c00bf87fcfffdf394c90dd10ed923f86ef0a1d8"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "8f8e23c4cbebb65e9bec7436c6a16239182e67eb2dee0b87c77f1c66eb280c48"
+      }
+     },
+     "controllers": 68,
+     "date": "2314.03.25",
+     "global_count": 757190059,
+     "paused": "6630ca727599949f6472a1e77d9f1cc16e7330d76cd3e6ac4c2ca52fe639ec42"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 70058687,
+       "sha256": "7dac181efe7b919fccee85672dd015629f447804faca8b1299f0584566cf8876"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "c2c564a57724e56c3e5d0c0486774d5c05cf37eeb6e63182c3d827d660f1694f"
+      }
+     },
+     "controllers": 67,
+     "date": "2315.03.25",
+     "global_count": 786552791,
+     "paused": "c5b886916620f164faeb25fce3885290d27f6795dc52820fc177467f8a9988f7"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 70628622,
+       "sha256": "708b08f32184de50c81e8d89d89d0c5a663099e5217da9bf6030a11b711c12ec"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "80cc5a095f9243b75333e31f7c4886e86c3272ce0a16d257c638f378076f7dec"
+      }
+     },
+     "controllers": 67,
+     "date": "2316.03.25",
+     "global_count": 816319307,
+     "paused": "812309c2b5fa73d94d85758ac58ca43a2c5aa15f3ef607ac5f3cde3eb82953db"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 71035746,
+       "sha256": "ecbe06a363fe4299d9473970ccfdd930ae50f2aa28341471286c2a237149c28d"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "7c1c54802d847cb593377f4c354541d72af70b6cc84886fac457f14eef09824a"
+      }
+     },
+     "controllers": 67,
+     "date": "2317.03.25",
+     "global_count": 846332386,
+     "paused": "4857547b6638ccc37871a5bf8c3cfb296e146b981beba04b5b5364d1e31282fc"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 70160800,
+       "sha256": "eef3121c7ff6464ce16efa91f582e337a9c916fdd642b2c7099f84422e39cd9f"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "442b06ebc31e0437b5e42bf03150c36f2150c0c7624c89422854e63fad25bac0"
+      }
+     },
+     "controllers": 66,
+     "date": "2318.03.25",
+     "global_count": 876868967,
+     "paused": "8758149b029901e05c70c529fcbf9fb809bb8e0255367da3dac3a502dc40be78"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 70677832,
+       "sha256": "4888cea8ed1808f2fef1dba10a593c1cf715cf8cc51c291e8c8af161cc003032"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "5c3f6539f6dfce4b197a066cf6a95c10e23e24c60cfc0b83e5dd7f1d4dd12205"
+      }
+     },
+     "controllers": 66,
+     "date": "2319.03.25",
+     "global_count": 908051844,
+     "paused": "c090cfc45c93bef4ba1286ab93718c45385a89f5fc7a3030477168c8aa323815"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 71323847,
+       "sha256": "b58ed50743fb81d17d4dc5024f4d290cc925b790af65754b864f1ac863bf0afa"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+      }
+     },
+     "controllers": 67,
+     "date": "2320.03.25",
+     "global_count": 938867330,
+     "paused": "1945982f83cae253e666065764ae060454e718aebe4866173921d504cd6ef388"
+    }
+   ],
+   "decisions_sha256": "985270320932e82eb84d5a7baa71525c2429e7805f549e93aa989b5714f05a01",
+   "effects_sha256": "f64cc9253ddfb4530c5a38dcd1eaa30fc287919e167febe70d627d4aac27f00a",
+   "errors_sha256": "40869de146f0a93298986663933e93eb368b013644b548db9ec35b6b33f4bf2d",
+   "game_log": "0d204852ba40dd66e8cbd1eae3029feedd9c23de2ebf5ea5f1d780fc7ce64bbb",
+   "input_count": 10,
+   "inputs": "5f6fbcc0c2653e54b983f1b91b033463ace0636f11cba06adda45ed691609a3d",
+   "product": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "retained_autosaves": {
+    "autosave_2318.01.01": {
+     "gamestate": {
+      "bytes": 70266909,
+      "sha256": "48c581fdf7e3af5afb1b8786d73cbbadb069d603e4baefc0babb16b26c69d7f3"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "31027d76380bac26b84478a72b3e6bf1ec8026e4a69bcca4f76696e2af1cbbc3"
+     }
+    },
+    "autosave_2318.07.01": {
+     "gamestate": {
+      "bytes": 71018689,
+      "sha256": "8c0602312abd6106b2e926b8b54f85d93538fbfbfd138c5c5f2859504abb1bc6"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "014d3800a9fd6d1f44747cdb9e3de066e2c16e5201a03cb8dd35b64339073c33"
+     }
+    },
+    "autosave_2319.01.01": {
+     "gamestate": {
+      "bytes": 70933981,
+      "sha256": "a779060467e7c29adddf14f0a8c63ceb1f121a6e21bcf4b9c2f6ee24173f8d28"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "caa15ad8b36a2cbb007b0fdc4b4fbbf0d3eabad83fbdb0438d81cbc8cc1d478e"
+     }
+    },
+    "autosave_2319.07.01": {
+     "gamestate": {
+      "bytes": 71667070,
+      "sha256": "824ec2e0d4a08270b3c05b5c45ed23709c0bf9df9b9ea5ad8348935d7f20403b"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "3190b143ca669ed0e671906a1bd3dd0835c3bb3349af48f9f8761ce462bfc1a2"
+     }
+    },
+    "autosave_2320.01.01": {
+     "gamestate": {
+      "bytes": 71440805,
+      "sha256": "dc173eaa6ddc84b3e44526f0f85f23c37de59c15c79981f5110b236ff7072cb6"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "2821aadcd001e4e7024dbf320af3f082663a5d782cce9f9fb03c5279223666aa"
+     }
+    }
+   },
+   "seconds": [
+    60.305,
+    62.872,
+    63.846,
+    81.502,
+    64.765,
+    66.312,
+    79.067,
+    67.251,
+    63.847,
+    64.222
+   ],
+   "tag": "eq11dA"
+  },
+  {
+   "checkpoints": [
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 67178453,
+       "sha256": "6bcdfe97c5c10ae89974b72a319e9ce970716e2440a8aec945b7bddf48fc240c"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      }
+     },
+     "controllers": 68,
+     "date": "2311.03.25",
+     "global_count": 670621789,
+     "paused": "780730dee482bd01050c078381fdf597ab3517d505e42e6ab5e23b2579fe10b4"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 67523143,
+       "sha256": "e7615ec32d470c8dd3dda94d34e1f92b6a37c5dd6ee2ccc352e7371d78776d4d"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "1dc9c4eed3b57fd7332bcae4b497fe18b6ac38bb029c6ff0098c470ac1032e75"
+      }
+     },
+     "controllers": 66,
+     "date": "2312.03.25",
+     "global_count": 698688496,
+     "paused": "e13354c9b4d996189c5050ccae10693c5c9c52125eda50e5f47c2b319852d1d3"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 68167545,
+       "sha256": "40e1c533c74c7fac5a8e99b2126dace704ed1b1d0c3ed5162136c58ea355afd9"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "f2660296438d0c1a938a73e41ffce52e0d8d6715dd894431b5e5ff100557bfa2"
+      }
+     },
+     "controllers": 66,
+     "date": "2313.03.25",
+     "global_count": 727143606,
+     "paused": "2010f463d81177249222ee9a5dfa116c9eab4e8d7ead709ab46828b174e7e3f0"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 68861009,
+       "sha256": "9afe3479a521e03287eae27bbde2aaab5af3e00ebac0ac3896cf1990f6d1d409"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "8f8e23c4cbebb65e9bec7436c6a16239182e67eb2dee0b87c77f1c66eb280c48"
+      }
+     },
+     "controllers": 66,
+     "date": "2314.03.25",
+     "global_count": 755947725,
+     "paused": "2260ab927702974e8f3822f6c712d886e9b2c8ddc185c94e1cf5018ee17dcc70"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 69584737,
+       "sha256": "ff4ed30c616fe127aa65e127754fd2d163af5c5d17c7f13081dcd8c6bad59629"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "c2c564a57724e56c3e5d0c0486774d5c05cf37eeb6e63182c3d827d660f1694f"
+      }
+     },
+     "controllers": 67,
+     "date": "2315.03.25",
+     "global_count": 784979105,
+     "paused": "94d198db187785888953eab36275c5258d6890e84ec834a5d866a2d9f75486ff"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 68831963,
+       "sha256": "1138aaa7a9f04e0c08f58a5d0e36d66090820e0dc4bf45d89e3d0ff3e7192f74"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "80cc5a095f9243b75333e31f7c4886e86c3272ce0a16d257c638f378076f7dec"
+      }
+     },
+     "controllers": 66,
+     "date": "2316.03.25",
+     "global_count": 814259889,
+     "paused": "44b8819c56802c5613bfaeca7651ebfc6abfe151fa6954b6356a2172986912ce"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 68673066,
+       "sha256": "3ef322e6a19b2dc5bf2a1e93d654c12c582d41ee99485bfcb80315b62aa8a767"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "7c1c54802d847cb593377f4c354541d72af70b6cc84886fac457f14eef09824a"
+      }
+     },
+     "controllers": 66,
+     "date": "2317.03.25",
+     "global_count": 843831087,
+     "paused": "d407c17612697552b5532f163c31d80d943bb3905de558daa6b8e50f946e3b2f"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 69313899,
+       "sha256": "c0638a570a4c1f3a55028a8246ac123234b0311250c376e080f48b8ebc469272"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "442b06ebc31e0437b5e42bf03150c36f2150c0c7624c89422854e63fad25bac0"
+      }
+     },
+     "controllers": 66,
+     "date": "2318.03.25",
+     "global_count": 873713791,
+     "paused": "5f033c51872e8097b885a046f7586149d37ff51e308446f994d3f92f807caea9"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 69869719,
+       "sha256": "749a06338f25f7d17fdfb9947ebfd8326e5a25912705e65408092ff3abd21fa1"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "5c3f6539f6dfce4b197a066cf6a95c10e23e24c60cfc0b83e5dd7f1d4dd12205"
+      }
+     },
+     "controllers": 66,
+     "date": "2319.03.25",
+     "global_count": 903863611,
+     "paused": "4c148fed71a6257c9eac2bbfb44752a56336a25eaa10c0a046babc9867de6dc4"
+    },
+    {
+     "archive": {
+      "gamestate": {
+       "bytes": 70224702,
+       "sha256": "85dfa18e72192c0f751da01b6b8fb9f501c715d6854578beca7be2fc1a411b7c"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+      }
+     },
+     "controllers": 67,
+     "date": "2320.03.25",
+     "global_count": 934436154,
+     "paused": "bdf0efd3532379dc59e39676fe2cb5f4bb4ba768bcc71d54a64b7e91968594a4"
+    }
+   ],
+   "decisions_sha256": "9b461115ab48985026903a1a4bb3a3c13c3cf621a42be8cda634f8a4a96cdc6b",
+   "effects_sha256": "3d1b9a9aeefe8cad6c8943f0dc1838e5a5d3f58c8f718022665ae387477fd870",
+   "errors_sha256": "7dc40bde8dc6a790ca8880774da711321ca2562b0439605797e67a5bc3b2aa6a",
+   "game_log": "c310628346e7b1c42b53895cc17ccefc816ea1e1296592b4d3580b397b8facf8",
+   "input_count": 5,
+   "inputs": "624b2d25f6a2572916b9fc8ae5f57a37979edaeb971eb0d89c4c34d644a40d81",
+   "product": "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5",
+   "retained_autosaves": {
+    "autosave_2318.01.01": {
+     "gamestate": {
+      "bytes": 69429127,
+      "sha256": "1b77280b7afc24ff4109bedfad56a60c886978655063b0dcdb257fb76a57475a"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "31027d76380bac26b84478a72b3e6bf1ec8026e4a69bcca4f76696e2af1cbbc3"
+     }
+    },
+    "autosave_2318.07.01": {
+     "gamestate": {
+      "bytes": 70448742,
+      "sha256": "a32481793a94c8f67b828afe3e97d70fef691fe9295d9ae137d1a26bf4a384ab"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "014d3800a9fd6d1f44747cdb9e3de066e2c16e5201a03cb8dd35b64339073c33"
+     }
+    },
+    "autosave_2319.01.01": {
+     "gamestate": {
+      "bytes": 69967211,
+      "sha256": "9a0aa6e7711eed578ff13bbe7c6919cd6074178b713ec8c191ce6ba1c8801eb2"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "caa15ad8b36a2cbb007b0fdc4b4fbbf0d3eabad83fbdb0438d81cbc8cc1d478e"
+     }
+    },
+    "autosave_2319.07.01": {
+     "gamestate": {
+      "bytes": 70889722,
+      "sha256": "ec206d55f5e1c0cdbcaad93f3d23b0462900f0faa9f101c283639897fec7e224"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "3190b143ca669ed0e671906a1bd3dd0835c3bb3349af48f9f8761ce462bfc1a2"
+     }
+    },
+    "autosave_2320.01.01": {
+     "gamestate": {
+      "bytes": 70511505,
+      "sha256": "e841be2dbc4d6da155b5efa1079dd750a648b3d5bd66e043abda7a75901b589c"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "2821aadcd001e4e7024dbf320af3f082663a5d782cce9f9fb03c5279223666aa"
+     }
+    }
+   },
+   "seconds": [
+    58.651,
+    56.828,
+    59.59,
+    60.091,
+    60.61,
+    63.223,
+    76.27,
+    59.984,
+    61.429,
+    60.338
+   ],
+   "tag": "eq11dG"
+  }
+ ],
+ "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+ "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+ "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+}

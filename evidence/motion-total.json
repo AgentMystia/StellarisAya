@@ -1,0 +1,3140 @@
+{
+ "domains": {
+  "independent": {
+   "examples": {
+    "counts": {
+     "certificate": {
+      "bounds": {
+       "B": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "12",
+          "20",
+          "0",
+          "2",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        }
+       },
+       "D": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "12",
+          "20",
+          "0",
+          "2",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        }
+       },
+       "I": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "12",
+          "20",
+          "0",
+          "2",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        }
+       },
+       "J": {
+        "kind": "bounded",
+        "maximum": "2",
+        "potential": [
+         "0",
+         "2"
+        ],
+        "saving": null,
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "B/2"
+         ],
+         "left": [
+          "4",
+          "3",
+          "0",
+          "1",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "2",
+          "0",
+          "0"
+         ],
+         "tail": []
+        }
+       },
+       "M": {
+        "kind": "bounded",
+        "maximum": "2",
+        "potential": [
+         "0",
+         "2"
+        ],
+        "saving": null,
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "D/direct_high"
+         ],
+         "left": [
+          "290",
+          "832",
+          "39",
+          "21",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "2"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "I",
+       "B",
+       "J",
+       "D",
+       "M"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "regression"
+     },
+     "prices": null
+    },
+    "instruction_only": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "12"
+         ],
+         "repeat": 0,
+         "right": [
+          "0"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "dominates"
+     },
+     "prices": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "jump_exception": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "1",
+        "potential": [
+         "0",
+         "1"
+        ],
+        "saving": null,
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "C/2"
+         ],
+         "left": [
+          "3"
+         ],
+         "repeat": 0,
+         "right": [
+          "4"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "regression"
+     },
+     "prices": [
+      1,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    "multiply_13": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "1",
+        "potential": [
+         "0",
+         "1"
+        ],
+        "saving": null,
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "12"
+         ],
+         "repeat": 0,
+         "right": [
+          "13"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "regression"
+     },
+     "prices": [
+      1,
+      0,
+      0,
+      0,
+      13
+     ]
+    },
+    "multiply_54": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "42",
+        "potential": [
+         "0",
+         "42"
+        ],
+        "saving": null,
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "12"
+         ],
+         "repeat": 0,
+         "right": [
+          "54"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "regression"
+     },
+     "prices": [
+      1,
+      0,
+      0,
+      0,
+      54
+     ]
+    },
+    "multiply_55": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "43",
+        "potential": [
+         "0",
+         "43"
+        ],
+        "saving": null,
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "12"
+         ],
+         "repeat": 0,
+         "right": [
+          "55"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "regression"
+     },
+     "prices": [
+      1,
+      0,
+      0,
+      0,
+      55
+     ]
+    }
+   },
+   "frontier": {
+    "A/0": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "A/9": [
+     -12,
+     -20,
+     0,
+     -2,
+     1
+    ],
+    "B/0": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "B/2": [
+     -4,
+     -3,
+     2,
+     -1,
+     0
+    ],
+    "C/0": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "C/2": [
+     -3,
+     -6,
+     2,
+     -1,
+     0
+    ],
+    "D/direct_low": [
+     -275,
+     -788,
+     -37,
+     -20,
+     2
+    ],
+    "D/tiny": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "K/insert_key/0xa2b2eb": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Wave/unchanged": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "rows": {
+    "A/0": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "A/9": [
+     -12,
+     -20,
+     0,
+     -2,
+     1
+    ],
+    "B/0": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "B/2": [
+     -4,
+     -3,
+     2,
+     -1,
+     0
+    ],
+    "B/9": [
+     -14,
+     -33,
+     -1,
+     -2,
+     1
+    ],
+    "C/0": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "C/2": [
+     -3,
+     -6,
+     2,
+     -1,
+     0
+    ],
+    "C/9": [
+     -12,
+     -21,
+     0,
+     -2,
+     1
+    ],
+    "D/direct_high": [
+     -290,
+     -832,
+     -39,
+     -21,
+     2
+    ],
+    "D/direct_low": [
+     -275,
+     -788,
+     -37,
+     -20,
+     2
+    ],
+    "D/narrow_high": [
+     -119,
+     -292,
+     -20,
+     0,
+     0
+    ],
+    "D/narrow_low": [
+     -5,
+     -7,
+     -1,
+     0,
+     0
+    ],
+    "D/signed": [
+     -5,
+     -11,
+     -1,
+     0,
+     0
+    ],
+    "D/tiny": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "D/wide_high": [
+     -208,
+     -646,
+     -32,
+     0,
+     0
+    ],
+    "D/wide_low": [
+     -106,
+     -323,
+     -15,
+     0,
+     0
+    ],
+    "K/insert_copy/0xa2b4af": [
+     -1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "K/insert_key/0xa2b2eb": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "K/insert_key/0xa2b39a": [
+     -1,
+     -4,
+     0,
+     0,
+     0
+    ],
+    "K/insert_link/0xa2b6e8": [
+     -1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "K/insert_merge/0xa382f0": [
+     -1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "K/word_update/0x34aa330": [
+     -2,
+     -8,
+     0,
+     0,
+     -1
+    ],
+    "K/word_update/0x34aa363": [
+     -1,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Wave/direct": [
+     -21,
+     -56,
+     -4,
+     0,
+     0
+    ],
+    "Wave/general": [
+     -7,
+     -18,
+     -1,
+     0,
+     0
+    ],
+    "Wave/large_square": [
+     -6,
+     -26,
+     -1,
+     0,
+     0
+    ],
+    "Wave/unchanged": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "paired": {
+   "examples": {
+    "counts": {
+     "certificate": {
+      "bounds": {
+       "B": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "42",
+          "112",
+          "8",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "K/insert_copy/0xa2b4af"
+         ],
+         "left": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        }
+       },
+       "D": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "54",
+          "132",
+          "8",
+          "2",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "42",
+          "112",
+          "8",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        }
+       },
+       "I": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "42",
+          "112",
+          "8",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "K/insert_key/0xa2b2eb"
+         ],
+         "left": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        }
+       },
+       "J": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "42",
+          "112",
+          "8",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "K/insert_copy/0xa2b4af"
+         ],
+         "left": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+         ],
+         "tail": []
+        }
+       },
+       "M": {
+        "kind": "bounded",
+        "maximum": "2",
+        "potential": [
+         "0",
+         "2"
+        ],
+        "saving": null,
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "Motion/direct_high"
+         ],
+         "left": [
+          "332",
+          "944",
+          "47",
+          "21",
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "2"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "I",
+       "B",
+       "J",
+       "D",
+       "M"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "regression"
+     },
+     "prices": null
+    },
+    "instruction_only": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "42"
+         ],
+         "repeat": 0,
+         "right": [
+          "0"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "K/insert_key/0xa2b2eb"
+         ],
+         "left": [
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "dominates"
+     },
+     "prices": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "jump_exception": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "58"
+         ],
+         "repeat": 0,
+         "right": [
+          "0"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "K/insert_key/0xa2b2eb"
+         ],
+         "left": [
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "dominates"
+     },
+     "prices": [
+      1,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    "multiply_13": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "42"
+         ],
+         "repeat": 0,
+         "right": [
+          "0"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "K/insert_key/0xa2b2eb"
+         ],
+         "left": [
+          "0"
+         ],
+         "repeat": 0,
+         "right": [
+          "0"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "dominates"
+     },
+     "prices": [
+      1,
+      0,
+      0,
+      0,
+      13
+     ]
+    },
+    "multiply_54": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "0",
+        "potential": [
+         "0",
+         "0"
+        ],
+        "saving": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/0"
+         ],
+         "left": [
+          "42"
+         ],
+         "repeat": 0,
+         "right": [
+          "0"
+         ],
+         "tail": []
+        },
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "54"
+         ],
+         "repeat": 0,
+         "right": [
+          "54"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "dominates"
+     },
+     "prices": [
+      1,
+      0,
+      0,
+      0,
+      54
+     ]
+    },
+    "multiply_55": {
+     "certificate": {
+      "bounds": {
+       "weighted": {
+        "kind": "bounded",
+        "maximum": "1",
+        "potential": [
+         "0",
+         "1"
+        ],
+        "saving": null,
+        "task": {
+         "cycle": [],
+         "entry": [],
+         "head": [
+          "A/9"
+         ],
+         "left": [
+          "54"
+         ],
+         "repeat": 0,
+         "right": [
+          "55"
+         ],
+         "tail": []
+        }
+       }
+      },
+      "checkpoints": null,
+      "domain": [
+       null,
+       [
+        "ready",
+        "ready"
+       ]
+      ],
+      "metrics": [
+       "weighted"
+      ],
+      "mode": "segments",
+      "product": {
+       "pairs": [
+        [
+         "ready",
+         "ready"
+        ]
+       ],
+       "unfinished_stops": [],
+       "unreachable": [
+        [],
+        []
+       ]
+      },
+      "progress": {
+       "no_completion": {
+        "rank": [
+         0
+        ]
+       },
+       "silent": {
+        "rank": [
+         0
+        ]
+       }
+      },
+      "verdict": "regression"
+     },
+     "prices": [
+      1,
+      0,
+      0,
+      0,
+      55
+     ]
+    }
+   },
+   "frontier": {
+    "A/9": [
+     -54,
+     -132,
+     -8,
+     -2,
+     1
+    ],
+    "K/insert_key/0xa2b2eb": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Motion/direct_low": [
+     -317,
+     -900,
+     -45,
+     -20,
+     2
+    ]
+   },
+   "rows": {
+    "A/0": [
+     -42,
+     -112,
+     -8,
+     0,
+     0
+    ],
+    "A/9": [
+     -54,
+     -132,
+     -8,
+     -2,
+     1
+    ],
+    "B/0": [
+     -42,
+     -112,
+     -8,
+     0,
+     0
+    ],
+    "B/2": [
+     -46,
+     -115,
+     -6,
+     -1,
+     0
+    ],
+    "B/9": [
+     -56,
+     -145,
+     -9,
+     -2,
+     1
+    ],
+    "C/0": [
+     -42,
+     -112,
+     -8,
+     0,
+     0
+    ],
+    "C/2": [
+     -45,
+     -118,
+     -6,
+     -1,
+     0
+    ],
+    "C/9": [
+     -54,
+     -133,
+     -8,
+     -2,
+     1
+    ],
+    "K/insert_copy/0xa2b4af": [
+     -1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "K/insert_key/0xa2b2eb": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "K/insert_key/0xa2b39a": [
+     -1,
+     -4,
+     0,
+     0,
+     0
+    ],
+    "K/insert_link/0xa2b6e8": [
+     -1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "K/insert_merge/0xa382f0": [
+     -1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "K/word_update/0x34aa330": [
+     -2,
+     -8,
+     0,
+     0,
+     -1
+    ],
+    "K/word_update/0x34aa363": [
+     -1,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "Motion/bypass": [
+     -42,
+     -112,
+     -8,
+     0,
+     0
+    ],
+    "Motion/direct_high": [
+     -332,
+     -944,
+     -47,
+     -21,
+     2
+    ],
+    "Motion/direct_low": [
+     -317,
+     -900,
+     -45,
+     -20,
+     2
+    ],
+    "Motion/narrow_high": [
+     -161,
+     -404,
+     -28,
+     0,
+     0
+    ],
+    "Motion/narrow_low": [
+     -47,
+     -119,
+     -9,
+     0,
+     0
+    ],
+    "Motion/tiny": [
+     -42,
+     -112,
+     -8,
+     0,
+     0
+    ],
+    "Motion/wide_high": [
+     -160,
+     -473,
+     -25,
+     0,
+     0
+    ],
+    "Motion/wide_low": [
+     -148,
+     -435,
+     -23,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "groups": {
+  "legacy": {
+   "calls": 512,
+   "delta_upper": [
+    -299191,
+    -886103,
+    -40008,
+    -17818,
+    989
+   ]
+  },
+  "tick1801": {
+   "calls": 256,
+   "delta_upper": [
+    -84137,
+    -240273,
+    -11157,
+    -5029,
+    266
+   ]
+  },
+  "tick31": {
+   "calls": 256,
+   "delta_upper": [
+    -82880,
+    -236370,
+    -10988,
+    -4956,
+    262
+   ]
+  },
+  "tick3451": {
+   "calls": 256,
+   "delta_upper": [
+    -84485,
+    -241339,
+    -11203,
+    -5051,
+    267
+   ]
+  }
+ },
+ "metrics": [
+  "I",
+  "B",
+  "J",
+  "D",
+  "M"
+ ],
+ "normalized_bound": [
+  1537228672809129302,
+  192153584101141163,
+  3843071682022824,
+  1599946578694,
+  277538
+ ],
+ "price_certificate": {
+  "independent": {
+   "implications": {
+    "A/0": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "B/0": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "B/9": {
+     "base": "A/9",
+     "factor": 1,
+     "slack": [
+      2,
+      13,
+      1,
+      0,
+      0
+     ]
+    },
+    "C/0": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "C/9": {
+     "base": "A/9",
+     "factor": 1,
+     "slack": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "D/direct_high": {
+     "base": "A/9",
+     "factor": 2,
+     "slack": [
+      266,
+      792,
+      39,
+      17,
+      0
+     ]
+    },
+    "D/direct_low": {
+     "base": "A/9",
+     "factor": 2,
+     "slack": [
+      251,
+      748,
+      37,
+      16,
+      0
+     ]
+    },
+    "D/narrow_high": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      119,
+      292,
+      20,
+      0,
+      0
+     ]
+    },
+    "D/narrow_low": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      5,
+      7,
+      1,
+      0,
+      0
+     ]
+    },
+    "D/signed": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      5,
+      11,
+      1,
+      0,
+      0
+     ]
+    },
+    "D/tiny": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "D/wide_high": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      208,
+      646,
+      32,
+      0,
+      0
+     ]
+    },
+    "D/wide_low": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      106,
+      323,
+      15,
+      0,
+      0
+     ]
+    },
+    "K/insert_copy/0xa2b4af": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/insert_key/0xa2b2eb": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/insert_key/0xa2b39a": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/insert_link/0xa2b6e8": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/insert_merge/0xa382f0": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/word_update/0x34aa330": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      2,
+      8,
+      0,
+      0,
+      1
+     ]
+    },
+    "K/word_update/0x34aa363": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "Wave/direct": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      21,
+      56,
+      4,
+      0,
+      0
+     ]
+    },
+    "Wave/general": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      7,
+      18,
+      1,
+      0,
+      0
+     ]
+    },
+    "Wave/large_square": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      6,
+      26,
+      1,
+      0,
+      0
+     ]
+    },
+    "Wave/unchanged": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "tests": [
+    "A/9",
+    "B/2",
+    "C/2"
+   ]
+  },
+  "paired": {
+   "implications": {
+    "A/0": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      42,
+      112,
+      8,
+      0,
+      0
+     ]
+    },
+    "B/0": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      42,
+      112,
+      8,
+      0,
+      0
+     ]
+    },
+    "B/2": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      46,
+      115,
+      6,
+      1,
+      0
+     ]
+    },
+    "B/9": {
+     "base": "A/9",
+     "factor": 1,
+     "slack": [
+      2,
+      13,
+      1,
+      0,
+      0
+     ]
+    },
+    "C/0": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      42,
+      112,
+      8,
+      0,
+      0
+     ]
+    },
+    "C/2": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      45,
+      118,
+      6,
+      1,
+      0
+     ]
+    },
+    "C/9": {
+     "base": "A/9",
+     "factor": 1,
+     "slack": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/insert_copy/0xa2b4af": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/insert_key/0xa2b2eb": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/insert_key/0xa2b39a": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/insert_link/0xa2b6e8": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/insert_merge/0xa382f0": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "K/word_update/0x34aa330": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      2,
+      8,
+      0,
+      0,
+      1
+     ]
+    },
+    "K/word_update/0x34aa363": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "Motion/bypass": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      42,
+      112,
+      8,
+      0,
+      0
+     ]
+    },
+    "Motion/direct_high": {
+     "base": "A/9",
+     "factor": 2,
+     "slack": [
+      224,
+      680,
+      31,
+      17,
+      0
+     ]
+    },
+    "Motion/direct_low": {
+     "base": "A/9",
+     "factor": 2,
+     "slack": [
+      209,
+      636,
+      29,
+      16,
+      0
+     ]
+    },
+    "Motion/narrow_high": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      161,
+      404,
+      28,
+      0,
+      0
+     ]
+    },
+    "Motion/narrow_low": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      47,
+      119,
+      9,
+      0,
+      0
+     ]
+    },
+    "Motion/tiny": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      42,
+      112,
+      8,
+      0,
+      0
+     ]
+    },
+    "Motion/wide_high": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      160,
+      473,
+      25,
+      0,
+      0
+     ]
+    },
+    "Motion/wide_low": {
+     "base": null,
+     "factor": 0,
+     "slack": [
+      148,
+      435,
+      23,
+      0,
+      0
+     ]
+    }
+   },
+   "tests": [
+    "A/9"
+   ]
+  }
+ },
+ "seed_lines": [
+  [
+   32,
+   64,
+   "near",
+   1,
+   16,
+   4
+  ],
+  [
+   64,
+   128,
+   "near",
+   1,
+   16,
+   4
+  ],
+  [
+   128,
+   256,
+   "near",
+   1,
+   32,
+   8
+  ],
+  [
+   256,
+   512,
+   "near",
+   1,
+   32,
+   8
+  ],
+  [
+   512,
+   1024,
+   "near",
+   1,
+   64,
+   16
+  ],
+  [
+   1024,
+   2048,
+   "near",
+   1,
+   64,
+   16
+  ],
+  [
+   2048,
+   4096,
+   "near",
+   1,
+   128,
+   32
+  ],
+  [
+   4096,
+   8192,
+   "near",
+   1,
+   128,
+   32
+  ],
+  [
+   8192,
+   16384,
+   "near",
+   1,
+   256,
+   64
+  ],
+  [
+   16384,
+   32768,
+   "near",
+   1,
+   256,
+   64
+  ],
+  [
+   32768,
+   65536,
+   "near",
+   1,
+   512,
+   128
+  ],
+  [
+   65536,
+   131072,
+   "near",
+   1,
+   512,
+   128
+  ],
+  [
+   131072,
+   262144,
+   "near",
+   1,
+   1024,
+   256
+  ],
+  [
+   262144,
+   524288,
+   "near",
+   1,
+   1024,
+   256
+  ],
+  [
+   524288,
+   1048576,
+   "near",
+   1,
+   2048,
+   512
+  ],
+  [
+   1048576,
+   2097152,
+   "near",
+   1,
+   2048,
+   512
+  ],
+  [
+   2097152,
+   4194304,
+   "near",
+   1,
+   4096,
+   1024
+  ],
+  [
+   4194304,
+   8388608,
+   "near",
+   1,
+   4096,
+   1024
+  ],
+  [
+   8388608,
+   16777216,
+   "near",
+   1,
+   8192,
+   2048
+  ],
+  [
+   16777216,
+   33554432,
+   "near",
+   1,
+   8192,
+   2048
+  ],
+  [
+   33554432,
+   67108864,
+   "near",
+   1,
+   16384,
+   4096
+  ],
+  [
+   67108864,
+   134217728,
+   "near",
+   1,
+   16384,
+   4096
+  ],
+  [
+   134217728,
+   268435456,
+   "near",
+   1,
+   32768,
+   8192
+  ],
+  [
+   268435456,
+   536870912,
+   "near",
+   1,
+   32768,
+   8192
+  ],
+  [
+   536870912,
+   1073741824,
+   "near",
+   1,
+   65536,
+   16384
+  ],
+  [
+   1073741824,
+   2147483648,
+   "near",
+   1,
+   65536,
+   16384
+  ],
+  [
+   2147483648,
+   4294967296,
+   "near",
+   1,
+   131072,
+   32768
+  ],
+  [
+   4294967296,
+   8589934592,
+   "linear",
+   1,
+   262144,
+   65536
+  ],
+  [
+   8589934592,
+   12884901888,
+   "tangent",
+   175921861,
+   35184372088832,
+   50000
+  ],
+  [
+   12884901888,
+   17179869184,
+   "linear",
+   1,
+   262144,
+   65536
+  ],
+  [
+   17179869184,
+   34359738368,
+   "linear",
+   1,
+   262144,
+   65536
+  ],
+  [
+   34359738368,
+   68719476736,
+   "power",
+   1,
+   524288,
+   131072
+  ],
+  [
+   68719476736,
+   137438953472,
+   "power",
+   1,
+   524288,
+   131072
+  ],
+  [
+   137438953472,
+   274877906944,
+   "power",
+   1,
+   1048576,
+   262144
+  ],
+  [
+   274877906944,
+   549755813888,
+   "power",
+   1,
+   1048576,
+   262144
+  ],
+  [
+   549755813888,
+   1099511627776,
+   "power",
+   1,
+   2097152,
+   524288
+  ],
+  [
+   1099511627776,
+   2199023255552,
+   "power",
+   1,
+   2097152,
+   524288
+  ],
+  [
+   2199023255552,
+   4398046511104,
+   "power",
+   1,
+   4194304,
+   1048576
+  ],
+  [
+   4398046511104,
+   8796093022208,
+   "power",
+   1,
+   4194304,
+   1048576
+  ],
+  [
+   8796093022208,
+   17592186044416,
+   "power",
+   1,
+   8388608,
+   2097152
+  ],
+  [
+   17592186044416,
+   35184372088832,
+   "power",
+   1,
+   8388608,
+   2097152
+  ],
+  [
+   35184372088832,
+   70368744177664,
+   "power",
+   1,
+   16777216,
+   4194304
+  ],
+  [
+   70368744177664,
+   140737488355328,
+   "power",
+   1,
+   16777216,
+   4194304
+  ],
+  [
+   140737488355328,
+   281474976710656,
+   "power",
+   1,
+   33554432,
+   8388608
+  ],
+  [
+   281474976710656,
+   562949953421312,
+   "power",
+   1,
+   33554432,
+   8388608
+  ],
+  [
+   562949953421312,
+   1125899906842624,
+   "power",
+   1,
+   67108864,
+   16777216
+  ],
+  [
+   1125899906842624,
+   2251799813685248,
+   "power",
+   1,
+   67108864,
+   16777216
+  ],
+  [
+   2251799813685248,
+   4503599627370496,
+   "power",
+   1,
+   134217728,
+   33554432
+  ],
+  [
+   4503599627370496,
+   9007199254740992,
+   "power",
+   1,
+   134217728,
+   33554432
+  ],
+  [
+   9007199254740992,
+   18014398509481984,
+   "power",
+   1,
+   268435456,
+   67108864
+  ],
+  [
+   18014398509481984,
+   36028797018963968,
+   "power",
+   1,
+   268435456,
+   67108864
+  ],
+  [
+   36028797018963968,
+   72057594037927936,
+   "power",
+   1,
+   536870912,
+   134217728
+  ],
+  [
+   72057594037927936,
+   144115188075855872,
+   "power",
+   1,
+   536870912,
+   134217728
+  ],
+  [
+   144115188075855872,
+   288230376151711744,
+   "power",
+   1,
+   1073741824,
+   268435456
+  ],
+  [
+   288230376151711744,
+   576460752303423488,
+   "power",
+   1,
+   1073741824,
+   268435456
+  ],
+  [
+   576460752303423488,
+   1152921504606846976,
+   "power",
+   1,
+   2147483648,
+   536870912
+  ],
+  [
+   1152921504606846976,
+   2305843009213693952,
+   "power",
+   1,
+   2147483648,
+   536870912
+  ],
+  [
+   2305843009213693952,
+   4611686018427387904,
+   "upper",
+   1,
+   4294967296,
+   1073741824
+  ],
+  [
+   4611686018427387904,
+   6521908912717824000,
+   "upper",
+   1,
+   4294967296,
+   1073741824
+  ],
+  [
+   6521908912717824000,
+   9223372036854775808,
+   "cap",
+   3037000500,
+   18446744073709551616,
+   1518500250
+  ]
+ ],
+ "signed_upper": [
+  -202,
+  -604,
+  -21,
+  0,
+  0
+ ],
+ "small": {
+  "A": {
+   "maximal": {
+    "0": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "9": [
+     -12,
+     -20,
+     0,
+     -2,
+     1
+    ]
+   },
+   "upper": {
+    "cap": [
+     -77,
+     -219,
+     -6,
+     -4,
+     1
+    ],
+    "linear": [
+     -78,
+     -235,
+     -7,
+     -4,
+     0
+    ],
+    "near": [
+     -88,
+     -239,
+     -20,
+     -4,
+     0
+    ],
+    "power": [
+     -77,
+     -222,
+     -10,
+     -4,
+     0
+    ],
+    "tangent": [
+     -80,
+     -235,
+     -9,
+     -4,
+     1
+    ],
+    "upper": [
+     -79,
+     -227,
+     -6,
+     -4,
+     0
+    ]
+   }
+  },
+  "B": {
+   "maximal": {
+    "0": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "2": [
+     -4,
+     -3,
+     2,
+     -1,
+     0
+    ],
+    "9": [
+     -14,
+     -33,
+     -1,
+     -2,
+     1
+    ]
+   },
+   "upper": {
+    "cap": [
+     -79,
+     -264,
+     -7,
+     -4,
+     1
+    ],
+    "linear": [
+     -81,
+     -278,
+     -8,
+     -4,
+     0
+    ],
+    "near": [
+     -90,
+     -284,
+     -21,
+     -4,
+     0
+    ],
+    "power": [
+     -79,
+     -267,
+     -11,
+     -4,
+     0
+    ],
+    "tangent": [
+     -83,
+     -278,
+     -10,
+     -4,
+     1
+    ],
+    "upper": [
+     -81,
+     -272,
+     -7,
+     -4,
+     0
+    ]
+   }
+  },
+  "C": {
+   "maximal": {
+    "0": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "2": [
+     -3,
+     -6,
+     2,
+     -1,
+     0
+    ],
+    "9": [
+     -12,
+     -21,
+     0,
+     -2,
+     1
+    ]
+   },
+   "upper": {
+    "cap": [
+     -77,
+     -220,
+     -6,
+     -4,
+     1
+    ],
+    "linear": [
+     -79,
+     -234,
+     -7,
+     -4,
+     0
+    ],
+    "near": [
+     -88,
+     -240,
+     -20,
+     -4,
+     0
+    ],
+    "power": [
+     -77,
+     -223,
+     -10,
+     -4,
+     0
+    ],
+    "tangent": [
+     -81,
+     -234,
+     -9,
+     -4,
+     1
+    ],
+    "upper": [
+     -79,
+     -228,
+     -6,
+     -4,
+     0
+    ]
+   }
+  }
+ },
+ "sources": {
+  "benchmarks/trig_routes_proof.json": "9559f0ca137e8dd9bea01e1a654822c93b731131cc88b83c04344cfaed7c460b",
+  "evidence/motion-cost.json": "5b0d72628cb2ef853b0ae464b09ade5aab9ce53a832c13621cd6b2f4ef3c3966",
+  "evidence/proof-v24k.json": "a065396a9c381de30ddd51ddfbe3b272ddcfad11f5319773e2a46782066c93ca",
+  "evidence/proof-v25ra.json": "2fdd2b93f3b265c4a1e0a5cc3ac2a7776627ca74cd40e2d5ca276ca96a3d3192",
+  "patcher/direct_root.py": "eda713af5028ed3f09f40aa61223b722189909ad5b5d89fcef24d342def3de30",
+  "patcher/quadratic_roots.py": "c1d5ef727b92d064066d2fb8d788b2fa7dc1432d9da2259d9afd46d98b58fd6b",
+  "patcher/root_dispatch.py": "d0a69276428e3b65a296612297dc26c28b179b2e8bd44d9eff0074b2cb752ad0",
+  "patcher/root_dispatch_cb.py": "d98c84488e16190f14060df981a7652bc2c8efe211855275cbceb2eeddfe2e08",
+  "patcher/signed_all.py": "356dcac70b8b30f075edc092e3c478e1534271a3492d0ec8a3b5d1ecf96bca38",
+  "patcher/signed_retry.py": "c04f203ba7444a9dd8052eac1a7701b7c4b56a7eb586023c3d92e061a8c735be",
+  "patches/guarded_roots.S": "d9684d611cfa78613d6ce3546bc49e6fcd42d832638106b451ac0e8c4b12b6b3",
+  "patches/inline_small_roots.S": "8568f00ea076d12267e270e03afff1ea2186192643a1dac45feea84885b065dc",
+  "verification/root_flow.py": "80e260e4c9ff0871c2fec96c83cf5f448309ff86891d7c1d78960e5cb0d8b9d3",
+  "verification/signed_all_evidence.json": "39b0703cc5c78a3d0bb2ae76b916eb8f379877307e4d924183be3dd41d0d80be"
+ }
+}

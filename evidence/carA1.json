@@ -1,0 +1,37 @@
+{
+ "expected_phase": false,
+ "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "match_dates": false,
+ "method": "fast_forward",
+ "route": [
+  "2310.06.09",
+  "2310.08.30"
+ ],
+ "states": {
+  "2310.08.25": {
+   "fleet": "ab1eeb457a451a29361c756221003f3004af343e803cef852f9a352fc1f2fa0e",
+   "member": "a03b4b300a41367fa1390651e5a6183b8e2b4f0c0af8c6769d9e6f93c6547fcd",
+   "meta": "0ee156d20af7eb61f1e6c2fbe7223983cb514c3c81f702b9f0821418e9d9b486",
+   "orders": [
+    45,
+    44
+   ],
+   "path": "2310.09.07",
+   "phase": "active",
+   "target": 3353
+  },
+  "2310.09.25": {
+   "fleet": "c9b2debbb49e1e7071e10363d783c2fe74370c68c4dbdf953f0b852436d86db4",
+   "member": "cd3d807187f64051bb3c4e8f12ed24cca7efc84d1cf01c16adfbd58b7ba8eaea",
+   "meta": "210ec1c995314a99a8ee87dcabe45e79c2b1790bb699162d1a6f62af5453860c",
+   "orders": [
+    46,
+    45
+   ],
+   "path": "2311.09.01",
+   "phase": "active",
+   "target": 585
+  }
+ },
+ "tag": "carA1"
+}

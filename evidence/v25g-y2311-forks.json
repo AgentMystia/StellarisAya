@@ -1,0 +1,838 @@
+{
+ "archives": {
+  "2312.01.01": {
+   "against_first": {
+    "G2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "vivarium_critters",
+       "focus_cards",
+       "patron_relations",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "psionic_auras",
+       "ideologies",
+       "country",
+       "dead_country",
+       "construction",
+       "last_created_country",
+       "leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "ground_combat",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message",
+       "message#2",
+       "message#3",
+       "last_diplo_action_id",
+       "last_notification_id",
+       "ship_design",
+       "pop_factions",
+       "last_created_pop_faction",
+       "megastructures",
+       "sectors",
+       "buildings",
+       "districts",
+       "zone_slots",
+       "zones",
+       "resolution",
+       "espionage_operations",
+       "used_border_color",
+       "used_symbols",
+       "used_species_names#28",
+       "used_species_portrait#17",
+       "used_species_portrait#28",
+       "random_count",
+       "market",
+       "slave_market_manager",
+       "galactic_community",
+       "situations",
+       "council_positions",
+       "storm_influence_fields",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 394590,
+      "first_keys": [
+       "portrait",
+       "portrait"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": false,
+      "right_only": [
+       "message#4",
+       "message#5"
+      ]
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A1",
+   "entries": {
+    "A1": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "A2": {
+     "gamestate": "1c2831bad5e2bb2ad0a06cc901379c9685e1aafdea043bd4a0ddeefa35d683d4",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "G1": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "G2": {
+     "gamestate": "1c2831bad5e2bb2ad0a06cc901379c9685e1aafdea043bd4a0ddeefa35d683d4",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "R1": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "R2": {
+     "gamestate": "1c2831bad5e2bb2ad0a06cc901379c9685e1aafdea043bd4a0ddeefa35d683d4",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    }
+   },
+   "position": {
+    "A1": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "A2": {
+     "count": 50390925,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "G1": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "G2": {
+     "count": 50390925,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "R1": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "R2": {
+     "count": 50390925,
+     "seed": 828326330,
+     "tick": 0
+    }
+   }
+  },
+  "autosave_2311.07.01": {
+   "against_first": {
+    "G2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "vivarium_critters",
+       "patron_relations",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "psionic_auras",
+       "ideologies",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "message",
+       "message#2",
+       "message#4",
+       "message#6",
+       "message#7",
+       "last_diplo_action_id",
+       "ship_design",
+       "pop_factions",
+       "megastructures",
+       "sectors",
+       "buildings",
+       "districts",
+       "zone_slots",
+       "zones",
+       "resolution",
+       "espionage_operations",
+       "used_border_color",
+       "used_symbols",
+       "used_species_portrait#17",
+       "random_count",
+       "market",
+       "slave_market_manager",
+       "situations",
+       "storm_influence_fields",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 394590,
+      "first_keys": [
+       "portrait",
+       "portrait"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A1",
+   "entries": {
+    "A1": {
+     "gamestate": "eda77c56c08b6dbb7f7317a5ee67a00c67d369f1931836f1be05ac80db1b4fa9",
+     "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+    },
+    "A2": {
+     "gamestate": "f4f139810ec64266a6b49f082f429ee6d84772621437608f045d412c4fe1ad67",
+     "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+    },
+    "G1": {
+     "gamestate": "eda77c56c08b6dbb7f7317a5ee67a00c67d369f1931836f1be05ac80db1b4fa9",
+     "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+    },
+    "G2": {
+     "gamestate": "f4f139810ec64266a6b49f082f429ee6d84772621437608f045d412c4fe1ad67",
+     "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+    },
+    "R1": {
+     "gamestate": "eda77c56c08b6dbb7f7317a5ee67a00c67d369f1931836f1be05ac80db1b4fa9",
+     "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+    },
+    "R2": {
+     "gamestate": "f4f139810ec64266a6b49f082f429ee6d84772621437608f045d412c4fe1ad67",
+     "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+    }
+   },
+   "position": {
+    "A1": {
+     "count": 35871873,
+     "seed": 828326330,
+     "tick": 4
+    },
+    "A2": {
+     "count": 35881574,
+     "seed": 828326330,
+     "tick": 4
+    },
+    "G1": {
+     "count": 35871873,
+     "seed": 828326330,
+     "tick": 4
+    },
+    "G2": {
+     "count": 35881574,
+     "seed": 828326330,
+     "tick": 4
+    },
+    "R1": {
+     "count": 35871873,
+     "seed": 828326330,
+     "tick": 4
+    },
+    "R2": {
+     "count": 35881574,
+     "seed": 828326330,
+     "tick": 4
+    }
+   }
+  },
+  "autosave_2312.01.01": {
+   "against_first": {
+    "G2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "vivarium_critters",
+       "focus_cards",
+       "patron_relations",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "psionic_auras",
+       "ideologies",
+       "country",
+       "dead_country",
+       "construction",
+       "last_created_country",
+       "leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "ground_combat",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message",
+       "message#2",
+       "message#3",
+       "last_diplo_action_id",
+       "last_notification_id",
+       "ship_design",
+       "pop_factions",
+       "last_created_pop_faction",
+       "megastructures",
+       "sectors",
+       "buildings",
+       "districts",
+       "zone_slots",
+       "zones",
+       "resolution",
+       "espionage_operations",
+       "used_border_color",
+       "used_symbols",
+       "used_species_names#28",
+       "used_species_portrait#17",
+       "used_species_portrait#28",
+       "random_count",
+       "market",
+       "slave_market_manager",
+       "galactic_community",
+       "situations",
+       "council_positions",
+       "storm_influence_fields",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 394590,
+      "first_keys": [
+       "portrait",
+       "portrait"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": false,
+      "right_only": [
+       "message#4",
+       "message#5"
+      ]
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A1",
+   "entries": {
+    "A1": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "A2": {
+     "gamestate": "1c2831bad5e2bb2ad0a06cc901379c9685e1aafdea043bd4a0ddeefa35d683d4",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "G1": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "G2": {
+     "gamestate": "1c2831bad5e2bb2ad0a06cc901379c9685e1aafdea043bd4a0ddeefa35d683d4",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "R1": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "R2": {
+     "gamestate": "1c2831bad5e2bb2ad0a06cc901379c9685e1aafdea043bd4a0ddeefa35d683d4",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    }
+   },
+   "position": {
+    "A1": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "A2": {
+     "count": 50390925,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "G1": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "G2": {
+     "count": 50390925,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "R1": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "R2": {
+     "count": 50390925,
+     "seed": 828326330,
+     "tick": 0
+    }
+   }
+  }
+ },
+ "checkpoint": {
+  "A1": {
+   "controllers": 68,
+   "count": 50475419,
+   "different": 0,
+   "fields": {}
+  },
+  "G2": {
+   "controllers": 68,
+   "count": 50390925,
+   "different": 23,
+   "fields": {
+    "count": 23,
+    "month": 1,
+    "seed": 1,
+    "sync_count": 6,
+    "sync_seed": 1,
+    "week": 1,
+    "year": 1
+   }
+  }
+ },
+ "code": "y2311",
+ "day_step": {
+  "branches_checked": 49,
+  "conditional_calls": [
+   "0x118fd20",
+   "0x118fd80",
+   "0x801f30",
+   "0x977c60",
+   "0xb86870",
+   "0xb86980",
+   "0xdaeb80"
+  ],
+  "date": "0xb998cf",
+  "remainder": "0xb99795",
+  "reset": "0xb998b3",
+  "tick": "0xb996f0"
+ },
+ "effects": {
+  "A1": {
+   "change": false,
+   "first_dates": [
+    null,
+    null
+   ],
+   "shared": 8,
+   "total": 8
+  },
+  "G2": {
+   "change": true,
+   "first_dates": [
+    "2311.11.10",
+    "2312.1.1"
+   ],
+   "shared": 4,
+   "total": 7
+  }
+ },
+ "groups": {
+  "6d5f39d3e44678e10c68f820a5ed5173370426951bd68c66fd014f3b395cb24d": [
+   "A1",
+   "R1",
+   "G1"
+  ],
+  "da804bc6c7b4f35dce27af84d99e8aa93af9b96fcb596a405ba92b3212ea89ae": [
+   "G2",
+   "R2",
+   "A2"
+  ]
+ },
+ "order": [
+  "A1",
+  "R1",
+  "G1",
+  "G2",
+  "R2",
+  "A2"
+ ],
+ "profiles": {
+  "A1": {
+   "days": 360,
+   "retreats": 0,
+   "rows": 4199,
+   "sha256": "52dff3c8a4f6ccefaa8d907fb240021177733c0e78a5196d51036c79b26a96ed",
+   "tick_retreats": 0
+  },
+  "A2": {
+   "days": 360,
+   "retreats": 0,
+   "rows": 4243,
+   "sha256": "a4c46b35ed504e42b36acf2bd0a52ca38376e991ae08b7e967fa65e29159c13f",
+   "tick_retreats": 0
+  },
+  "G1": {
+   "days": 361,
+   "retreats": 0,
+   "rows": 4200,
+   "sha256": "6ef65499a8bdee24343c7415e922511c3726a47888c29dbf06ae38cadc3ebd0a",
+   "tick_retreats": 0
+  },
+  "G2": {
+   "days": 361,
+   "retreats": 0,
+   "rows": 4245,
+   "sha256": "06159e85e5091af19cd9f01a1b2c388ce25071256531ff46ea9340b754ebf52b",
+   "tick_retreats": 0
+  },
+  "R1": {
+   "days": 360,
+   "retreats": 0,
+   "rows": 4121,
+   "sha256": "b127ce09f8bdbc1307fc0a6a42728db3f194964f39ec37276e6a33aade184c0c",
+   "tick_retreats": 0
+  },
+  "R2": {
+   "days": 361,
+   "retreats": 0,
+   "rows": 4156,
+   "sha256": "816939359b81976f041da901abb8fc4b145fe825b7217c8f9b608a7359ff33eb",
+   "tick_retreats": 0
+  }
+ },
+ "sampler": {
+  "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+  "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+ },
+ "screen": "f5fe6baad8f345a14826e020dc3e25daa45b1c28f4f62359002f5526c1a5c607",
+ "separation": {
+  "by_pair": {
+   "A1/A2": {
+    "day": 832190,
+    "gap": 2660
+   },
+   "A1/G1": null,
+   "A1/G2": {
+    "day": 832190,
+    "gap": 2660
+   },
+   "A1/R1": null,
+   "A1/R2": {
+    "day": 832192,
+    "gap": 3385
+   },
+   "G1/A2": {
+    "day": 832290,
+    "gap": 1667
+   },
+   "G1/G2": {
+    "day": 832197,
+    "gap": 1650
+   },
+   "G1/R2": {
+    "day": 832288,
+    "gap": 1203
+   },
+   "G2/A2": null,
+   "G2/R2": null,
+   "R1/A2": {
+    "day": 832190,
+    "gap": 2660
+   },
+   "R1/G1": null,
+   "R1/G2": {
+    "day": 832190,
+    "gap": 2660
+   },
+   "R1/R2": {
+    "day": 832288,
+    "gap": 1203
+   },
+   "R2/A2": null
+  },
+  "first": {
+   "bounds": {
+    "A1": {
+     "after": 39863448,
+     "before": 39838064,
+     "day_witnesses": [
+      832189,
+      832190
+     ],
+     "reads": [
+      2726,
+      2727,
+      2728,
+      2729
+     ]
+    },
+    "A2": {
+     "after": 39835404,
+     "before": 39794745,
+     "day_witnesses": [
+      832189,
+      832190
+     ],
+     "reads": [
+      2737,
+      2738,
+      2739,
+      2740
+     ]
+    },
+    "G1": {
+     "after": 39871306,
+     "before": 39822145,
+     "day_witnesses": [
+      832189,
+      832190
+     ],
+     "reads": [
+      2726,
+      2727,
+      2728,
+      2729
+     ]
+    },
+    "G2": {
+     "after": 39835404,
+     "before": 39794745,
+     "day_witnesses": [
+      832189,
+      832190
+     ],
+     "reads": [
+      2756,
+      2757,
+      2758,
+      2759
+     ]
+    },
+    "R1": {
+     "after": 39863448,
+     "before": 39838064,
+     "day_witnesses": [
+      832189,
+      832190
+     ],
+     "reads": [
+      2679,
+      2680,
+      2681,
+      2682
+     ]
+    },
+    "R2": {
+     "after": 39843459,
+     "before": 39794745,
+     "day_witnesses": [
+      832189,
+      832190
+     ],
+     "reads": [
+      2686,
+      2687,
+      2688,
+      2689
+     ]
+    }
+   },
+   "connected": [
+    {
+     "lower": 39794745,
+     "tags": [
+      "G2",
+      "R2",
+      "A2",
+      "G1",
+      "A1",
+      "R1"
+     ],
+     "upper": 39871306
+    }
+   ],
+   "day": 832190,
+   "gap": 2660
+  },
+  "insufficient": [],
+  "largest": {
+   "bounds": {
+    "A1": {
+     "after": 49387454,
+     "before": 49354389,
+     "day_witnesses": [
+      832305,
+      832306
+     ],
+     "reads": [
+      4025,
+      4026,
+      4027,
+      4028
+     ]
+    },
+    "A2": {
+     "after": 49298287,
+     "before": 49273438,
+     "day_witnesses": [
+      832305,
+      832306
+     ],
+     "reads": [
+      4068,
+      4069,
+      4070,
+      4071
+     ]
+    },
+    "G1": {
+     "after": 49387454,
+     "before": 49354389,
+     "day_witnesses": [
+      832305,
+      832306
+     ],
+     "reads": [
+      4029,
+      4030,
+      4031,
+      4032
+     ]
+    },
+    "G2": {
+     "after": 49290492,
+     "before": 49257941,
+     "day_witnesses": [
+      832305,
+      832306
+     ],
+     "reads": [
+      4074,
+      4075,
+      4076,
+      4077
+     ]
+    },
+    "R1": {
+     "after": 49387454,
+     "before": 49354389,
+     "day_witnesses": [
+      832305,
+      832306
+     ],
+     "reads": [
+      3957,
+      3958,
+      3959,
+      3960
+     ]
+    },
+    "R2": {
+     "after": 49290492,
+     "before": 49257941,
+     "day_witnesses": [
+      832305,
+      832306
+     ],
+     "reads": [
+      3989,
+      3990,
+      3991,
+      3992
+     ]
+    }
+   },
+   "connected": [
+    {
+     "lower": 49257941,
+     "tags": [
+      "G2",
+      "R2",
+      "A2"
+     ],
+     "upper": 49298287
+    },
+    {
+     "lower": 49354389,
+     "tags": [
+      "A1",
+      "R1",
+      "G1"
+     ],
+     "upper": 49387454
+    }
+   ],
+   "day": 832306,
+   "gap": 63897
+  }
+ }
+}

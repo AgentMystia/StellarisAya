@@ -1,0 +1,5547 @@
+{
+ "runs": [
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948301898,
+     "created": [],
+     "entries": {
+      "gamestate": "0b52788440c5634c533d5ebb76e7949feebdc7964330f26ea3fd93b7df34da10",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "056f86577ccb820aa96c87635f048eb98b6f88243957bc0546259f928b63d9a9",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 964237133,
+     "created": [],
+     "entries": {
+      "gamestate": "412532fe4162757707e3755bb46264cbf7170e2acf86013617d79362a9dc097c",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "6da1c1fbd0a4cbc4f43601db26d457d99e1cce1e55ffe88fdc89275127c77aba",
+     "live": 69,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 7,
+       "key": 117440522
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "9d9c16ce74835b8999989addd5b1adead9dd2adfc8130832fc34811bf072bbe5",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "bfaec2bac6b153e879a2b373ca1aef7bee5a61e8faca868e64a21eb4607086e8",
+     "count": 971534133,
+     "created": [],
+     "entries": {
+      "gamestate": "4bb9fcf6568ec2192c386f3ec5dbc4d786c49a168e4707d80d02c6d3c227fa87",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "27d983aa5f2deb1f70bbb95d81a05a0133ab282fdd3b6a9f43b7d3c6836a37df",
+     "live": 68,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "4bafcbcfbe3f6398651b66056c0d17898a8d9671a97571f35cee379b1cc59900",
+      "count": 971534133,
+      "fingerprint": "a4cc121b852843e68607b8132971a172a456963abe4b1ea46f439a464d209a3d",
+      "handles": 68,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "ef4d803e131ea995d0c34775b1667b000ed109b961a0cb2c32a2579fd633fdc9",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 2,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 7,
+       "key": 117440522
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "settings": "measured",
+   "tag": "eq11m2320A1"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948341482,
+     "created": [],
+     "entries": {
+      "gamestate": "b8cc66de4162ba381cad0872173050841c6e339077542b6b8d259a6e3bb74bc4",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "df17a3efbfc64fb1544a8eac0d04b3f7973ebb8806503bdc64ee47b63ebb8f2a",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 7,
+       "key": 117440522
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 963951221,
+     "created": [],
+     "entries": {
+      "gamestate": "08c8a0a5876022400f77b06c2d537db92c8b5d24bfbe3169f33cfb48bc643c08",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "396a3d697371b63aa47b60822283819eb12bf4b9aff9b66c7231990c73128099",
+     "live": 69,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 2,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 7,
+       "key": 117440522
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "da5c90fd76fe6eb46fffc29f35d88f7894f559bb7768ca684e6219140ac1b8d4",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "bfaec2bac6b153e879a2b373ca1aef7bee5a61e8faca868e64a21eb4607086e8",
+     "count": 971523882,
+     "created": [],
+     "entries": {
+      "gamestate": "576487c28cff3b19116cb3c56e16518ab4ee5045bf8e976a24994aa563f2da98",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "e8dac718203ff26a78ff39fd6f722eb68e21ffb0d8319096d74cfaba9f0dfe56",
+     "live": 68,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "c5a73f87cc073ba16d5cdaa6c1e2114ad0b549f54fa6d22e6b6bc57b5fd9c4cc",
+      "count": 971523882,
+      "fingerprint": "ac65e59cf8268c383b8d2f6775e6742332b25fe85690e5b3b245153dd2afa740",
+      "handles": 68,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "703aba8f4a45e8e7abd9264064a5d0d2892df8db378d78fc20e20a32879b66c6",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 2,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 8,
+       "key": 134217738
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+   "settings": "measured",
+   "tag": "eq11m2320R1"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948331591,
+     "created": [],
+     "entries": {
+      "gamestate": "c771ef83ead0bd6790c87730103a71db5856c0e0b21d782df0a4f7dff8601ee9",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "2834105a6a652de4244a6d31925e24397113120b591adedaafb14a1655825660",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "994a170bda63496a20af3b4ca68f3216b36c31eb80aa7b130839661fef5aabaa",
+     "count": 964036639,
+     "created": [
+      117440522
+     ],
+     "entries": {
+      "gamestate": "275ad4bfec19da05766fe49b88103046614efc0fe650155aefe420ff062e0374",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "5ee73f8c7ef3af1c60ee9f3d70900ceabcad5c3b7892df1b64b7a65153d32bb6",
+     "live": 70,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 4,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": true,
+       "ai": {
+        "count": 1241765230,
+        "seed": 1241765230,
+        "sync_count": 2168270346,
+        "sync_seed": 1241765230
+       },
+       "changed": "2321.01.01",
+       "generation": 7,
+       "key": 117440522,
+       "sha256": "23f1988f54b033f0f429c741bd8aef64ba181a18978b8db97072d39df5ae991a",
+       "type": "pirate"
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "08aed1f5eae89f250ea97018dc5a450e885212db29dcab7450d07f7a609335fd",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "458695a0d3bb5ca0df6f72e59da0e5cc5ea33b57bfb0563ec66186bbeed9d9af",
+     "count": 971630692,
+     "created": [
+      117440522
+     ],
+     "entries": {
+      "gamestate": "b26ed89351a39099d157d1ea365e7183be90d5a4d441a380d84b8721b6297821",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "b17c20384df639d314562f36b7ed06896cf3e3175d9e4580a4271e3b84251958",
+     "live": 69,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "29ca3113b194097f49972cbe7aed337a0d5146acd3cd97cbe2075484cf71b5c2",
+      "count": 971630692,
+      "fingerprint": "85b1e0fcc88b7cd50bd83c7ceeeca6693e25b607f6f63b5c9759148a54dd86e9",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "d6bcf807d0714fc75e637aa413f103fba8ebc149a88586575ae10e63938fc464",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": true,
+       "ai": {
+        "count": 1241765230,
+        "seed": 1241765230,
+        "sync_count": 2168270346,
+        "sync_seed": 1241765230
+       },
+       "changed": "2321.01.01",
+       "generation": 7,
+       "key": 117440522,
+       "sha256": "620bd7d1cdf2d271216723eea933cf35ae190c534a980a095faa5173ce223f4c",
+       "type": "pirate"
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": false,
+       "generation": 7,
+       "key": 117440559
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5",
+   "settings": "measured",
+   "tag": "eq11m2320G1"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948539581,
+     "created": [],
+     "entries": {
+      "gamestate": "e8c781e24f0e436c6a68daecb4f270679bffdc32e3b1978f3ce4b10db8b098de",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "7e9a7c786db001ab185de062b9d611ef9f88a1749c76b43709f2c0244afe57fc",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 7,
+       "key": 117440522
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 964184092,
+     "created": [],
+     "entries": {
+      "gamestate": "5d6db6498f20394ed91eb611bc008f6e6bf30b9ccf85041d31b9fd9020f4213b",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "869bfb0c814b03c8955422d37e661b638bc563058f1c00ff993a39a0d985dcc8",
+     "live": 69,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 2,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 7,
+       "key": 117440522
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "da5c90fd76fe6eb46fffc29f35d88f7894f559bb7768ca684e6219140ac1b8d4",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "a12219b0f167ee4dbc5bb56f18c42c317741b1e58a1c08d3a9940199ed8b5589",
+     "count": 971794908,
+     "created": [
+      134217738
+     ],
+     "entries": {
+      "gamestate": "be3f1f73a63fe5f61960ae492f7045115870f7bb4a382895700250e2982690a8",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "f78a249fba73c2ea671ef696841fc54928bf0fcc40a2c8beaeb0519cd98ac4c5",
+     "live": 69,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "e9a754840b066739ede62f6d9d7b78c06fb7a57e9754c93248fa6584a822bcf7",
+      "count": 971794908,
+      "fingerprint": "0358aae4b53ffd03bdfa1c4babfa3f075e09c734e1758ffd1257044739af91c0",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "fb677dd3a089324729c622792a9afae1ab22203adb7ed7153419bfdb46bc5c55",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 2,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 2,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": true,
+       "ai": {
+        "count": 554884604,
+        "seed": 554884604,
+        "sync_count": 3456832587,
+        "sync_seed": 554884604
+       },
+       "changed": "2321.01.10",
+       "generation": 8,
+       "key": 134217738,
+       "sha256": "a8b1e692f17a778093d42ca3be8d2f0aa8e5307d07d3991ea6cbf7b4dd2843d0",
+       "type": "marauder_raiders"
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5",
+   "settings": "measured",
+   "tag": "eq11m2320G2"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948325204,
+     "created": [],
+     "entries": {
+      "gamestate": "ab9cbb5e23bb2010fada29c486aa28cfb6b8b0c493e19f76638e031ef750d8c4",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "97c81afdcedfce6c74e7cf5aa0be51af1f07e07d1a2247074c4ae9b1250fe14c",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 963846958,
+     "created": [],
+     "entries": {
+      "gamestate": "d39b26c8debd97d42a1b71d2e711041f06a5838cdd3349b83dd8f634d2400268",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "f0c1b22c3fd6d71e1babc2f1571e28879dc54f5ac56ebadc9e4b03d19d4900cb",
+     "live": 69,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 2,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "da5c90fd76fe6eb46fffc29f35d88f7894f559bb7768ca684e6219140ac1b8d4",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "bfaec2bac6b153e879a2b373ca1aef7bee5a61e8faca868e64a21eb4607086e8",
+     "count": 971172972,
+     "created": [],
+     "entries": {
+      "gamestate": "34c0c451377d9abf20830d265e04223eb3648647611e9e5520ea54bb0a2df9c7",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "a576036c9471acf4b770cbd900041a7eb9643be91e368b6fbb8c2b9f4cfcaf1f",
+     "live": 68,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "eb8bc42c167626a228c9621cacca6395048a1d15a5d629b69358120d6090d000",
+      "count": 971172972,
+      "fingerprint": "cd052ac7310767cca32a7fc457a0306b4580bb7ba3624682769056d18230416d",
+      "handles": 68,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "668ae9be29f0eb42f5463b06a3063ea4519c4bde263ca421190918452d2e4c21",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 2,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+   "settings": "measured",
+   "tag": "eq11m2320R2"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948313644,
+     "created": [],
+     "entries": {
+      "gamestate": "b33eeec6c197064c16c64a7e802774635a4b5e167a95c0611fca77e01a9a9c84",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "9e5edc91466a0238d03d6ff255eb2e95a68de6a8f65280fb39dfaa964f991476",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 963928259,
+     "created": [],
+     "entries": {
+      "gamestate": "7a8bfa96e9df0e0a022c060b39ab3418421119f97249fdf4c168fed0bd45d7b8",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "31504500abbe5d97870be89cc82a65544799963bc35062f80f3b9c2d4cc6b211",
+     "live": 69,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "da5c90fd76fe6eb46fffc29f35d88f7894f559bb7768ca684e6219140ac1b8d4",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "bfaec2bac6b153e879a2b373ca1aef7bee5a61e8faca868e64a21eb4607086e8",
+     "count": 971487085,
+     "created": [],
+     "entries": {
+      "gamestate": "ee476563c923e6633d4ba364ff1dde335a12fcba820cb35ed3889f3f96c20109",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "b77e341df452dfe70066759e24ebd25d26862a0faf05deb99fe52f6706487b2e",
+     "live": 68,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "6e6e29f6d386f381cbe8f545983f64bd1117857f631f8afc099c126c872a0afb",
+      "count": 971487085,
+      "fingerprint": "426b23d9abdc73089b10b25307c1b9375bccf57dbde2d62cd7e717a45bcf7127",
+      "handles": 68,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "29afff2e2b6b590369caf0f3d63b1b244a1dfd8679a0a8a89433e397dc487555",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 2,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "settings": "measured",
+   "tag": "eq11m2320A2"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948306455,
+     "created": [],
+     "entries": {
+      "gamestate": "5f0b675d0738e4b0b7aa3a00c9e7d4e38c7d91bf78055f5e842ba1d54e6927fc",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "6912fd0bb145daf85ee277529a311d1795cecc2889a2d7065e8e0c9cd39e06a4",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 963834931,
+     "created": [],
+     "entries": {
+      "gamestate": "684f487c130d52cb8cfb5ff778610a91b7eedd907d6ca3e0f00422b80fb749a0",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "de69c42dfd7556f7aca755e524da59e898566f04afe304480e0ea38b4d3c7130",
+     "live": 69,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 2,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 7,
+       "key": 117440522
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "da5c90fd76fe6eb46fffc29f35d88f7894f559bb7768ca684e6219140ac1b8d4",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "bfaec2bac6b153e879a2b373ca1aef7bee5a61e8faca868e64a21eb4607086e8",
+     "count": 971386489,
+     "created": [],
+     "entries": {
+      "gamestate": "8b1e34ac600740cd22e42e09f04f895861411a8a44d6704d409596c216c097b6",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "b9b66b102fe97527e5e7eefb6f7e215ff75299bbeea31e70b5bc508ae629279c",
+     "live": 68,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "c4db6fa3c207dc431c1074d4f794a795555f7cb3b4b7aedb92e7d10cbd5f42df",
+      "count": 971386489,
+      "fingerprint": "bbb40263f79ca781a7c8c344e70fc8172f15fcd355a11006c82b146d79a39401",
+      "handles": 68,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "6696da83e2188a103e59bdcd89a046a96a5ea967e4858d949c23799c0873d770",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 2,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 7,
+       "key": 117440522
+      },
+      "31": {
+       "active": false,
+       "generation": 26,
+       "key": 436207647
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "settings": "earlier",
+   "tag": "n2320r1O"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948310632,
+     "created": [],
+     "entries": {
+      "gamestate": "53abb9111031528a345ad2962b41ebeb8a402e66f10ff772a6bbb39ad196acec",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "0896022a247a967b078a26e4cca1ea9301a151014343320a4f242fdc2c5cd73e",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "adcd35ead0aed7c1802f03b94551699391edd5d4731c8b84c8e2c2288eaa9271",
+     "count": 964659540,
+     "created": [
+      100663306,
+      117440559
+     ],
+     "entries": {
+      "gamestate": "f76a92e3daa0cbc9e95f7e1788729c576aa9276a81693b4124554e21cee8231b",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "37b956cba74bfa99d0c34b15991bda1e2c4caed2f6f6028ed4441edbaa5fc405",
+     "live": 71,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 5,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": true,
+       "ai": {
+        "count": 803533776,
+        "seed": 803533776,
+        "sync_count": 3138717896,
+        "sync_seed": 803533776
+       },
+       "changed": "2320.10.14",
+       "generation": 6,
+       "key": 100663306,
+       "sha256": "fa5781a44cb0cdc961612ce01878f30f0cb5ad5553ef625421675c56c5a2fa13",
+       "type": "pirate"
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "03c9152ab93954dc10db3d56fab9e599841ce6e2a21842a29f0c79a3dd428898",
+       "type": "pirate"
+      },
+      "47": {
+       "active": true,
+       "ai": {
+        "count": 1107046746,
+        "seed": 1107046746,
+        "sync_count": 3280806713,
+        "sync_seed": 1107046746
+       },
+       "changed": "2321.01.01",
+       "generation": 7,
+       "key": 117440559,
+       "sha256": "2146130cfcb195a3ef1dedecc4d05b981b8318635bfbf9f45285e4757f8ea8e9",
+       "type": "pirate"
+      }
+     }
+    },
+    {
+     "active": "93974ee0e59d453a7ad49dbca6ff4c98f8a34741af0123fc5aa062fc69aee272",
+     "count": 972000483,
+     "created": [
+      117440559
+     ],
+     "entries": {
+      "gamestate": "bb667c9a2c253253c7ce29a9b55faff95e760429747c05246a24dbd4986b8579",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "0631453e9542da483c4fcec7e42d8fb5b821c9c42140f410471734915bb86659",
+     "live": 69,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "f3b5b888154d7bd66c4f3560466262e695a3c3725b2b9fee258e7a3a7d6244ef",
+      "count": 972000483,
+      "fingerprint": "c4a4764e394c68dacf834947b2a2eac1d841def86dc5f79ef7000071277acfee",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "1f72a8e00d230481ba70ab7d097ddc9fd88c0d158a1fd344c4eafdaa52c317ed",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": true,
+       "ai": {
+        "count": 1107046746,
+        "seed": 1107046746,
+        "sync_count": 3280806713,
+        "sync_seed": 1107046746
+       },
+       "changed": "2321.01.01",
+       "generation": 7,
+       "key": 117440559,
+       "sha256": "1ce250164803081ed12224f1324ad611b9b97433cb41c9689d122ed730d802a1",
+       "type": "pirate"
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "settings": "earlier",
+   "tag": "n2320r2O"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948342865,
+     "created": [],
+     "entries": {
+      "gamestate": "48caa2dd0896dac5b8ea08d30e88b25bf60513e6e912b38cdea06cf607206f5c",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "cb11c546c992e0434785267fb7c48c7a419d6ff77ad95da0c37257bec7256da2",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 963944295,
+     "created": [],
+     "entries": {
+      "gamestate": "8409d51fcf98d783b6acf2d8e1d408e55ca520dfe80f9ae3140dfee1eea5ff22",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "0557254a2ed78bf0a7b6741f25746650079c0e6d95f1f465bc62a141303e4a3f",
+     "live": 69,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "da5c90fd76fe6eb46fffc29f35d88f7894f559bb7768ca684e6219140ac1b8d4",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "bfaec2bac6b153e879a2b373ca1aef7bee5a61e8faca868e64a21eb4607086e8",
+     "count": 971287138,
+     "created": [],
+     "entries": {
+      "gamestate": "757359cb1abca58fe7a0d976328ef2c49b1f14d2c412cbe41387f319cdcfee34",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "7600d7bca3081a6a5abf1eb69ca092f48a370e3f5010f7d37a00b2e2760ef117",
+     "live": 68,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "8eb5470047a151ab104179c27b7419776d9336e7ff9c844666f9aa2fef534a4d",
+      "count": 971287138,
+      "fingerprint": "22540be8103b6ac8fdfc8d694b9b5d1c45972352f8c3685da1fc50e62cd11ed6",
+      "handles": 68,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "d16d212c829c8ca5b4991f2db5d6d04de9b61c7060557d807af420cf2a064cdc",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 2,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "settings": "earlier",
+   "tag": "n2320r3O"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948313683,
+     "created": [],
+     "entries": {
+      "gamestate": "746337f8f1944756dbd32d7f784085a67a5fb1806ad40512e77bf415e71ae0f1",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "e4963a32e3897f6ffb772334191f20a0240745dacbe4e228bbc6a1c16db64cd6",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 963860644,
+     "created": [],
+     "entries": {
+      "gamestate": "31341afdcf2c80f041eff0000da752af3549186f9faaefb48f15d79a5657b80f",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "d793bf635bce1b3784db170fa99482804d18c08065535e84841157c191f2cb87",
+     "live": 69,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 2,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 6,
+       "key": 100663306
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "da5c90fd76fe6eb46fffc29f35d88f7894f559bb7768ca684e6219140ac1b8d4",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "458695a0d3bb5ca0df6f72e59da0e5cc5ea33b57bfb0563ec66186bbeed9d9af",
+     "count": 971689313,
+     "created": [
+      117440522
+     ],
+     "entries": {
+      "gamestate": "e6a2ec6a7680ccfd197c71c78fbcf122b9a30aed64b5c0bbead8dedc14b9ac11",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "c5a8cea45c50211c7de77c91b7cddcf8003302ae62a4e8732b7c0a14650b9169",
+     "live": 69,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "e624ecdb94581304b2a730c7ec0ca6d8f409580458c9fed9ab742353cf9d50d9",
+      "count": 971689313,
+      "fingerprint": "f0235be080d772a9667b2fbb224cccecda1a75619dc40e0da51f76a8d4d36dd5",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "3bbf64e664f2f57aad10c4e3c8016d979bc54f5153ea0543c876d0c1f45e7bcb",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 2,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 2,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": true,
+       "ai": {
+        "count": 1616905539,
+        "seed": 1616905539,
+        "sync_count": 2051148994,
+        "sync_seed": 1616905539
+       },
+       "changed": "2321.01.10",
+       "generation": 7,
+       "key": 117440522,
+       "sha256": "4c86b59b2b4ee65b2f6cf63a852c6f5280f09d5d7b9f8cff4f5005ce18c08410",
+       "type": "marauder_raiders"
+      },
+      "31": {
+       "active": false,
+       "generation": 26,
+       "key": 436207647
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed"
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "settings": "earlier",
+   "tag": "n2320r4O"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948334190,
+     "created": [],
+     "entries": {
+      "gamestate": "337a828dcab14df1bbf8a699a4efda9861889c2ad9bc013300f107161bbf87b6",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "ba801bb62b9c33461995bfc98793af247420a9fab78bf829d6974c2505acf268",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 964104447,
+     "created": [],
+     "entries": {
+      "gamestate": "2a5aecd5dc789426af1a563cd4c6c87cd2da42027613d054af5d2f84355ad24d",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "94604a04123e7cb55c3efe8b57fd4cfb88ee8991da4cff76fc744775774de25c",
+     "live": 69,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 2,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 7,
+       "key": 117440522
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "9d9c16ce74835b8999989addd5b1adead9dd2adfc8130832fc34811bf072bbe5",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "bfaec2bac6b153e879a2b373ca1aef7bee5a61e8faca868e64a21eb4607086e8",
+     "count": 971681716,
+     "created": [],
+     "entries": {
+      "gamestate": "266d5b8cbe5cb7b817f6080514e7b7d383d6d084eee9f43d2ab9e525f75a41f4",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "6a5649f638015bca0d0b3e922c78c1a6c091f4fbb5eb7f27dfdcdf1dd8b6ef10",
+     "live": 68,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "bb2b9a59ddedea2d787b6d450729379cf0db796a7efd38018fe082852257ff4d",
+      "count": 971681716,
+      "fingerprint": "f9624220a3affcb0c3b39b86882bd5103190e6dbe355cffb2dc2849d5e273bef",
+      "handles": 68,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "9fc288c5269aa4bb134277fa5b4f60e587e274ace475624b415d36a5ede5ec79",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 2,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 8,
+       "key": 134217738
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed",
+    "-threads=1"
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "settings": "earlier",
+   "tag": "m2320r1O"
+  },
+  {
+   "archives": [
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 939855399,
+     "created": [],
+     "entries": {
+      "gamestate": "d7e4c2f0cf58b3976151ab2e19388db5b296d8915751eb355b3812efbe88aa2d",
+      "meta": "f43dcf5fe14e6bfb2190559246e3764b9b023ab9131fb5d4272895d2eeefce99"
+     },
+     "index": "3626037dc757b8135214628ac7ad5d10c1d2e31d0124c10a5beb147002fce046",
+     "live": 69,
+     "name": "2320.03.25",
+     "paused": {
+      "ai": "5b48fcc311d552b7e65dbe03d8c5ba92f11666ade88ca5f1c529a643765af562",
+      "count": 939858769,
+      "fingerprint": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+      "tick": 6,
+      "values": {
+       "0": {
+        "sync_count": [
+         337498421,
+         337498447
+        ]
+       },
+       "1": {
+        "sync_count": [
+         519590622,
+         519590639
+        ]
+       },
+       "100663361": {
+        "sync_count": [
+         1308852807,
+         1308852833
+        ]
+       },
+       "117440583": {
+        "sync_count": [
+         4251779041,
+         4251779056
+        ]
+       },
+       "16777218": {
+        "sync_count": [
+         1004013701,
+         1004013712
+        ]
+       },
+       "16777221": {
+        "sync_count": [
+         806641572,
+         806641585
+        ]
+       },
+       "16777222": {
+        "sync_count": [
+         547281330,
+         547281355
+        ]
+       },
+       "16777223": {
+        "sync_count": [
+         1789080513,
+         1789080528
+        ]
+       },
+       "167772230": {
+        "sync_count": [
+         392377211,
+         392377286
+        ]
+       },
+       "16777224": {
+        "sync_count": [
+         3720392833,
+         3720392983
+        ]
+       },
+       "16777225": {
+        "sync_count": [
+         4288915979,
+         4288915995
+        ]
+       },
+       "234881036": {
+        "sync_count": [
+         814543022,
+         814543050
+        ]
+       },
+       "251658244": {
+        "sync_count": [
+         1509429595,
+         1509429630
+        ]
+       },
+       "301989947": {
+        "sync_count": [
+         3896385736,
+         3896385755
+        ]
+       },
+       "33554461": {
+        "sync_count": [
+         343056046,
+         343056047
+        ]
+       },
+       "63": {
+        "sync_count": [
+         3324070417,
+         3324070425
+        ]
+       },
+       "64": {
+        "sync_count": [
+         2900413256,
+         2900413268
+        ]
+       },
+       "67108939": {
+        "sync_count": [
+         4050034174,
+         4050034184
+        ]
+       }
+      }
+     },
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 6,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "1da69352801362af34d2b70b6ae5382fadc1741cf5735cd12581518a6a8f4d0d",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "726ce0216d3ca0413d20f6a796457e799c1ad247edf0afff4f9e7d95b0a59f91",
+     "count": 948333763,
+     "created": [],
+     "entries": {
+      "gamestate": "533eb7bddbd2bbd629255b6a1d554e4f10f0ea741ba032d86f7ed480423384e8",
+      "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+     },
+     "index": "7b1b41783d327a577aa134303454387b7cd64b57a6ed56c1d3ba915b96c02fe7",
+     "live": 69,
+     "name": "autosave_2320.07.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": false,
+       "generation": 5,
+       "key": 83886090
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "262353e28c9d4a8712b760bb67c28f3c2dc743e0e07a5772452b271bc632536c",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "d35891482b0504230af82d5e6478ad782f842fc5d7b591684306fb319805635e",
+     "count": 963956585,
+     "created": [
+      134217738
+     ],
+     "entries": {
+      "gamestate": "f48bb130126e8dcd864cca064dfa6be9b9f98c974549fd8c71a7b5f49e1f7ad5",
+      "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+     },
+     "index": "6a52fcb81987b39d48d97691965ad1753bd3387d88de91a0b6bfe4c3d59aa39d",
+     "live": 70,
+     "name": "autosave_2321.01.01",
+     "records": 84,
+     "removed": [],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 4,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 4,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": true,
+       "ai": {
+        "count": 349506601,
+        "seed": 349506601,
+        "sync_count": 2592420682,
+        "sync_seed": 349506601
+       },
+       "changed": "2321.01.01",
+       "generation": 8,
+       "key": 134217738,
+       "sha256": "49dd774889b2d8d8cce6b9e2b1a3cac96dd07ca5651c4cbf889f1c4223698694",
+       "type": "pirate"
+      },
+      "31": {
+       "active": true,
+       "ai": {
+        "count": 172064518,
+        "seed": 172064518,
+        "sync_count": 789107897,
+        "sync_seed": 172064518
+       },
+       "changed": "2310.09.15",
+       "generation": 24,
+       "key": 402653215,
+       "sha256": "7b3fc8df833afb08cd3c0a7af4af35893c0ea2b8afa6c4af04b92e40861d9058",
+       "type": "pirate"
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    },
+    {
+     "active": "a12219b0f167ee4dbc5bb56f18c42c317741b1e58a1c08d3a9940199ed8b5589",
+     "count": 971286435,
+     "created": [
+      134217738
+     ],
+     "entries": {
+      "gamestate": "33a309006413ce09871c618e9101f74f23107e9c6ecaddf8da9af05c9cd46740",
+      "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     },
+     "index": "303040a6ab90dce6dfeeef74807ed07e5bec639a67e8c12e83a4d61d316c8b4d",
+     "live": 69,
+     "name": "2321.03.25",
+     "paused": {
+      "ai": "5fca1af37f849dd08ae812c24d397085dd2138a583ccea0ec214416cae6a567c",
+      "count": 971286435,
+      "fingerprint": "91c9554c6c91f3569ce88443dba0fdce88f539475466595de685dddfd61d4971",
+      "handles": 69,
+      "paused_only": [],
+      "saved_only": [],
+      "seed": 1626943385,
+      "snapshot": "fc6b0e478a6d372c724adb30dc3eb48c8b7984addad5c668eaf36f379425b952",
+      "tick": 0,
+      "values": {}
+     },
+     "records": 84,
+     "removed": [
+      402653215
+     ],
+     "retyped": [],
+     "seed": 1626943385,
+     "tick": 0,
+     "types": {
+      "amoeba": 1,
+      "caravaneer_fleet": 2,
+      "caravaneer_home": 1,
+      "crystal": 1,
+      "crystal_faction": 1,
+      "cutholoids": 1,
+      "default": 17,
+      "dormant_marauders": 1,
+      "drone_faction": 1,
+      "enclave": 6,
+      "enclave_mercenary": 2,
+      "enigmatic_cache": 1,
+      "faction": 2,
+      "formless": 1,
+      "global_event": 2,
+      "grave_guardian": 1,
+      "guardian_dragon": 1,
+      "guardian_fortress": 1,
+      "guardian_hatchling": 1,
+      "guardian_horror": 1,
+      "guardian_sphere": 1,
+      "guardian_stellarite": 1,
+      "marauder_raiders": 1,
+      "mindwarden_enclave": 1,
+      "mirrored_country": 2,
+      "neutral_faction": 1,
+      "pirate": 3,
+      "primitive": 7,
+      "shroud": 2,
+      "shroud_spirits": 1,
+      "tiyanki": 1,
+      "tiyanki_garrison": 1,
+      "vluur": 1,
+      "voidworms": 1
+     },
+     "watch": {
+      "10": {
+       "active": true,
+       "ai": {
+        "count": 349506601,
+        "seed": 349506601,
+        "sync_count": 2592420682,
+        "sync_seed": 349506601
+       },
+       "changed": "2321.01.01",
+       "generation": 8,
+       "key": 134217738,
+       "sha256": "95c169b2f7202f4068cddcb6f622af62454fb70d8b30f8c307682402480db605",
+       "type": "pirate"
+      },
+      "31": {
+       "active": false,
+       "generation": 24,
+       "key": 402653215
+      },
+      "47": {
+       "active": false,
+       "generation": 6,
+       "key": 100663343
+      }
+     }
+    }
+   ],
+   "arguments": [
+    "-loadrandomseed",
+    "-threads=1"
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "settings": "earlier",
+   "tag": "m2320r2O"
+  }
+ ],
+ "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+ "settings": {
+  "earlier": {
+   "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+   "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+   "settings.txt": "8d85f33fe9ac31d38dc6c06e3a93c8e44c25e705c0ebbf3faa9311d26477760e"
+  },
+  "measured": {
+   "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+   "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+   "settings.txt": "feab4d4349a6f3885cce518d72a6f71b53c6e418701050ae2ce7e5ec856c2fee"
+  }
+ },
+ "source": "87a4585fd8911f5cee5ef950152f6e2c0d791fb5be800b22529fd22e71dcff44",
+ "version": "v25g"
+}

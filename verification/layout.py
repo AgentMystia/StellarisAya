@@ -17,9 +17,8 @@ dis = Cs(CS_ARCH_X86, CS_MODE_64)
 dis.detail = True
 
 
-def verify(folder, raw, *, ordered=False, v11=False):
-    actual = (folder / "stellaris").read_bytes()
-    man = json.loads((folder / "manifest.json").read_text())
+def verify_image(raw, actual, man, fast_limit):
+    """Check the loaded program, independently of the selected edit set."""
     assert build.digest(actual) == man["sha256"]
     assert build.digest(raw) == man["original"] == build.SHA
     original, elf = (ELFFile(io.BytesIO(d)) for d in (raw, actual))
@@ -44,8 +43,7 @@ def verify(folder, raw, *, ordered=False, v11=False):
     assert fast["p_flags"] == 5 and fast["p_align"] == 4096
     assert fast["p_vaddr"] == fast["p_offset"] == unwind.FAST == man["fast"]["address"]
     assert not any(actual[meta["p_offset"] + meta["p_filesz"]:fast["p_offset"]])
-    assert fast["p_filesz"] == fast["p_memsz"] == man["fast"]["size"] <= (
-        16384 if v11 in patcher.SIMD_BUILDS else 8192 if v11 else 4096)
+    assert fast["p_filesz"] == fast["p_memsz"] == man["fast"]["size"] <= fast_limit
     assert fast.data() == elf.get_section_by_name(".text.aya").data()
     assert build.digest(fast.data()) == man["fast"]["sha256"]
     notes = [s for s in before if s["p_type"] == "PT_NOTE"]
@@ -78,6 +76,14 @@ def verify(folder, raw, *, ordered=False, v11=False):
     for pc, fde in new[len(old):]:
         assert build.CODE <= pc < build.LIMIT or unwind.FAST <= pc < unwind.FAST + fast["p_memsz"]
         assert unwind.META <= fde < unwind.META + meta["p_filesz"]
+    return original, elf, old, new, special, allowed
+
+
+def verify(folder, raw, *, ordered=False, v11=False):
+    actual = (folder / "stellaris").read_bytes()
+    man = json.loads((folder / "manifest.json").read_text())
+    fast_limit = 16384 if v11 in patcher.SIMD_BUILDS else 8192 if v11 else 4096
+    original, elf, old, new, special, allowed = verify_image(raw, actual, man, fast_limit)
     sites = {k:v for k,v in build.SITES.items() if not (ordered or v11) or v[0] != "mark"}
     current = v11 in patcher.CURRENT_BUILDS
     precise = v11 in patcher.PRECISE_BUILDS
@@ -126,6 +132,22 @@ def verify(folder, raw, *, ordered=False, v11=False):
                      prefetch=v11 and "trigger_prefetch" in man["options"])
     print("synchronous call sites", call_equivalence.verify(
         raw, actual, prefetch=v11 and "trigger_prefetch" in man["options"])["calls"])
+    verify_regions(raw, actual, man, sites, special, allowed)
+    print(
+        "verified",
+        man["sha256"],
+        len(expected),
+        "sites,",
+        len(old),
+        "preserved FDEs,",
+        len(new) - len(old),
+        "additional, no other changes within the original image",
+    )
+    verify_sites(raw, actual, original, sites, old, v11=v11, precise=precise)
+
+
+def verify_regions(raw, actual, man, sites, special, allowed):
+    expected = set(sites)
     assert set(man["features"]) == {v[0] for v in sites.values()}
     assert sorted(r["name"] for r in man["regions"]) == sorted(expected | set(special) | {"kernels"})
     for r in man["regions"]:
@@ -145,19 +167,12 @@ def verify(folder, raw, *, ordered=False, v11=False):
         assert prev <= a and raw[prev:a] == actual[prev:a], hex(prev)
         prev = b
     assert raw[prev:] == actual[prev : len(raw)]
-    print(
-        "verified",
-        man["sha256"],
-        len(expected),
-        "sites,",
-        len(old),
-        "preserved FDEs,",
-        len(new) - len(old),
-        "additional, no other changes within the original image",
-    )
+
+
+def verify_sites(raw, actual, original, sites, old, *, v11, precise):
     # Derive enclosing ranges directly from this input ELF.
     addr, info = unwind._info(original)
-    for name in sorted(expected):
+    for name in sorted(sites):
         kind, a, b, h, m = sites[name]
         _, entry = old[bisect.bisect_right(old, (a, 1 << 40)) - 1]
         frame = info._parse_entry_at(entry - addr)

@@ -1,0 +1,627 @@
+{
+ "G": {
+  "2200.01.01": {
+   "display": {
+    "dlc_hz": 90,
+    "serial_hz": 320
+   },
+   "images": {
+    "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5": "C",
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B"
+   },
+   "mode": "serialai",
+   "observer": {
+    "day_mod_30": 0,
+    "requested_ms": 125,
+    "runs": {
+     "eq03s2200A": {
+      "count": 12,
+      "log_sha256": "76daa4a34823e44fc7adba8e886bf9859a133d9f3990a50f7a1bb5817cacb1bf",
+      "max_ns": 125072696,
+      "min_ns": 125057288
+     },
+     "eq11s2200G": {
+      "count": 12,
+      "log_sha256": "a9acbcc060b6337f6cbedf46c212982b1b1bbae93bc2854df792d3bb8c60512d",
+      "max_ns": 125090972,
+      "min_ns": 125055796
+     }
+    },
+    "tick": 1
+   },
+   "pairs": [
+    {
+     "annual_differences": {},
+     "autosave_differences": [],
+     "control_differences": [],
+     "controls_match": true,
+     "game_log_match": true,
+     "observations_equal": true,
+     "order": "BC",
+     "synchronous": {
+      "ai_changes": 0,
+      "first": null,
+      "global_changes": 0,
+      "ticks": 3600
+     },
+     "tags": [
+      "eq03s2200A",
+      "eq11s2200G"
+     ],
+     "visible_differences": []
+    }
+   ],
+   "runs": [
+    {
+     "ai": "ec054c6409a001b3ddc840ad618ced5f9fbc6000dd271b72e9a444b105ed94e2",
+     "autosaves": 2,
+     "autosaves_sha256": "a9bd481a54d635a7a735cd247011d5c27c1b46eb64c8903f55b3ef20bb7c3e27",
+     "controller_records": 221504,
+     "controllers": 61,
+     "counter": 8534975,
+     "effects": 0,
+     "effects_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "end": "2201.01.01",
+     "errors_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+     "game": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a",
+     "history": "39d0eb1e882c45f11dbdba01ea0e2d26177d41b08cbfe17ef5d10c1ada3a967c",
+     "input_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "inputs": 0,
+     "log_sha256": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+     "paused": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+     "role": "B",
+     "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "selections": 0,
+     "tag": "eq03s2200A",
+     "ticks_sha256": "0a5126b8ca649ad75c15b967df507d64fe4309cea375f730eafdbb63d8ad4bdf",
+     "unattached_ids": 216
+    },
+    {
+     "ai": "ec054c6409a001b3ddc840ad618ced5f9fbc6000dd271b72e9a444b105ed94e2",
+     "autosaves": 2,
+     "autosaves_sha256": "a9bd481a54d635a7a735cd247011d5c27c1b46eb64c8903f55b3ef20bb7c3e27",
+     "controller_records": 221504,
+     "controllers": 61,
+     "counter": 8534975,
+     "effects": 0,
+     "effects_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "end": "2201.01.01",
+     "errors_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+     "game": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a",
+     "history": "39d0eb1e882c45f11dbdba01ea0e2d26177d41b08cbfe17ef5d10c1ada3a967c",
+     "input_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "inputs": 0,
+     "log_sha256": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+     "paused": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+     "role": "C",
+     "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "selections": 0,
+     "tag": "eq11s2200G",
+     "ticks_sha256": "0a5126b8ca649ad75c15b967df507d64fe4309cea375f730eafdbb63d8ad4bdf",
+     "unattached_ids": 216
+    }
+   ],
+   "same_history": true,
+   "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+   "settings": {
+    "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+    "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+    "settings.txt": "22b37f22e13eca73ec96346c2f419e733f7ca6a516732bb208be3e17fa33d3c1"
+   },
+   "start": {
+    "count": 2058620,
+    "date": "2200.01.01",
+    "day": 792000,
+    "seed": 1898371333,
+    "tick": 0
+   },
+   "start_sha256": "42dc08ad828dcc2312bd91d3a9bff57bc70fa75dfaa501baef116664787d655b"
+  },
+  "2274.03.07": {
+   "display": {
+    "dlc_hz": 90,
+    "serial_hz": 320
+   },
+   "images": {
+    "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5": "C",
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B"
+   },
+   "mode": "serialai",
+   "observer": {
+    "day_mod_30": 0,
+    "requested_ms": 125,
+    "runs": {
+     "eq03s2274A": {
+      "count": 12,
+      "log_sha256": "752be2debc3c5c3538badf416d2ca048d57bbe0212f243dc0a5e95b494285295",
+      "max_ns": 125085538,
+      "min_ns": 125027716
+     },
+     "eq11s2274G": {
+      "count": 12,
+      "log_sha256": "8bb287019c3a4e719ead51b5720e712a61c130b8cc4fe6fa312960034cb5c170",
+      "max_ns": 125092383,
+      "min_ns": 125022793
+     }
+    },
+    "tick": 1
+   },
+   "pairs": [
+    {
+     "annual_differences": {},
+     "autosave_differences": [],
+     "control_differences": [],
+     "controls_match": true,
+     "game_log_match": true,
+     "observations_equal": true,
+     "order": "BC",
+     "synchronous": {
+      "ai_changes": 0,
+      "first": null,
+      "global_changes": 0,
+      "ticks": 3594
+     },
+     "tags": [
+      "eq03s2274A",
+      "eq11s2274G"
+     ],
+     "visible_differences": []
+    }
+   ],
+   "runs": [
+    {
+     "ai": "67a418ac395360a312cd414b1bc3df8cef652809afc0c33e086a732100b2efea",
+     "autosaves": 2,
+     "autosaves_sha256": "022565c663edba207a6e9634b908113dde2bc5db2be769d190f00be8bba45c53",
+     "controller_records": 218864,
+     "controllers": 60,
+     "counter": 1069321608,
+     "effects": 3,
+     "effects_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+     "end": "2275.03.07",
+     "errors_sha256": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+     "game": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+     "history": "399b5d139ba067df4a8fb666df71f6975a83e8418c37c43eec39f37dc798e4ad",
+     "input_sha256": "39ca814ad4c8809e76b95dcae5efed300f6479f263f40eda38ee774e94cbb90a",
+     "inputs": 1,
+     "log_sha256": "837c33afb2e86abf1b750eb872039c6ada136a079faeec9adedc5ddc2d458673",
+     "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523",
+     "paused": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+     "role": "B",
+     "selection_sha256": "def28c147aebd747dda3fe0d396dd5891ffb0e6aebc372f42070ac8c1e2a874b",
+     "selections": 1,
+     "tag": "eq03s2274A",
+     "ticks_sha256": "5d89c00bd97bbd4088c438cfef5b7f1b1b797c7e0b5329ff0d2c79ecb1bee069",
+     "unattached_ids": 0
+    },
+    {
+     "ai": "67a418ac395360a312cd414b1bc3df8cef652809afc0c33e086a732100b2efea",
+     "autosaves": 2,
+     "autosaves_sha256": "022565c663edba207a6e9634b908113dde2bc5db2be769d190f00be8bba45c53",
+     "controller_records": 218864,
+     "controllers": 60,
+     "counter": 1069321608,
+     "effects": 3,
+     "effects_sha256": "725555f248f7c81a464328ba8796ea095f8887a29a6da846b9650716a600e7f4",
+     "end": "2275.03.07",
+     "errors_sha256": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+     "game": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+     "history": "399b5d139ba067df4a8fb666df71f6975a83e8418c37c43eec39f37dc798e4ad",
+     "input_sha256": "39ca814ad4c8809e76b95dcae5efed300f6479f263f40eda38ee774e94cbb90a",
+     "inputs": 1,
+     "log_sha256": "837c33afb2e86abf1b750eb872039c6ada136a079faeec9adedc5ddc2d458673",
+     "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523",
+     "paused": "c07c4a6cf5a1a5b9dc9dcac31e5edc298422b891826b1fee0cedb83c1f36def0",
+     "role": "C",
+     "selection_sha256": "def28c147aebd747dda3fe0d396dd5891ffb0e6aebc372f42070ac8c1e2a874b",
+     "selections": 1,
+     "tag": "eq11s2274G",
+     "ticks_sha256": "5d89c00bd97bbd4088c438cfef5b7f1b1b797c7e0b5329ff0d2c79ecb1bee069",
+     "unattached_ids": 0
+    }
+   ],
+   "same_history": true,
+   "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+   "settings": {
+    "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+    "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+    "settings.txt": "22b37f22e13eca73ec96346c2f419e733f7ca6a516732bb208be3e17fa33d3c1"
+   },
+   "start": {
+    "count": 1050092464,
+    "date": "2274.03.07",
+    "day": 818706,
+    "seed": 2043737909,
+    "tick": 6
+   },
+   "start_sha256": "e565727e8f72c8d638b59a4bbe5c831723eeec84e5b6662e7f47245211bcfea9"
+  },
+  "2310.03.25": {
+   "display": {
+    "dlc_hz": 90,
+    "serial_hz": 320
+   },
+   "images": {
+    "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5": "C",
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B"
+   },
+   "mode": "serialai",
+   "observer": {
+    "day_mod_30": 0,
+    "requested_ms": 125,
+    "runs": {
+     "eq03s2310A": {
+      "count": 12,
+      "log_sha256": "67e975ea8090b7dd8f8fe7d7a398820400ce89e01329b9aa8838b0f518102bb8",
+      "max_ns": 125090157,
+      "min_ns": 125036773
+     },
+     "eq11s2310G": {
+      "count": 12,
+      "log_sha256": "09da4030199b60395e5c02873265a78bd0f780fc1fa5201c42703dca25efe806",
+      "max_ns": 125087763,
+      "min_ns": 125026039
+     }
+    },
+    "tick": 1
+   },
+   "pairs": [
+    {
+     "annual_differences": {},
+     "autosave_differences": [],
+     "control_differences": [],
+     "controls_match": true,
+     "game_log_match": true,
+     "observations_equal": true,
+     "order": "BC",
+     "synchronous": {
+      "ai_changes": 0,
+      "first": null,
+      "global_changes": 0,
+      "ticks": 3594
+     },
+     "tags": [
+      "eq03s2310A",
+      "eq11s2310G"
+     ],
+     "visible_differences": []
+    }
+   ],
+   "runs": [
+    {
+     "ai": "77e801a494c870aca02f55a7ad09eb34386c480a9cee102884ff7826f775d2f8",
+     "autosaves": 2,
+     "autosaves_sha256": "329d7138d3e21104ab28a10fd3b404d600bdd766d6ceb0e395f8b17cee07dd47",
+     "controller_records": 243142,
+     "controllers": 68,
+     "counter": 670358565,
+     "effects": 5,
+     "effects_sha256": "34af685433aac93f7b4f3cc5d2b7e65781f0a5bb4a670a3b3e3a341f247a9507",
+     "end": "2311.03.25",
+     "errors_sha256": "0b98197af04baff0b7bc1fbab765cf485c47ee6bc6a21fa62bf4d0fdcee64a87",
+     "game": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f",
+     "history": "1edd3f903c19045dff772e49fdb49a2338fbf4a266b675d3d2ccc0df96c8aa12",
+     "input_sha256": "c464ae0bd5fe1e0941dbb19e3fb8e3e87b5ff3303d1929b592ca4e86bd99e359",
+     "inputs": 1,
+     "log_sha256": "95a277ca630a639f09c99443600dccb43c61a7fffcedca82180589ba7f656f33",
+     "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290",
+     "paused": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+     "role": "B",
+     "selection_sha256": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+     "selections": 1,
+     "tag": "eq03s2310A",
+     "ticks_sha256": "a9e308be2f9277ca82d97fd838da47f30385f094245368c6dd324c1261ea28b6",
+     "unattached_ids": 0
+    },
+    {
+     "ai": "77e801a494c870aca02f55a7ad09eb34386c480a9cee102884ff7826f775d2f8",
+     "autosaves": 2,
+     "autosaves_sha256": "329d7138d3e21104ab28a10fd3b404d600bdd766d6ceb0e395f8b17cee07dd47",
+     "controller_records": 243142,
+     "controllers": 68,
+     "counter": 670358565,
+     "effects": 5,
+     "effects_sha256": "34af685433aac93f7b4f3cc5d2b7e65781f0a5bb4a670a3b3e3a341f247a9507",
+     "end": "2311.03.25",
+     "errors_sha256": "0b98197af04baff0b7bc1fbab765cf485c47ee6bc6a21fa62bf4d0fdcee64a87",
+     "game": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f",
+     "history": "1edd3f903c19045dff772e49fdb49a2338fbf4a266b675d3d2ccc0df96c8aa12",
+     "input_sha256": "c464ae0bd5fe1e0941dbb19e3fb8e3e87b5ff3303d1929b592ca4e86bd99e359",
+     "inputs": 1,
+     "log_sha256": "95a277ca630a639f09c99443600dccb43c61a7fffcedca82180589ba7f656f33",
+     "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290",
+     "paused": "e43e3aa277d6fb886df00a034cc1e0f51518a8fac1ec5692902ac6933abc282e",
+     "role": "C",
+     "selection_sha256": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+     "selections": 1,
+     "tag": "eq11s2310G",
+     "ticks_sha256": "a9e308be2f9277ca82d97fd838da47f30385f094245368c6dd324c1261ea28b6",
+     "unattached_ids": 0
+    }
+   ],
+   "same_history": true,
+   "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+   "settings": {
+    "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+    "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+    "settings.txt": "22b37f22e13eca73ec96346c2f419e733f7ca6a516732bb208be3e17fa33d3c1"
+   },
+   "start": {
+    "count": 642627511,
+    "date": "2310.03.25",
+    "day": 831684,
+    "seed": 1626943385,
+    "tick": 6
+   },
+   "start_sha256": "4460c4b4bff7d6120af2705a055c557d04072afd9cd2741d605840da9b58298a",
+   "trade_input": {
+    "calls": 53,
+    "fixture": "b31726348987631faf61949ce4bd1e6f47d963d6b0bbfee1a2679c0c59a10159",
+    "log": "0c1219af5ed1936ab7b56630c92ce2d228057fb931f9de707d1434e520ae4599",
+    "original_history": "1edd3f903c19045dff772e49fdb49a2338fbf4a266b675d3d2ccc0df96c8aa12",
+    "same_stock_history": true,
+    "seconds": "d05f1808f4c23e740e17ed3a08f0325ed6b49c76af8838e3ada2a3e4ddb3d9b0",
+    "source": "wall25y2310",
+    "source_settings": {
+     "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+     "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+     "settings.txt": "09bb06179f750360f3508da3a4d0ffcd36f0b53d3a22d47b1014b7c441fc0bb2"
+    }
+   }
+  },
+  "2320.03.25": {
+   "display": {
+    "dlc_hz": 90,
+    "serial_hz": 320
+   },
+   "images": {
+    "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5": "C",
+    "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B"
+   },
+   "mode": "serialai",
+   "observer": {
+    "day_mod_30": 0,
+    "requested_ms": 125,
+    "runs": {
+     "eq03s2320A": {
+      "count": 12,
+      "log_sha256": "5e9d28a62946a2cba37ee09daa8370096062eacf8ef01d404b3422545b4cdd44",
+      "max_ns": 125068481,
+      "min_ns": 125057367
+     },
+     "eq11s2320G": {
+      "count": 12,
+      "log_sha256": "9ac5f990d070dc47894c71f1b14ce16c05bf8a330da62c27ebe04521378f9688",
+      "max_ns": 125069389,
+      "min_ns": 125026697
+     }
+    },
+    "tick": 1
+   },
+   "pairs": [
+    {
+     "annual_differences": {},
+     "autosave_differences": [],
+     "control_differences": [],
+     "controls_match": true,
+     "game_log_match": true,
+     "observations_equal": true,
+     "order": "BC",
+     "synchronous": {
+      "ai_changes": 0,
+      "first": null,
+      "global_changes": 0,
+      "ticks": 3594
+     },
+     "tags": [
+      "eq03s2320A",
+      "eq11s2320G"
+     ],
+     "visible_differences": []
+    }
+   ],
+   "runs": [
+    {
+     "ai": "885c7ec39ef1380b7114faddd592ea073376712547b08dc674fce1d290e9bba5",
+     "autosaves": 2,
+     "autosaves_sha256": "2aaa6bd055a9ee9b0e27efa33a6002385f7d6ffef4199dbb59c532856f0c20c0",
+     "controller_records": 248560,
+     "controllers": 68,
+     "counter": 972239057,
+     "effects": 1,
+     "effects_sha256": "59c5a654b86666f4c499f4eb6cb4795f60725d5dafc60ce2b66f426a30343458",
+     "enclave": {
+      "muutagans_destroyed": null
+     },
+     "end": "2321.03.25",
+     "errors_sha256": "8058717480094a2a991eb82f75c08571d9bcc9356c85c6b4bcdce3abd6810aae",
+     "game": "c61dcb0f601c701ed095e00344dcf8a3be67996a61b84aeb98206e8d4f1b5ff3",
+     "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+     "input_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "inputs": 0,
+     "log_sha256": "2c7782245dcbe0d8a09a4c5bd52ed87cef2b370ce9f18fddd69632ac8c51b41b",
+     "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11",
+     "paused": "ba842c7838cf505676ca7aeb0f2a599515b877f9c09a0dfe59b4f31924ae4516",
+     "role": "B",
+     "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "selections": 0,
+     "tag": "eq03s2320A",
+     "ticks_sha256": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+     "unattached_ids": 0
+    },
+    {
+     "ai": "885c7ec39ef1380b7114faddd592ea073376712547b08dc674fce1d290e9bba5",
+     "autosaves": 2,
+     "autosaves_sha256": "2aaa6bd055a9ee9b0e27efa33a6002385f7d6ffef4199dbb59c532856f0c20c0",
+     "controller_records": 248560,
+     "controllers": 68,
+     "counter": 972239057,
+     "effects": 1,
+     "effects_sha256": "59c5a654b86666f4c499f4eb6cb4795f60725d5dafc60ce2b66f426a30343458",
+     "enclave": {
+      "muutagans_destroyed": null
+     },
+     "end": "2321.03.25",
+     "errors_sha256": "8058717480094a2a991eb82f75c08571d9bcc9356c85c6b4bcdce3abd6810aae",
+     "game": "c61dcb0f601c701ed095e00344dcf8a3be67996a61b84aeb98206e8d4f1b5ff3",
+     "history": "0875638a9e5f8178c2b4ab6e8bbdf4a3ae328d9d46a9132ff79402406c0d6cbe",
+     "input_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "inputs": 0,
+     "log_sha256": "2c7782245dcbe0d8a09a4c5bd52ed87cef2b370ce9f18fddd69632ac8c51b41b",
+     "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11",
+     "paused": "ba842c7838cf505676ca7aeb0f2a599515b877f9c09a0dfe59b4f31924ae4516",
+     "role": "C",
+     "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+     "selections": 0,
+     "tag": "eq11s2320G",
+     "ticks_sha256": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245",
+     "unattached_ids": 0
+    }
+   ],
+   "same_history": true,
+   "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+   "settings": {
+    "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+    "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+    "settings.txt": "22b37f22e13eca73ec96346c2f419e733f7ca6a516732bb208be3e17fa33d3c1"
+   },
+   "start": {
+    "count": 939858769,
+    "date": "2320.03.25",
+    "day": 835284,
+    "seed": 1626943385,
+    "tick": 6
+   },
+   "start_sha256": "9942aaebd4bfb3a645b9f256799abec9ffbde9580031c07adc4b3082393a1e48"
+  }
+ },
+ "dlc": {
+  "controllers": 68,
+  "date": "2310.03.25",
+  "descriptors": 33,
+  "global_count": 642627511,
+  "host": {
+   "disabled": [],
+   "enabled": [
+    "Plantoids Species Pack",
+    "Leviathans Story Pack",
+    "Horizon Signal",
+    "Anniversary Portraits",
+    "Apocalypse",
+    "Distant Stars Story Pack",
+    "Megacorp",
+    "Ancient Relics Story Pack",
+    "Lithoids Species Pack",
+    "Federations",
+    "Necroids Species Pack",
+    "Nemesis",
+    "Aquatics Species Pack",
+    "Overlord",
+    "Toxoids Species Pack",
+    "First Contact Story Pack",
+    "Galactic Paragons",
+    "Astral Planes",
+    "The Machine Age",
+    "Cosmic Storms",
+    "Grand Archive",
+    "Rick The Cube Species Portrait",
+    "BioGenesis",
+    "Shadows of the Shroud",
+    "Infernals Species Pack",
+    "Stargazer Species Portrait",
+    "Nomads",
+    "Willpower",
+    "Vipra the Vapor Species Portrait"
+   ],
+   "unknown": [
+    "Arachnoid Portrait Pack",
+    "Utopia",
+    "Synthetic Dawn Story Pack",
+    "Humanoids Species Pack"
+   ]
+  },
+  "images": [
+   {
+    "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "probe": "295991472e9041fd21e3de9d9ef03e927c55c7ade14d0c146af767bb0d0f049a",
+    "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+    "tag": "eq01dlcA"
+   },
+   {
+    "image": "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5",
+    "probe": "295991472e9041fd21e3de9d9ef03e927c55c7ade14d0c146af767bb0d0f049a",
+    "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+    "tag": "eq11dlcG"
+   }
+  ],
+  "local": {
+   "disabled": [],
+   "enabled": [
+    "Plantoids Species Pack",
+    "Leviathans Story Pack",
+    "Horizon Signal",
+    "Anniversary Portraits",
+    "Apocalypse",
+    "Distant Stars Story Pack",
+    "Megacorp",
+    "Ancient Relics Story Pack",
+    "Lithoids Species Pack",
+    "Federations",
+    "Necroids Species Pack",
+    "Nemesis",
+    "Aquatics Species Pack",
+    "Overlord",
+    "Toxoids Species Pack",
+    "First Contact Story Pack",
+    "Galactic Paragons",
+    "Astral Planes",
+    "The Machine Age",
+    "Cosmic Storms",
+    "Grand Archive",
+    "Rick The Cube Species Portrait",
+    "BioGenesis",
+    "Shadows of the Shroud",
+    "Infernals Species Pack",
+    "Stargazer Species Portrait",
+    "Nomads",
+    "Willpower",
+    "Vipra the Vapor Species Portrait"
+   ],
+   "unknown": [
+    "Arachnoid Portrait Pack",
+    "Utopia",
+    "Synthetic Dawn Story Pack",
+    "Humanoids Species Pack"
+   ]
+  },
+  "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+  "script": "c09bc84d61a58fecfedbaee5cf0c629c4e687bcbd240da6a38a34f4a0cd81088",
+  "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+  "tick": 6,
+  "unresolved_members": {
+   "Arachnoid Portrait Pack": {},
+   "Humanoids Species Pack": {
+    "music": 5,
+    "sound": 239
+   },
+   "Synthetic Dawn Story Pack": {
+    "music": 7
+   },
+   "Utopia": {
+    "music": 10
+   }
+  }
+ }
+}

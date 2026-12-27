@@ -1,0 +1,95 @@
+{
+ "checks": {
+  "checksum": "0x15a1afb8284485a4",
+  "faults": 2688,
+  "faults_per_mode": 672,
+  "normal": 1811616,
+  "observed": "335d5a6a25cba3d951a66a4af0245595e6c0d6a8f5df0cd126d7bf512680ab8c",
+  "overlap": 10080
+ },
+ "controls": {
+  "X": {
+   "negative": {
+    "difference": {
+     "eflags": [
+      68,
+      0
+     ],
+     "rax": [
+      1,
+      3
+     ],
+     "rdx": [
+      0,
+      2
+     ]
+    },
+    "program": "d115919b56f5b5ca2873a749be301ab4dd8f44a91c6bf51df4d4736457c0b3d5"
+   },
+   "order": {
+    "difference": {
+     "eflags": [
+      68,
+      85
+     ]
+    },
+    "program": "f269025aa2d49ecc3501854f25ca75c8dee3e30dbfa39c073d371f5888001d4c"
+   },
+   "reciprocal": {
+    "difference": {
+     "rdx": [
+      1024,
+      1023
+     ]
+    },
+    "program": "eda8170be6d6107f5dad81efbb0996e1d8dd2ba1b2cf97e8ad4fd7bc47154b5e"
+   }
+  },
+  "Y": {
+   "negative": {
+    "difference": {
+     "eflags": [
+      68,
+      0
+     ],
+     "rax": [
+      1,
+      3
+     ],
+     "rdx": [
+      0,
+      2
+     ]
+    },
+    "program": "d84a7a26fc905aac5e6a51763c64d62e670d363d0bf2a18d9c1ae20db9c82758"
+   },
+   "order": {
+    "difference": {
+     "eflags": [
+      68,
+      85
+     ]
+    },
+    "program": "9dd7f55a3edf11d72b10fe7627a69f977e306ca612ab34d4805a75fcf703e13d"
+   },
+   "reciprocal": {
+    "difference": {
+     "rdx": [
+      1024,
+      1023
+     ]
+    },
+    "program": "bba9e8d4a44ef9ba278526f156c838f7c5a253aa9919dd5d367457d5b8776640"
+   }
+  }
+ },
+ "outside": "07d0148b046e70ffcf805e4e0eddb7a8d837896bb75b4d68b272421fe637a88f",
+ "programs": {
+  "O": "d4973cd280389549b1fbfd5848122cdfffdb4df6659d65160d6357c91e80fee0",
+  "X": "e39db5aae0b979ac5ab56cae5b6c153d1d54556326375284a252b14f8595b21b",
+  "Y": "45d235e9e30418d61eebad8eeadf6b18ac77d548df1bb26c4e145c6165711db6"
+ },
+ "proof": "bc1ac37356fd8b7914ded84f49e45ce66074a3f6b7afe022a1babe9543d49550",
+ "source": "b046eda7ffef53d17d8a213fd52ec4815be46c540cc9dc12c807a394a5601442",
+ "wrapper": "4f00fe42f1520a9a918ece6833b1fea92619c6fa3ab8db1dd839d39069695c8a"
+}

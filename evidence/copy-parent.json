@@ -1,0 +1,19 @@
+{
+ "candidate": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "totals": {
+  "change_flag": 4,
+  "insertions": 9936,
+  "instructions_M": 731290,
+  "instructions_O": 741226,
+  "key_buffer": 4,
+  "memory": 428592,
+  "moved_row": 4,
+  "public": 164304,
+  "record_buffer": 4,
+  "row_count": 4,
+  "source": 4,
+  "stable": 204
+ },
+ "trace": "178ca22e8f79281f84c3b7a273785bc9b0a79a9fda7ddccdede6577fed07970a"
+}

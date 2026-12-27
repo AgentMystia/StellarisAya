@@ -1,0 +1,304 @@
+{
+ "sources": {
+  "verification/trigger_tag_audit.py": "15921f6278261e06aa5570ea6834c7d489ac624e8436def6aa4ed18afa796442",
+  "verification/trigger_tag.py": "f0bff0d9dfe1a9da1008182b390bdb99ac364c6c415f168552aac8909b89f62c",
+  "benchmarks/trigger-tag-plan.zh-CN.md": "5171243ded8a1979786c2fcf168839aaa3bc2fc6082ee6034e77bc88bc20a145",
+  "evidence/trigger-operator.json": "ce33f1961ccb258476be6def910db4526b0a517977595e9e6007ccfe9ef30dc5"
+ },
+ "annual": {
+  "2307.03.17": {
+   "main": 274100,
+   "parent": 2318,
+   "high": 0,
+   "guard": 39,
+   "boolean_call": 1694,
+   "after_call": 45
+  },
+  "2311.01.01": {
+   "main": 388806,
+   "parent": 3351,
+   "high": 0,
+   "guard": 68,
+   "boolean_call": 2440,
+   "after_call": 84
+  }
+ },
+ "images": {
+  "A": {
+   "before": {
+    "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "fragment": "1133b67860ce37c95349e3f7170fa110cffeba452ce4f3c4ad5865cbfa1d0439",
+    "near": [],
+    "short": [
+     [
+      "0x2d7dc1e",
+      "0x2d7dc47"
+     ]
+    ],
+    "embedded": [
+     [
+      "0x2d7db94",
+      "0x2d7dbc7"
+     ],
+     [
+      "0x2d7dc46",
+      "0x2d7dbc9"
+     ]
+    ],
+    "frame": {
+     "cfa": 16,
+     "saved": {
+      "16": -8,
+      "3": -16
+     },
+     "cleanup": {
+      "0x2d7dbd1": null,
+      "0x2d7dbfa": null,
+      "0x2d7dc8c": null,
+      "0x2d7dcb7": null
+     },
+     "lsda": null
+    },
+    "visible": "34192a0ebe3813f9f77121775a50a1563824dce60475262a8d5d1f90b2a8a46f",
+    "visible_count": 39
+   },
+   "after": {
+    "image": "e3284a7ed8325146b8071aeb66b6237897bc9c15a3a49d449de57de77d1adff3",
+    "fragment": "53f910d7d87df3de185daf93af24eade9bd050abcf3c3dec6cdedfb42f7dccb7",
+    "near": [
+     [
+      "0x2d7dbc8",
+      "0x2d7dc47"
+     ]
+    ],
+    "short": [
+     [
+      "0x2d7dc1e",
+      "0x2d7dc4d"
+     ]
+    ],
+    "embedded": [
+     [
+      "0x2d7db94",
+      "0x2d7dbc7"
+     ],
+     [
+      "0x2d7dbca",
+      "0x2d7dbcc"
+     ]
+    ],
+    "frame": {
+     "cfa": 16,
+     "saved": {
+      "16": -8,
+      "3": -16
+     },
+     "cleanup": {
+      "0x2d7dbd1": null,
+      "0x2d7dbfa": null,
+      "0x2d7dc8c": null,
+      "0x2d7dcb7": null
+     },
+     "lsda": null
+    },
+    "visible": "34192a0ebe3813f9f77121775a50a1563824dce60475262a8d5d1f90b2a8a46f",
+    "visible_count": 39
+   },
+   "changes": [
+    "0x2d7dbc6",
+    "0x2d7dbc7",
+    "0x2d7dbc8",
+    "0x2d7dbc9",
+    "0x2d7dbca",
+    "0x2d7dbcb",
+    "0x2d7dbcc",
+    "0x2d7dbcd",
+    "0x2d7dc1a",
+    "0x2d7dc1e",
+    "0x2d7dc1f",
+    "0x2d7dc47",
+    "0x2d7dc48",
+    "0x2d7dc49",
+    "0x2d7dc4a",
+    "0x2d7dc4b",
+    "0x2d7dc4c"
+   ]
+  },
+  "J": {
+   "before": {
+    "image": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+    "fragment": "1133b67860ce37c95349e3f7170fa110cffeba452ce4f3c4ad5865cbfa1d0439",
+    "near": [],
+    "short": [
+     [
+      "0x2d7dc1e",
+      "0x2d7dc47"
+     ]
+    ],
+    "embedded": [
+     [
+      "0x2d7db94",
+      "0x2d7dbc7"
+     ],
+     [
+      "0x2d7dc46",
+      "0x2d7dbc9"
+     ]
+    ],
+    "frame": {
+     "cfa": 16,
+     "saved": {
+      "16": -8,
+      "3": -16
+     },
+     "cleanup": {
+      "0x2d7dbd1": null,
+      "0x2d7dbfa": null,
+      "0x2d7dc8c": null,
+      "0x2d7dcb7": null
+     },
+     "lsda": null
+    },
+    "visible": "34192a0ebe3813f9f77121775a50a1563824dce60475262a8d5d1f90b2a8a46f",
+    "visible_count": 39
+   },
+   "after": {
+    "image": "82d62a5203a13d1eadf34f4f5f3cbb4650536a17ca39ece2f756914f9de43d3f",
+    "fragment": "53f910d7d87df3de185daf93af24eade9bd050abcf3c3dec6cdedfb42f7dccb7",
+    "near": [
+     [
+      "0x2d7dbc8",
+      "0x2d7dc47"
+     ]
+    ],
+    "short": [
+     [
+      "0x2d7dc1e",
+      "0x2d7dc4d"
+     ]
+    ],
+    "embedded": [
+     [
+      "0x2d7db94",
+      "0x2d7dbc7"
+     ],
+     [
+      "0x2d7dbca",
+      "0x2d7dbcc"
+     ]
+    ],
+    "frame": {
+     "cfa": 16,
+     "saved": {
+      "16": -8,
+      "3": -16
+     },
+     "cleanup": {
+      "0x2d7dbd1": null,
+      "0x2d7dbfa": null,
+      "0x2d7dc8c": null,
+      "0x2d7dcb7": null
+     },
+     "lsda": null
+    },
+    "visible": "34192a0ebe3813f9f77121775a50a1563824dce60475262a8d5d1f90b2a8a46f",
+    "visible_count": 39
+   },
+   "changes": [
+    "0x2d7dbc6",
+    "0x2d7dbc7",
+    "0x2d7dbc8",
+    "0x2d7dbc9",
+    "0x2d7dbca",
+    "0x2d7dbcb",
+    "0x2d7dbcc",
+    "0x2d7dbcd",
+    "0x2d7dc1a",
+    "0x2d7dc1e",
+    "0x2d7dc1f",
+    "0x2d7dc47",
+    "0x2d7dc48",
+    "0x2d7dc49",
+    "0x2d7dc4a",
+    "0x2d7dc4b",
+    "0x2d7dc4c"
+   ]
+  }
+ },
+ "checks": {
+  "stock": {
+   "status": "unsat",
+   "query": "b8f3b003bf18ecacbb97ea28bc26e8845dcda50adb5df20317e258c7652908a6"
+  },
+  "fast": {
+   "status": "unsat",
+   "query": "407c8217c5ba0aa9d05c158c3c899bb5199bec51ca95a1a8b11137cc6040a512"
+  },
+  "equality": {
+   "status": "sat",
+   "query": "5642ac26cfe4422a4c48007ca276340fd11d7d53adb2786d66a13599a3877e8c"
+  },
+  "signed": {
+   "status": "sat",
+   "query": "1f3d3c3f8fa839bade38bbad6a19945f7d7baf11db52fc6cbd1d72eabb7ccb01"
+  },
+  "flags": {
+   "status": "sat",
+   "query": "dff781dcf655f8df251b5c68a17bf608cc956889a5ef7086278a2dfc0862226d"
+  },
+  "numeric": {
+   "status": "unsat",
+   "query": "6dadbeacd1c400df068a63960b19de5a1491afe4f9f4e4a8ec7ee2593d8d1d7f"
+  }
+ },
+ "controls": {
+  "equality": {
+   "tag": 1,
+   "pc": [
+    "0x6300100",
+    "0x2d7dc87"
+   ],
+   "flags": [
+    "0x646",
+    "0x602"
+   ]
+  },
+  "signed": {
+   "tag": 255,
+   "pc": [
+    "0x6300100",
+    "0x2d7dc87"
+   ],
+   "flags": [
+    "0x682",
+    "0x686"
+   ]
+  },
+  "flags": {
+   "tag": 0,
+   "pc": [
+    "0x2d7dbf0",
+    "0x2d7dbf0"
+   ],
+   "flags": [
+    "0x646",
+    "0x697"
+   ]
+  }
+ },
+ "parent": {
+  "numeric": 144,
+  "published": 144,
+  "pop_fault": 144,
+  "ret_fault": 144,
+  "boolean": 8,
+  "tail": 16,
+  "throw_entry": 2,
+  "load_fault": 1,
+  "null": 1
+ },
+ "tags": {
+  "normal": 256,
+  "first_fault": 256
+ }
+}

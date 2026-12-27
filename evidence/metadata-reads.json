@@ -1,0 +1,222 @@
+{
+ "original": {
+  "adjacent": {
+   "first_zero": 30,
+   "offset": -31,
+   "slot": "0x47c5880"
+  },
+  "candidates": 1149,
+  "decoded": [
+   {
+    "address": "0x3b55c83",
+    "mnemonic": "lea",
+    "pc": "0x3827a36",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c8e",
+    "mnemonic": "lea",
+    "pc": "0x3827b4d",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c73",
+    "mnemonic": "lea",
+    "pc": "0x382806e",
+    "width": 8
+   }
+  ],
+  "functions": 970,
+  "identity": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "kinds": {
+   "1": 21434,
+   "6": 44,
+   "7": 673,
+   "8": 325486,
+   "18": 2
+  },
+  "overlaps": 0,
+  "relocations": {
+   ".rela.dyn": 346966,
+   ".rela.plt": 673
+  },
+  "stop": "0x3829661",
+  "symbols": 765
+ },
+ "v25f": {
+  "adjacent": {
+   "first_zero": 30,
+   "offset": -31,
+   "slot": "0x47c5880"
+  },
+  "candidates": 1149,
+  "decoded": [
+   {
+    "address": "0x3b55c83",
+    "mnemonic": "lea",
+    "pc": "0x3827a36",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c8e",
+    "mnemonic": "lea",
+    "pc": "0x3827b4d",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c73",
+    "mnemonic": "lea",
+    "pc": "0x382806e",
+    "width": 8
+   }
+  ],
+  "functions": 970,
+  "identity": "ff0952454ebd9aafffb02f333578cf95fdc0d050bcdcc72676efa34f3fd1b7ef",
+  "kinds": {
+   "1": 21434,
+   "6": 44,
+   "7": 673,
+   "8": 325486,
+   "18": 2
+  },
+  "overlaps": 0,
+  "relocations": {
+   ".rela.dyn": 346966,
+   ".rela.plt": 673
+  },
+  "stop": "0x38299a2",
+  "symbols": 765
+ },
+ "v25g": {
+  "adjacent": {
+   "first_zero": 30,
+   "offset": -31,
+   "slot": "0x47c5880"
+  },
+  "candidates": 1149,
+  "decoded": [
+   {
+    "address": "0x3b55c83",
+    "mnemonic": "lea",
+    "pc": "0x3827a36",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c8e",
+    "mnemonic": "lea",
+    "pc": "0x3827b4d",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c73",
+    "mnemonic": "lea",
+    "pc": "0x382806e",
+    "width": 8
+   }
+  ],
+  "functions": 970,
+  "identity": "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5",
+  "kinds": {
+   "1": 21434,
+   "6": 44,
+   "7": 673,
+   "8": 325486,
+   "18": 2
+  },
+  "overlaps": 0,
+  "relocations": {
+   ".rela.dyn": 346966,
+   ".rela.plt": 673
+  },
+  "stop": "0x3829a3b",
+  "symbols": 765
+ },
+ "v25i": {
+  "adjacent": {
+   "first_zero": 30,
+   "offset": -31,
+   "slot": "0x47c5880"
+  },
+  "candidates": 1149,
+  "decoded": [
+   {
+    "address": "0x3b55c83",
+    "mnemonic": "lea",
+    "pc": "0x3827a36",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c8e",
+    "mnemonic": "lea",
+    "pc": "0x3827b4d",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c73",
+    "mnemonic": "lea",
+    "pc": "0x382806e",
+    "width": 8
+   }
+  ],
+  "functions": 970,
+  "identity": "760b0628d0ed175307266887dfba916713786c2d7cf073c8e6da2e4edc6c5528",
+  "kinds": {
+   "1": 21434,
+   "6": 44,
+   "7": 673,
+   "8": 325486,
+   "18": 2
+  },
+  "overlaps": 0,
+  "relocations": {
+   ".rela.dyn": 346966,
+   ".rela.plt": 673
+  },
+  "stop": "0x38297ec",
+  "symbols": 765
+ },
+ "v25s": {
+  "adjacent": {
+   "first_zero": 30,
+   "offset": -31,
+   "slot": "0x47c5880"
+  },
+  "candidates": 1149,
+  "decoded": [
+   {
+    "address": "0x3b55c83",
+    "mnemonic": "lea",
+    "pc": "0x3827a36",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c8e",
+    "mnemonic": "lea",
+    "pc": "0x3827b4d",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c73",
+    "mnemonic": "lea",
+    "pc": "0x382806e",
+    "width": 8
+   }
+  ],
+  "functions": 970,
+  "identity": "f1d052dd459e987a4273c938b5e8720181a1f2a6d879313d8b763618cf480037",
+  "kinds": {
+   "1": 21434,
+   "6": 44,
+   "7": 673,
+   "8": 325486,
+   "18": 2
+  },
+  "overlaps": 0,
+  "relocations": {
+   ".rela.dyn": 346966,
+   ".rela.plt": 673
+  },
+  "stop": "0x3829977",
+  "symbols": 765
+ }
+}

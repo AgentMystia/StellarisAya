@@ -1,0 +1,346 @@
+{
+ "callers": [
+  "0x349239a",
+  "0x349243a",
+  "0x34924de",
+  "0x349257e",
+  "0x3492624",
+  "0x34926a5"
+ ],
+ "division_pcs": [
+  "0x1c2ba40",
+  "0x1c2ba15",
+  "0x3829aad",
+  "0x3829ae5"
+ ],
+ "groups": {
+  "independent_d": {
+   "calls": 158,
+   "costs": {
+    "bounded": {
+     "calls": 84,
+     "original": 25695,
+     "second": 2520,
+     "steps": 1685
+    },
+    "narrow": {
+     "calls": 23,
+     "original": 1283,
+     "second": 868,
+     "steps": 73
+    },
+    "small": {
+     "calls": 2,
+     "original": 6,
+     "second": 6,
+     "steps": 0
+    },
+    "wide": {
+     "calls": 48,
+     "original": 14685,
+     "second": 9291,
+     "steps": 963
+    }
+   },
+   "d_inputs": "029787656129c75284a22d0342def3e32912f7de725aa4f88508cf77c7c663d1",
+   "flags": {
+    "32 0x44/0x44": 73,
+    "64 0x0/0x44": 739,
+    "64 0x1/0x44": 118,
+    "64 0x4/0x44": 58,
+    "64 0x5/0x44": 48
+   },
+   "observed": "30dff6d64b8e35b92fa4ae989281df48985a47258e11f3ba3651d4e578e724a4"
+  },
+  "interleaved": {
+   "calls": 399,
+   "costs": {
+    "bounded": {},
+    "narrow": {},
+    "small": {},
+    "wide": {}
+   },
+   "d_inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "flags": {},
+   "observed": "971e262a378d7faf32f50e2d22095ba17263afc17ac5d3c3d993b9f647160a6c"
+  },
+  "legacy": {
+   "calls": 512,
+   "costs": {
+    "bounded": {
+     "calls": 47,
+     "original": 14335,
+     "second": 1410,
+     "steps": 940
+    },
+    "narrow": {},
+    "small": {},
+    "wide": {}
+   },
+   "d_inputs": "c81f3b6b646fa5cc7a82235383936f2a152ca5f70bdd5228c342e6402519888b",
+   "flags": {},
+   "observed": "0417bce661367df6079f80b28c861b5871fa5be21ddf9bc14fd408d7c6792d45"
+  },
+  "special_d": {
+   "calls": 242,
+   "costs": {
+    "bounded": {
+     "calls": 242,
+     "original": 73810,
+     "second": 7260,
+     "steps": 4840
+    },
+    "narrow": {},
+    "small": {},
+    "wide": {}
+   },
+   "d_inputs": "3c262c41abab6b505409d1c9ad4cd5f67ed17eda9b4caa4454c01c7fc08882f2",
+   "flags": {},
+   "observed": "13dafab50ff0cdc53a65ee01c1a467f9232356152e38b07ba50231be5a39ae52"
+  },
+  "stable": {
+   "calls": 160,
+   "costs": {
+    "bounded": {},
+    "narrow": {},
+    "small": {},
+    "wide": {}
+   },
+   "d_inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "flags": {},
+   "observed": "a9ea086765c565dab4fc9fb62b65fe2a286302a5ce10c70952673ca934eab21a"
+  },
+  "synthetic_d": {
+   "calls": 14,
+   "costs": {
+    "bounded": {
+     "calls": 14,
+     "original": 4270,
+     "second": 420,
+     "steps": 280
+    },
+    "narrow": {},
+    "small": {},
+    "wide": {}
+   },
+   "d_inputs": "d68a1bdf37edf0eab6ef21261470d023977a01793ff59e135a530d570d282fca",
+   "flags": {},
+   "observed": "93157c42257900bb96ecdf64b0d85f3c1e552ce08ac8bed85003fbeaebe6723b"
+  },
+  "synthetic_e": {
+   "calls": 110,
+   "costs": {
+    "bounded": {},
+    "narrow": {},
+    "small": {},
+    "wide": {}
+   },
+   "d_inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "flags": {},
+   "observed": "2d8bf73f180c40d8e3a052cd57af0137c9e19eb19de5b54992561012ddbcd973"
+  },
+  "tick1801": {
+   "calls": 256,
+   "costs": {
+    "bounded": {},
+    "narrow": {},
+    "small": {},
+    "wide": {}
+   },
+   "d_inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "flags": {},
+   "observed": "149c035b81ac955f1dbecb9dc2e54198de141c2fe91619bda81561f5c87f4496"
+  },
+  "tick31": {
+   "calls": 256,
+   "costs": {
+    "bounded": {},
+    "narrow": {},
+    "small": {},
+    "wide": {}
+   },
+   "d_inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "flags": {},
+   "observed": "2376e9e936aebcb529d560cfaf758fed24528b4acf1b83953d2ccfdac542436b"
+  },
+  "tick3451": {
+   "calls": 256,
+   "costs": {
+    "bounded": {},
+    "narrow": {},
+    "small": {},
+    "wide": {}
+   },
+   "d_inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "flags": {},
+   "observed": "22d1255067dbc0d250cfd5406e18f5386b75e79849c2d5cc06b433b0189bf18d"
+  }
+ },
+ "images": {
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v25ra": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc",
+  "v27dc": "7789e27c157470a8105376812e6624a1718de6f524becd0d62edcc00e0e013b7"
+ },
+ "native": {
+  "identical": 242,
+  "ordinary": 1806,
+  "programs": {
+   "D": {
+    "program": "3c0bb90416c5b5d3028fddce8e897a5581b0f396ae5bab57199845648d6e610b",
+    "runner": "da71cb0ebdf10c3b13a1eca69e95a6e3b2e409e718f06815ff1ee990b5c9b5b9",
+    "staged": "5e587dd2c03d030f87fadd68fec35feff024ef6cc6c10321169fa7c61c28258a"
+   },
+   "O": {
+    "program": "00e03342ab734d4ebe9111d7ac5868a11a747fe25d18a12c5fa12c3fcd043021",
+    "runner": "da71cb0ebdf10c3b13a1eca69e95a6e3b2e409e718f06815ff1ee990b5c9b5b9",
+    "staged": "98297f30c58ede6ce0d8a7edef7aec1af2d6c4e1516963f9b25f6f3403cc466d"
+   },
+   "R": {
+    "program": "dff9c2089f91c7bf1b730864b334aa7672e1936d301ba9f18aa0c3f3865e84f0",
+    "runner": "da71cb0ebdf10c3b13a1eca69e95a6e3b2e409e718f06815ff1ee990b5c9b5b9",
+    "staged": "8b50d5a43a7bb53ed188932b9223ccacc3b453528fc101d9ba812e182bc701f4"
+   },
+   "W": {
+    "program": "a30c3bd5607ea8d9dab124f9945a575d8a84d48c48732d32f8e0e9215d13e3aa",
+    "runner": "da71cb0ebdf10c3b13a1eca69e95a6e3b2e409e718f06815ff1ee990b5c9b5b9",
+    "staged": "1c2a8de60202002ffb27dcfcf0902dc0ee62119a268c1418e5e109f6f26031b0"
+   }
+  },
+  "staged": 557,
+  "stride": 4576
+ },
+ "negative": {
+  "flag_only": {
+   "inputs": [
+    5384,
+    -9804
+   ],
+   "n": 9991002024,
+   "pc": "0x3829b2f",
+   "rejection": "different D terminal"
+  },
+  "unsigned_upper": {
+   "inputs": [
+    28540,
+    -26896
+   ],
+   "n": 10110302500,
+   "pc": "0x3829ad9",
+   "rejection": "D divider branch"
+  },
+  "wrong_sign": {
+   "inputs": [
+    6222,
+    -9814
+   ],
+   "n": 10000500005,
+   "pc": "0x1c2ba0b",
+   "rejection": "unreachable signed division"
+  },
+  "wrong_width": {
+   "inputs": [
+    1,
+    -157079
+   ],
+   "n": 2,
+   "pc": "0x3829aa7",
+   "rejection": "unexpected dividend, divisor, width or PC"
+  }
+ },
+ "previous": "8a60454448fae4cc45feff83673cee399724444bb9de630bbecb2f7e13d2af83",
+ "programs": {
+  "D": {
+   "program": "981ddac92d80bee3527f7348b5e544d35e3602a81b823670c2b1a7cfbcee1f4c",
+   "runner": "d919f9d3dc49df396244858d9852cd01282611e9d1b0a39c75d6922e1e3754d5"
+  },
+  "O": {
+   "program": "c5cd1bfe00a4e76bcd7ae9eb154ee0d972fdfe5ce05b134a9a20113f53373d1f",
+   "runner": "d919f9d3dc49df396244858d9852cd01282611e9d1b0a39c75d6922e1e3754d5"
+  },
+  "R": {
+   "program": "285a80a680dec241ce0dfb68933f69dbc7b6e2ccd6a984b9b64b67c4ca246611",
+   "runner": "d919f9d3dc49df396244858d9852cd01282611e9d1b0a39c75d6922e1e3754d5"
+  },
+  "W": {
+   "program": "7997e6538c979d145f20c7df6a6914d4482fea970d3f7ccce26434252429a0c6",
+   "runner": "d919f9d3dc49df396244858d9852cd01282611e9d1b0a39c75d6922e1e3754d5"
+  }
+ },
+ "projection": {
+  "capacity": 95,
+  "cfa": 24,
+  "direct": {
+   "embedded": [],
+   "local_back_edges": [],
+   "other_embedded": [],
+   "other_sites": [
+    "whole_prefix"
+   ],
+   "rel32": 0,
+   "relocation_addends": 0
+  },
+  "edges": {
+   "frames": {
+    "0x34920b0": {
+     "calls": [],
+     "direct": 12,
+     "end": "0x3492312",
+     "instructions": 172,
+     "landing_pads": []
+    }
+   },
+   "guarded_entries": {
+    "wave": "0x34920d8"
+   },
+   "relocations": {
+    ".rela.dyn": 346966,
+    ".rela.plt": 673
+   },
+   "symbols": 765
+  },
+  "instructions": 27,
+  "live": {
+   "0x349217a": {
+    "all_equal_at": [
+     "0x3492191"
+    ],
+    "states": 7
+   },
+   "0x34921d0": {
+    "all_equal_at": [
+     "0x3492212",
+     "0x349227f",
+     "0x34922d4"
+    ],
+    "states": 36
+   },
+   "0x34922ca": {
+    "all_equal_at": [
+     "0x34922e4"
+    ],
+    "states": 6
+   }
+  },
+  "references": {
+   "actual_rip_operands": 0,
+   "possible_bases": 56949,
+   "possible_tables": 5080,
+   "relative_slots": 15255951,
+   "rip_candidates": 1
+  }
+ },
+ "unwind": {
+  "cfa": 24,
+  "fde": "0x4285058",
+  "gaps": 141627,
+  "index_entries": 147532,
+  "root_ranges": 1,
+  "signal_positions": 604,
+  "slots": {
+   "r14": -16,
+   "ra": -8,
+   "rbx": -24
+  }
+ },
+ "wave": "1fc6ba7d84eabec0c77613db43d9442d71f1716a64678ee1aed4758bdd3af394"
+}

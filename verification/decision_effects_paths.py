@@ -26,7 +26,15 @@ def flag_leaf(data,g,modified,stock=None):
         check(g.get(BASE+HAS+off)==BASE+pc,"flag dispatch",hex(off))
     delta = HAS-0x44E9A10
     index = ((delta*0xf75df30d)&0xffffffff)>>24
-    if modified:
+    word_group=None
+    if modified and flag_entry(data) is None:
+        # A validated Z product retains the old dispatch and scalar head.
+        # Its only new edge here follows an unsuccessful comparison.
+        from .flag_page_layout import TARGETS
+        from patcher import build
+        digest=build.digest(data)
+        word_group,=[int(k[1:]) for k,(_,expected) in TARGETS.items() if digest==expected]
+    if modified and word_group is None:
         check(delta<=0x2dc528 and g.get(BASE+trigger_table(data)+4*index,4)==delta,"flag slot")
     expect(data,0x2D95130,"xor eax, eax","ret")
     expect(data,0x2D95140,"lea rcx, [rip + 0x1d3a551]","mov eax, 0x290",
@@ -39,7 +47,10 @@ def flag_leaf(data,g,modified,stock=None):
            "mov ecx, dword ptr [rax + 0x1c]","test ecx, ecx","jle 0x2d7f2ff",
            "mov rdx, qword ptr [rax + 0x10]","xor eax, eax","nop dword ptr [rax]")
     scalar = ("cmp word ptr [rdx + rax*2], bx","je 0x2d7f307","add rax, 1","cmp rcx, rax")
-    if modified and decode(data,flag_entry(data)).op_str in ("rcx, 8", "rcx, 9"):
+    if word_group is not None:
+        expect(data,0x2D7F2F0,*scalar,"jne 0x2d7f313")
+        expect(data,0x2D7F313,"jmp 0x3829c00")
+    elif modified and decode(data,flag_entry(data)).op_str in ("rcx, 8", "rcx, 9"):
         from . import random_contract as rng, search
         search.serial_loop(rng.DIS, stock, data, rng.patch.SITES["flag"])
     elif modified:
@@ -59,7 +70,7 @@ def flag_leaf(data,g,modified,stock=None):
     epilogue = ("pop rbx","pop r14","pop r15","ret")
     expect(data,0x2D7F2FF,"xor eax, eax",*epilogue,"cmp eax, -1","setne al",*epilogue)
     return dict(table=hex(HAS),key_slot=index,getter="0x2d95140",field="game+0x290",
-                literal="trigger+0x210",guard="trigger+0x230 == 0",lanes=8)
+                literal="trigger+0x210",guard="trigger+0x230 == 0",lanes=word_group or 8)
 
 
 def effects(data,g):

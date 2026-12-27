@@ -1,0 +1,323 @@
+{
+ "answers": {
+  "3": {
+   "accept": {
+    "counter": 4,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "append",
+     "size",
+     "submitted",
+     "current",
+     "client"
+    ],
+    "number": 3,
+    "queued": 1,
+    "result": 3
+   },
+   "blocked": {
+    "counter": 4,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "discard",
+     "client"
+    ],
+    "number": 3,
+    "queued": 0,
+    "result": 4294967295
+   },
+   "declined": {
+    "counter": 4,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "discard",
+     "client"
+    ],
+    "number": 3,
+    "queued": 0,
+    "result": 4294967295
+   },
+   "full": {
+    "counter": 3,
+    "events": [
+     "current",
+     "discard",
+     "client"
+    ],
+    "number": 4294967295,
+    "queued": 99,
+    "result": 4294967295
+   },
+   "rewrite": {
+    "counter": 4,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "append",
+     "size",
+     "submitted",
+     "current",
+     "client"
+    ],
+    "number": 2,
+    "queued": 1,
+    "result": 2
+   }
+  },
+  "4294967294": {
+   "accept": {
+    "counter": 4294967295,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "append",
+     "size",
+     "submitted",
+     "current",
+     "client"
+    ],
+    "number": 4294967294,
+    "queued": 1,
+    "result": 4294967294
+   },
+   "blocked": {
+    "counter": 4294967295,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "discard",
+     "client"
+    ],
+    "number": 4294967294,
+    "queued": 0,
+    "result": 4294967295
+   },
+   "declined": {
+    "counter": 4294967295,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "discard",
+     "client"
+    ],
+    "number": 4294967294,
+    "queued": 0,
+    "result": 4294967295
+   },
+   "full": {
+    "counter": 4294967294,
+    "events": [
+     "current",
+     "discard",
+     "client"
+    ],
+    "number": 4294967295,
+    "queued": 99,
+    "result": 4294967295
+   },
+   "rewrite": {
+    "counter": 4294967295,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "append",
+     "size",
+     "submitted",
+     "current",
+     "client"
+    ],
+    "number": 4294967295,
+    "queued": 1,
+    "result": 4294967295
+   }
+  },
+  "4294967295": {
+   "accept": {
+    "counter": 1,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "append",
+     "size",
+     "submitted",
+     "current",
+     "client"
+    ],
+    "number": 0,
+    "queued": 1,
+    "result": 0
+   },
+   "blocked": {
+    "counter": 1,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "discard",
+     "client"
+    ],
+    "number": 0,
+    "queued": 0,
+    "result": 4294967295
+   },
+   "declined": {
+    "counter": 1,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "discard",
+     "client"
+    ],
+    "number": 0,
+    "queued": 0,
+    "result": 4294967295
+   },
+   "full": {
+    "counter": 4294967295,
+    "events": [
+     "current",
+     "discard",
+     "client"
+    ],
+    "number": 4294967295,
+    "queued": 99,
+    "result": 4294967295
+   },
+   "rewrite": {
+    "counter": 1,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "append",
+     "size",
+     "submitted",
+     "current",
+     "client"
+    ],
+    "number": 1,
+    "queued": 1,
+    "result": 1
+   }
+  },
+  "5": {
+   "accept": {
+    "counter": 6,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "append",
+     "size",
+     "submitted",
+     "current",
+     "client"
+    ],
+    "number": 5,
+    "queued": 1,
+    "result": 5
+   },
+   "blocked": {
+    "counter": 6,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "discard",
+     "client"
+    ],
+    "number": 5,
+    "queued": 0,
+    "result": 4294967295
+   },
+   "declined": {
+    "counter": 6,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "discard",
+     "client"
+    ],
+    "number": 5,
+    "queued": 0,
+    "result": 4294967295
+   },
+   "full": {
+    "counter": 5,
+    "events": [
+     "current",
+     "discard",
+     "client"
+    ],
+    "number": 4294967295,
+    "queued": 99,
+    "result": 4294967295
+   },
+   "rewrite": {
+    "counter": 6,
+    "events": [
+     "current",
+     "counter",
+     "number",
+     "test",
+     "append",
+     "size",
+     "submitted",
+     "current",
+     "client"
+    ],
+    "number": 4,
+    "queued": 1,
+    "result": 4
+   }
+  }
+ },
+ "counters": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  99,
+  2147483647,
+  2147483648,
+  4294967294,
+  4294967295
+ ],
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "per_product": 272,
+ "product": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc",
+ "scope": "caller through immediate store with synthetic callbacks, private queue with spare room",
+ "trace": "3d9cd2f32d51423f023c953476297805a5f5a13a5f3bebfa6a06c0ffb5a31ce0"
+}

@@ -1,0 +1,5174 @@
+{
+ "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+ "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+ "start": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+ "trials": {
+  "v25g": {
+   "original_pairs": [
+    [
+     "A1",
+     "G1"
+    ],
+    [
+     "G2",
+     "A2"
+    ]
+   ],
+   "pairs": {
+    "A1/A2": {
+     "bounded": {
+      "drop": 311496,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A2",
+         2203,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2204,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         2205,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         2206,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2207,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2208,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2209,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2210,
+         "tick",
+         5
+        ],
+        [
+         "A2",
+         2211,
+         "counter",
+         958426989
+        ],
+        [
+         "A1",
+         2201,
+         "counter",
+         958738485
+        ],
+        [
+         "A1",
+         2202,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         2203,
+         "day",
+         835496
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "550f73911c8ef5c5efbfb1a92b85fba7c036e86b5b5e433cb851e998a4f43694",
+      "rows": 7345
+     },
+     "controllers": {
+      "common": 68,
+      "different": 19,
+      "fields": {
+       "count": 19,
+       "sync_count": 5
+      },
+      "only_left": 0,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835421,
+        9221
+       ],
+       "largest": 292686,
+       "separate": 166,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835390,
+      "lower": {
+       "chain": [
+        [
+         "A2",
+         2202,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2203,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         2204,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         2205,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2206,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2207,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2208,
+         "day",
+         835496
+        ],
+        [
+         "A2",
+         2209,
+         "tick",
+         5
+        ],
+        [
+         "A2",
+         2210,
+         "counter",
+         958426989
+        ],
+        [
+         "A1",
+         2200,
+         "counter",
+         958738485
+        ],
+        [
+         "A1",
+         2201,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         2202,
+         "day",
+         835496
+        ]
+       ],
+       "nodes": 12,
+       "reason": "clock",
+       "sha256": "acc2fc5bcbaaf73b8b94c6618c793ae4aed64d0add4d7a68eb2783c440518865"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 311496,
+      "placements": "9381246b69fe23e15d1174c1fcb5fea7114df46a11367764f27f14128856ec13",
+      "rows": 7337,
+      "streams": [
+       "A1",
+       "A2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": false,
+      "game_log": false
+     }
+    },
+    "A1/G1": {
+     "bounded": {
+      "drop": 204974,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "G1",
+         1992,
+         "day",
+         835475
+        ],
+        [
+         "G1",
+         1993,
+         "tick",
+         2
+        ],
+        [
+         "G1",
+         1994,
+         "tick",
+         4
+        ],
+        [
+         "G1",
+         1995,
+         "day",
+         835475
+        ],
+        [
+         "G1",
+         1996,
+         "day",
+         835475
+        ],
+        [
+         "G1",
+         1997,
+         "day",
+         835475
+        ],
+        [
+         "G1",
+         1998,
+         "tick",
+         5
+        ],
+        [
+         "G1",
+         1999,
+         "counter",
+         956735271
+        ],
+        [
+         "A1",
+         1991,
+         "counter",
+         956940245
+        ],
+        [
+         "A1",
+         1992,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         1993,
+         "day",
+         835475
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "879eaa7ee0171f7523821e7c097f3bd01b3cfe52f2acdd7c60d08f1607d09d7a",
+      "rows": 7322
+     },
+     "controllers": {
+      "common": 68,
+      "different": 28,
+      "fields": {
+       "count": 26,
+       "sync_count": 16
+      },
+      "only_left": 0,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835389,
+        19842
+       ],
+       "largest": 185000,
+       "separate": 219,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835373,
+      "lower": {
+       "chain": [
+        [
+         "G1",
+         1991,
+         "day",
+         835475
+        ],
+        [
+         "G1",
+         1992,
+         "tick",
+         2
+        ],
+        [
+         "G1",
+         1993,
+         "tick",
+         4
+        ],
+        [
+         "G1",
+         1994,
+         "day",
+         835475
+        ],
+        [
+         "G1",
+         1995,
+         "day",
+         835475
+        ],
+        [
+         "G1",
+         1996,
+         "day",
+         835475
+        ],
+        [
+         "G1",
+         1997,
+         "tick",
+         5
+        ],
+        [
+         "G1",
+         1998,
+         "counter",
+         956735271
+        ],
+        [
+         "A1",
+         1990,
+         "counter",
+         956940245
+        ],
+        [
+         "A1",
+         1991,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         1992,
+         "day",
+         835475
+        ]
+       ],
+       "nodes": 11,
+       "reason": "clock",
+       "sha256": "3cc8e2de718c3266eb081f98b4d3bcc3903ce2dfc163fd1afbdb8790e35c6067"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 204974,
+      "placements": "f2ce63990e6b4984e207337c5db2f0aaa133b937bad34a849d8d969b30521e85",
+      "rows": 7314,
+      "streams": [
+       "A1",
+       "G1"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": false,
+      "game_log": false
+     }
+    },
+    "A1/G2": {
+     "bounded": {
+      "drop": 335521,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A1",
+         1643,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1644,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         1645,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         1646,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1647,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1648,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1649,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1650,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1651,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1652,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1653,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1654,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1655,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1656,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1657,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1658,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         1659,
+         "counter",
+         953473857
+        ],
+        [
+         "G2",
+         1663,
+         "counter",
+         953809378
+        ],
+        [
+         "G2",
+         1664,
+         "tick",
+         4
+        ],
+        [
+         "G2",
+         1665,
+         "day",
+         835439
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "1d4c13d33f035187b28fc8f0e348a382b388844ff5de602c5e2058a5ff35dfc5",
+      "rows": 7347
+     },
+     "controllers": {
+      "common": 68,
+      "different": 27,
+      "fields": {
+       "count": 26,
+       "sync_count": 16
+      },
+      "only_left": 0,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        145491
+       ],
+       "largest": 315785,
+       "separate": 283,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "A1",
+         1642,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1643,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         1644,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         1645,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1646,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1647,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1648,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1649,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1650,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1651,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1652,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1653,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1654,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1655,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1656,
+         "day",
+         835439
+        ],
+        [
+         "A1",
+         1657,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         1658,
+         "counter",
+         953473857
+        ],
+        [
+         "G2",
+         1662,
+         "counter",
+         953809378
+        ],
+        [
+         "G2",
+         1663,
+         "tick",
+         4
+        ],
+        [
+         "G2",
+         1664,
+         "day",
+         835439
+        ]
+       ],
+       "nodes": 20,
+       "reason": "clock",
+       "sha256": "a93898ee177199fd8260bfe186d7bd1c298ae85e51d725d5fab32b2bba6fd007"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 335521,
+      "placements": "f8ef229bf41612de88c212e52e19c1d5981317d9b049336b17f3656282eb1b4a",
+      "rows": 7339,
+      "streams": [
+       "A1",
+       "G2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": true,
+      "end": false,
+      "errors": false,
+      "game_log": true
+     }
+    },
+    "G1/A2": {
+     "bounded": {
+      "drop": 327824,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A2",
+         2915,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2916,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         2917,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         2918,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2919,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2920,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2921,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2922,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2923,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2924,
+         "tick",
+         6
+        ],
+        [
+         "A2",
+         2925,
+         "counter",
+         964562366
+        ],
+        [
+         "G1",
+         2917,
+         "counter",
+         964890190
+        ],
+        [
+         "G1",
+         2918,
+         "tick",
+         4
+        ],
+        [
+         "G1",
+         2919,
+         "day",
+         835567
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "7d4131d6bb3ac1e9c4f9f0c9db67f052e882606cb4fd23e8841c20dfef751bec",
+      "rows": 7339
+     },
+     "controllers": {
+      "common": 68,
+      "different": 28,
+      "fields": {
+       "count": 26,
+       "sync_count": 15
+      },
+      "only_left": 1,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835400,
+        15284
+       ],
+       "largest": 309743,
+       "separate": 234,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835390,
+      "lower": {
+       "chain": [
+        [
+         "A2",
+         2914,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2915,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         2916,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         2917,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2918,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2919,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2920,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2921,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2922,
+         "day",
+         835567
+        ],
+        [
+         "A2",
+         2923,
+         "tick",
+         6
+        ],
+        [
+         "A2",
+         2924,
+         "counter",
+         964562366
+        ],
+        [
+         "G1",
+         2916,
+         "counter",
+         964890190
+        ],
+        [
+         "G1",
+         2917,
+         "tick",
+         4
+        ],
+        [
+         "G1",
+         2918,
+         "day",
+         835567
+        ]
+       ],
+       "nodes": 14,
+       "reason": "clock",
+       "sha256": "acff657d6dd3a748765652c8df2dd85d5928d7a7df5ba7ae3b886bc0893f2991"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 327824,
+      "placements": "d649df43bcebf23ce54c0f943547fd52c1da2c5026ad320e79446c15082c2d9a",
+      "rows": 7331,
+      "streams": [
+       "G1",
+       "A2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": true,
+      "game_log": false
+     }
+    },
+    "G1/G2": {
+     "bounded": {
+      "drop": 211226,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "G1",
+         1413,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1414,
+         "tick",
+         2
+        ],
+        [
+         "G1",
+         1415,
+         "tick",
+         4
+        ],
+        [
+         "G1",
+         1416,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1417,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1418,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1419,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1420,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1421,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1422,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1423,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1424,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1425,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1426,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1427,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1428,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1429,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1430,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1431,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1432,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1433,
+         "tick",
+         5
+        ],
+        [
+         "G1",
+         1434,
+         "counter",
+         952117518
+        ],
+        [
+         "G2",
+         1441,
+         "counter",
+         952328744
+        ],
+        [
+         "G2",
+         1442,
+         "tick",
+         4
+        ],
+        [
+         "G2",
+         1443,
+         "day",
+         835422
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "8c79760e14f8e8cb3daf5a9026c1338da961e72a453814087fa57a0ddd42e535",
+      "rows": 7341
+     },
+     "controllers": {
+      "common": 68,
+      "different": 21,
+      "fields": {
+       "count": 21,
+       "sync_count": 3
+      },
+      "only_left": 1,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        137053
+       ],
+       "largest": 192903,
+       "separate": 337,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "G1",
+         1412,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1413,
+         "tick",
+         2
+        ],
+        [
+         "G1",
+         1414,
+         "tick",
+         4
+        ],
+        [
+         "G1",
+         1415,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1416,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1417,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1418,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1419,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1420,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1421,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1422,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1423,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1424,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1425,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1426,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1427,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1428,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1429,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1430,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1431,
+         "day",
+         835422
+        ],
+        [
+         "G1",
+         1432,
+         "tick",
+         5
+        ],
+        [
+         "G1",
+         1433,
+         "counter",
+         952117518
+        ],
+        [
+         "G2",
+         1440,
+         "counter",
+         952328744
+        ],
+        [
+         "G2",
+         1441,
+         "tick",
+         4
+        ],
+        [
+         "G2",
+         1442,
+         "day",
+         835422
+        ]
+       ],
+       "nodes": 25,
+       "reason": "clock",
+       "sha256": "75c82ea13362ddbd7eb29d8809c370e1983454a44f39ac5afe971888cdcfb612"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 211226,
+      "placements": "83822f1f6ea6ea347c2d0cddbed992fa864e7e7e60d379313c73dfe45a6d3866",
+      "rows": 7333,
+      "streams": [
+       "G1",
+       "G2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": true,
+      "game_log": false
+     }
+    },
+    "G2/A2": {
+     "bounded": {
+      "drop": 488664,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A2",
+         2931,
+         "day",
+         835569
+        ],
+        [
+         "A2",
+         2932,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         2933,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         2934,
+         "counter",
+         964712170
+        ],
+        [
+         "G2",
+         2937,
+         "counter",
+         965200834
+        ],
+        [
+         "G2",
+         2938,
+         "tick",
+         3
+        ],
+        [
+         "G2",
+         2939,
+         "day",
+         835569
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "b4a154363a9cc5a207dc987321c34b46609fb71c30e66d4a28f3223435797cf1",
+      "rows": 7364
+     },
+     "controllers": {
+      "common": 68,
+      "different": 27,
+      "fields": {
+       "count": 26,
+       "sync_count": 15
+      },
+      "only_left": 1,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        145491
+       ],
+       "largest": 270174,
+       "separate": 339,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "A2",
+         2930,
+         "day",
+         835569
+        ],
+        [
+         "A2",
+         2931,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         2932,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         2933,
+         "counter",
+         964712170
+        ],
+        [
+         "G2",
+         2936,
+         "counter",
+         965200834
+        ],
+        [
+         "G2",
+         2937,
+         "tick",
+         3
+        ],
+        [
+         "G2",
+         2938,
+         "day",
+         835569
+        ]
+       ],
+       "nodes": 7,
+       "reason": "clock",
+       "sha256": "1f772a8e657dcd6006e71a0321b486e2800603a173100e870d6fdba3a0eaf3b9"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 488664,
+      "placements": "3f83d23c90819ac6145662ab6137e85be44b5e9dabe37123b2f3cdea03756469",
+      "rows": 7356,
+      "streams": [
+       "G2",
+       "A2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": true,
+      "game_log": false
+     }
+    }
+   },
+   "profiles": {
+    "A1": {
+     "count": 971534133,
+     "history": "a33cd8431173cf579c36ce9bb7f4d06681f2e8e0ddf63b443f19b62fa1a63825",
+     "tag": "eq11m2320A1",
+     "trace": "f2119818ecb99053fe4bda65646f8bcb37dcb7a9ceb8003f98e7f8c4c4d82dca"
+    },
+    "A2": {
+     "count": 971487085,
+     "history": "79011b545ba964b0f7741a623cbb9582cee338b421b7dcb701cc196237bd0952",
+     "tag": "eq11m2320A2",
+     "trace": "1abfb1ecad406000307ad58abec1c425950440b20ab5288655f2c4aeba0d99f0"
+    },
+    "G1": {
+     "count": 971630692,
+     "history": "27cff40cb03cbcedb188f778b89246b5675a00a2bd7c8ca3f44d1fd37df5ced4",
+     "tag": "eq11m2320G1",
+     "trace": "7f93b08a20dc93a5a5cd651b6e9a2126a9e3b3325d71b8daf35a586aca5a9913"
+    },
+    "G2": {
+     "count": 971794908,
+     "history": "d255e2ce35375042e8d27fa80d725836cf6e219c3aa905b6ad0e07ab58606434",
+     "tag": "eq11m2320G2",
+     "trace": "cbade5bf1f5f21635b345ab5a9581ded3d8a95daa00449841dbdff01877eaee4"
+    },
+    "R1": {
+     "count": 971523882,
+     "history": "d60c3e270ae42057204191675350567d11dde65b4632baa93abcf243ac498b02",
+     "tag": "eq11m2320R1",
+     "trace": "ca4fbbc1d5532d4d0d354669f4abaeb0d028f9e2613e8fbb4516b821a1e58806"
+    },
+    "R2": {
+     "count": 971172972,
+     "history": "4734861d6068a0669ae5924e3b79284fa802fa7a3fbe9a3fadb1ea6cbb7847ef",
+     "tag": "eq11m2320R2",
+     "trace": "d0dacb23080d6a2dcf4f8cf6cd0c829175b4837271eb1138d66c791a505f8115"
+    }
+   },
+   "screen": "3a773e6b9d9caf5d31650cf95b300289651c59cb764df2a3a396d46ecfd9c8da"
+  },
+  "v28m": {
+   "original_pairs": [
+    [
+     "A1",
+     "M1"
+    ],
+    [
+     "M2",
+     "A2"
+    ]
+   ],
+   "pairs": {
+    "A1/A2": {
+     "bounded": {
+      "drop": 260718,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A1",
+         3707,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3708,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         3709,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         3710,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3711,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3712,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         3713,
+         "counter",
+         970907883
+        ],
+        [
+         "A2",
+         3674,
+         "counter",
+         971168601
+        ],
+        [
+         "A2",
+         3675,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         3676,
+         "day",
+         835640
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "7bfd69e074b77e74cd37e26728db2bc3e4964cb151e3b56d371403e7e114119d",
+      "rows": 7466
+     },
+     "controllers": {
+      "common": 68,
+      "different": 27,
+      "fields": {
+       "count": 26,
+       "sync_count": 15
+      },
+      "only_left": 0,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        153923
+       ],
+       "largest": 251430,
+       "separate": 339,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "A1",
+         3706,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3707,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         3708,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         3709,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3710,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3711,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         3712,
+         "counter",
+         970907883
+        ],
+        [
+         "A2",
+         3673,
+         "counter",
+         971168601
+        ],
+        [
+         "A2",
+         3674,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         3675,
+         "day",
+         835640
+        ]
+       ],
+       "nodes": 10,
+       "reason": "clock",
+       "sha256": "27378ea24c606306fc4d2f62bbb5e2618424e54ea59beff25da16775affcf85c"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 260718,
+      "placements": "afbc97cfab5b009e39826aeb95e8d6beb4ddcd5016fc93e703a1e4fbf34752a9",
+      "rows": 7458,
+      "streams": [
+       "A1",
+       "A2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": false,
+      "game_log": false
+     }
+    },
+    "A1/M1": {
+     "bounded": {
+      "drop": 1114593,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A1",
+         3184,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3185,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         3186,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         3187,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3188,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3189,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3190,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3191,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3192,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3193,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3194,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3195,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3196,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         3197,
+         "counter",
+         966483382
+        ],
+        [
+         "M1",
+         3188,
+         "counter",
+         967597975
+        ],
+        [
+         "M1",
+         3189,
+         "tick",
+         4
+        ],
+        [
+         "M1",
+         3190,
+         "day",
+         835588
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "dbddd8765b67d1db681558d666276cc2dc8640153d58f94ff844c0418ee4d65c",
+      "rows": 7478
+     },
+     "controllers": {
+      "common": 68,
+      "different": 27,
+      "fields": {
+       "count": 26,
+       "sync_count": 17
+      },
+      "only_left": 0,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835382,
+        20678
+       ],
+       "largest": 1095848,
+       "separate": 259,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835362,
+      "lower": {
+       "chain": [
+        [
+         "A1",
+         3183,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3184,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         3185,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         3186,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3187,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3188,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3189,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3190,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3191,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3192,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3193,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3194,
+         "day",
+         835588
+        ],
+        [
+         "A1",
+         3195,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         3196,
+         "counter",
+         966483382
+        ],
+        [
+         "M1",
+         3187,
+         "counter",
+         967597975
+        ],
+        [
+         "M1",
+         3188,
+         "tick",
+         4
+        ],
+        [
+         "M1",
+         3189,
+         "day",
+         835588
+        ]
+       ],
+       "nodes": 17,
+       "reason": "clock",
+       "sha256": "28609d1b5e37409d0e6eb53c90ba3ec27f9a04b8301c3a1e4c4f025969a5469a"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 1114593,
+      "placements": "8c3e18f40b9f70393bd3ea0d17cea8c6405aa1043d9c2fd93f68f31a70ff8c35",
+      "rows": 7470,
+      "streams": [
+       "A1",
+       "M1"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": true,
+      "end": false,
+      "errors": false,
+      "game_log": true
+     }
+    },
+    "A1/M2": {
+     "bounded": {
+      "drop": 520906,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A1",
+         3707,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3708,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         3709,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         3710,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3711,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3712,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         3713,
+         "counter",
+         970907883
+        ],
+        [
+         "M2",
+         3664,
+         "counter",
+         971428789
+        ],
+        [
+         "M2",
+         3665,
+         "tick",
+         4
+        ],
+        [
+         "M2",
+         3666,
+         "day",
+         835640
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "4e5353a84c82d5830189d002f531a151356f45788595aeaecb91263b0824d016",
+      "rows": 7453
+     },
+     "controllers": {
+      "common": 68,
+      "different": 28,
+      "fields": {
+       "count": 27,
+       "sync_count": 15
+      },
+      "only_left": 0,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        137053
+       ],
+       "largest": 510424,
+       "separate": 339,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "A1",
+         3706,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3707,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         3708,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         3709,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3710,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3711,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         3712,
+         "counter",
+         970907883
+        ],
+        [
+         "M2",
+         3663,
+         "counter",
+         971428789
+        ],
+        [
+         "M2",
+         3664,
+         "tick",
+         4
+        ],
+        [
+         "M2",
+         3665,
+         "day",
+         835640
+        ]
+       ],
+       "nodes": 10,
+       "reason": "clock",
+       "sha256": "f5544a1ef717d57f14977b936ff3c7d3aae8a76dfc94ba13cdb59c90bd7c1d6b"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 520906,
+      "placements": "231ec22403c80706e4a0614218cb1be570a862dcf33d0dfabe790c92dee6d351",
+      "rows": 7445,
+      "streams": [
+       "A1",
+       "M2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": false,
+      "game_log": false
+     }
+    },
+    "A1/R1": {
+     "bounded": {
+      "drop": 40873,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "R1",
+         2276,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2277,
+         "tick",
+         1
+        ],
+        [
+         "R1",
+         2278,
+         "tick",
+         2
+        ],
+        [
+         "R1",
+         2279,
+         "tick",
+         4
+        ],
+        [
+         "R1",
+         2280,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2281,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2282,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2283,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2284,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2285,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2286,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2287,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2288,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2289,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2290,
+         "tick",
+         5
+        ],
+        [
+         "R1",
+         2291,
+         "counter",
+         959499814
+        ],
+        [
+         "A1",
+         2355,
+         "counter",
+         959540687
+        ],
+        [
+         "A1",
+         2356,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         2357,
+         "day",
+         835509
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "682edb2cb1653e2ebe1acce5a55eabc95c8ed1ef412daaf8fc24dcf245019831",
+      "rows": 7387
+     },
+     "controllers": {
+      "common": 68,
+      "different": 27,
+      "fields": {
+       "count": 24,
+       "sync_count": 16
+      },
+      "only_left": 0,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835435,
+        9301
+       ],
+       "largest": 21998,
+       "separate": 39,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835408,
+      "lower": {
+       "chain": [
+        [
+         "R1",
+         2275,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2276,
+         "tick",
+         1
+        ],
+        [
+         "R1",
+         2277,
+         "tick",
+         2
+        ],
+        [
+         "R1",
+         2278,
+         "tick",
+         4
+        ],
+        [
+         "R1",
+         2279,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2280,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2281,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2282,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2283,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2284,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2285,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2286,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2287,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2288,
+         "day",
+         835509
+        ],
+        [
+         "R1",
+         2289,
+         "tick",
+         5
+        ],
+        [
+         "R1",
+         2290,
+         "counter",
+         959499814
+        ],
+        [
+         "A1",
+         2354,
+         "counter",
+         959540687
+        ],
+        [
+         "A1",
+         2355,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         2356,
+         "day",
+         835509
+        ]
+       ],
+       "nodes": 19,
+       "reason": "clock",
+       "sha256": "0422701afb5a9744e8c57caf75389a47b4555d26fd7ae3e5a3aee298371c4050"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 40873,
+      "placements": "1ea0a43720a5128db2704b12f1879db244b896b21ad91439082e0ccb36f98512",
+      "rows": 7379,
+      "streams": [
+       "A1",
+       "R1"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": true,
+      "end": false,
+      "errors": false,
+      "game_log": true
+     }
+    },
+    "A1/R2": {
+     "bounded": {
+      "drop": 433692,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A1",
+         3707,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3708,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         3709,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         3710,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3711,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3712,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         3713,
+         "counter",
+         970907883
+        ],
+        [
+         "R2",
+         3641,
+         "counter",
+         971341575
+        ],
+        [
+         "R2",
+         3642,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         3643,
+         "day",
+         835640
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "649865f1fc4c6df6facc9086d3d0a25418666536431f93e29c96bf525335b9ee",
+      "rows": 7427
+     },
+     "controllers": {
+      "common": 68,
+      "different": 19,
+      "fields": {
+       "count": 19,
+       "sync_count": 1
+      },
+      "only_left": 0,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        153924
+       ],
+       "largest": 425238,
+       "separate": 339,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "A1",
+         3706,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3707,
+         "tick",
+         2
+        ],
+        [
+         "A1",
+         3708,
+         "tick",
+         4
+        ],
+        [
+         "A1",
+         3709,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3710,
+         "day",
+         835640
+        ],
+        [
+         "A1",
+         3711,
+         "tick",
+         5
+        ],
+        [
+         "A1",
+         3712,
+         "counter",
+         970907883
+        ],
+        [
+         "R2",
+         3640,
+         "counter",
+         971341575
+        ],
+        [
+         "R2",
+         3641,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         3642,
+         "day",
+         835640
+        ]
+       ],
+       "nodes": 10,
+       "reason": "clock",
+       "sha256": "356b8c2e79ec8f9e46d7e008f0ffc2f1873262f954e6c98973ce5a17df02db42"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 433692,
+      "placements": "1ab9529616786ed550adc2dbf3e93dbf5df78768fe953d441c3eec90d4dfedc6",
+      "rows": 7419,
+      "streams": [
+       "A1",
+       "R2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": true,
+      "end": false,
+      "errors": false,
+      "game_log": true
+     }
+    },
+    "M1/A2": {
+     "bounded": {
+      "drop": 851793,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A2",
+         3157,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3158,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         3159,
+         "tick",
+         3
+        ],
+        [
+         "A2",
+         3160,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         3161,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3162,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3163,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3164,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3165,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3166,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3167,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3168,
+         "tick",
+         5
+        ],
+        [
+         "A2",
+         3169,
+         "counter",
+         966746182
+        ],
+        [
+         "M1",
+         3188,
+         "counter",
+         967597975
+        ],
+        [
+         "M1",
+         3189,
+         "tick",
+         4
+        ],
+        [
+         "M1",
+         3190,
+         "day",
+         835588
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "583a172d40f92e00106349df9a1e41aaf1a5bc09e2ecc75c999ab682f6e84ec7",
+      "rows": 7442
+     },
+     "controllers": {
+      "common": 69,
+      "different": 24,
+      "fields": {
+       "count": 23,
+       "month": 1,
+       "seed": 1,
+       "sync_count": 15,
+       "sync_seed": 1,
+       "week": 1,
+       "year": 1
+      },
+      "only_left": 0,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        150256
+       ],
+       "largest": 832733,
+       "separate": 329,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "A2",
+         3156,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3157,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         3158,
+         "tick",
+         3
+        ],
+        [
+         "A2",
+         3159,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         3160,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3161,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3162,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3163,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3164,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3165,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3166,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3167,
+         "tick",
+         5
+        ],
+        [
+         "A2",
+         3168,
+         "counter",
+         966746182
+        ],
+        [
+         "M1",
+         3187,
+         "counter",
+         967597975
+        ],
+        [
+         "M1",
+         3188,
+         "tick",
+         4
+        ],
+        [
+         "M1",
+         3189,
+         "day",
+         835588
+        ]
+       ],
+       "nodes": 16,
+       "reason": "clock",
+       "sha256": "556c53a377688b609e121786fd6dd4fcfcf48dc8a5ab20f4ec5c47a3046e2597"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 851793,
+      "placements": "40efaacbc2f2755e8c457924ad71680c9bcaddcf85b907899cc383b69e30b911",
+      "rows": 7434,
+      "streams": [
+       "M1",
+       "A2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": true,
+      "game_log": false
+     }
+    },
+    "M1/M2": {
+     "bounded": {
+      "drop": 625603,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "M2",
+         3086,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3087,
+         "tick",
+         2
+        ],
+        [
+         "M2",
+         3088,
+         "tick",
+         3
+        ],
+        [
+         "M2",
+         3089,
+         "tick",
+         4
+        ],
+        [
+         "M2",
+         3090,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3091,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3092,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3093,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3094,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3095,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3096,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3097,
+         "tick",
+         5
+        ],
+        [
+         "M2",
+         3098,
+         "counter",
+         966240413
+        ],
+        [
+         "M1",
+         3103,
+         "counter",
+         966866016
+        ],
+        [
+         "M1",
+         3104,
+         "tick",
+         4
+        ],
+        [
+         "M1",
+         3105,
+         "day",
+         835580
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "b3e83f6e7256875dcaf374c441a412813f544fb580114050781738356362f596",
+      "rows": 7429
+     },
+     "controllers": {
+      "common": 69,
+      "different": 29,
+      "fields": {
+       "count": 28,
+       "month": 1,
+       "seed": 1,
+       "sync_count": 15,
+       "sync_seed": 1,
+       "week": 1,
+       "year": 1
+      },
+      "only_left": 0,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        133386
+       ],
+       "largest": 594712,
+       "separate": 332,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "M2",
+         3085,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3086,
+         "tick",
+         2
+        ],
+        [
+         "M2",
+         3087,
+         "tick",
+         3
+        ],
+        [
+         "M2",
+         3088,
+         "tick",
+         4
+        ],
+        [
+         "M2",
+         3089,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3090,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3091,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3092,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3093,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3094,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3095,
+         "day",
+         835580
+        ],
+        [
+         "M2",
+         3096,
+         "tick",
+         5
+        ],
+        [
+         "M2",
+         3097,
+         "counter",
+         966240413
+        ],
+        [
+         "M1",
+         3102,
+         "counter",
+         966866016
+        ],
+        [
+         "M1",
+         3103,
+         "tick",
+         4
+        ],
+        [
+         "M1",
+         3104,
+         "day",
+         835580
+        ]
+       ],
+       "nodes": 16,
+       "reason": "clock",
+       "sha256": "a4d63dc933df6af5cdb2057748ee3437ba74de562dd67446f4ed47c9fdbb2a85"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 625603,
+      "placements": "229970c174689ea8b601b551382aec42fed25bd9aa10f3da9108247a44e66c07",
+      "rows": 7421,
+      "streams": [
+       "M1",
+       "M2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": true,
+      "game_log": false
+     }
+    },
+    "M1/R2": {
+     "bounded": {
+      "drop": 859619,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "R2",
+         2907,
+         "day",
+         835568
+        ],
+        [
+         "R2",
+         2908,
+         "tick",
+         2
+        ],
+        [
+         "R2",
+         2909,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         2910,
+         "tick",
+         6
+        ],
+        [
+         "R2",
+         2911,
+         "tick",
+         7
+        ],
+        [
+         "R2",
+         2912,
+         "counter",
+         964796242
+        ],
+        [
+         "M1",
+         2971,
+         "counter",
+         965655861
+        ],
+        [
+         "M1",
+         2972,
+         "tick",
+         6
+        ],
+        [
+         "M1",
+         2973,
+         "day",
+         835568
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "3806ff2b095ab132cc8f34018c784b6347dfbe59766b53629cd30f3b4332049a",
+      "rows": 7403
+     },
+     "controllers": {
+      "common": 68,
+      "different": 27,
+      "fields": {
+       "count": 26,
+       "sync_count": 17
+      },
+      "only_left": 1,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        150257
+       ],
+       "largest": 837080,
+       "separate": 282,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "R2",
+         2906,
+         "day",
+         835568
+        ],
+        [
+         "R2",
+         2907,
+         "tick",
+         2
+        ],
+        [
+         "R2",
+         2908,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         2909,
+         "tick",
+         6
+        ],
+        [
+         "R2",
+         2910,
+         "tick",
+         7
+        ],
+        [
+         "R2",
+         2911,
+         "counter",
+         964796242
+        ],
+        [
+         "M1",
+         2970,
+         "counter",
+         965655861
+        ],
+        [
+         "M1",
+         2971,
+         "tick",
+         6
+        ],
+        [
+         "M1",
+         2972,
+         "day",
+         835568
+        ]
+       ],
+       "nodes": 9,
+       "reason": "clock",
+       "sha256": "2e8cd26d62196de2d3249cf221dae6c030e1b86aac04f96417118e4359aafadb"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 859619,
+      "placements": "f57a26bd407e910c9e6182478dd74bbe1705078c0bde89f566e3e00ad8e2c234",
+      "rows": 7395,
+      "streams": [
+       "M1",
+       "R2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": true,
+      "end": false,
+      "errors": false,
+      "game_log": true
+     }
+    },
+    "M2/A2": {
+     "bounded": {
+      "drop": 244177,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A2",
+         3703,
+         "day",
+         835643
+        ],
+        [
+         "A2",
+         3704,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         3705,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         3706,
+         "day",
+         835643
+        ],
+        [
+         "A2",
+         3707,
+         "day",
+         835643
+        ],
+        [
+         "A2",
+         3708,
+         "day",
+         835643
+        ],
+        [
+         "A2",
+         3709,
+         "tick",
+         5
+        ],
+        [
+         "A2",
+         3710,
+         "counter",
+         971439971
+        ],
+        [
+         "M2",
+         3694,
+         "counter",
+         971684148
+        ],
+        [
+         "M2",
+         3695,
+         "tick",
+         4
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "abc571b38b70a5d4a0ede6199b00142f554c79c6738234301794e27da426a78b",
+      "rows": 7417
+     },
+     "controllers": {
+      "common": 69,
+      "different": 28,
+      "fields": {
+       "count": 28,
+       "month": 1,
+       "seed": 1,
+       "sync_count": 10,
+       "sync_seed": 1,
+       "week": 1,
+       "year": 1
+      },
+      "only_left": 0,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835394,
+        7742
+       ],
+       "largest": 233221,
+       "separate": 246,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835349,
+      "lower": {
+       "chain": [
+        [
+         "A2",
+         3702,
+         "day",
+         835643
+        ],
+        [
+         "A2",
+         3703,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         3704,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         3705,
+         "day",
+         835643
+        ],
+        [
+         "A2",
+         3706,
+         "day",
+         835643
+        ],
+        [
+         "A2",
+         3707,
+         "day",
+         835643
+        ],
+        [
+         "A2",
+         3708,
+         "tick",
+         5
+        ],
+        [
+         "A2",
+         3709,
+         "counter",
+         971439971
+        ],
+        [
+         "M2",
+         3693,
+         "counter",
+         971684148
+        ],
+        [
+         "M2",
+         3694,
+         "tick",
+         4
+        ]
+       ],
+       "nodes": 10,
+       "reason": "clock",
+       "sha256": "e13c2e853e793e79d5348098fb4b32c253b9f23f39333674d2acb1f19a4d9531"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 244177,
+      "placements": "f6177e92016f11a58ac64c93e903272b6ab5f949c7422b3e9189fa51ca4b8596",
+      "rows": 7409,
+      "streams": [
+       "M2",
+       "A2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": true,
+      "game_log": false
+     }
+    },
+    "M2/R2": {
+     "bounded": {
+      "drop": 279203,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "R2",
+         2850,
+         "day",
+         835562
+        ],
+        [
+         "R2",
+         2851,
+         "tick",
+         1
+        ],
+        [
+         "R2",
+         2852,
+         "tick",
+         2
+        ],
+        [
+         "R2",
+         2853,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         2854,
+         "counter",
+         964250936
+        ],
+        [
+         "M2",
+         2900,
+         "counter",
+         964530139
+        ],
+        [
+         "M2",
+         2901,
+         "tick",
+         3
+        ],
+        [
+         "M2",
+         2902,
+         "day",
+         835562
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "3a4d6d5078144cf1022ce263689bf6e0dcab416b48b53121933e5e4bb4150e46",
+      "rows": 7378
+     },
+     "controllers": {
+      "common": 68,
+      "different": 28,
+      "fields": {
+       "count": 26,
+       "sync_count": 15
+      },
+      "only_left": 1,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835384,
+        727
+       ],
+       "largest": 254821,
+       "separate": 243,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835369,
+      "lower": {
+       "chain": [
+        [
+         "R2",
+         2849,
+         "day",
+         835562
+        ],
+        [
+         "R2",
+         2850,
+         "tick",
+         1
+        ],
+        [
+         "R2",
+         2851,
+         "tick",
+         2
+        ],
+        [
+         "R2",
+         2852,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         2853,
+         "counter",
+         964250936
+        ],
+        [
+         "M2",
+         2899,
+         "counter",
+         964530139
+        ],
+        [
+         "M2",
+         2900,
+         "tick",
+         3
+        ],
+        [
+         "M2",
+         2901,
+         "day",
+         835562
+        ]
+       ],
+       "nodes": 8,
+       "reason": "clock",
+       "sha256": "dbb13dd0beaf37d4d750e78a0cfd94635c19490e97ee9a1699d053ddeb6103b8"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 279203,
+      "placements": "3a042fcc7e2fe5741b649c37debb549e19b8c06d2c1a927701c33f728abd374c",
+      "rows": 7370,
+      "streams": [
+       "M2",
+       "R2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": false,
+      "game_log": false
+     }
+    },
+    "R1/A2": {
+     "bounded": {
+      "drop": 285602,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "R1",
+         2250,
+         "day",
+         835505
+        ],
+        [
+         "R1",
+         2251,
+         "tick",
+         1
+        ],
+        [
+         "R1",
+         2252,
+         "counter",
+         959118597
+        ],
+        [
+         "A2",
+         2311,
+         "counter",
+         959404199
+        ],
+        [
+         "A2",
+         2312,
+         "tick",
+         0
+        ],
+        [
+         "A2",
+         2313,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         2314,
+         "day",
+         835505
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "22cd65dcbe0af8cbf8137e31da348deb872d5d88806b85c5c12bcfebb8e7e055",
+      "rows": 7351
+     },
+     "controllers": {
+      "common": 68,
+      "different": 25,
+      "fields": {
+       "count": 25,
+       "sync_count": 9
+      },
+      "only_left": 1,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        153911
+       ],
+       "largest": 266736,
+       "separate": 339,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "R1",
+         2249,
+         "day",
+         835505
+        ],
+        [
+         "R1",
+         2250,
+         "tick",
+         1
+        ],
+        [
+         "R1",
+         2251,
+         "counter",
+         959118597
+        ],
+        [
+         "A2",
+         2310,
+         "counter",
+         959404199
+        ],
+        [
+         "A2",
+         2311,
+         "tick",
+         0
+        ],
+        [
+         "A2",
+         2312,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         2313,
+         "day",
+         835505
+        ]
+       ],
+       "nodes": 7,
+       "reason": "clock",
+       "sha256": "7557641df6ac4d4ae8ef3538750a08e2b6ad2eb0a2aec1e430c5a465e6a920c9"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 285602,
+      "placements": "41137fd3d370c576b8fb3a183d37242d46145ee055bcae2614190e8d5c5f283e",
+      "rows": 7343,
+      "streams": [
+       "R1",
+       "A2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": false,
+      "game_log": false
+     }
+    },
+    "R1/M1": {
+     "bounded": {
+      "drop": 1116322,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "R1",
+         3086,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3087,
+         "tick",
+         2
+        ],
+        [
+         "R1",
+         3088,
+         "tick",
+         4
+        ],
+        [
+         "R1",
+         3089,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3090,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3091,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3092,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3093,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3094,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3095,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3096,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3097,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3098,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3099,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3100,
+         "tick",
+         5
+        ],
+        [
+         "R1",
+         3101,
+         "counter",
+         966481653
+        ],
+        [
+         "M1",
+         3188,
+         "counter",
+         967597975
+        ],
+        [
+         "M1",
+         3189,
+         "tick",
+         4
+        ],
+        [
+         "M1",
+         3190,
+         "day",
+         835588
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "9f0e7c3f70d76418471ca87a59fd04a8d1cac92c15ec68fe155f3e2166f0ecaa",
+      "rows": 7363
+     },
+     "controllers": {
+      "common": 68,
+      "different": 27,
+      "fields": {
+       "count": 26,
+       "sync_count": 14
+      },
+      "only_left": 1,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835382,
+        14159
+       ],
+       "largest": 1097849,
+       "separate": 262,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835363,
+      "lower": {
+       "chain": [
+        [
+         "R1",
+         3085,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3086,
+         "tick",
+         2
+        ],
+        [
+         "R1",
+         3087,
+         "tick",
+         4
+        ],
+        [
+         "R1",
+         3088,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3089,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3090,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3091,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3092,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3093,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3094,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3095,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3096,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3097,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3098,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3099,
+         "tick",
+         5
+        ],
+        [
+         "R1",
+         3100,
+         "counter",
+         966481653
+        ],
+        [
+         "M1",
+         3187,
+         "counter",
+         967597975
+        ],
+        [
+         "M1",
+         3188,
+         "tick",
+         4
+        ],
+        [
+         "M1",
+         3189,
+         "day",
+         835588
+        ]
+       ],
+       "nodes": 19,
+       "reason": "clock",
+       "sha256": "ec86319dcd3b3a0d60443e18874a5f911229acf8be009edd483460dd4da0c774"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 1116322,
+      "placements": "497d38bc0eb43e887a934edd00bb15b95d78510260f8e83f88595d99803ef485",
+      "rows": 7355,
+      "streams": [
+       "R1",
+       "M1"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": true,
+      "end": false,
+      "errors": false,
+      "game_log": true
+     }
+    },
+    "R1/M2": {
+     "bounded": {
+      "drop": 496952,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "R1",
+         2336,
+         "day",
+         835514
+        ],
+        [
+         "R1",
+         2337,
+         "tick",
+         2
+        ],
+        [
+         "R1",
+         2338,
+         "tick",
+         4
+        ],
+        [
+         "R1",
+         2339,
+         "day",
+         835514
+        ],
+        [
+         "R1",
+         2340,
+         "tick",
+         5
+        ],
+        [
+         "R1",
+         2341,
+         "counter",
+         959929926
+        ],
+        [
+         "M2",
+         2397,
+         "counter",
+         960426878
+        ],
+        [
+         "M2",
+         2398,
+         "tick",
+         4
+        ],
+        [
+         "M2",
+         2399,
+         "day",
+         835514
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "10d49cbf9a8f92623bda7dc7930f46ff9d8bb4a1cc2883d65821fdd4c5b991d9",
+      "rows": 7338
+     },
+     "controllers": {
+      "common": 68,
+      "different": 27,
+      "fields": {
+       "count": 27,
+       "sync_count": 8
+      },
+      "only_left": 1,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        137041
+       ],
+       "largest": 485343,
+       "separate": 339,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "R1",
+         2335,
+         "day",
+         835514
+        ],
+        [
+         "R1",
+         2336,
+         "tick",
+         2
+        ],
+        [
+         "R1",
+         2337,
+         "tick",
+         4
+        ],
+        [
+         "R1",
+         2338,
+         "day",
+         835514
+        ],
+        [
+         "R1",
+         2339,
+         "tick",
+         5
+        ],
+        [
+         "R1",
+         2340,
+         "counter",
+         959929926
+        ],
+        [
+         "M2",
+         2396,
+         "counter",
+         960426878
+        ],
+        [
+         "M2",
+         2397,
+         "tick",
+         4
+        ],
+        [
+         "M2",
+         2398,
+         "day",
+         835514
+        ]
+       ],
+       "nodes": 9,
+       "reason": "clock",
+       "sha256": "1801a44f54404cb59f82f36f07a651427b62624a0226e76f02eb51389532650c"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 496952,
+      "placements": "87570d1ca2e90228b41182ac148cdf0984a6ee240b7d8666de0c948917b2ab50",
+      "rows": 7330,
+      "streams": [
+       "R1",
+       "M2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": false,
+      "game_log": false
+     }
+    },
+    "R1/R2": {
+     "bounded": {
+      "drop": 429758,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "R1",
+         3086,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3087,
+         "tick",
+         2
+        ],
+        [
+         "R1",
+         3088,
+         "tick",
+         4
+        ],
+        [
+         "R1",
+         3089,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3090,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3091,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3092,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3093,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3094,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3095,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3096,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3097,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3098,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3099,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3100,
+         "tick",
+         5
+        ],
+        [
+         "R1",
+         3101,
+         "counter",
+         966481653
+        ],
+        [
+         "R2",
+         3132,
+         "counter",
+         966911411
+        ],
+        [
+         "R2",
+         3133,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         3134,
+         "day",
+         835588
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "7d4a20f2781d529e439ac4c1efe5a0c8cb603d10d546eec15f767ccd9160af20",
+      "rows": 7312
+     },
+     "controllers": {
+      "common": 68,
+      "different": 26,
+      "fields": {
+       "count": 25,
+       "sync_count": 16
+      },
+      "only_left": 1,
+      "only_right": 0
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835305,
+        153912
+       ],
+       "largest": 409607,
+       "separate": 339,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835304,
+      "lower": {
+       "chain": [
+        [
+         "R1",
+         3085,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3086,
+         "tick",
+         2
+        ],
+        [
+         "R1",
+         3087,
+         "tick",
+         4
+        ],
+        [
+         "R1",
+         3088,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3089,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3090,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3091,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3092,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3093,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3094,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3095,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3096,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3097,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3098,
+         "day",
+         835588
+        ],
+        [
+         "R1",
+         3099,
+         "tick",
+         5
+        ],
+        [
+         "R1",
+         3100,
+         "counter",
+         966481653
+        ],
+        [
+         "R2",
+         3131,
+         "counter",
+         966911411
+        ],
+        [
+         "R2",
+         3132,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         3133,
+         "day",
+         835588
+        ]
+       ],
+       "nodes": 19,
+       "reason": "clock",
+       "sha256": "90386103db60618b4f32aae5b1d79f539cf077e4aad1dac3221e78b3e45ad8bd"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 429758,
+      "placements": "a0ea11b7640f311df66a1dff50dec68b1a5b124ebecefd68f19bdca97199b8d6",
+      "rows": 7304,
+      "streams": [
+       "R1",
+       "R2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": true,
+      "end": false,
+      "errors": false,
+      "game_log": true
+     }
+    },
+    "R2/A2": {
+     "bounded": {
+      "drop": 165229,
+      "first": 10023414,
+      "last": 10027728,
+      "lower": {
+       "events": [
+        [
+         "A2",
+         3157,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3158,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         3159,
+         "tick",
+         3
+        ],
+        [
+         "A2",
+         3160,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         3161,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3162,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3163,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3164,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3165,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3166,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3167,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3168,
+         "tick",
+         5
+        ],
+        [
+         "A2",
+         3169,
+         "counter",
+         966746182
+        ],
+        [
+         "R2",
+         3132,
+         "counter",
+         966911411
+        ],
+        [
+         "R2",
+         3133,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         3134,
+         "day",
+         835588
+        ]
+       ],
+       "reason": "clock"
+      },
+      "own_drop": 0,
+      "placements": "cdc540bb68094891dbfbae59a27f9f57cb920f12d7e8cba538bbcf04fddb9828",
+      "rows": 7391
+     },
+     "controllers": {
+      "common": 68,
+      "different": 27,
+      "fields": {
+       "count": 26,
+       "sync_count": 15
+      },
+      "only_left": 0,
+      "only_right": 1
+     },
+     "samples": {
+      "day_only": {
+       "first": [
+        835385,
+        176
+       ],
+       "largest": 145102,
+       "separate": 197,
+       "usable": 359
+      },
+      "first_incompatible_prefix_through_day": 835340,
+      "lower": {
+       "chain": [
+        [
+         "A2",
+         3156,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3157,
+         "tick",
+         2
+        ],
+        [
+         "A2",
+         3158,
+         "tick",
+         3
+        ],
+        [
+         "A2",
+         3159,
+         "tick",
+         4
+        ],
+        [
+         "A2",
+         3160,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3161,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3162,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3163,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3164,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3165,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3166,
+         "day",
+         835588
+        ],
+        [
+         "A2",
+         3167,
+         "tick",
+         5
+        ],
+        [
+         "A2",
+         3168,
+         "counter",
+         966746182
+        ],
+        [
+         "R2",
+         3131,
+         "counter",
+         966911411
+        ],
+        [
+         "R2",
+         3132,
+         "tick",
+         4
+        ],
+        [
+         "R2",
+         3133,
+         "day",
+         835588
+        ]
+       ],
+       "nodes": 16,
+       "reason": "clock",
+       "sha256": "128991f8ad77b02797a372976b94f9be6e47f15dd2246dd265486a239b716932"
+      },
+      "max_observed_drop": 0,
+      "minimum_peak_drop": 165229,
+      "placements": "05fb7fcdd810afe428b878db8afb9127e8f1d9f21696c1e793ec0578b0cdb577",
+      "rows": 7383,
+      "streams": [
+       "R2",
+       "A2"
+      ]
+     },
+     "save_agreement": {
+      "2321.03.25": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2320.07.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      },
+      "autosave_2321.01.01": {
+       "gamestate": false,
+       "meta": true,
+       "position": false
+      }
+     },
+     "visible": {
+      "actions": true,
+      "autosaves": false,
+      "decisions": true,
+      "effects": false,
+      "end": false,
+      "errors": false,
+      "game_log": false
+     }
+    }
+   },
+   "profiles": {
+    "A1": {
+     "count": 971196133,
+     "history": "4b934862a07b33436bcc215a07151aacfc5ca8064f094e39c6a0617dca2aee28",
+     "tag": "eq25m2320A1",
+     "trace": "0ae5cb1fba4b3ea6703aad22fe88d10317cb6a28ed978b3ad78d15b4c008050b"
+    },
+    "A2": {
+     "count": 971474848,
+     "history": "4f3fc428619987ba0b42c8b84a98d9abfb8124fc6fd339029e5e72d7f66d0268",
+     "tag": "eq25m2320A2",
+     "trace": "8b729a0d2438c5b4e2500d3e7f55623e52754d2f02c3533dcef5c1ca98502139"
+    },
+    "M1": {
+     "count": 972326766,
+     "history": "2cdc0ea058192e9907d0141f31012d8c4b27beae394e88d2d0c8f205c2e1f77f",
+     "tag": "eq25m2320M1",
+     "trace": "a5f5cfda1774bed7e1b9be0b6399f1f9e305178dafeb7caeb69e915da4be880a"
+    },
+    "M2": {
+     "count": 971735686,
+     "history": "55f021650c490750b514491baab108ce9ef77b2cda7fa095285b621f9f92bcc9",
+     "tag": "eq25m2320M2",
+     "trace": "1dafb0224af4ef9f1bc292618977e15aa838afe8f68b04dc906faf5e1733ecec"
+    },
+    "R1": {
+     "count": 971236331,
+     "history": "dd9c21cadc93c0317f936285bc99eab6d1b1c5b9192b14594e7de03c1041a7d2",
+     "tag": "eq25m2320R1",
+     "trace": "55e71e9661d9a882782001174539b4e30f121162a43bb61d92a1e807af9f4fc1"
+    },
+    "R2": {
+     "count": 971647626,
+     "history": "4ea1864b0fb35811e7f7a906a29a6997e06a840c37763b8bb25f5bc9886727e7",
+     "tag": "eq25m2320R2",
+     "trace": "c6673af47e462df035c22929e2ac0abccf0a0197a8e599cb37882b519bf62043"
+    }
+   },
+   "screen": "08ba6da03eaa1fe66f8659e0d0d1874f25edec8eb65284e35f6bd011652d7206"
+  }
+ }
+}

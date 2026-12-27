@@ -1,0 +1,313 @@
+{
+ "block": "1fc6ba7d84eabec0c77613db43d9442d71f1716a64678ee1aed4758bdd3af394",
+ "functions": {
+  "stock": "bac5801bb15a54d00c4710f7b4ffbfa344a82093a99c4ef3c3d620620feac6f3",
+  "trial": "73e8a17a4c4c211e0c857b865b90ca29d2bd2e39225babfddfc17a2b91e90b7b"
+ },
+ "images": {
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v25ra": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc",
+  "v27d": "643b918fc97b73d343f55f5120f2f8a11c2f002ac78b43b068c9403b91232b7c"
+ },
+ "previous": "29a8af0fa684fca6100025ff4f2ff082b16ef77e46996b1768eca7cdf2988447",
+ "prior": "d168c2674dee36af3cb4ba38e5c61895adb515ef294894bb8eaceb5293989ff9",
+ "results": {
+  "stock": {
+   "callers": [
+    "0x349239a",
+    "0x349243a",
+    "0x34924de",
+    "0x349257e",
+    "0x3492624",
+    "0x34926a5"
+   ],
+   "overlay": {
+    "direct": {
+     "0x34920eb": "0x349217a",
+     "0x3492110": "0x34921d0",
+     "0x3492132": "0x34922ca"
+    },
+    "embedded": {
+     "0x34920dd": "0x4c34182b",
+     "0x349211b": "0x4c341869",
+     "0x3492128": "0x4c341876"
+    },
+    "instructions": 175
+   },
+   "projection": {
+    "capacity": 95,
+    "cfa": 24,
+    "direct": {
+     "embedded": [],
+     "local_back_edges": [],
+     "other_embedded": [],
+     "other_sites": [
+      "whole_prefix"
+     ],
+     "rel32": 0,
+     "relocation_addends": 0
+    },
+    "edges": {
+     "frames": {
+      "0x34920b0": {
+       "calls": [],
+       "direct": 12,
+       "end": "0x3492312",
+       "instructions": 172,
+       "landing_pads": []
+      }
+     },
+     "guarded_entries": {
+      "wave": "0x34920d8"
+     },
+     "relocations": {
+      ".rela.dyn": 346966,
+      ".rela.plt": 673
+     },
+     "symbols": 765
+    },
+    "instructions": 27,
+    "live": {
+     "0x349217a": {
+      "all_equal_at": [
+       "0x3492191"
+      ],
+      "states": 7
+     },
+     "0x34921d0": {
+      "all_equal_at": [
+       "0x3492212",
+       "0x349227f",
+       "0x34922d4"
+      ],
+      "states": 36
+     },
+     "0x34922ca": {
+      "all_equal_at": [
+       "0x34922e4"
+      ],
+      "states": 6
+     }
+    },
+    "references": {
+     "actual_rip_operands": 0,
+     "possible_bases": 56949,
+     "possible_tables": 5080,
+     "relative_slots": 15255951,
+     "rip_candidates": 1
+    }
+   },
+   "unwind": {
+    "cfa": 24,
+    "fde": "0x4285058",
+    "gaps": 141626,
+    "index_entries": 147531,
+    "root_ranges": 1,
+    "signal_positions": 604,
+    "slots": {
+     "r14": -16,
+     "ra": -8,
+     "rbx": -24
+    }
+   }
+  },
+  "v25ra": {
+   "callers": [
+    "0x349239a",
+    "0x349243a",
+    "0x34924de",
+    "0x349257e",
+    "0x3492624",
+    "0x34926a5"
+   ],
+   "overlay": {
+    "direct": {
+     "0x34920eb": "0x349217a",
+     "0x3492110": "0x34921d0",
+     "0x3492132": "0x34922ca"
+    },
+    "embedded": {
+     "0x34920dd": "0x4c34182b",
+     "0x349211b": "0x4c341869",
+     "0x3492128": "0x4c341876"
+    },
+    "instructions": 175
+   },
+   "projection": {
+    "capacity": 95,
+    "cfa": 24,
+    "direct": {
+     "embedded": [],
+     "local_back_edges": [],
+     "other_embedded": [],
+     "other_sites": [
+      "whole_prefix"
+     ],
+     "rel32": 0,
+     "relocation_addends": 0
+    },
+    "edges": {
+     "frames": {
+      "0x34920b0": {
+       "calls": [],
+       "direct": 12,
+       "end": "0x3492312",
+       "instructions": 172,
+       "landing_pads": []
+      }
+     },
+     "guarded_entries": {
+      "wave": "0x34920d8"
+     },
+     "relocations": {
+      ".rela.dyn": 346966,
+      ".rela.plt": 673
+     },
+     "symbols": 765
+    },
+    "instructions": 27,
+    "live": {
+     "0x349217a": {
+      "all_equal_at": [
+       "0x3492191"
+      ],
+      "states": 7
+     },
+     "0x34921d0": {
+      "all_equal_at": [
+       "0x3492212",
+       "0x349227f",
+       "0x34922d4"
+      ],
+      "states": 36
+     },
+     "0x34922ca": {
+      "all_equal_at": [
+       "0x34922e4"
+      ],
+      "states": 6
+     }
+    },
+    "references": {
+     "actual_rip_operands": 0,
+     "possible_bases": 56949,
+     "possible_tables": 5080,
+     "relative_slots": 15255951,
+     "rip_candidates": 1
+    }
+   },
+   "unwind": {
+    "cfa": 24,
+    "fde": "0x4285058",
+    "gaps": 141627,
+    "index_entries": 147532,
+    "root_ranges": 1,
+    "signal_positions": 604,
+    "slots": {
+     "r14": -16,
+     "ra": -8,
+     "rbx": -24
+    }
+   }
+  },
+  "v27d": {
+   "callers": [
+    "0x349239a",
+    "0x349243a",
+    "0x34924de",
+    "0x349257e",
+    "0x3492624",
+    "0x34926a5"
+   ],
+   "overlay": {
+    "direct": {
+     "0x34920eb": "0x349217a",
+     "0x3492110": "0x34921d0",
+     "0x3492132": "0x34922ca"
+    },
+    "embedded": {
+     "0x34920dd": "0x4c34182b",
+     "0x349211b": "0x4c341869",
+     "0x3492128": "0x4c341876"
+    },
+    "instructions": 175
+   },
+   "projection": {
+    "capacity": 95,
+    "cfa": 24,
+    "direct": {
+     "embedded": [],
+     "local_back_edges": [],
+     "other_embedded": [],
+     "other_sites": [
+      "whole_prefix"
+     ],
+     "rel32": 0,
+     "relocation_addends": 0
+    },
+    "edges": {
+     "frames": {
+      "0x34920b0": {
+       "calls": [],
+       "direct": 12,
+       "end": "0x3492312",
+       "instructions": 172,
+       "landing_pads": []
+      }
+     },
+     "guarded_entries": {
+      "wave": "0x34920d8"
+     },
+     "relocations": {
+      ".rela.dyn": 346966,
+      ".rela.plt": 673
+     },
+     "symbols": 765
+    },
+    "instructions": 27,
+    "live": {
+     "0x349217a": {
+      "all_equal_at": [
+       "0x3492191"
+      ],
+      "states": 7
+     },
+     "0x34921d0": {
+      "all_equal_at": [
+       "0x3492212",
+       "0x349227f",
+       "0x34922d4"
+      ],
+      "states": 36
+     },
+     "0x34922ca": {
+      "all_equal_at": [
+       "0x34922e4"
+      ],
+      "states": 6
+     }
+    },
+    "references": {
+     "actual_rip_operands": 0,
+     "possible_bases": 56949,
+     "possible_tables": 5080,
+     "relative_slots": 15255951,
+     "rip_candidates": 1
+    }
+   },
+   "unwind": {
+    "cfa": 24,
+    "fde": "0x4285058",
+    "gaps": 141627,
+    "index_entries": 147532,
+    "root_ranges": 1,
+    "signal_positions": 604,
+    "slots": {
+     "r14": -16,
+     "ra": -8,
+     "rbx": -24
+    }
+   }
+  }
+ }
+}

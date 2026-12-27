@@ -1,0 +1,532 @@
+{
+ "eq11dA": {
+  "choices": [
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2387,
+    "index": 7,
+    "option": 0,
+    "period": 1
+   },
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2388,
+    "index": 13,
+    "option": 0,
+    "period": 2
+   },
+   {
+    "event": "enclave.2035",
+    "human": 1,
+    "id": 2389,
+    "index": 24,
+    "option": 4,
+    "period": 3
+   },
+   {
+    "event": "forceofwill.1095",
+    "human": 1,
+    "id": 2391,
+    "index": 32,
+    "option": 2,
+    "period": 4
+   },
+   {
+    "event": "syndaw.1035",
+    "human": 1,
+    "id": 2392,
+    "index": 36,
+    "option": 0,
+    "period": 5
+   },
+   {
+    "event": "shroud.4267",
+    "human": 1,
+    "id": 2393,
+    "index": 38,
+    "option": 0,
+    "period": 6
+   },
+   {
+    "event": "enclave.2010",
+    "human": 1,
+    "id": 2395,
+    "index": 41,
+    "option": 0,
+    "period": 7
+   },
+   {
+    "event": "leviathans.315",
+    "human": -1,
+    "id": 2390,
+    "index": 42,
+    "option": 2,
+    "period": 7
+   },
+   {
+    "event": "syndaw.1035",
+    "human": 1,
+    "id": 2396,
+    "index": 45,
+    "option": 0,
+    "period": 8
+   },
+   {
+    "event": "leviathans.509",
+    "human": -1,
+    "id": 2394,
+    "index": 48,
+    "option": 2,
+    "period": 10
+   }
+  ],
+  "first_input": [
+   831935,
+   2,
+   "Return"
+  ],
+  "period1": [
+   {
+    "date": "2310.8.24",
+    "index": 3,
+    "kind": "effect",
+    "line": 1822,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.8.24",
+    "index": 4,
+    "kind": "effect",
+    "line": 1825,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.8.24",
+    "index": 5,
+    "kind": "effect",
+    "line": 1853,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.12.1",
+    "index": 6,
+    "kind": "effect",
+    "line": 1495,
+    "source": "events/synthetic_dawn_events.txt"
+   },
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2387,
+    "index": 7,
+    "kind": "decision",
+    "option": 0
+   },
+   {
+    "date": "2311.1.1",
+    "index": 8,
+    "kind": "effect",
+    "line": 179,
+    "source": "events/astral_planes_events.txt"
+   },
+   {
+    "date": "2311.1.1",
+    "index": 9,
+    "kind": "effect",
+    "line": 161,
+    "source": "events/astral_planes_events.txt"
+   },
+   {
+    "date": "2311.1.1",
+    "index": 10,
+    "kind": "effect",
+    "line": 179,
+    "source": "events/astral_planes_events.txt"
+   }
+  ]
+ },
+ "eq11dG": {
+  "choices": [
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2387,
+    "index": 7,
+    "option": 0,
+    "period": 1
+   },
+   {
+    "event": "enclave.2035",
+    "human": 1,
+    "id": 2388,
+    "index": 19,
+    "option": 4,
+    "period": 3
+   },
+   {
+    "event": "shroud.4267",
+    "human": 1,
+    "id": 2390,
+    "index": 37,
+    "option": 0,
+    "period": 6
+   },
+   {
+    "event": "syndaw.1035",
+    "human": 1,
+    "id": 2391,
+    "index": 38,
+    "option": 0,
+    "period": 6
+   },
+   {
+    "event": "enclave.2000",
+    "human": 1,
+    "id": 2393,
+    "index": 44,
+    "option": 0,
+    "period": 7
+   },
+   {
+    "event": "leviathans.315",
+    "human": -1,
+    "id": 2389,
+    "index": 45,
+    "option": 2,
+    "period": 7
+   },
+   {
+    "event": "leviathans.509",
+    "human": -1,
+    "id": 2392,
+    "index": 61,
+    "option": 2,
+    "period": 10
+   }
+  ],
+  "first_input": [
+   831905,
+   2,
+   "Return"
+  ],
+  "period1": [
+   {
+    "date": "2310.8.24",
+    "index": 3,
+    "kind": "effect",
+    "line": 1822,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.8.24",
+    "index": 4,
+    "kind": "effect",
+    "line": 1825,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.8.24",
+    "index": 5,
+    "kind": "effect",
+    "line": 1853,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.11.1",
+    "index": 6,
+    "kind": "effect",
+    "line": 1495,
+    "source": "events/synthetic_dawn_events.txt"
+   },
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2387,
+    "index": 7,
+    "kind": "decision",
+    "option": 0
+   },
+   {
+    "date": "2311.1.1",
+    "index": 8,
+    "kind": "effect",
+    "line": 161,
+    "source": "events/astral_planes_events.txt"
+   }
+  ]
+ },
+ "eq25dA": {
+  "choices": [
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2387,
+    "index": 7,
+    "option": 0,
+    "period": 1
+   },
+   {
+    "event": "enclave.2035",
+    "human": 1,
+    "id": 2388,
+    "index": 19,
+    "option": 4,
+    "period": 3
+   },
+   {
+    "event": "syndaw.1035",
+    "human": 1,
+    "id": 2390,
+    "index": 34,
+    "option": 0,
+    "period": 5
+   },
+   {
+    "event": "shroud.4267",
+    "human": 1,
+    "id": 2391,
+    "index": 43,
+    "option": 0,
+    "period": 6
+   },
+   {
+    "event": "enclave.2025",
+    "human": 1,
+    "id": 2393,
+    "index": 45,
+    "option": 0,
+    "period": 7
+   },
+   {
+    "event": "leviathans.315",
+    "human": -1,
+    "id": 2389,
+    "index": 49,
+    "option": 2,
+    "period": 7
+   },
+   {
+    "event": "leviathans.509",
+    "human": -1,
+    "id": 2392,
+    "index": 74,
+    "option": 2,
+    "period": 10
+   }
+  ],
+  "first_input": [
+   831935,
+   2,
+   "Return"
+  ],
+  "period1": [
+   {
+    "date": "2310.8.24",
+    "index": 3,
+    "kind": "effect",
+    "line": 1822,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.8.24",
+    "index": 4,
+    "kind": "effect",
+    "line": 1825,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.8.24",
+    "index": 5,
+    "kind": "effect",
+    "line": 1853,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.12.1",
+    "index": 6,
+    "kind": "effect",
+    "line": 1495,
+    "source": "events/synthetic_dawn_events.txt"
+   },
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2387,
+    "index": 7,
+    "kind": "decision",
+    "option": 0
+   },
+   {
+    "date": "2311.1.1",
+    "index": 8,
+    "kind": "effect",
+    "line": 179,
+    "source": "events/astral_planes_events.txt"
+   },
+   {
+    "date": "2311.1.1",
+    "index": 9,
+    "kind": "effect",
+    "line": 179,
+    "source": "events/astral_planes_events.txt"
+   }
+  ]
+ },
+ "eq25dM": {
+  "choices": [
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2387,
+    "index": 10,
+    "option": 0,
+    "period": 1
+   },
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2388,
+    "index": 14,
+    "option": 0,
+    "period": 2
+   },
+   {
+    "event": "enclave.2035",
+    "human": 1,
+    "id": 2389,
+    "index": 27,
+    "option": 4,
+    "period": 3
+   },
+   {
+    "event": "forceofwill.1095",
+    "human": 1,
+    "id": 2391,
+    "index": 37,
+    "option": 2,
+    "period": 4
+   },
+   {
+    "event": "shroud.4267",
+    "human": 1,
+    "id": 2392,
+    "index": 47,
+    "option": 0,
+    "period": 6
+   },
+   {
+    "event": "syndaw.1035",
+    "human": 1,
+    "id": 2393,
+    "index": 54,
+    "option": 0,
+    "period": 6
+   },
+   {
+    "event": "enclave.2000",
+    "human": 1,
+    "id": 2395,
+    "index": 60,
+    "option": 0,
+    "period": 7
+   },
+   {
+    "event": "syndaw.1035",
+    "human": 1,
+    "id": 2396,
+    "index": 61,
+    "option": 0,
+    "period": 7
+   },
+   {
+    "event": "leviathans.315",
+    "human": -1,
+    "id": 2390,
+    "index": 62,
+    "option": 2,
+    "period": 7
+   },
+   {
+    "event": "leviathans.509",
+    "human": -1,
+    "id": 2394,
+    "index": 81,
+    "option": 2,
+    "period": 10
+   }
+  ],
+  "first_input": [
+   831905,
+   2,
+   "Return"
+  ],
+  "period1": [
+   {
+    "date": "2310.8.24",
+    "index": 3,
+    "kind": "effect",
+    "line": 1822,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.8.24",
+    "index": 4,
+    "kind": "effect",
+    "line": 1825,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.8.24",
+    "index": 5,
+    "kind": "effect",
+    "line": 1853,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.9.23",
+    "index": 6,
+    "kind": "effect",
+    "line": 1822,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.9.23",
+    "index": 7,
+    "kind": "effect",
+    "line": 1825,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.9.23",
+    "index": 8,
+    "kind": "effect",
+    "line": 1853,
+    "source": "common/scripted_effects/caravaneer_scripted_effects.txt"
+   },
+   {
+    "date": "2310.11.1",
+    "index": 9,
+    "kind": "effect",
+    "line": 1495,
+    "source": "events/synthetic_dawn_events.txt"
+   },
+   {
+    "event": "syndaw.1025",
+    "human": 1,
+    "id": 2387,
+    "index": 10,
+    "kind": "decision",
+    "option": 0
+   },
+   {
+    "date": "2311.1.1",
+    "index": 11,
+    "kind": "effect",
+    "line": 161,
+    "source": "events/astral_planes_events.txt"
+   }
+  ]
+ }
+}

@@ -1,0 +1,9530 @@
+{
+ "callee": {
+  "end": "0x1ca2c85",
+  "mask": [
+   64,
+   170
+  ],
+  "pc": "0x1ca2ae0",
+  "regions": {
+   "0x1ca2ae0": {
+    "samples": [
+     139,
+     296
+    ],
+    "stop": "0x1ca2b00"
+   },
+   "0x1ca2b00": {
+    "samples": [
+     1644,
+     4402
+    ],
+    "stop": "0x1ca2b10"
+   },
+   "0x1ca2b10": {
+    "samples": [
+     282,
+     1602
+    ],
+    "stop": "0x1ca2b53"
+   },
+   "0x1ca2b53": {
+    "samples": [
+     179,
+     465
+    ],
+    "stop": "0x1ca2b81"
+   },
+   "0x1ca2b81": {
+    "samples": [
+     39,
+     108
+    ],
+    "stop": "0x1ca2b89"
+   },
+   "0x1ca2b89": {
+    "samples": [
+     474,
+     880
+    ],
+    "stop": "0x1ca2c00"
+   },
+   "0x1ca2c00": {
+    "samples": [
+     852,
+     3029
+    ],
+    "stop": "0x1ca2c10"
+   },
+   "0x1ca2c10": {
+    "samples": [
+     169,
+     499
+    ],
+    "stop": "0x1ca2c85"
+   }
+  },
+  "samples": [
+   3778,
+   11281
+  ],
+  "sha256": "27e218d9ec7266a6b9c93af57f94d1e5e3b9fd4ed98100369636441a181687a6"
+ },
+ "controls": {
+  "embedded": [
+   [
+    "0x1ca2b5b",
+    "0x1ca2b75",
+    "0xeb",
+    "0x1ca2b5a"
+   ],
+   [
+    "0x1ca2bc7",
+    "0x1ca2bd3",
+    "0x70",
+    "0x1ca2bc4"
+   ],
+   [
+    "0x1ca2bf7",
+    "0x1ca2bfb",
+    "0xe3",
+    "0x1ca2bf5"
+   ],
+   [
+    "0x1ca2c13",
+    "0x1ca2c1f",
+    "0x70",
+    "0x1ca2c10"
+   ]
+  ],
+  "exports": [],
+  "relocations": [],
+  "unframed": []
+ },
+ "images": {
+  "M": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+  "O": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1"
+ },
+ "internal": [
+  [
+   "0x1ca2ae9",
+   "0x1ca2b10"
+  ],
+  [
+   "0x1ca2b03",
+   "0x1ca2b15"
+  ],
+  [
+   "0x1ca2b0c",
+   "0x1ca2b00"
+  ],
+  [
+   "0x1ca2b0e",
+   "0x1ca2b53"
+  ],
+  [
+   "0x1ca2b13",
+   "0x1ca2b53"
+  ],
+  [
+   "0x1ca2b37",
+   "0x1ca2b53"
+  ],
+  [
+   "0x1ca2b3c",
+   "0x1ca2b4e"
+  ],
+  [
+   "0x1ca2b4a",
+   "0x1ca2b50"
+  ],
+  [
+   "0x1ca2b4c",
+   "0x1ca2b53"
+  ],
+  [
+   "0x1ca2ba5",
+   "0x1ca2bc4"
+  ],
+  [
+   "0x1ca2bb3",
+   "0x1ca2c10"
+  ],
+  [
+   "0x1ca2bc2",
+   "0x1ca2bb0"
+  ],
+  [
+   "0x1ca2be7",
+   "0x1ca2c2d"
+  ],
+  [
+   "0x1ca2bef",
+   "0x1ca2c37"
+  ],
+  [
+   "0x1ca2c03",
+   "0x1ca2c3f"
+  ],
+  [
+   "0x1ca2c0c",
+   "0x1ca2c00"
+  ],
+  [
+   "0x1ca2c0e",
+   "0x1ca2c74"
+  ],
+  [
+   "0x1ca2c2b",
+   "0x1ca2be9"
+  ],
+  [
+   "0x1ca2c35",
+   "0x1ca2bf1"
+  ],
+  [
+   "0x1ca2c60",
+   "0x1ca2c74"
+  ],
+  [
+   "0x1ca2c65",
+   "0x1ca2c7a"
+  ],
+  [
+   "0x1ca2c72",
+   "0x1ca2c7c"
+  ]
+ ],
+ "parents": {
+  "0x106e840": {
+   "end": "0x106f5ac",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    101,
+    1527
+   ],
+   "sha256": "b415cf4d8bed5ba0790303aa23a05677849fb0aff28ddc8f811a2ea5fa1a88f2"
+  },
+  "0x106f5b0": {
+   "end": "0x10703d4",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    70,
+    685
+   ],
+   "sha256": "537a40956b6ee711e94da3eb6d2418006783d86f1b286a88f78b1e06d51665d4"
+  },
+  "0x10703e0": {
+   "end": "0x107101d",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    82,
+    631
+   ],
+   "sha256": "1be99d20969949392dd36b26e3749b03c96c2ad4ea2f45928bb80c321fdcbb86"
+  },
+  "0x1071020": {
+   "end": "0x1071fdd",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    44,
+    147
+   ],
+   "sha256": "aa1d457d7f4c08cdf81c9ccbf58e322c5d12d5bcc152d555e255b19bddfa5798"
+  },
+  "0x1071fe0": {
+   "end": "0x1072e94",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    221,
+    522
+   ],
+   "sha256": "4183448b472ba5e468fa35b7f459be2a212dc073b2d04a547eaefcf2b0164666"
+  },
+  "0x1072ea0": {
+   "end": "0x1074491",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    140,
+    1281
+   ],
+   "sha256": "239b127e9b8cce1855ea522ecf8df97e49d18fca5cbe1c884fec9c034569e09e"
+  },
+  "0x10744a0": {
+   "end": "0x1074712",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    5,
+    8
+   ],
+   "sha256": "09912524017a74f800d5413b3fa032d4c10aac1e0a2117a498d47cafde93fa5e"
+  },
+  "0x1075270": {
+   "end": "0x1075ad4",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    44,
+    33
+   ],
+   "sha256": "3975ef4c556d3efdafc1655588ff2dae3c2550b105321b1643fcbf0bee8a3e80"
+  },
+  "0x114da50": {
+   "end": "0x114dd3c",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "2c013d33282e97062761715eebeeabfc3affeaf78bdf5346995cf524fba7cf16"
+  },
+  "0x114dd40": {
+   "end": "0x114e0c8",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "359caf53cea55fd9f9d15c35a993bef33d713c3ea02d85a95a9fca258f2a96ff"
+  },
+  "0x12d30c0": {
+   "end": "0x12d321e",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "00013d331ef8344ab37bbb6727421814c6271e91f2ad09a5e6756e42ab5625c1"
+  },
+  "0x134d880": {
+   "end": "0x134dc64",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "39702dd35179f30b2e5a9f11785189a94218bf11142935f9b1e738ec76d58ba7"
+  },
+  "0x134fa80": {
+   "end": "0x134fdb1",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "c931561acc4dd6b9d0039423ceb6e4ace20dbca650ad2e9b7c45602e75765878"
+  },
+  "0x13dadc0": {
+   "end": "0x13dae65",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    3,
+    4
+   ],
+   "sha256": "fd0ed6dc539968db7faf401fba112b5075c6bbf8a966c8ae1d1b06d683c8f635"
+  },
+  "0x13db390": {
+   "end": "0x13db6dc",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    10,
+    21
+   ],
+   "sha256": "525e7802f94711cd6ec97b98c946f1fb33323d6e4591bf09fbe18fdbd5fd820c"
+  },
+  "0x1440c50": {
+   "end": "0x1441ded",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    117,
+    203
+   ],
+   "sha256": "14fe00a327b7de5caa203870c80efeaced8e490757b0041fecd48fee67284aa4"
+  },
+  "0x18c3b50": {
+   "end": "0x18c4d21",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    25,
+    27
+   ],
+   "sha256": "530264cd03b3539db6fe7fa3e6ec627624225645d17b5121791990611c0af9a0"
+  },
+  "0x1a93cc0": {
+   "end": "0x1a93e92",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    1
+   ],
+   "sha256": "7a49f3d97692420351cd5e1ef123f65f277e30cdd0a361fba3ea20d8652ed8f7"
+  },
+  "0x1ae91d0": {
+   "end": "0x1ae93f3",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    5
+   ],
+   "sha256": "d9bd325c2c84a375fb00f7bbd879bb5ba52a2785b7769aa788ec43e8a54a5aac"
+  },
+  "0x1ae9720": {
+   "end": "0x1ae9a45",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    3,
+    12
+   ],
+   "sha256": "f70b65de7a4694eab3872abc330298b80d2abc16efbb95e5eec59e027923cdc7"
+  },
+  "0x1b11780": {
+   "end": "0x1b11a32",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "3e1772876acddc7b1cd455e3cac4acc900df62ba2456efd858e86aa4d9824938"
+  },
+  "0x1c1cc90": {
+   "end": "0x1c1d085",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "c5cd38391f4a4440f18e54e4834d01d53153e5e9c71f8d14ac8815f002811233"
+  },
+  "0x1c1d4c0": {
+   "end": "0x1c1e83a",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    285,
+    1036
+   ],
+   "sha256": "34bad8dd765d702843026ae69e886106d09e0a0b16a5fef161b700128803162c"
+  },
+  "0x1c20260": {
+   "end": "0x1c203e6",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    11,
+    9
+   ],
+   "sha256": "d302621b4dbc7ead67dd904bc85469b079baaecfbfcaa45d34ccce1576dba81b"
+  },
+  "0x1c20560": {
+   "end": "0x1c208ac",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    186,
+    472
+   ],
+   "sha256": "818a621037ded27a055b048e2b213f0ec7840e2d91f63a0488f1e7d49460aaf1"
+  },
+  "0x1c21260": {
+   "end": "0x1c22af0",
+   "external": [
+    [
+     "0x1c2150d",
+     "0x1c1c800"
+    ]
+   ],
+   "indirect": [],
+   "samples": [
+    36,
+    53
+   ],
+   "sha256": "5f4999f506e41487b7c36569969d7afec9faabfaf34ddab94201606a90fa3bfe"
+  },
+  "0x1c23140": {
+   "end": "0x1c232f8",
+   "external": [
+    [
+     "0x1c232f3",
+     "0x1c1cc90"
+    ]
+   ],
+   "indirect": [],
+   "samples": [
+    9,
+    27
+   ],
+   "sha256": "ea6c1db78cefc4b6ca93ceea0bb81c5f9f1b4ca480645e56a09ef591b536736c"
+  },
+  "0x1c249e0": {
+   "end": "0x1c24a33",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "f1f29ef646e38e4822cee64b825f42aaf60de4610c920a655db107e2be0af355"
+  },
+  "0x1c25520": {
+   "end": "0x1c2561d",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "4c3d629cf604622585cfacc562e44646f7007b9657ec17d7560d0b6a7c01ccb0"
+  },
+  "0x1c25620": {
+   "end": "0x1c25889",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "d2f1d8f502aa30a3a6df7ee03bfa66d0eee85cee5b99585150d2c7b21c42a54a"
+  },
+  "0x1c32f50": {
+   "end": "0x1c330d9",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    137,
+    49
+   ],
+   "sha256": "b9efbeabb118b23e9de488e3f686668c3ce8ec4b8369d72add2acd9d37041cc9"
+  },
+  "0x1c33310": {
+   "end": "0x1c335b6",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    2,
+    1
+   ],
+   "sha256": "f9e4b7281a3e62d6ff412591e82098f516eb61d0be6ff5ec6e01a5be4fe85b11"
+  },
+  "0x1c35820": {
+   "end": "0x1c36005",
+   "external": [
+    [
+     "0x1c35ea9",
+     "0x1c1c800"
+    ]
+   ],
+   "indirect": [],
+   "samples": [
+    1,
+    2
+   ],
+   "sha256": "696f3ae48722105f91b1371752f6aab598c5643ab6079f15deb07bb8e808bca6"
+  },
+  "0x1c372a0": {
+   "end": "0x1c38a48",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    1,
+    7
+   ],
+   "sha256": "36ea19808fc563904ebc18ff3828a6a0523457ad17478093bdb2f797f230ec01"
+  },
+  "0x1c47930": {
+   "end": "0x1c4797c",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    32,
+    18
+   ],
+   "sha256": "a4b727096838b41ffad0a26cf1135fe7000738a4f0c8f8b020c5cd41d4131195"
+  },
+  "0x1c48310": {
+   "end": "0x1c48b1f",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    437,
+    879
+   ],
+   "sha256": "e08de1a5512f778db0c2b04f2c12ec37099f8e0a75096d8bb3ccc29f75c3f667"
+  },
+  "0x1c4cb30": {
+   "end": "0x1c4cb8a",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    347,
+    489
+   ],
+   "sha256": "23bcf026bcab5bdb7dd346f25ac704e827bb626136d90c19b02487582e0355a2"
+  },
+  "0x1c4d260": {
+   "end": "0x1c4d2fb",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "7f53f31d101ab5c97e96c45e3583f23bd2fe724fa6bdc8a77f15a084076403a6"
+  },
+  "0x1c4e0c0": {
+   "end": "0x1c4e1a8",
+   "external": [],
+   "indirect": [
+    "0x1c4e196"
+   ],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "11c30cfe05221a2156c0f157feb70c94fe955ea698c519c86d9c86ef91239881"
+  },
+  "0x1c877f0": {
+   "end": "0x1c87c39",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    5,
+    10
+   ],
+   "sha256": "869046ec3939793f0d6cee2838f4349601264085eae83c6746b8c91c60cb9f63"
+  },
+  "0x1c87c40": {
+   "end": "0x1c89006",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    15,
+    47
+   ],
+   "sha256": "f23661a862ab570959463773cd26b1d7c4f7d74118e08d8876ff29d928c42890"
+  },
+  "0x1c8f9b0": {
+   "end": "0x1c8fddf",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "ef8e13819d390b7cc8ddd1a8074bbc0d6a4fa2b821a78fc99f14d956d8abf497"
+  },
+  "0x1c8fde0": {
+   "end": "0x1c90281",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "a3b2016053be738d481b38c8af701a54c5fd4c9de7a1c46c9c520248fb88438b"
+  },
+  "0x1ca30c0": {
+   "end": "0x1ca31d6",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    26,
+    35
+   ],
+   "sha256": "ce8afb884084372caccda8d4601614d0f436c507396d907af852f187796e3cc1"
+  },
+  "0x2e95e80": {
+   "end": "0x2e95fc5",
+   "external": [],
+   "indirect": [],
+   "samples": [
+    0,
+    0
+   ],
+   "sha256": "d18ae8a57a3a287279e8575fb9544b046bd4519a3f124bd3d7125b198e28dff9"
+  }
+ },
+ "profiles": [
+  {
+   "date": "2307.03.17",
+   "main": 274100,
+   "program": 257135,
+   "tag": "st17sqA",
+   "trace": "463fdf0fa00f052b5b1e86249d1f50bf433fba8acca24458e7e8982d1ce250bb"
+  },
+  {
+   "date": "2311.01.01",
+   "main": 388806,
+   "program": 368592,
+   "tag": "st20s2A",
+   "trace": "3b71285741221db43f9c16528cf5301d35c919139cd6b7b8912939d11bbb76fd"
+  }
+ ],
+ "sites": {
+  "0x106eaa8": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106ea9d"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x106ea99",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      32,
+      32
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        32,
+        32
+       ],
+       "instruction": "mov edx, 0x20",
+       "kind": "constant",
+       "pc": "0x106eaa3",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106e89c",
+      "0x106eaa0"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x106e840",
+       "register": "rsi"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x106e9f5",
+       "register": "r13"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x106e840",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x106ec99": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106ec8e"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x106ea99",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      33,
+      33
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        33,
+        33
+       ],
+       "instruction": "mov edx, 0x21",
+       "kind": "constant",
+       "pc": "0x106ec94",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106e89c",
+      "0x106ec91"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x106e840",
+       "register": "rsi"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x106e9f5",
+       "register": "r13"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x106ec81",
+       "register": "r13"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x106e840",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x106f80b": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106f800"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x106f7fc",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      48,
+      48
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        48,
+        48
+       ],
+       "instruction": "mov edx, 0x30",
+       "kind": "constant",
+       "pc": "0x106f806",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106f609",
+      "0x106f803"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x106f5b0",
+       "register": "rsi"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rsp + 0x30]",
+       "kind": "load",
+       "pc": "0x106f7ef",
+       "register": "r15"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x106f5b0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x106f95b": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106f950"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x106f7fc",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      49,
+      49
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        49,
+        49
+       ],
+       "instruction": "mov edx, 0x31",
+       "kind": "constant",
+       "pc": "0x106f956",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106f609",
+      "0x106f953"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x106f5b0",
+       "register": "rsi"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rsp + 0x30]",
+       "kind": "load",
+       "pc": "0x106f7ef",
+       "register": "r15"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rsp + 0x30]",
+       "kind": "load",
+       "pc": "0x106f93f",
+       "register": "r15"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x106f5b0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x106fa1f": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106fa0f"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x106fa08",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      468,
+      468
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        468,
+        468
+       ],
+       "instruction": "mov edx, 0x1d4",
+       "kind": "constant",
+       "pc": "0x106fa1a",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106fa17"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rsp + 0x30]",
+       "kind": "load",
+       "pc": "0x106fa12",
+       "register": "rbx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x106f5b0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x106fa34": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106fa29"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x106fa08",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      469,
+      469
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        469,
+        469
+       ],
+       "instruction": "mov edx, 0x1d5",
+       "kind": "constant",
+       "pc": "0x106fa2f",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x106fa2c"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rsp + 0x30]",
+       "kind": "load",
+       "pc": "0x106fa12",
+       "register": "rbx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x106f5b0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x107063a": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x107062f"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x107062b",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      38,
+      38
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        38,
+        38
+       ],
+       "instruction": "mov edx, 0x26",
+       "kind": "constant",
+       "pc": "0x1070635",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x10703fc",
+      "0x1070632"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x10703e0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x10703e0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1070819": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x107080e"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x107062b",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      39,
+      39
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        39,
+        39
+       ],
+       "instruction": "mov edx, 0x27",
+       "kind": "constant",
+       "pc": "0x1070814",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x10703fc",
+      "0x1070811"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x10703e0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x10703e0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x10708d4": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x10708c9"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x107062b",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      466,
+      466
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        466,
+        466
+       ],
+       "instruction": "mov edx, 0x1d2",
+       "kind": "constant",
+       "pc": "0x10708cf",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x10703fc",
+      "0x10708cc"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x10703e0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x10703e0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x10708e9": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x10708de"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x107062b",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      467,
+      467
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        467,
+        467
+       ],
+       "instruction": "mov edx, 0x1d3",
+       "kind": "constant",
+       "pc": "0x10708e4",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x10703fc",
+      "0x10708e1"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x10703e0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x10703e0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1071703": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x10716f6",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      83,
+      83
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        83,
+        83
+       ],
+       "instruction": "mov edx, 0x53",
+       "kind": "constant",
+       "pc": "0x10716fe",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1071037",
+      "0x1071425",
+      "0x1071482",
+      "0x10716fb"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1071020",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071020",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1071926": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x1071919",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      367,
+      367
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        367,
+        367
+       ],
+       "instruction": "mov edx, 0x16f",
+       "kind": "constant",
+       "pc": "0x1071921",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1071037",
+      "0x1071425",
+      "0x1071482",
+      "0x107191e"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1071020",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071020",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1071a51": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x1071a42",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      410,
+      410
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        410,
+        410
+       ],
+       "instruction": "mov edx, 0x19a",
+       "kind": "constant",
+       "pc": "0x1071a4c",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rsi, qword ptr [rsp + 0x30]",
+       "kind": "load",
+       "pc": "0x1071a47",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071020",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1071b26": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x1071b17",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      411,
+      411
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        411,
+        411
+       ],
+       "instruction": "mov edx, 0x19b",
+       "kind": "constant",
+       "pc": "0x1071b21",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rsi, qword ptr [rsp + 0x30]",
+       "kind": "load",
+       "pc": "0x1071b1c",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071020",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1071c01": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x1071bf2",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      412,
+      412
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        412,
+        412
+       ],
+       "instruction": "mov edx, 0x19c",
+       "kind": "constant",
+       "pc": "0x1071bfc",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rsi, qword ptr [rsp + 0x30]",
+       "kind": "load",
+       "pc": "0x1071bf7",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071020",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1071cf2": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x1071ce3",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      574,
+      574
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        574,
+        574
+       ],
+       "instruction": "mov edx, 0x23e",
+       "kind": "constant",
+       "pc": "0x1071ced",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rsi, qword ptr [rsp + 0x30]",
+       "kind": "load",
+       "pc": "0x1071ce8",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071020",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x107247c": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x107246b",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      76,
+      76
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        76,
+        76
+       ],
+       "instruction": "mov edx, 0x4c",
+       "kind": "constant",
+       "pc": "0x1072477",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1071ff7",
+      "0x1072474"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1071fe0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071fe0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x10729ba": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x10729af"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x10729aa",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      472,
+      472
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        472,
+        472
+       ],
+       "instruction": "mov edx, 0x1d8",
+       "kind": "constant",
+       "pc": "0x10729b5",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1071ff7",
+      "0x10729b2"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1071fe0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071fe0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x10729d0": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x10729c5"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x10729aa",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      77,
+      77
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        77,
+        77
+       ],
+       "instruction": "mov edx, 0x4d",
+       "kind": "constant",
+       "pc": "0x10729cb",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1071ff7",
+      "0x10729c8"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1071fe0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071fe0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1072a25": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x1072a18",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      77,
+      77
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        77,
+        77
+       ],
+       "instruction": "mov edx, 0x4d",
+       "kind": "constant",
+       "pc": "0x1072a20",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1071ff7",
+      "0x1072a1d"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1071fe0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071fe0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1072b2f": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x1072b22",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      473,
+      473
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        473,
+        473
+       ],
+       "instruction": "mov edx, 0x1d9",
+       "kind": "constant",
+       "pc": "0x1072b2a",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1071ff7",
+      "0x1072b27"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1071fe0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1071fe0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x107314d": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1073142"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1073134",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      60,
+      60
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        60,
+        60
+       ],
+       "instruction": "mov edx, 0x3c",
+       "kind": "constant",
+       "pc": "0x1073148",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1072eb7",
+      "0x1073145"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1072ea0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1072ea0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x107363c": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x107362f",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      67,
+      67
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        67,
+        67
+       ],
+       "instruction": "mov edx, 0x43",
+       "kind": "constant",
+       "pc": "0x1073637",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1072eb7",
+      "0x1073634"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1072ea0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1072ea0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x10738ef": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x10738e2",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      368,
+      368
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        368,
+        368
+       ],
+       "instruction": "mov edx, 0x170",
+       "kind": "constant",
+       "pc": "0x10738ea",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1072eb7",
+      "0x10738e7"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1072ea0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1072ea0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1073c75": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x1073c68",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      68,
+      68
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        68,
+        68
+       ],
+       "instruction": "mov edx, 0x44",
+       "kind": "constant",
+       "pc": "0x1073c70",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1072eb7",
+      "0x1073c6d"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1072ea0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1072ea0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1073dab": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x1073d9e",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      478,
+      478
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        478,
+        478
+       ],
+       "instruction": "mov edx, 0x1de",
+       "kind": "constant",
+       "pc": "0x1073da6",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1072eb7",
+      "0x1073da3"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1072ea0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1072ea0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1073e50": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x1073e43",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      479,
+      479
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        479,
+        479
+       ],
+       "instruction": "mov edx, 0x1df",
+       "kind": "constant",
+       "pc": "0x1073e4b",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1072eb7",
+      "0x1073e48"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1072ea0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1072ea0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1073f30": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x38]",
+       "kind": "load",
+       "pc": "0x1073f23",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      575,
+      575
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        575,
+        575
+       ],
+       "instruction": "mov edx, 0x23f",
+       "kind": "constant",
+       "pc": "0x1073f2b",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1072eb7",
+      "0x1073f28"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1072ea0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1072ea0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x10744d2": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x10744c6",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      87,
+      87
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        87,
+        87
+       ],
+       "instruction": "mov edx, 0x57",
+       "kind": "constant",
+       "pc": "0x10744cd",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x10744b4",
+      "0x10744ca"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x10744a0",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x10744a0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x10752a5": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x107529a"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x107528f",
+       "register": "r13"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      112,
+      112
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        112,
+        112
+       ],
+       "instruction": "mov edx, 0x70",
+       "kind": "constant",
+       "pc": "0x10752a0",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1075284",
+      "0x107529d"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1075270",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1075270",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x114da8f": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x114da84"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x114da70",
+       "register": "r14"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      69,
+      69
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        69,
+        69
+       ],
+       "instruction": "mov edx, 0x45",
+       "kind": "constant",
+       "pc": "0x114da8a",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x114da87"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "lea r15, [r12 + 0xa30]",
+       "kind": "lea",
+       "pc": "0x114da7c",
+       "register": "r15"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x114da50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x114dd7f": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x114dd74"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x114dd60",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      87,
+      87
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        87,
+        87
+       ],
+       "instruction": "mov edx, 0x57",
+       "kind": "constant",
+       "pc": "0x114dd7a",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x114dd77"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "lea r14, [r12 + 0xa30]",
+       "kind": "lea",
+       "pc": "0x114dd6c",
+       "register": "r14"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x114dd40",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x12d31e2": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x12d31d6",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      99,
+      99
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        99,
+        99
+       ],
+       "instruction": "mov edx, 0x63",
+       "kind": "constant",
+       "pc": "0x12d31dd",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x12d31a9",
+      "0x12d31da"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call 0x1aea570",
+       "kind": "call",
+       "pc": "0x12d31a4",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x12d30c0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x134d934": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x134d929"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x134d916",
+       "register": "r13"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      93,
+      93
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        93,
+        93
+       ],
+       "instruction": "mov edx, 0x5d",
+       "kind": "constant",
+       "pc": "0x134d92f",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x134d92c"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x134d920",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x134d880",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x134da42": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x134da37"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x134d916",
+       "register": "r13"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      94,
+      94
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        94,
+        94
+       ],
+       "instruction": "mov edx, 0x5e",
+       "kind": "constant",
+       "pc": "0x134da3d",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x134d926",
+      "0x134da3a"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x134d920",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x134d880",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x134fb04": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x134faf9"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x134faba",
+       "register": "r13"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      95,
+      95
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        95,
+        95
+       ],
+       "instruction": "mov edx, 0x5f",
+       "kind": "constant",
+       "pc": "0x134faff",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x134face",
+      "0x134fafc"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x134fac8",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x134fa80",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x134fb29": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x134fb1e"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x134faba",
+       "register": "r13"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      96,
+      96
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        96,
+        96
+       ],
+       "instruction": "mov edx, 0x60",
+       "kind": "constant",
+       "pc": "0x134fb24",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x134face",
+      "0x134fb21"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x134fac8",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x134fa80",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13dadff": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13dadca",
+      "0x13dadf4"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13dadc0",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      576,
+      576
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        576,
+        576
+       ],
+       "instruction": "mov edx, 0x240",
+       "kind": "constant",
+       "pc": "0x13dadfa",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13dadc7",
+      "0x13dadf7"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13dadc0",
+       "register": "rcx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13dadc0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13dae21": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13dadca",
+      "0x13dae16"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13dadc0",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      427,
+      427
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        427,
+        427
+       ],
+       "instruction": "mov edx, 0x1ab",
+       "kind": "constant",
+       "pc": "0x13dae1c",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13dadc7",
+      "0x13dae19"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13dadc0",
+       "register": "rcx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13dadc0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13dae3a": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13dadca",
+      "0x13dae2f"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13dadc0",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      428,
+      428
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        428,
+        428
+       ],
+       "instruction": "mov edx, 0x1ac",
+       "kind": "constant",
+       "pc": "0x13dae35",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13dadc7",
+      "0x13dae32"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13dadc0",
+       "register": "rcx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13dadc0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13dae54": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13dadca",
+      "0x13dae49"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13dadc0",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      535,
+      535
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        535,
+        535
+       ],
+       "instruction": "mov edx, 0x217",
+       "kind": "constant",
+       "pc": "0x13dae4f",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13dadc7",
+      "0x13dae4c"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13dadc0",
+       "register": "rcx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13dadc0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13db3dd": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db3d2"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rsi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      37,
+      37
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        37,
+        37
+       ],
+       "instruction": "mov edx, 0x25",
+       "kind": "constant",
+       "pc": "0x13db3d8",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db3d5"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rdx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13db390",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13db3f8": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db39c",
+      "0x13db3ed"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rsi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      44,
+      44
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        44,
+        44
+       ],
+       "instruction": "mov edx, 0x2c",
+       "kind": "constant",
+       "pc": "0x13db3f3",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db399",
+      "0x13db3f0"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rdx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13db390",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13db413": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db39c",
+      "0x13db408"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rsi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      54,
+      54
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        54,
+        54
+       ],
+       "instruction": "mov edx, 0x36",
+       "kind": "constant",
+       "pc": "0x13db40e",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db399",
+      "0x13db40b"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rdx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13db390",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13db42e": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db39c",
+      "0x13db423"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rsi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      46,
+      46
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        46,
+        46
+       ],
+       "instruction": "mov edx, 0x2e",
+       "kind": "constant",
+       "pc": "0x13db429",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db399",
+      "0x13db426"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rdx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13db390",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13db443": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db39c",
+      "0x13db438"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rsi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      45,
+      45
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        45,
+        45
+       ],
+       "instruction": "mov edx, 0x2d",
+       "kind": "constant",
+       "pc": "0x13db43e",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db399",
+      "0x13db43b"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rdx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13db390",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13db45e": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db39c",
+      "0x13db453"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rsi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      56,
+      56
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        56,
+        56
+       ],
+       "instruction": "mov edx, 0x38",
+       "kind": "constant",
+       "pc": "0x13db459",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db399",
+      "0x13db456"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rdx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13db390",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13db473": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db39c",
+      "0x13db468"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rsi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      55,
+      55
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        55,
+        55
+       ],
+       "instruction": "mov edx, 0x37",
+       "kind": "constant",
+       "pc": "0x13db46e",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db399",
+      "0x13db46b"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rdx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13db390",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x13db48e": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db39c",
+      "0x13db483"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rsi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      60,
+      60
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        60,
+        60
+       ],
+       "instruction": "mov edx, 0x3c",
+       "kind": "constant",
+       "pc": "0x13db489",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13db399",
+      "0x13db486"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x13db390",
+       "register": "rdx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x13db390",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1440fb8": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1440fad"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1440f94",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      67,
+      67
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        67,
+        67
+       ],
+       "instruction": "mov edx, 0x43",
+       "kind": "constant",
+       "pc": "0x1440fb3",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1440fb0"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1440f9f",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1440c50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x144137f": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x1441372",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      68,
+      68
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        68,
+        68
+       ],
+       "instruction": "mov edx, 0x44",
+       "kind": "constant",
+       "pc": "0x144137a",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1440fa5",
+      "0x1441377"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1440f9f",
+       "register": "rax"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x144110a",
+       "register": "r12"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x1441129",
+       "register": "r12"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x14411fc",
+       "register": "r12"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1440c50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x144155b": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x144154c",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      368,
+      368
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        368,
+        368
+       ],
+       "instruction": "mov edx, 0x170",
+       "kind": "constant",
+       "pc": "0x1441556",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rsi, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x1441551",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1440c50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x144160f": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x14415ec",
+       "register": "rdi"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x1441600",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      478,
+      479
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        478,
+        478
+       ],
+       "instruction": "mov edx, 0x1de",
+       "kind": "constant",
+       "pc": "0x14415f6",
+       "register": "rdx"
+      },
+      {
+       "bounds": [
+        479,
+        479
+       ],
+       "instruction": "mov edx, 0x1df",
+       "kind": "constant",
+       "pc": "0x144160a",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rsi, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x14415f1",
+       "register": "rsi"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rsi, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x1441605",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1440c50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1441639": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x144162a",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      575,
+      575
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        575,
+        575
+       ],
+       "instruction": "mov edx, 0x23f",
+       "kind": "constant",
+       "pc": "0x1441634",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rsi, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x144162f",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1440c50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x18c42c1": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x18c42b9"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rbp - 0x48]",
+       "kind": "load",
+       "pc": "0x18c42ae",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      104,
+      104
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        104,
+        104
+       ],
+       "instruction": "mov edx, 0x68",
+       "kind": "constant",
+       "pc": "0x18c42bc",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "lea rsi, [rbx + 0x838]",
+       "kind": "lea",
+       "pc": "0x18c42b2",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x18c3b50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x18c4467": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x18c445f"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13, qword ptr [rax + r12]",
+       "kind": "load",
+       "pc": "0x18c46f1",
+       "register": "r13"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      104,
+      104
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        104,
+        104
+       ],
+       "instruction": "mov edx, 0x68",
+       "kind": "constant",
+       "pc": "0x18c4462",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "lea rsi, [r13 + 0x838]",
+       "kind": "lea",
+       "pc": "0x18c4458",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x18c3b50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1a93d8b": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1a93d80"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1a93d70",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      70,
+      70
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        70,
+        70
+       ],
+       "instruction": "mov edx, 0x46",
+       "kind": "constant",
+       "pc": "0x1a93d86",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1a93d83"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1a93d7a",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1a93cc0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1ae922e": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1ae9224"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1ae9217",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov edx, dword ptr [rsp + 0xc]",
+       "kind": "load",
+       "pc": "0x1ae922a",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1ae9227"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1ae921e",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1ae91d0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1ae988f": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1ae9884"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1ae9877",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      90,
+      90
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        90,
+        90
+       ],
+       "instruction": "mov edx, 0x5a",
+       "kind": "constant",
+       "pc": "0x1ae988a",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1ae9887"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1ae987e",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1ae9720",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1b1189b": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1b11890"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1b11873",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      97,
+      97
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        97,
+        97
+       ],
+       "instruction": "mov edx, 0x61",
+       "kind": "constant",
+       "pc": "0x1b11896",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1b11883",
+      "0x1b11893"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1b1187d",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1b11780",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1b118c8": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1b118bd"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1b11873",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      98,
+      98
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        98,
+        98
+       ],
+       "instruction": "mov edx, 0x62",
+       "kind": "constant",
+       "pc": "0x1b118c3",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1b11883",
+      "0x1b118c0"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1b1187d",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1b11780",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c1cde6": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c1cddb"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c1cdba",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      85,
+      85
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        85,
+        85
+       ],
+       "instruction": "mov edx, 0x55",
+       "kind": "constant",
+       "pc": "0x1c1cde1",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c1cdde"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0x270]",
+       "kind": "call",
+       "pc": "0x1c1cdd5",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c1cc90",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c1d6a4": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c1d699"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c1d675",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      50,
+      50
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        50,
+        50
+       ],
+       "instruction": "mov edx, 0x32",
+       "kind": "constant",
+       "pc": "0x1c1d69f",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c1d69c"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c1d693",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c1d4c0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c1d6e8": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c1d6dd"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c1d675",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      40,
+      40
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        40,
+        40
+       ],
+       "instruction": "mov edx, 0x28",
+       "kind": "constant",
+       "pc": "0x1c1d6e3",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c1d6e0"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c1d6d7",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c1d4c0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c202a3": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c20298"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c20277",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      102,
+      102
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        102,
+        102
+       ],
+       "instruction": "mov edx, 0x66",
+       "kind": "constant",
+       "pc": "0x1c2029e",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c2029b"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c20292",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c20260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c20738": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c20730"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c206e7",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      100,
+      100
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        100,
+        100
+       ],
+       "instruction": "mov edx, 0x64",
+       "kind": "constant",
+       "pc": "0x1c20733",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "lea rsi, [rbp + 0x3620]",
+       "kind": "lea",
+       "pc": "0x1c20729",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c20560",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c21358": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c2134d"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c21345",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      36,
+      36
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        36,
+        36
+       ],
+       "instruction": "mov edx, 0x24",
+       "kind": "constant",
+       "pc": "0x1c21353",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c21350"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r14, 0x78",
+       "kind": "add",
+       "pc": "0x1c21349",
+       "register": "r14"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c21260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c2136b": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c21360"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c21345",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      43,
+      43
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        43,
+        43
+       ],
+       "instruction": "mov edx, 0x2b",
+       "kind": "constant",
+       "pc": "0x1c21366",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c21363"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r14, 0x78",
+       "kind": "add",
+       "pc": "0x1c21349",
+       "register": "r14"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c21260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c2137e": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c21373"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c21345",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      53,
+      53
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        53,
+        53
+       ],
+       "instruction": "mov edx, 0x35",
+       "kind": "constant",
+       "pc": "0x1c21379",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c21376"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r14, 0x78",
+       "kind": "add",
+       "pc": "0x1c21349",
+       "register": "r14"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c21260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c21875": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c2186a"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c21345",
+       "register": "rbp"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x1c21835",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      34,
+      34
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        34,
+        34
+       ],
+       "instruction": "mov edx, 0x22",
+       "kind": "constant",
+       "pc": "0x1c21870",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c2186d"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r14, 0x78",
+       "kind": "add",
+       "pc": "0x1c21349",
+       "register": "r14"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rsp + 0x90]",
+       "kind": "load",
+       "pc": "0x1c2185b",
+       "register": "r14"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c21260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c21a6a": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x1c21a5d",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      41,
+      41
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        41,
+        41
+       ],
+       "instruction": "mov edx, 0x29",
+       "kind": "constant",
+       "pc": "0x1c21a65",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c21a62"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r14, 0x78",
+       "kind": "add",
+       "pc": "0x1c21349",
+       "register": "r14"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rsp + 0x90]",
+       "kind": "load",
+       "pc": "0x1c2185b",
+       "register": "r14"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c21260",
+   "reachable": true,
+   "samples": [
+    1,
+    0
+   ]
+  },
+  "0x1c21c8b": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x1c21c7e",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      51,
+      51
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        51,
+        51
+       ],
+       "instruction": "mov edx, 0x33",
+       "kind": "constant",
+       "pc": "0x1c21c86",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c21c83"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r14, 0x78",
+       "kind": "add",
+       "pc": "0x1c21349",
+       "register": "r14"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rsp + 0x90]",
+       "kind": "load",
+       "pc": "0x1c2185b",
+       "register": "r14"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c21260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c21f23": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x1c21f16",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      443,
+      443
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        443,
+        443
+       ],
+       "instruction": "mov edx, 0x1bb",
+       "kind": "constant",
+       "pc": "0x1c21f1e",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c21f1b"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c21f10",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c21260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c22024": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c22019"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x1c21ffa",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      444,
+      444
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        444,
+        444
+       ],
+       "instruction": "mov edx, 0x1bc",
+       "kind": "constant",
+       "pc": "0x1c2201f",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c2201c"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c22013",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c21260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c2211d": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c22112"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rsp + 0x18]",
+       "kind": "load",
+       "pc": "0x1c21ffa",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      445,
+      445
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        445,
+        445
+       ],
+       "instruction": "mov edx, 0x1bd",
+       "kind": "constant",
+       "pc": "0x1c22118",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c22115"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c2210c",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c21260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c2320c": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c23201"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c231e0",
+       "register": "r14"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      85,
+      85
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        85,
+        85
+       ],
+       "instruction": "mov edx, 0x55",
+       "kind": "constant",
+       "pc": "0x1c23207",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c23204"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0x270]",
+       "kind": "call",
+       "pc": "0x1c231fb",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c23140",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c24a03": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c249ef",
+      "0x1c249fb"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1c249e0",
+       "register": "rsi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c249ed",
+      "0x1c24a01"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1c249e0",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c249fe"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c249f5",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c249e0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c2554e": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c25543"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c25533",
+       "register": "r14"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      70,
+      70
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        70,
+        70
+       ],
+       "instruction": "mov edx, 0x46",
+       "kind": "constant",
+       "pc": "0x1c25549",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c25546"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c2553d",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c25520",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c2567e": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c25673"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c25652",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      102,
+      102
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        102,
+        102
+       ],
+       "instruction": "mov edx, 0x66",
+       "kind": "constant",
+       "pc": "0x1c25679",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c25676"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c2566d",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c25620",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c32fb0": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c32fa5"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c32f6d",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      47,
+      47
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        47,
+        47
+       ],
+       "instruction": "mov edx, 0x2f",
+       "kind": "constant",
+       "pc": "0x1c32fab",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c32fa8"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c32f96",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c32f50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c33042": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c33037"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r15, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c32f6d",
+       "register": "r15"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      57,
+      57
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        57,
+        57
+       ],
+       "instruction": "mov edx, 0x39",
+       "kind": "constant",
+       "pc": "0x1c3303d",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c32f9c",
+      "0x1c3303a"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c32f96",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    1,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c32f50",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c3357b": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c33570"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c33559",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      578,
+      578
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        578,
+        578
+       ],
+       "instruction": "mov edx, 0x242",
+       "kind": "constant",
+       "pc": "0x1c33576",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c33573"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rsp]",
+       "kind": "load",
+       "pc": "0x1c334d1",
+       "register": "rbp"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rsp]",
+       "kind": "load",
+       "pc": "0x1c334ff",
+       "register": "rbp"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rsp]",
+       "kind": "load",
+       "pc": "0x1c3350f",
+       "register": "rbp"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c33310",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c35ba3": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 8]",
+       "kind": "load",
+       "pc": "0x1c35b96",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      557,
+      557
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        557,
+        557
+       ],
+       "instruction": "mov edx, 0x22d",
+       "kind": "constant",
+       "pc": "0x1c35b9e",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c35b9b"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c35b90",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c35820",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c37f35": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c37f25"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c37f10",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      75,
+      75
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        75,
+        75
+       ],
+       "instruction": "mov edx, 0x4b",
+       "kind": "constant",
+       "pc": "0x1c37f30",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c37f2d"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c37f1a",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c372a0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c4795e": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c47953"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c47943",
+       "register": "r14"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      113,
+      113
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        113,
+        113
+       ],
+       "instruction": "mov edx, 0x71",
+       "kind": "constant",
+       "pc": "0x1c47959",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c47956"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c4794d",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    1,
+    1
+   ],
+   "kind": "call",
+   "parent": "0x1c47930",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c48359": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c48353"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c4834b",
+       "register": "r14"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov edx, dword ptr [r13 + 0x30]",
+       "kind": "load",
+       "pc": "0x1c4834f",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c48337",
+      "0x1c48356"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c48331",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    1,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c48310",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c4836f": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c48369"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c4834b",
+       "register": "r14"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov edx, dword ptr [r13 + 0x34]",
+       "kind": "load",
+       "pc": "0x1c48365",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c48337",
+      "0x1c4836c"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c48331",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    1,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c48310",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c4850f": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x1c48504",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c4850c"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14d, dword ptr [r13 + 0x38]",
+       "kind": "load",
+       "pc": "0x1c484db",
+       "register": "r14"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c48509"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rcx + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c484fe",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c48310",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c488b1": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x1c488a8",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov edx, dword ptr [r13 + 0x3c]",
+       "kind": "load",
+       "pc": "0x1c488a4",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rsi, qword ptr [rsp]",
+       "kind": "load",
+       "pc": "0x1c488ad",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c48310",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c4cb64": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c4cb59"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c4cb49",
+       "register": "r14"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      69,
+      69
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        69,
+        69
+       ],
+       "instruction": "mov edx, 0x45",
+       "kind": "constant",
+       "pc": "0x1c4cb5f",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c4cb5c"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c4cb53",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c4cb30",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c4d2a4": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c4d299"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r14, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c4d278",
+       "register": "r14"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      71,
+      71
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        71,
+        71
+       ],
+       "instruction": "mov edx, 0x47",
+       "kind": "constant",
+       "pc": "0x1c4d29f",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c4d29c"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x1c4d293",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c4d260",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c4e0f5": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c4e0ea"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c4e0da",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      99,
+      99
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        99,
+        99
+       ],
+       "instruction": "mov edx, 0x63",
+       "kind": "constant",
+       "pc": "0x1c4e0f0",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c4e0ed"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0x270]",
+       "kind": "call",
+       "pc": "0x1c4e0e4",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c4e0c0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c4e163": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c4e158"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r12, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c4e0da",
+       "register": "r12"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      99,
+      99
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        99,
+        99
+       ],
+       "instruction": "mov edx, 0x63",
+       "kind": "constant",
+       "pc": "0x1c4e15e",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c4e15b"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r14, 0x3620",
+       "kind": "add",
+       "pc": "0x1c4e151",
+       "register": "r14"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c4e0c0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c87bc9": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c87bc1"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rsp + 0x60]",
+       "kind": "load",
+       "pc": "0x1c87bbc",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      83,
+      83
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        83,
+        83
+       ],
+       "instruction": "mov edx, 0x53",
+       "kind": "constant",
+       "pc": "0x1c87bc4",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "lea rsi, [r12 + 0x2f8]",
+       "kind": "lea",
+       "pc": "0x1c87bb4",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c877f0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c87db2": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c87da7"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x1c87da2",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      38,
+      38
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        38,
+        38
+       ],
+       "instruction": "mov edx, 0x26",
+       "kind": "constant",
+       "pc": "0x1c87dad",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c87daa"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r15, 0x2f8",
+       "kind": "add",
+       "pc": "0x1c87d9b",
+       "register": "r15"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c87c40",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c87dd0": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c87dc5"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x1c87da2",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      48,
+      48
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        48,
+        48
+       ],
+       "instruction": "mov edx, 0x30",
+       "kind": "constant",
+       "pc": "0x1c87dcb",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c87dc8"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r15, 0x2f8",
+       "kind": "add",
+       "pc": "0x1c87d9b",
+       "register": "r15"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c87c40",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c87df4": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c87de9"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rsp + 0x10]",
+       "kind": "load",
+       "pc": "0x1c87da2",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      32,
+      32
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        32,
+        32
+       ],
+       "instruction": "mov edx, 0x20",
+       "kind": "constant",
+       "pc": "0x1c87def",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c87dec"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r15, 0x2f8",
+       "kind": "add",
+       "pc": "0x1c87d9b",
+       "register": "r15"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c87c40",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c8fb12": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rdi, qword ptr [rsp + 0x40]",
+       "kind": "load",
+       "pc": "0x1c8fb00",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      489,
+      489
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        489,
+        489
+       ],
+       "instruction": "mov edx, 0x1e9",
+       "kind": "constant",
+       "pc": "0x1c8fb0d",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c8fb0a"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "lea r13, [rbp + 0x10d0]",
+       "kind": "lea",
+       "pc": "0x1c8fa0a",
+       "register": "r13"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c8f9b0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1c8fe78": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c8fe6d"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbx, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x1c8fe11",
+       "register": "rbx"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      491,
+      491
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        491,
+        491
+       ],
+       "instruction": "mov edx, 0x1eb",
+       "kind": "constant",
+       "pc": "0x1c8fe73",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1c8fe70"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "add r13, 0x10d0",
+       "kind": "add",
+       "pc": "0x1c8fe66",
+       "register": "r13"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1c8fde0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x1ca30ff": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1ca30e7",
+      "0x1ca30f7"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1ca30c0",
+       "register": "rdi"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1ca30cb",
+      "0x1ca30fd"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1ca30c0",
+       "register": "rcx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x1ca30e1",
+      "0x1ca30fa"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "kind": "argument",
+       "pc": "0x1ca30c0",
+       "register": "rdx"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x1ca30c0",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  },
+  "0x2e95f46": {
+   "args": {
+    "rdi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x2e95f3b"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov rbp, qword ptr [rax + 8]",
+       "kind": "load",
+       "pc": "0x2e95f24",
+       "register": "rbp"
+      }
+     ]
+    },
+    "rdx": {
+     "bounds": [
+      112,
+      112
+     ],
+     "copies": [],
+     "sources": [
+      {
+       "bounds": [
+        112,
+        112
+       ],
+       "instruction": "mov edx, 0x70",
+       "kind": "constant",
+       "pc": "0x2e95f41",
+       "register": "rdx"
+      }
+     ]
+    },
+    "rsi": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x2e95f3e"
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "call qword ptr [rax + 0xd0]",
+       "kind": "call",
+       "pc": "0x2e95f35",
+       "register": "rax"
+      }
+     ]
+    }
+   },
+   "continuation": [
+    0,
+    0
+   ],
+   "kind": "call",
+   "parent": "0x2e95e80",
+   "reachable": true,
+   "samples": [
+    0,
+    0
+   ]
+  }
+ },
+ "upstream": {
+  "controls": {
+   "embedded": [
+    [
+     "0x14601b1",
+     "0x1c486c5",
+     "e8",
+     "0x14601af"
+    ],
+    [
+     "0x1ae91df",
+     "0x1ae9205",
+     "0x74",
+     "0x1ae91de"
+    ],
+    [
+     "0x1ae9270",
+     "0x1ae9271",
+     "0xe2",
+     "0x1ae926f"
+    ],
+    [
+     "0x1ae9280",
+     "0x1ae9286",
+     "0xe2",
+     "0x1ae927e"
+    ],
+    [
+     "0x1ae9284",
+     "0x1ae9297",
+     "0x7c",
+     "0x1ae9282"
+    ],
+    [
+     "0x1ae92d7",
+     "0x1ae92f9",
+     "0x72",
+     "0x1ae92d6"
+    ],
+    [
+     "0x1ae92e9",
+     "0x1ae931d",
+     "0x7c",
+     "0x1ae92e7"
+    ],
+    [
+     "0x1ae9334",
+     "0x1ae9335",
+     "0xe2",
+     "0x1ae9333"
+    ],
+    [
+     "0x1ae9344",
+     "0x1ae934a",
+     "0xe2",
+     "0x1ae9342"
+    ],
+    [
+     "0x1ae9348",
+     "0x1ae935b",
+     "0x7c",
+     "0x1ae9346"
+    ],
+    [
+     "0x1ae9385",
+     "0x1ae9386",
+     "0xe2",
+     "0x1ae9384"
+    ],
+    [
+     "0x1ae9395",
+     "0x1ae939b",
+     "0xe2",
+     "0x1ae9393"
+    ],
+    [
+     "0x1ae9399",
+     "0x1ae93ac",
+     "0x7c",
+     "0x1ae9397"
+    ],
+    [
+     "0x1ae9411",
+     "0x1ae93a4",
+     "0xeb",
+     "0x1ae940e"
+    ],
+    [
+     "0x1ae943b",
+     "0x1ae93cc",
+     "0x71",
+     "0x1ae9438"
+    ],
+    [
+     "0x1c24a05",
+     "0x1c24a0e",
+     "0xe0",
+     "0x1c24a03"
+    ],
+    [
+     "0x1c4834d",
+     "0x1c48357",
+     "0x70",
+     "0x1c4834b"
+    ],
+    [
+     "0x1c48379",
+     "0x1c4839b",
+     "0x7d",
+     "0x1c48377"
+    ],
+    [
+     "0x1c4837d",
+     "0x1c483a3",
+     "0x74",
+     "0x1c4837b"
+    ],
+    [
+     "0x1c4839b",
+     "0x1c483ad",
+     "0x73",
+     "0x1c48399"
+    ],
+    [
+     "0x1c4839f",
+     "0x1c483a3",
+     "0xe0",
+     "0x1c4839d"
+    ],
+    [
+     "0x1c483ff",
+     "0x1c48474",
+     "0xe1",
+     "0x1c483fd"
+    ],
+    [
+     "0x1c48408",
+     "0x1c4847d",
+     "0xe1",
+     "0x1c48406"
+    ],
+    [
+     "0x1c48412",
+     "0x1c483e5",
+     "0xe1",
+     "0x1c4840f"
+    ],
+    [
+     "0x1c4843d",
+     "0x1c48410",
+     "0xe1",
+     "0x1c4843a"
+    ],
+    [
+     "0x1c484a5",
+     "0x1c484a6",
+     "0xe2",
+     "0x1c484a4"
+    ],
+    [
+     "0x1c484b5",
+     "0x1c484bb",
+     "0xe2",
+     "0x1c484b3"
+    ],
+    [
+     "0x1c484b9",
+     "0x1c484cc",
+     "0x7c",
+     "0x1c484b7"
+    ],
+    [
+     "0x1c484dd",
+     "0x1c48517",
+     "0x75",
+     "0x1c484db"
+    ],
+    [
+     "0x1c48506",
+     "0x1c4852c",
+     "0x7c",
+     "0x1c48504"
+    ],
+    [
+     "0x1c4853d",
+     "0x1c485b2",
+     "0xe0",
+     "0x1c4853b"
+    ],
+    [
+     "0x1c4854c",
+     "0x1c4851f",
+     "0xe1",
+     "0x1c48549"
+    ],
+    [
+     "0x1c4858f",
+     "0x1c48562",
+     "0xe1",
+     "0x1c4858c"
+    ],
+    [
+     "0x1c485f4",
+     "0x1c485c7",
+     "0xe1",
+     "0x1c485f1"
+    ],
+    [
+     "0x1c4861e",
+     "0x1c48609",
+     "0x71",
+     "0x1c4861d"
+    ],
+    [
+     "0x1c48635",
+     "0x1c48608",
+     "0xe1",
+     "0x1c48632"
+    ],
+    [
+     "0x1c48641",
+     "0x1c4868b",
+     "0xeb",
+     "0x1c4863f"
+    ],
+    [
+     "0x1c4866a",
+     "0x1c486b4",
+     "0xeb",
+     "0x1c48668"
+    ],
+    [
+     "0x1c486a4",
+     "0x1c48677",
+     "0xe1",
+     "0x1c486a1"
+    ],
+    [
+     "0x1c486ce",
+     "0x1c486d0",
+     "0xe1",
+     "0x1c486cc"
+    ],
+    [
+     "0x1c486d5",
+     "0x1c486b3",
+     "0x72",
+     "0x1c486d2"
+    ],
+    [
+     "0x1c48703",
+     "0x1c486d6",
+     "0xe1",
+     "0x1c48700"
+    ],
+    [
+     "0x1c48756",
+     "0x1c48729",
+     "0xe1",
+     "0x1c48753"
+    ],
+    [
+     "0x1c48762",
+     "0x1c487ac",
+     "0xeb",
+     "0x1c48760"
+    ],
+    [
+     "0x1c4878b",
+     "0x1c487d5",
+     "0xeb",
+     "0x1c48789"
+    ],
+    [
+     "0x1c487bc",
+     "0x1c487be",
+     "0xe1",
+     "0x1c487bb"
+    ],
+    [
+     "0x1c4889d",
+     "0x1c488e7",
+     "0xeb",
+     "0x1c4889b"
+    ],
+    [
+     "0x1c488aa",
+     "0x1c488d0",
+     "0x7c",
+     "0x1c488a8"
+    ],
+    [
+     "0x1c488db",
+     "0x1c48925",
+     "0xe0",
+     "0x1c488d9"
+    ],
+    [
+     "0x1c488ee",
+     "0x1c488c1",
+     "0xe1",
+     "0x1c488eb"
+    ],
+    [
+     "0x1c48923",
+     "0x1c488d9",
+     "0x78",
+     "0x1c48920"
+    ],
+    [
+     "0x1c48925",
+     "0x1c488eb",
+     "0x71",
+     "0x1c48920"
+    ],
+    [
+     "0x1c48928",
+     "0x1c48934",
+     "0x7c",
+     "0x1c48920"
+    ],
+    [
+     "0x1c4892c",
+     "0x1c48976",
+     "0xe2",
+     "0x1c4892a"
+    ],
+    [
+     "0x1c48949",
+     "0x1c4891c",
+     "0xe1",
+     "0x1c48946"
+    ],
+    [
+     "0x1c4898a",
+     "0x1c4898b",
+     "0xe2",
+     "0x1c48989"
+    ],
+    [
+     "0x1c4899a",
+     "0x1c489a0",
+     "0xe2",
+     "0x1c48998"
+    ],
+    [
+     "0x1c4899e",
+     "0x1c489b1",
+     "0x7c",
+     "0x1c4899c"
+    ],
+    [
+     "0x1c489ae",
+     "0x1c48957",
+     "0x7e",
+     "0x1c489ab"
+    ],
+    [
+     "0x1c489ff",
+     "0x1c48a03",
+     "0xe1",
+     "0x1c489fd"
+    ],
+    [
+     "0x1c48a2c",
+     "0x1c489e5",
+     "0xeb",
+     "0x1c48a28"
+    ],
+    [
+     "0x1c48a31",
+     "0x1c48a8d",
+     "0x78",
+     "0x1c48a2f"
+    ],
+    [
+     "0x1c48a7f",
+     "0x1c48ac9",
+     "0xe0",
+     "0x1c48a7d"
+    ],
+    [
+     "0x1c48a83",
+     "0x1c48a83",
+     "0x79",
+     "0x1c48a80"
+    ],
+    [
+     "0x1c48a92",
+     "0x1c48a65",
+     "0xe1",
+     "0x1c48a8f"
+    ],
+    [
+     "0x1c48ac3",
+     "0x1c48a96",
+     "0xe1",
+     "0x1c48ac0"
+    ],
+    [
+     "0x1ca30d7",
+     "0x1ca30e8",
+     "0x7f",
+     "0x1ca30d2"
+    ],
+    [
+     "0x1ca314c",
+     "0x1ca311f",
+     "0xe1",
+     "0x1ca3149"
+    ],
+    [
+     "0x1ca317a",
+     "0x1ca314d",
+     "0xe1",
+     "0x1ca3177"
+    ],
+    [
+     "0x1ca3186",
+     "0x1ca31d0",
+     "0xeb",
+     "0x1ca3184"
+    ]
+   ],
+   "exports": [],
+   "relocations": [],
+   "unframed": []
+  },
+  "packets": {
+   "0x393d9d0": [
+    34,
+    36,
+    443,
+    35
+   ],
+   "0x393d9e0": [
+    41,
+    43,
+    444,
+    42
+   ],
+   "0x393d9f0": [
+    51,
+    53,
+    445,
+    52
+   ]
+  },
+  "sites": {
+   "0x1ae91d0": {
+    "0x13b63ce": {
+     "bounds": [
+      0,
+      4294967295
+     ],
+     "copies": [
+      "0x13b63cb"
+     ],
+     "end": "0x13b6666",
+     "frame": "59841f0680367fa096e9d00ae840639c4837454f7a540ba35297ad7b46fb42f1",
+     "indirect": [],
+     "kind": "call",
+     "origin": {
+      "base": "rdi",
+      "field": "0x614",
+      "read": "0x13b5eb9",
+      "writers": {
+       "0x13b5fa4": "0x13b5efc",
+       "0x13b62a3": "0x13b621d",
+       "0x13b62bd": "0x13b621d"
+      }
+     },
+     "parent": "0x13b5e50",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13d, dword ptr [r12 + 0x614]",
+       "kind": "load",
+       "pc": "0x13b5eb9",
+       "register": "r13"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13d, dword ptr [rsp + 0x14]",
+       "kind": "load",
+       "pc": "0x13b5fa4",
+       "register": "r13"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13d, dword ptr [rsp + 0x14]",
+       "kind": "load",
+       "pc": "0x13b62a3",
+       "register": "r13"
+      },
+      {
+       "bounds": [
+        0,
+        4294967295
+       ],
+       "instruction": "mov r13d, dword ptr [rsp + 0x14]",
+       "kind": "load",
+       "pc": "0x13b62bd",
+       "register": "r13"
+      }
+     ]
+    },
+    "0x1aeb355": {
+     "bounds": [
+      88,
+      88
+     ],
+     "copies": [],
+     "end": "0x1aeb53e",
+     "frame": "956be5bc98b0911f4681c4bdce873509bb6511ec0db8df5b74d4c658ca2d2ad5",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1aeb190",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        88,
+        88
+       ],
+       "instruction": "mov esi, 0x58",
+       "kind": "constant",
+       "pc": "0x1aeb350",
+       "register": "rsi"
+      }
+     ]
+    },
+    "0x1aeb722": {
+     "bounds": [
+      89,
+      89
+     ],
+     "copies": [],
+     "end": "0x1aeb90f",
+     "frame": "3872924c1a2e0018f9ef90dc23359f481926e44acc578267a3ae29f9128f212c",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1aeb540",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        89,
+        89
+       ],
+       "instruction": "mov esi, 0x59",
+       "kind": "constant",
+       "pc": "0x1aeb71d",
+       "register": "rsi"
+      }
+     ]
+    }
+   },
+   "0x1c249e0": {},
+   "0x1c48310": {
+    "0x1c1d760": {
+     "end": "0x1c1e83a",
+     "frame": "34bad8dd765d702843026ae69e886106d09e0a0b16a5fef161b700128803162c",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9d0",
+     "parent": "0x1c1d4c0",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c1d7c7": {
+     "end": "0x1c1e83a",
+     "frame": "34bad8dd765d702843026ae69e886106d09e0a0b16a5fef161b700128803162c",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9e0",
+     "parent": "0x1c1d4c0",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c1d830": {
+     "end": "0x1c1e83a",
+     "frame": "34bad8dd765d702843026ae69e886106d09e0a0b16a5fef161b700128803162c",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9f0",
+     "parent": "0x1c1d4c0",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c1feac": {
+     "end": "0x1c200f6",
+     "frame": "85d8010ea45ea5b6ddf236f751bbf34575ef6cdea1b44f1a566a96b539a6f233",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9d0",
+     "parent": "0x1c1fe10",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c1ff19": {
+     "end": "0x1c200f6",
+     "frame": "85d8010ea45ea5b6ddf236f751bbf34575ef6cdea1b44f1a566a96b539a6f233",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9e0",
+     "parent": "0x1c1fe10",
+     "reachable": true,
+     "samples": [
+      1,
+      2
+     ]
+    },
+    "0x1c1ff86": {
+     "end": "0x1c200f6",
+     "frame": "85d8010ea45ea5b6ddf236f751bbf34575ef6cdea1b44f1a566a96b539a6f233",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9f0",
+     "parent": "0x1c1fe10",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c20169": {
+     "end": "0x1c2025b",
+     "frame": "b7166ae6601f7915a5d0520191491fc9dae85344b5310034a1d7f8f7d1319aa1",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9d0",
+     "parent": "0x1c20100",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c201d9": {
+     "end": "0x1c2025b",
+     "frame": "b7166ae6601f7915a5d0520191491fc9dae85344b5310034a1d7f8f7d1319aa1",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9e0",
+     "parent": "0x1c20100",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c20249": {
+     "end": "0x1c2025b",
+     "frame": "b7166ae6601f7915a5d0520191491fc9dae85344b5310034a1d7f8f7d1319aa1",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9f0",
+     "parent": "0x1c20100",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c48302": {
+     "end": "0x1c4830c",
+     "frame": "059a20de2059a6590dee62f96200e9d5fc09c4a533c082ee341bb772c36f6d99",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9d0",
+     "parent": "0x1c482a0",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c48b82": {
+     "end": "0x1c48b8c",
+     "frame": "bef3cd889501d5a589f63c9f7102bfc0435950f8827b941acb2246ef5d8f3396",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9e0",
+     "parent": "0x1c48b20",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c48bf2": {
+     "end": "0x1c48bfc",
+     "frame": "19853ad32eeda66b1b7e944857f4cb81ae8ae641586a000aa87a3dd06a0b3c09",
+     "indirect": [],
+     "kind": "call",
+     "packet": "0x393d9f0",
+     "parent": "0x1c48b90",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    }
+   },
+   "0x1ca30c0": {
+    "0x10710e3": {
+     "bounds": [
+      82,
+      82
+     ],
+     "copies": [],
+     "end": "0x1071fdd",
+     "frame": "aa1d457d7f4c08cdf81c9ccbf58e322c5d12d5bcc152d555e255b19bddfa5798",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1071020",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        82,
+        82
+       ],
+       "instruction": "mov ecx, 0x52",
+       "kind": "constant",
+       "pc": "0x10710db",
+       "register": "rcx"
+      }
+     ]
+    },
+    "0x143f93b": {
+     "bounds": [
+      61,
+      61
+     ],
+     "copies": [],
+     "end": "0x143fa35",
+     "frame": "0eab550835e0cc30cd59d7dd0081e6c3d3c39001e38172b967090a945b5f278d",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x143f8d0",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        61,
+        61
+       ],
+       "instruction": "mov ecx, 0x3d",
+       "kind": "constant",
+       "pc": "0x143f933",
+       "register": "rcx"
+      }
+     ]
+    },
+    "0x143faa2": {
+     "bounds": [
+      61,
+      61
+     ],
+     "copies": [],
+     "end": "0x143faad",
+     "frame": "2b2a5002373e2035ed9637f2fb8dad54f51e323343ff3f44e6d1787851de1d3e",
+     "indirect": [],
+     "kind": "jmp",
+     "parent": "0x143fa40",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        61,
+        61
+       ],
+       "instruction": "mov ecx, 0x3d",
+       "kind": "constant",
+       "pc": "0x143fa95",
+       "register": "rcx"
+      }
+     ]
+    },
+    "0x1c2b4de": {
+     "bounds": [
+      61,
+      61
+     ],
+     "copies": [],
+     "end": "0x1c2b5c9",
+     "frame": "46286a9f9d221652c68cb40ff5a205c888d96a54e879426305001c4d38625492",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1c2b440",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        61,
+        61
+       ],
+       "instruction": "mov ecx, 0x3d",
+       "kind": "constant",
+       "pc": "0x1c2b4d6",
+       "register": "rcx"
+      }
+     ]
+    },
+    "0x1c3852c": {
+     "bounds": [
+      74,
+      74
+     ],
+     "copies": [],
+     "end": "0x1c38a48",
+     "frame": "36ea19808fc563904ebc18ff3828a6a0523457ad17478093bdb2f797f230ec01",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1c372a0",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        74,
+        74
+       ],
+       "instruction": "mov ecx, 0x4a",
+       "kind": "constant",
+       "pc": "0x1c38521",
+       "register": "rcx"
+      }
+     ]
+    },
+    "0x1c47adc": {
+     "bounds": [
+      61,
+      62
+     ],
+     "end": "0x1c47af6",
+     "frame": "3d95c9ac8e6295a00d77aae9e6f417b7d768fe40a6806932989560b4693892c6",
+     "indirect": [
+      "0x1c47a7b"
+     ],
+     "kind": "call",
+     "parent": "0x1c479d0",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ]
+    },
+    "0x1c47b57": {
+     "bounds": [
+      61,
+      61
+     ],
+     "copies": [],
+     "end": "0x1c47b8f",
+     "frame": "b37f6bfd4f2d6835d2aca338833dc7e96bf7d8514e719c4c7c1ed0b41b467cb1",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1c47b00",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        61,
+        61
+       ],
+       "instruction": "mov ecx, 0x3d",
+       "kind": "constant",
+       "pc": "0x1c47b4f",
+       "register": "rcx"
+      }
+     ]
+    },
+    "0x1c4828f": {
+     "bounds": [
+      63,
+      63
+     ],
+     "copies": [],
+     "end": "0x1c482a0",
+     "frame": "d6270e3af3096810f25e1ac77ead3bd7bffc5f430cae0240f9a8c836445f6016",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1c48250",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        63,
+        63
+       ],
+       "instruction": "mov ecx, 0x3f",
+       "kind": "constant",
+       "pc": "0x1c48287",
+       "register": "rcx"
+      }
+     ]
+    },
+    "0x1c4d0e5": {
+     "bounds": [
+      91,
+      91
+     ],
+     "copies": [],
+     "end": "0x1c4d260",
+     "frame": "3178420f18fe17d5729ba7d6992f784e2ad2635c1abe9f8901131e59fab44008",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1c4d070",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        91,
+        91
+       ],
+       "instruction": "mov ecx, 0x5b",
+       "kind": "constant",
+       "pc": "0x1c4d0dd",
+       "register": "rcx"
+      }
+     ]
+    },
+    "0x1c4d150": {
+     "bounds": [
+      91,
+      91
+     ],
+     "copies": [],
+     "end": "0x1c4d260",
+     "frame": "3178420f18fe17d5729ba7d6992f784e2ad2635c1abe9f8901131e59fab44008",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1c4d070",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        91,
+        91
+       ],
+       "instruction": "mov ecx, 0x5b",
+       "kind": "constant",
+       "pc": "0x1c4d148",
+       "register": "rcx"
+      }
+     ]
+    },
+    "0x1c4d2d0": {
+     "bounds": [
+      72,
+      72
+     ],
+     "copies": [],
+     "end": "0x1c4d2fb",
+     "frame": "7f53f31d101ab5c97e96c45e3583f23bd2fe724fa6bdc8a77f15a084076403a6",
+     "indirect": [],
+     "kind": "call",
+     "parent": "0x1c4d260",
+     "reachable": true,
+     "samples": [
+      0,
+      0
+     ],
+     "sources": [
+      {
+       "bounds": [
+        72,
+        72
+       ],
+       "instruction": "mov ecx, 0x48",
+       "kind": "constant",
+       "pc": "0x1c4d2c8",
+       "register": "rcx"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "assembly": {
+  "bytes": 64,
+  "calls": [
+   "0xde1b70",
+   "0xde1b81",
+   "0xde1bff",
+   "0xde1c08",
+   "0xde1c69",
+   "0xde1ce7",
+   "0xde1cf1",
+   "0xde1d0b",
+   "0xde1d39",
+   "0xde1d59",
+   "0xde1d7b",
+   "0xde1da3",
+   "0xde1dbd",
+   "0xde1dcf",
+   "0xde1dd7",
+   "0xde1de8",
+   "0xde1df0",
+   "0xde1e2d",
+   "0xde1e82",
+   "0xde1e8a",
+   "0xde1ea3",
+   "0xde1ec3",
+   "0xde1ee5",
+   "0xde1f11",
+   "0xde1f1e",
+   "0xde1f26",
+   "0xde1f8b",
+   "0xde1f93"
+  ],
+  "edges": {
+   "candidate": {
+    "edges": 3,
+    "embedded": 2,
+    "guarded_bytes": 64
+   },
+   "stock": {
+    "edges": 2,
+    "embedded": 3,
+    "guarded_bytes": 64
+   }
+  },
+  "frame": [
+   [
+    272,
+    {
+     "3": -56,
+     "6": -16,
+     "12": -48,
+     "13": -40,
+     "14": -32,
+     "15": -24,
+     "16": -8
+    }
+   ],
+   70471828
+  ],
+  "interval": [
+   "0xde1ac3",
+   "0xde1b03"
+  ],
+  "isolated": true
+ },
+ "candidate": "0ed07a1de6f3a0c8673ad37e363ead807c07101c87a47d277ba2f8ea99ce6dbc",
+ "changes": {
+  "direction_one": {
+   "exits": [
+    "0xde1b3c",
+    "0xde1b03"
+   ],
+   "second_read_offset": [
+    4,
+    -4
+   ]
+  },
+  "updates": 18
+ },
+ "claims": {
+  "access": "unsat",
+  "exit": "unsat",
+  "hit_count": "unsat",
+  "hit_cursor": "unsat",
+  "negative_direction": "sat",
+  "negative_last": "sat",
+  "negative_short_register": "sat",
+  "reverse_sub": "unsat",
+  "shrink": "unsat",
+  "step": "unsat"
+ },
+ "direct_entry": {
+  "count_paths": 18,
+  "faults": 442,
+  "normal": 751,
+  "writes": 12
+ },
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "positive": {
+  "accesses": 8669,
+  "faults": 34,
+  "first_fault": {
+   "n": 17,
+   "readable": 0,
+   "states": [
+    {
+     "eflags": 582,
+     "rax": 0,
+     "rcx": 68,
+     "rdi": 0,
+     "rip": 94266128734944
+    },
+    {
+     "eflags": 518,
+     "rax": 2271560481,
+     "rcx": 17,
+     "rdi": 8841592832,
+     "rip": 94266128734929
+    }
+   ]
+  },
+  "normal": 391
+ }
+}

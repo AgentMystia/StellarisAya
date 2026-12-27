@@ -1,0 +1,112 @@
+{
+ "proof": {
+  "branch": {
+   "query": "b0aa29e8e7e42a3d918f1480185ef6f02138c4af622ab3cee33ce699a54536eb",
+   "status": "unsat"
+  },
+  "equal_threshold": {
+   "query": "d13d30f820161a3b7cecff69cc2cca4952666b40731a40de8a3346bab142eaa0",
+   "status": "sat"
+  },
+  "low_product": {
+   "query": "c51929a295621829c113b93309d4b9d6b7a1eada0a86b97d4dc65be3d84ab2c1",
+   "status": "unsat"
+  },
+  "nonnegative_draw": {
+   "query": "6dabc983c78df130ae46eb15f3c0cb212a2ae778a5affbd2dab74b797f5d0ee0",
+   "status": "unsat"
+  },
+  "wrap": {
+   "query": "1d2d4273a6005a4794be0f485a8327e8f6b0a20bd26e0ea56a4078f273e2a705",
+   "status": "unsat"
+  },
+  "zero_score": {
+   "query": "b5ac323b6f38dccb5a384b1b19b51773c60d4c25d26a006924a7995aecdd9c62",
+   "status": "sat"
+  }
+ },
+ "regions": [
+  [
+   "0x1959ade",
+   "0x1959b0b"
+  ],
+  [
+   "0x1959bd8",
+   "0x1959bfe"
+  ]
+ ],
+ "rows": {
+  "A": {
+   "core": "6106882814524295347b6149672683632924ce82d61136e8aedc8639069d0c62",
+   "exits": {
+    "accepted": 813,
+    "digest": "75910b35c7ff28021dacca6c65099c7801d21cbf3f316f16dfc744dbfd5d412f",
+    "faults": 144,
+    "inputs": 1584
+   },
+   "fields": [
+    {
+     "address": "0x3497a10",
+     "advance": 1,
+     "maximum": 4294967295
+    },
+    {
+     "address": "0x3497a90",
+     "advance": 1,
+     "maximum": 2147483647
+    }
+   ],
+   "functions": 20,
+   "identity": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "positions": 397
+  },
+  "E": {
+   "core": "6106882814524295347b6149672683632924ce82d61136e8aedc8639069d0c62",
+   "exits": {
+    "accepted": 813,
+    "digest": "75910b35c7ff28021dacca6c65099c7801d21cbf3f316f16dfc744dbfd5d412f",
+    "faults": 144,
+    "inputs": 1584
+   },
+   "fields": [
+    {
+     "address": "0x3497a10",
+     "advance": 1,
+     "maximum": 4294967295
+    },
+    {
+     "address": "0x3497a90",
+     "advance": 1,
+     "maximum": 2147483647
+    }
+   ],
+   "functions": 20,
+   "identity": "d14f92013d361f02fa2e4a66aa5963bebcc6c155ae270e488ad24714080c3ba4",
+   "positions": 397
+  },
+  "S": {
+   "core": "6106882814524295347b6149672683632924ce82d61136e8aedc8639069d0c62",
+   "exits": {
+    "accepted": 813,
+    "digest": "75910b35c7ff28021dacca6c65099c7801d21cbf3f316f16dfc744dbfd5d412f",
+    "faults": 144,
+    "inputs": 1584
+   },
+   "fields": [
+    {
+     "address": "0x3497a10",
+     "advance": 1,
+     "maximum": 4294967295
+    },
+    {
+     "address": "0x3497a90",
+     "advance": 1,
+     "maximum": 2147483647
+    }
+   ],
+   "functions": 20,
+   "identity": "be459cf6918f4bc4a6f68c441e173b4f131505ee240b1ce414c6d67c825d1a9e",
+   "positions": 397
+  }
+ }
+}

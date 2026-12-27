@@ -1,0 +1,993 @@
+{
+ "inputs": {
+  "conflicting_lists": 2,
+  "effect_line": 615,
+  "initial": 3600,
+  "opposite_index": 2,
+  "scripts": {
+   "relics/relics.txt": "fbf68333ea3c51bdde1b0a706dc9184c0499960344f3a2559dca5653b5e60cb9",
+   "scripted_variables/00_scripted_variables.txt": "64477b08a1413675aef0ecce439797662649b5b6c3a95c444bd6454c056648ed",
+   "traits/00_scientist_traits.txt": "ae63be148dd8da845b4a88c83e72e0c7b1ebb501908fb12123874cb9de743a86"
+  },
+  "traits": "2d9017a7c7044b8eea3c00448d9bf2f2cebf87c990265a66334a205a0e016ff0"
+ },
+ "order": [
+  "A1",
+  "R1",
+  "G1",
+  "G2",
+  "R2",
+  "A2",
+  "prior",
+  "fixed_a",
+  "fixed_m"
+ ],
+ "programs": {
+  "A": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "G": "06f00029c33b0fe1f0ee46f4c4b20f2b568ff99369cd96b20113c97667ad61f5",
+  "M": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+  "R": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+ },
+ "runs": {
+  "A1": {
+   "conflict": 0,
+   "inputs": 3,
+   "log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+   "mode": "sim",
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "997acd6bc62e0cf8ab927d242a2efa3ba1bdb0d8fefd59f7afe801b3f54f285e",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "71a57255bb6684f20264bd222b663d9a44e69009caefe190a37dd52a82d1fcd8",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "ffc4bd155efe0521b86f0e7bcc531701097ca4e6c4f2abaa473b9e0fbbbe6629",
+     "days": 3552,
+     "excluded": [
+      1
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": true,
+     "profile": 1,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      1
+     ],
+     "tick": 0
+    }
+   ],
+   "result": {
+    "elapsed": 48,
+    "issues": [],
+    "status": "granted"
+   },
+   "role": "A",
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq11m2274A1"
+  },
+  "A2": {
+   "conflict": 0,
+   "inputs": 2,
+   "log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+   "mode": "sim",
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "97666f87735ef23d3d6eae1396b4e35184720eaefc13a9ddc1688ca6cab43cd6",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "7a7484172ef6f5391c6c6e189baf76928caf1c5f3ff4b64f3dca18f8d9abbd76",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "1b87898d72e232fbf4c1726bde6dded2cd0944eec9fb51230f777c3651c2c4a8",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "result": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "role": "A",
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq11m2274A2"
+  },
+  "G1": {
+   "conflict": 1,
+   "inputs": 3,
+   "log": "1c163830f82e967d8be76ba0bc7e862dbc80f370bd6cbca57aa93c89fc43cb69",
+   "mode": "sim",
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "133fb80d9cb4eeb27ae5e9c5809693f794c570a536d895bd47bcb7955c2c1606",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": true,
+     "archive": "ab0505ef9162c6b87f5626ff0e47349dc741f89fc4166abd7dc29697a2bcadc7",
+     "days": 3513,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "profile": 0,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "3c4463c6ed86e2865b5e8f76207e3f9bee1bb343155eedcb0031319bcd5a917b",
+     "days": 3447,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "profile": 0,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "result": {
+    "elapsed": 153,
+    "issues": [],
+    "status": "refusal"
+   },
+   "role": "G",
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq11m2274G1"
+  },
+  "G2": {
+   "conflict": 0,
+   "inputs": 2,
+   "log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+   "mode": "sim",
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "f3fb85d9cf49450f7396bf9ad4b31ae2aa334b0c8769b9b4a72326d03eac73fc",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "c33113433a1ef45a7a825afa1bf357c3d0fa503439962f74c9f9feff3d97d0d4",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 2,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "68eb0973c4ffd694f2f35ca1c773a38a74ab558e033293dd0776c4a5d88445ff",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 2,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "result": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "role": "G",
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq11m2274G2"
+  },
+  "R1": {
+   "conflict": 0,
+   "inputs": 1,
+   "log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+   "mode": "sim",
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "985497b02a06a8ef1a1236b315a38b7df4f639cd943b9ad1c46732148ecec0d6",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "29f91b652ffd77134cd3b1f92161e89155ac2cba2adffc2c74c0c19105746c6f",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "39c15b194736ec11327e1d2be83b88420daa8ddd6a20350cfe4a1e2501f673c7",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "result": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "role": "R",
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq11m2274R1"
+  },
+  "R2": {
+   "conflict": 0,
+   "inputs": 2,
+   "log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+   "mode": "sim",
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "c160d0828b0335b69a40c0ea0cd4dbaf7f57baf375834f68b317256cee669cd6",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "184fc67f942e59be79c641fe1706bcf9b92e7be14e46cfc4eaea7c5a7b9c9cf7",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "ab2ec23e5d40da6394ed7cafd6c6e5e628278c9eaa8ba910db6a8ae28ea7d1d5",
+     "days": 3552,
+     "excluded": [
+      1
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "profile": 1,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      1
+     ],
+     "tick": 0
+    }
+   ],
+   "result": {
+    "elapsed": 48,
+    "issues": [],
+    "status": "granted"
+   },
+   "role": "R",
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq11m2274R2"
+  },
+  "fixed_a": {
+   "conflict": 0,
+   "inputs": 1,
+   "log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+   "mode": "serialai",
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "37dadcac2482ea6d6efdd380da66e7d746ae0c5a7dcc79fa333b8be2dd300705",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "cc31fbd0a8f852aa2f01ebbdd8ba3a336e5fd58907f690c1f5cdb05c6714bf90",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+     "days": 3552,
+     "excluded": [
+      1
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "profile": 1,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      1
+     ],
+     "tick": 0
+    }
+   ],
+   "result": {
+    "elapsed": 48,
+    "issues": [],
+    "status": "granted"
+   },
+   "role": "A",
+   "settings": "e6d824f4e6e341126ba3385a2139c0908816f290ee7f4c4e368b18a8f0f88237",
+   "tag": "eq03s2274A"
+  },
+  "fixed_m": {
+   "conflict": 0,
+   "inputs": 1,
+   "log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+   "mode": "serialai",
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "37dadcac2482ea6d6efdd380da66e7d746ae0c5a7dcc79fa333b8be2dd300705",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "cc31fbd0a8f852aa2f01ebbdd8ba3a336e5fd58907f690c1f5cdb05c6714bf90",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+     "days": 3552,
+     "excluded": [
+      1
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "profile": 1,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      1
+     ],
+     "tick": 0
+    }
+   ],
+   "result": {
+    "elapsed": 48,
+    "issues": [],
+    "status": "granted"
+   },
+   "role": "M",
+   "settings": "e6d824f4e6e341126ba3385a2139c0908816f290ee7f4c4e368b18a8f0f88237",
+   "tag": "eq25s2274M"
+  },
+  "prior": {
+   "conflict": 1,
+   "inputs": 1,
+   "log": "1c163830f82e967d8be76ba0bc7e862dbc80f370bd6cbca57aa93c89fc43cb69",
+   "mode": "sim",
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "1657605fc1abf726b78accd67819a292497eb87b28b989d8b334743260dd12e9",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "8078cb7b81eda28b249457e814e610d2442f5b80639b41a4fcdbf17218bec6b9",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "profile": 0,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "32809fae297e989e26003a5fe78a3ee75e0a58c6ae12aedaa513448aecb83bf7",
+     "days": 3552,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "profile": 0,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "result": {
+    "elapsed": 48,
+    "issues": [],
+    "status": "refusal"
+   },
+   "role": "A",
+   "settings": "a1bd2d390ceb477aac5cdcae415b5d249783db7f8aade8635e8497ce5f56582b",
+   "tag": "qualSimLatest1O"
+  }
+ },
+ "source": "d201e72a1fe342957f53d01978174523ab1e49409987e165a9735430ce123b50",
+ "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+ "verified": {
+  "controls": {
+   "cases": 322,
+   "counts": {
+    "existing": 96,
+    "next": 32,
+    "opposite": 194
+   },
+   "outcomes": "b68e65f28ca2dfbc1302fcdbadb7ae14a55adeb4f87f29c759d25d0f0d2ec880"
+  },
+  "counterexamples": {
+   "same_objects": [
+    {
+     "access": "664cb6f8c8d7bf9aeb3235cb8f3890bd41a068c5027cb332b3274d95c66a3c4b",
+     "column": null,
+     "detail": true,
+     "events": 10,
+     "path": "next",
+     "result": "cb59df20d3e0d41042f1be93d285e00869c0f20006043044db6977302a7a693d",
+     "row": null
+    },
+    {
+     "access": "795b0f1ac398d7306c0b0ba6c8026f092651e3161cea750610f9fea3a96b68fb",
+     "column": 2,
+     "detail": true,
+     "events": 13,
+     "path": "opposite",
+     "result": "8811e90b6773dcfc1f70b98675b65ddc4b68582e88fd730df035df90f8061083",
+     "row": 0
+    }
+   ],
+   "swapped": [
+    {
+     "access": "795b0f1ac398d7306c0b0ba6c8026f092651e3161cea750610f9fea3a96b68fb",
+     "column": 2,
+     "detail": true,
+     "events": 13,
+     "path": "opposite",
+     "result": "d66fe6259c9a249b7eecdb01b9ff16a7185d1cfb31327daf5fe47c24378a9270",
+     "row": 0
+    },
+    {
+     "access": "cde5dc9dd3fca728cb1f2c51801e090d9ea8d2731b8f73268def81fa1fe2693b",
+     "column": null,
+     "detail": true,
+     "events": 9,
+     "path": "existing",
+     "result": "981228af4a93849171b87a00c3b74042a4d5d6d8da86dc40383d4de3c7e9f6dc",
+     "row": 0
+    }
+   ],
+   "within_row": {
+    "access": "cd4480d6e9524ec70b3c206a791f0cedd145afd29a9572f14728779ea7ff0a2e",
+    "column": 0,
+    "detail": true,
+    "events": 11,
+    "path": "opposite",
+    "result": "8811e90b6773dcfc1f70b98675b65ddc4b68582e88fd730df035df90f8061083",
+    "row": 0
+   }
+  },
+  "functions": {
+   "0x123caf0": "05fad448cfa1898c61bf99f2764003ad8e4b2a5f05c2e41bc98dfd82d2db1e84",
+   "0x2a4ddd0": "fc80615189392d3e53a2ef57cac4ab75c71466f132a5df078cba92bd65ab6f25",
+   "0x34b1da0": "cccab0bc9f29d9a023cf62f942585f74f4d283aef65163902f2dcee5513e64df",
+   "0xdfe490": "a5acbdcbb7723f382c59fb0b8f3194922c5941fe64c17335e5949e21a5530d6e",
+   "0xe0aee0": "b0ad33157c69af29eb82e6c19a696614272bd00a6d8cffe5fb7d8712240035d1"
+  },
+  "states": [
+   [
+    {
+     "access": "0c31c2c44c6e663dc6a7f3664bacb72579d8fb0429c86ba7b11f007e4012515b",
+     "column": 2,
+     "detail": true,
+     "events": 28,
+     "path": "opposite",
+     "result": "743c6bb9b7dd0009436f995f249fdb8857ce269ef4dc40fa5e35f8e58858e9e6",
+     "row": 5
+    },
+    {
+     "access": "d804296a15cf3ab3069ce2e48d4efad40f520bf5b8cd3603983fac85993d0f97",
+     "column": null,
+     "detail": true,
+     "events": 13,
+     "path": "next",
+     "result": "017ad3f7f53e1c3be8af622e186668ac4d19ad5dafff5fd829b09d37c5a7b0a5",
+     "row": null
+    },
+    {
+     "access": "a679fe89092c5e3df12e37db287a7f39ada9469e488975be8c78931c4f52ef60",
+     "column": null,
+     "detail": true,
+     "events": 10,
+     "path": "next",
+     "result": "60002c2b93627c3c9e86f73ccfe5b072780ad0b4a30364927650a06a2652d9f7",
+     "row": null
+    },
+    {
+     "access": "d804296a15cf3ab3069ce2e48d4efad40f520bf5b8cd3603983fac85993d0f97",
+     "column": null,
+     "detail": true,
+     "events": 13,
+     "path": "next",
+     "result": "017ad3f7f53e1c3be8af622e186668ac4d19ad5dafff5fd829b09d37c5a7b0a5",
+     "row": null
+    }
+   ],
+   [
+    {
+     "access": "0c31c2c44c6e663dc6a7f3664bacb72579d8fb0429c86ba7b11f007e4012515b",
+     "column": 2,
+     "detail": true,
+     "events": 28,
+     "path": "opposite",
+     "result": "743c6bb9b7dd0009436f995f249fdb8857ce269ef4dc40fa5e35f8e58858e9e6",
+     "row": 5
+    },
+    {
+     "access": "7086c2e42c30c68d5d4f98ff3273dd89d928f5d3cce58a2db19538447aad1ed7",
+     "column": null,
+     "detail": true,
+     "events": 14,
+     "path": "existing",
+     "result": "615bf79680d2a557760f613ac70d3600231abb1384600af0f4684fa86c27c3b9",
+     "row": 1
+    },
+    {
+     "access": "a679fe89092c5e3df12e37db287a7f39ada9469e488975be8c78931c4f52ef60",
+     "column": null,
+     "detail": true,
+     "events": 10,
+     "path": "next",
+     "result": "60002c2b93627c3c9e86f73ccfe5b072780ad0b4a30364927650a06a2652d9f7",
+     "row": null
+    },
+    {
+     "access": "d804296a15cf3ab3069ce2e48d4efad40f520bf5b8cd3603983fac85993d0f97",
+     "column": null,
+     "detail": true,
+     "events": 13,
+     "path": "next",
+     "result": "017ad3f7f53e1c3be8af622e186668ac4d19ad5dafff5fd829b09d37c5a7b0a5",
+     "row": null
+    }
+   ],
+   [
+    {
+     "access": "bf6506eb015f90a93e64470680bb7e6d66a1684526d69644a990a2096c97db2a",
+     "column": 2,
+     "detail": true,
+     "events": 30,
+     "path": "opposite",
+     "result": "fc557fe6083fed6107b3becfbefd453a523660c2aa7a4e1d4ede94a26acc71c3",
+     "row": 6
+    },
+    {
+     "access": "d804296a15cf3ab3069ce2e48d4efad40f520bf5b8cd3603983fac85993d0f97",
+     "column": null,
+     "detail": true,
+     "events": 13,
+     "path": "next",
+     "result": "017ad3f7f53e1c3be8af622e186668ac4d19ad5dafff5fd829b09d37c5a7b0a5",
+     "row": null
+    },
+    {
+     "access": "4405ab6597f02dd8e782e1db6ebc884f41ec9b9d5dfda264dc0f35afe06908ba",
+     "column": null,
+     "detail": true,
+     "events": 12,
+     "path": "next",
+     "result": "26eae47948bbd045b2dd72196297fea70365d42425566430721b440a3280b275",
+     "row": null
+    },
+    {
+     "access": "d804296a15cf3ab3069ce2e48d4efad40f520bf5b8cd3603983fac85993d0f97",
+     "column": null,
+     "detail": true,
+     "events": 13,
+     "path": "next",
+     "result": "017ad3f7f53e1c3be8af622e186668ac4d19ad5dafff5fd829b09d37c5a7b0a5",
+     "row": null
+    }
+   ]
+  ]
+ },
+ "version": "v25g"
+}

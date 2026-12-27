@@ -1,0 +1,355 @@
+{
+ "archives": {
+  "2311.01.01": {
+   "bytes": 67616173,
+   "different": [],
+   "handles": [
+    [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 3,
+        "offset": 49136424,
+        "value": 410
+       }
+      ],
+      "handle": 67110115,
+      "slot": 1251
+     }
+    ],
+    [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 3,
+        "offset": 49136424,
+        "value": 410
+       }
+      ],
+      "handle": 67110115,
+      "slot": 1251
+     }
+    ]
+   ],
+   "members": [
+    "cc853755587fc13647c57bc1790ecb3f4eff1655da54b76ae87d82562ce8fea2",
+    "cc853755587fc13647c57bc1790ecb3f4eff1655da54b76ae87d82562ce8fea2"
+   ],
+   "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+  },
+  "2312.01.01": {
+   "bytes": 68147101,
+   "different": [
+    {
+     "depth": 2,
+     "handle": 268436558,
+     "offset": 49445331,
+     "values": [
+      5,
+      6
+     ]
+    },
+    {
+     "depth": 4,
+     "handle": 268436558,
+     "offset": 49445977,
+     "values": [
+      4,
+      5
+     ]
+    },
+    {
+     "depth": 2,
+     "handle": 117441763,
+     "offset": 49773102,
+     "values": [
+      3,
+      5
+     ]
+    }
+   ],
+   "handles": [
+    [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49445331,
+        "value": 5
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49445977,
+        "value": 4
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49773102,
+        "value": 3
+       }
+      ],
+      "handle": 117441763,
+      "slot": 1251
+     }
+    ],
+    [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49445331,
+        "value": 6
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49445977,
+        "value": 5
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49773102,
+        "value": 5
+       }
+      ],
+      "handle": 117441763,
+      "slot": 1251
+     }
+    ]
+   ],
+   "members": [
+    "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+    "08ecae2025b12dd63e32c7c3cebd0b4abe6593b10b8267d16347dc9e285dc859"
+   ],
+   "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+  },
+  "autosave_2311.07.01": {
+   "bytes": 69315926,
+   "different": [
+    {
+     "depth": 2,
+     "handle": 268436558,
+     "offset": 49691138,
+     "values": [
+      5,
+      6
+     ]
+    },
+    {
+     "depth": 4,
+     "handle": 268436558,
+     "offset": 49691784,
+     "values": [
+      4,
+      5
+     ]
+    }
+   ],
+   "handles": [
+    [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49691138,
+        "value": 5
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49691784,
+        "value": 4
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 3,
+        "offset": 50020148,
+        "value": 433
+       }
+      ],
+      "handle": 67110115,
+      "slot": 1251
+     }
+    ],
+    [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49691138,
+        "value": 6
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49691784,
+        "value": 5
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 3,
+        "offset": 50020148,
+        "value": 433
+       }
+      ],
+      "handle": 67110115,
+      "slot": 1251
+     }
+    ]
+   ],
+   "members": [
+    "143a85b9ddef7715c78087c4b7fc2256378ae8cfe1a48f71ab3bfa211a8f3338",
+    "39abb39f39b4160c4030b1f6e70cd957ae646e50bd49c33fde756d3dd9171ba4"
+   ],
+   "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+  },
+  "autosave_2312.01.01": {
+   "bytes": 68147101,
+   "different": [
+    {
+     "depth": 2,
+     "handle": 268436558,
+     "offset": 49445331,
+     "values": [
+      5,
+      6
+     ]
+    },
+    {
+     "depth": 4,
+     "handle": 268436558,
+     "offset": 49445977,
+     "values": [
+      4,
+      5
+     ]
+    },
+    {
+     "depth": 2,
+     "handle": 117441763,
+     "offset": 49773102,
+     "values": [
+      3,
+      5
+     ]
+    }
+   ],
+   "handles": [
+    [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49445331,
+        "value": 5
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49445977,
+        "value": 4
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49773102,
+        "value": 3
+       }
+      ],
+      "handle": 117441763,
+      "slot": 1251
+     }
+    ],
+    [
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49445331,
+        "value": 6
+       },
+       {
+        "depth": 4,
+        "length": 1,
+        "offset": 49445977,
+        "value": 5
+       }
+      ],
+      "handle": 268436558,
+      "slot": 1102
+     },
+     {
+      "fields": [
+       {
+        "depth": 2,
+        "length": 1,
+        "offset": 49773102,
+        "value": 5
+       }
+      ],
+      "handle": 117441763,
+      "slot": 1251
+     }
+    ]
+   ],
+   "members": [
+    "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+    "08ecae2025b12dd63e32c7c3cebd0b4abe6593b10b8267d16347dc9e285dc859"
+   ],
+   "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+  }
+ },
+ "code": {
+  "0x1a7fcc0": "7ca6b02e5f6fe7a33c32d7bdb8d82f0787219bfd9e4998bfb20d863408de750f",
+  "0x1a80670": "00a6b83c5f60bc42dac594bebde853de59eb0059ab969af04d89f2f6d60eefa2",
+  "0x1a8acf0": "c376d95e1c388fdceb77fbb7c22fd6f79d74b761c632644dc8cf53a1caca66ff",
+  "0x1b05d00": "4e8eb26c11b5d215e3f9fd4f484bd7932f86dc9af5d8d228e012b8d04856abdd",
+  "0x1b05dc0": "27b61836d844889b93868448daf52ae3fc813e26edfef10902f27e4965fa9ed9"
+ },
+ "histories": [
+  "ee8269b4f7dab23cee235c0650aa3462ea409a573d332d4c6d8e86415dc20ab4",
+  "6dcc02c245b416781d405d340e668fa44bcb007e88b735f91a7298920da316f9"
+ ],
+ "joint_ticks": "60ae5e79f54c85d44cf295cb3f887a1c579a446c8486ee92b46a295fefaf0ae9"
+}

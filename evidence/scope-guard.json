@@ -1,0 +1,871 @@
+{
+ "branches": {
+  "I": {
+   "costs": [
+    [
+     "0x16c19b7",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c19b7",
+     13,
+     4,
+     1
+    ],
+    [
+     "0x16c19b7",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c19b7",
+     18,
+     6,
+     1
+    ],
+    [
+     "0x16c1a48",
+     9,
+     2,
+     1
+    ],
+    [
+     "0x16c1a48",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c1a48",
+     14,
+     4,
+     1
+    ],
+    [
+     "0x16c1a48",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c1abb",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c1abb",
+     13,
+     4,
+     1
+    ],
+    [
+     "0x16c1abb",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c1abb",
+     18,
+     6,
+     1
+    ],
+    [
+     "0x16c1b8a",
+     13,
+     4,
+     1
+    ]
+   ],
+   "counts": {
+    "branches": 13,
+    "cuts": [
+     "0x16c19b7",
+     "0x16c1a48",
+     "0x16c1abb",
+     "0x16c1b8a"
+    ],
+    "instructions": 20,
+    "path_lengths": [
+     9,
+     11,
+     11,
+     11,
+     13,
+     13,
+     13,
+     14,
+     16,
+     16,
+     16,
+     18,
+     18
+    ]
+   },
+   "queries": {
+    "all_direct": {
+     "query": "489ff00bd28bc4121821d8fbe20c26e281f9494a45cde25d5fc3fb694a3eed2a",
+     "status": "unsat"
+    },
+    "field": {
+     "query": "822394a8a96c4aaa862850d3cdb4e3288345ed24b1bb5f2364a7eb28a5a703ce",
+     "status": "unsat"
+    },
+    "unrestricted": {
+     "query": "b148262b07e3e100c837b8110dc5597078665b3732312f4a6140482506075880",
+     "status": "sat"
+    }
+   }
+  },
+  "IL": {
+   "costs": [
+    [
+     "0x16c19b7",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c19b7",
+     13,
+     4,
+     1
+    ],
+    [
+     "0x16c19b7",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c19b7",
+     18,
+     6,
+     1
+    ],
+    [
+     "0x16c1a48",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c1a48",
+     13,
+     4,
+     1
+    ],
+    [
+     "0x16c1a48",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c1a48",
+     18,
+     6,
+     1
+    ],
+    [
+     "0x16c1abb",
+     9,
+     2,
+     1
+    ],
+    [
+     "0x16c1abb",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c1abb",
+     14,
+     4,
+     1
+    ],
+    [
+     "0x16c1abb",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c1b8a",
+     13,
+     4,
+     1
+    ]
+   ],
+   "counts": {
+    "branches": 13,
+    "cuts": [
+     "0x16c19b7",
+     "0x16c1a48",
+     "0x16c1abb",
+     "0x16c1b8a"
+    ],
+    "instructions": 20,
+    "path_lengths": [
+     9,
+     11,
+     11,
+     11,
+     13,
+     13,
+     13,
+     14,
+     16,
+     16,
+     16,
+     18,
+     18
+    ]
+   },
+   "queries": {
+    "all_direct": {
+     "query": "43fa94d60f913a5189b4029285206151be165cc6c8ad8ebd3e98c282e41ef6ee",
+     "status": "unsat"
+    },
+    "field": {
+     "query": "963db9ba34880a4abdfa0534f24ba501028859350ff6c66dd484bb4613da2fde",
+     "status": "unsat"
+    },
+    "unrestricted": {
+     "query": "e9ce3deeb00b4c048455be1a150bd916577b5deeaa968109c6faeee2f22a8f02",
+     "status": "sat"
+    }
+   }
+  },
+  "L": {
+   "costs": [
+    [
+     "0x16c19b7",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c19b7",
+     13,
+     4,
+     1
+    ],
+    [
+     "0x16c19b7",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c19b7",
+     18,
+     6,
+     1
+    ],
+    [
+     "0x16c1a48",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c1a48",
+     13,
+     4,
+     1
+    ],
+    [
+     "0x16c1a48",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c1a48",
+     18,
+     6,
+     1
+    ],
+    [
+     "0x16c1abb",
+     9,
+     2,
+     1
+    ],
+    [
+     "0x16c1abb",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c1abb",
+     14,
+     4,
+     1
+    ],
+    [
+     "0x16c1abb",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c1b8a",
+     13,
+     4,
+     1
+    ]
+   ],
+   "counts": {
+    "branches": 13,
+    "cuts": [
+     "0x16c19b7",
+     "0x16c1a48",
+     "0x16c1abb",
+     "0x16c1b8a"
+    ],
+    "instructions": 20,
+    "path_lengths": [
+     9,
+     11,
+     11,
+     11,
+     13,
+     13,
+     13,
+     14,
+     16,
+     16,
+     16,
+     18,
+     18
+    ]
+   },
+   "queries": {
+    "field": {
+     "query": "b1ebc7452c7c5d7a345c9f6827473a3a16c4f3b1f3f4f88605cbfc2ba5d4a591",
+     "status": "unsat"
+    },
+    "unrestricted": {
+     "query": "dd285f0741bf9e0f67e902a54913cefe1d857fe701746e6cab6c61aeaf6b3c68",
+     "status": "unsat"
+    }
+   }
+  },
+  "M": {
+   "costs": [
+    [
+     "0x16c19b7",
+     12,
+     3,
+     1
+    ],
+    [
+     "0x16c19b7",
+     16,
+     4,
+     1
+    ],
+    [
+     "0x16c19b7",
+     18,
+     5,
+     1
+    ],
+    [
+     "0x16c1a48",
+     10,
+     2,
+     1
+    ],
+    [
+     "0x16c1a48",
+     14,
+     3,
+     1
+    ],
+    [
+     "0x16c1a48",
+     16,
+     4,
+     1
+    ],
+    [
+     "0x16c1abb",
+     12,
+     3,
+     1
+    ],
+    [
+     "0x16c1abb",
+     16,
+     4,
+     1
+    ],
+    [
+     "0x16c1abb",
+     18,
+     5,
+     1
+    ],
+    [
+     "0x16c1b8a",
+     13,
+     3,
+     1
+    ]
+   ],
+   "counts": {
+    "branches": 10,
+    "cuts": [
+     "0x16c19b7",
+     "0x16c1a48",
+     "0x16c1abb",
+     "0x16c1b8a"
+    ],
+    "instructions": 20,
+    "path_lengths": [
+     10,
+     12,
+     12,
+     13,
+     14,
+     16,
+     16,
+     16,
+     18,
+     18
+    ]
+   },
+   "queries": {
+    "all_direct": {
+     "query": "9d2f493c3a53ff122349f2cfab19ff1a3f6ff567091df861cc9ced7002cb72ca",
+     "status": "unsat"
+    },
+    "field": {
+     "query": "6e6930afe4a15493056b429f53fcb58b7d86184cc2d333fc5bc01b33f2356623",
+     "status": "unsat"
+    },
+    "unrestricted": {
+     "query": "6dcdd848b53f0c5f09c5c19804d527ae0b819d4da2a3c33c32d03ee55a858892",
+     "status": "sat"
+    }
+   }
+  },
+  "ML": {
+   "costs": [
+    [
+     "0x16c19b7",
+     12,
+     3,
+     1
+    ],
+    [
+     "0x16c19b7",
+     16,
+     4,
+     1
+    ],
+    [
+     "0x16c19b7",
+     18,
+     5,
+     1
+    ],
+    [
+     "0x16c1a48",
+     12,
+     3,
+     1
+    ],
+    [
+     "0x16c1a48",
+     16,
+     4,
+     1
+    ],
+    [
+     "0x16c1a48",
+     18,
+     5,
+     1
+    ],
+    [
+     "0x16c1abb",
+     10,
+     2,
+     1
+    ],
+    [
+     "0x16c1abb",
+     14,
+     3,
+     1
+    ],
+    [
+     "0x16c1abb",
+     16,
+     4,
+     1
+    ],
+    [
+     "0x16c1b8a",
+     13,
+     3,
+     1
+    ]
+   ],
+   "counts": {
+    "branches": 10,
+    "cuts": [
+     "0x16c19b7",
+     "0x16c1a48",
+     "0x16c1abb",
+     "0x16c1b8a"
+    ],
+    "instructions": 20,
+    "path_lengths": [
+     10,
+     12,
+     12,
+     13,
+     14,
+     16,
+     16,
+     16,
+     18,
+     18
+    ]
+   },
+   "queries": {
+    "all_direct": {
+     "query": "0042721ebc20a4ed3f375fec38dfd9dedd944b5d1d8e5ddb3070c2b06e954a41",
+     "status": "unsat"
+    },
+    "field": {
+     "query": "8de51515fc293cac18a518a6b1d160d09b518c0f3a871913c34ac48db3a99bc1",
+     "status": "unsat"
+    },
+    "unrestricted": {
+     "query": "95de6cae157dffdbca4cda452e21e6c18c2afa747bed5c60c8bb4be54ce861c0",
+     "status": "sat"
+    }
+   }
+  },
+  "O": {
+   "costs": [
+    [
+     "0x16c19b7",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c19b7",
+     13,
+     4,
+     1
+    ],
+    [
+     "0x16c19b7",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c19b7",
+     18,
+     6,
+     1
+    ],
+    [
+     "0x16c1a48",
+     9,
+     2,
+     1
+    ],
+    [
+     "0x16c1a48",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c1a48",
+     14,
+     4,
+     1
+    ],
+    [
+     "0x16c1a48",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c1abb",
+     11,
+     3,
+     1
+    ],
+    [
+     "0x16c1abb",
+     13,
+     4,
+     1
+    ],
+    [
+     "0x16c1abb",
+     16,
+     5,
+     1
+    ],
+    [
+     "0x16c1abb",
+     18,
+     6,
+     1
+    ],
+    [
+     "0x16c1b8a",
+     13,
+     4,
+     1
+    ]
+   ],
+   "counts": {
+    "branches": 13,
+    "cuts": [
+     "0x16c19b7",
+     "0x16c1a48",
+     "0x16c1abb",
+     "0x16c1b8a"
+    ],
+    "instructions": 20,
+    "path_lengths": [
+     9,
+     11,
+     11,
+     11,
+     13,
+     13,
+     13,
+     14,
+     16,
+     16,
+     16,
+     18,
+     18
+    ]
+   },
+   "queries": {
+    "field": {
+     "query": "d7ffe2e8d6d49b1c595c482af844326be976c4e14462adf2405dbbc2d118e201",
+     "status": "unsat"
+    },
+    "unrestricted": {
+     "query": "743395c20c176c72fed1e76d7cd7ce993ddb42366538e1db870b4c2d0e01c4b8",
+     "status": "unsat"
+    }
+   }
+  }
+ },
+ "controls": {
+  "I.mov.0": {
+   "changed": "0x16c1969",
+   "different": [
+    "rax",
+    "rdx",
+    "rip",
+    "eflags"
+   ],
+   "inputs": [
+    1,
+    0,
+    4294967295
+   ],
+   "query": {
+    "query": "79a2b890cc8ec9c0437a7c9da2a9cdee6fed1b3a6dad97fc90a396e6e03f642d",
+    "status": "sat"
+   }
+  },
+  "I.sete.0": {
+   "changed": "0x16c1971",
+   "different": [
+    "rax"
+   ],
+   "inputs": [
+    4,
+    0,
+    1
+   ],
+   "query": {
+    "query": "d9ba7bd0b6666c97e6aea5219e5664b5d0179f364e0dabf86a8ef08932e2d0de",
+    "status": "sat"
+   }
+  },
+  "L.cmp.0": {
+   "changed": "0x16c1999",
+   "different": [
+    "rip",
+    "eflags"
+   ],
+   "inputs": [
+    1023,
+    1,
+    7
+   ],
+   "query": {
+    "query": "55a344798268345ab092148aef02eee6bd969a3de09051d403ad839d4a9b47e5",
+    "status": "sat"
+   }
+  },
+  "L.cmp.1": {
+   "changed": "0x16c19a6",
+   "different": [
+    "rip",
+    "eflags"
+   ],
+   "inputs": [
+    2097151,
+    1,
+    7
+   ],
+   "query": {
+    "query": "6a67132d0eb0dfcb058cb9f0c29e25c47370d56302c72d8d5142030d60401c2c",
+    "status": "sat"
+   }
+  },
+  "L.jle.0": {
+   "changed": "0x16c199e",
+   "different": [
+    "rip",
+    "eflags"
+   ],
+   "inputs": [
+    1024,
+    1,
+    7
+   ],
+   "query": {
+    "query": "e9785a316aab560682e97d81a5c52b07439fd79de0c7b2c300adf1dfde2c85f2",
+    "status": "sat"
+   }
+  },
+  "M.jbe.0": {
+   "changed": "0x16c1975",
+   "different": [
+    "rdx",
+    "rip",
+    "eflags"
+   ],
+   "inputs": [
+    1,
+    1,
+    4294967295
+   ],
+   "query": {
+    "query": "6aa361f148d4c00a01c69a8456c15d23446ba7c5bbfba885962edd9afe14e011",
+    "status": "sat"
+   }
+  }
+ },
+ "execution": {
+  "cases": {
+   "bad_stack": 1,
+   "edge": 1720,
+   "page": 37,
+   "publish": 512,
+   "withdraw": 1
+  },
+  "direct": {
+   "I": "0x16c1abb",
+   "IL": "0x16c1abb",
+   "L": "0x16c1b8a",
+   "M": "0x16c1abb",
+   "ML": "0x16c1abb",
+   "O": "0x16c1b8a"
+  },
+  "exits": {
+   "0x16c1950": 1,
+   "0x16c1954": 16,
+   "0x16c1958": 20,
+   "0x16c195c": 1,
+   "0x16c19b7": 62,
+   "0x16c1a48": 234,
+   "0x16c1abb": 1725,
+   "0x16c1b8a": 212
+  },
+  "states": "94d5851e1693b6c8dd98fe0248d4ed6531313dbaa5676fa2deb56c37cd8c8226",
+  "total": 2271
+ },
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "scope": {
+  "I": "f09d4f6d5d15eda6d823b1e4840e0e003d5fc0ff017167780c0c7b69b87e5659",
+  "IL": "5d42a9d6371b108debafbdaa76bbbe4202d47321f6561798a2f343fc6b7a3f63",
+  "L": "19ea0749b47491bc303e172bdc8980a948fb270cbcbe10335c4085696ab09d70",
+  "M": "0ab6bc4f4185881504013f375bb7e9c3d609de13fc66fd8f7b490b6f170fac77",
+  "ML": "e122e3bef788e5f03ae8cfdf1f8808a0d9a4b3ea03808ca4a972db265f98aaef",
+  "O": "347115ee2a4fe2eef594d34d32bf1b933c48f392694f4de55d8a1143205a0548"
+ },
+ "topology": {
+  "destinations": {
+   "0x16c1ae1": 2,
+   "0x16c1fe9": 1,
+   "0x16c2034": 1,
+   "0x16c207f": 1,
+   "0x16c20c4": 1,
+   "0x16c2109": 1,
+   "0x16c2587": 57
+  },
+  "edges": {
+   "embedded": [],
+   "local_back_edges": [],
+   "other_embedded": [],
+   "other_sites": [
+    "scope"
+   ],
+   "rel32": 0,
+   "relocation_addends": 0
+  },
+  "frames": {
+   "frames": {
+    "0x16c1950": {
+     "calls": [
+      "0x16c257a"
+     ],
+     "direct": 261,
+     "end": "0x16c2738",
+     "instructions": 832,
+     "landing_pads": []
+    }
+   },
+   "guarded_entries": {
+    "scope": "0x16c1951"
+   },
+   "relocations": {
+    ".rela.dyn": 346966,
+    ".rela.plt": 673
+   },
+   "symbols": 765
+  },
+  "table": "0x390fed8",
+  "virtual": {
+   "0x16c1d29": "qword ptr [rax + 0x78]",
+   "0x16c20c1": "qword ptr [rax + 0x58]",
+   "0x16c2106": "qword ptr [rax + 0x20]",
+   "0x16c214b": "qword ptr [rax + 0x60]",
+   "0x16c2367": "qword ptr [rax + 0x48]",
+   "0x16c25cb": "qword ptr [rax + 0x40]",
+   "0x16c26e3": "qword ptr [rax + 0x10]",
+   "0x16c2735": "qword ptr [rax + 0x10]"
+  }
+ }
+}

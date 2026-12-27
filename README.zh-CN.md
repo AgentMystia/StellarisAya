@@ -2,7 +2,11 @@
 
 [English](README.md) · [v17 实测](docs/v17.zh-CN.md) · [开发方法](docs/methodology.zh-CN.md) · [v9 技术报告](docs/engineering.zh-CN.md) · [v9 逐轮数据](benchmarks/README.zh-CN.md)
 
-**最新研究候选为 v20，默认安装仍选 v9。** [v20](docs/v20.zh-CN.md) 将 [v19](docs/v19.zh-CN.md) 余下的 17 处宽读取改为四次展开的标量比较。36 处查找都按原版宽度和顺序逐项读取，并核对了读取间的外部写入。[v17 受控计时](docs/v17.zh-CN.md)和 [v18 云端观测](benchmarks/live.zh-CN.md)只对应当时的映像。任意 DLC 子集的整局等价及默认调度下的长期性能仍待验证。
+**当前研究使用本机全 DLC 环境，默认安装仍选 v9。** [开发记录](docs/optimization.zh-CN.md)区分了函数等价、同一外部输入的逐刻历史及实机计时。[K、E](docs/register-paths.zh-CN.md)只改变原址寄存器计算，[T](docs/word-steps.zh-CN.md)还保留每条指令的位置和长度。[H](docs/bridge-roots.zh-CN.md)与 [I](docs/page-roots.zh-CN.md)具有相同可执行代码，分别核验两种展开布局。使用 `aya.py research` 构建到新目录，不改安装。具体复核命令见各份记录。
+
+[v29cb 实测](docs/flag-carry-product.zh-CN.md)覆盖六个固定条件的全 DLC 年度。两对 2307 年受控计时中，相对原版少用 1.62% 的时间，相对 v9 多用 9.99%。可在本仓库根目录运行 `python3 -B -m benchmarks.six_histories` 和 `python3 -B -m benchmarks.carry_game` 复算[六档对照](evidence/v29cb-six.json)和[计时汇总](evidence/v29cb-screen.json)。本地采集工具 `.local-dev/`、`static-recompile/` 及原始存档不在本仓库内。
+
+[v23 的同批对照](docs/v23.zh-CN.md)保留了相对原版和 v9 的耗时变化及退化。[时钟记录](docs/clock-observations.zh-CN.md)给出两条原版年度历史的差异和相同响应重放结果。下面的 v20 命令仅用于历史版本复核。
 
 按[构建和验证](#构建和验证)准备环境，在含有 `aya.py` 的目录执行。第一条命令只用公开的测量数据。后两条命令读取你提供的原版 Linux 程序，不安装也不启动游戏。
 

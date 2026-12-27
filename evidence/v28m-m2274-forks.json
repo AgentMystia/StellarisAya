@@ -1,0 +1,2119 @@
+{
+ "archives": {
+  "2275.03.07": {
+   "against_first": {
+    "A2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "focus_cards",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "last_created_country",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "ambient_object",
+       "last_created_ambient_object",
+       "message#3",
+       "last_event_id",
+       "player_event",
+       "open_player_event_selection_history",
+       "flags",
+       "saved_event_target#51",
+       "saved_event_target#52",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "ship_design",
+       "pop_factions",
+       "megastructures",
+       "bypasses",
+       "buildings",
+       "districts",
+       "zone_slots",
+       "zones",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#25",
+       "used_species_names#26",
+       "used_species_names#35",
+       "used_species_portrait#25",
+       "used_species_portrait#26",
+       "used_species_portrait#35",
+       "random_count",
+       "market",
+       "galactic_community",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153180,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M1": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "ambient_object",
+       "message",
+       "message#2",
+       "message#3",
+       "message#4",
+       "message#5",
+       "last_notification_id",
+       "last_event_id",
+       "player_event",
+       "open_player_event_selection_history",
+       "flags",
+       "saved_event_target#51",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "ship_design",
+       "pop_factions",
+       "megastructures",
+       "bypasses",
+       "buildings",
+       "districts",
+       "zones",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#25",
+       "used_species_names#28",
+       "used_species_portrait#25",
+       "used_species_portrait#28",
+       "random_count",
+       "market",
+       "galactic_community",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153180,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "exhibits",
+       "focus_cards",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message",
+       "message#2",
+       "message#3",
+       "message#4",
+       "message#5",
+       "player_event",
+       "saved_event_target#52",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "ship_design",
+       "pop_factions",
+       "buildings",
+       "zone_slots",
+       "zones",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#24",
+       "used_species_names#25",
+       "used_species_names#32",
+       "used_species_names#34",
+       "used_species_portrait#24",
+       "used_species_portrait#25",
+       "used_species_portrait#32",
+       "used_species_portrait#34",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "council_positions",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 152567,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": false,
+      "right_only": [
+       "message#6"
+      ]
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R1": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "last_created_country",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message",
+       "message#2",
+       "message#3",
+       "message#4",
+       "message#5",
+       "last_notification_id",
+       "last_event_id",
+       "player_event",
+       "open_player_event_selection_history",
+       "flags",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "ship_design",
+       "pop_factions",
+       "megastructures",
+       "buildings",
+       "districts",
+       "zone_slots",
+       "zones",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#25",
+       "used_species_names#29",
+       "used_species_names#30",
+       "used_species_portrait#25",
+       "used_species_portrait#29",
+       "used_species_portrait#30",
+       "random_count",
+       "market",
+       "galactic_community",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153180,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "focus_cards",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message",
+       "message#2",
+       "message#3",
+       "message#4",
+       "message#5",
+       "last_notification_id",
+       "player_event",
+       "saved_event_target#52",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "ship_design",
+       "pop_factions",
+       "buildings",
+       "districts",
+       "zones",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#25",
+       "used_species_names#34",
+       "used_species_portrait#25",
+       "used_species_portrait#34",
+       "random_count",
+       "market",
+       "galactic_community",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153180,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A1",
+   "entries": {
+    "A1": {
+     "gamestate": "b1d484eed30bcacf6f87ed09c7f60ae478ca0d0dd4d46a67ebf12e026358fa63",
+     "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+    },
+    "A2": {
+     "gamestate": "86ec28f0e5e62cb3268c90daab04ec57a538e569210ac3f9f7e67b0d9bfa46d3",
+     "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+    },
+    "M1": {
+     "gamestate": "72b9f8a64d726405d5211efac7884db3811e0f19bc9367b92eff3dcd416e5e44",
+     "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+    },
+    "M2": {
+     "gamestate": "1e91eec7b25318be5db154f85d82ac1ea3369d4cb7a72d81484805ca6eb6af7d",
+     "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+    },
+    "R1": {
+     "gamestate": "bc3f270c3d00dc2393cd83bd94a319f53084d146617d5983e8142144f74cec83",
+     "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+    },
+    "R2": {
+     "gamestate": "dc013a7556ae2f7b3852b1e5e7d76d4e144e70769eab6f975b9cf227e87c216e",
+     "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+    }
+   },
+   "position": {
+    "A1": {
+     "count": 1069331763,
+     "seed": 2043737909,
+     "tick": 0
+    },
+    "A2": {
+     "count": 1069421126,
+     "seed": 2043737909,
+     "tick": 0
+    },
+    "M1": {
+     "count": 1069320841,
+     "seed": 2043737909,
+     "tick": 0
+    },
+    "M2": {
+     "count": 1069408371,
+     "seed": 2043737909,
+     "tick": 0
+    },
+    "R1": {
+     "count": 1069317847,
+     "seed": 2043737909,
+     "tick": 0
+    },
+    "R2": {
+     "count": 1069384641,
+     "seed": 2043737909,
+     "tick": 0
+    }
+   }
+  },
+  "autosave_2274.07.01": {
+   "against_first": {
+    "A2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "last_created_country",
+       "leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_design",
+       "army",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "ambient_object",
+       "last_created_ambient_object",
+       "message#2",
+       "message#3",
+       "message#4",
+       "message#5",
+       "last_diplo_action_id",
+       "last_notification_id",
+       "last_event_id",
+       "open_player_event_selection_history",
+       "flags",
+       "saved_event_target#112",
+       "ship_design",
+       "pop_factions",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#26",
+       "used_species_portrait#26",
+       "random_count",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153158,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [
+       "message#6"
+      ],
+      "order_equal": false,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M1": {
+     "gamestate": {
+      "changed": [
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_design",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "ambient_object",
+       "last_created_ambient_object",
+       "message#2",
+       "message#3",
+       "message#4",
+       "message#5",
+       "last_diplo_action_id",
+       "last_notification_id",
+       "last_event_id",
+       "open_player_event_selection_history",
+       "flags",
+       "saved_event_target#112",
+       "ship_design",
+       "pop_factions",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "random_count",
+       "galactic_community",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 300190,
+      "first_keys": [
+       "last_created_species_ref",
+       "last_created_species_ref"
+      ],
+      "first_labels": [
+       "last_created_species_ref",
+       "last_created_species_ref"
+      ],
+      "left_only": [
+       "message#6"
+      ],
+      "order_equal": false,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "exhibits",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "last_created_country",
+       "leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message#2",
+       "message#3",
+       "message#4",
+       "message#5",
+       "last_diplo_action_id",
+       "last_notification_id",
+       "ship_design",
+       "pop_factions",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#34",
+       "used_species_portrait#34",
+       "random_count",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 152545,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [
+       "message#6"
+      ],
+      "order_equal": false,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R1": {
+     "gamestate": {
+      "changed": [
+       "spy_networks",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_design",
+       "army",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message#2",
+       "message#3",
+       "message#4",
+       "message#5",
+       "last_diplo_action_id",
+       "last_notification_id",
+       "saved_event_target#112",
+       "ship_design",
+       "pop_factions",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "random_count",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 186575,
+      "first_keys": [
+       "power",
+       "power"
+      ],
+      "first_labels": [
+       "spy_networks",
+       "spy_networks"
+      ],
+      "left_only": [
+       "message#6"
+      ],
+      "order_equal": false,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message#2",
+       "message#3",
+       "message#4",
+       "message#5",
+       "last_diplo_action_id",
+       "last_notification_id",
+       "saved_event_target#51",
+       "saved_event_target#52",
+       "saved_event_target#53",
+       "saved_event_target#54",
+       "saved_event_target#55",
+       "saved_event_target#56",
+       "saved_event_target#57",
+       "saved_event_target#58",
+       "saved_event_target#59",
+       "saved_event_target#60",
+       "saved_event_target#61",
+       "saved_event_target#62",
+       "saved_event_target#63",
+       "saved_event_target#64",
+       "saved_event_target#65",
+       "saved_event_target#66",
+       "saved_event_target#67",
+       "saved_event_target#68",
+       "saved_event_target#69",
+       "saved_event_target#70",
+       "saved_event_target#71",
+       "saved_event_target#72",
+       "saved_event_target#73",
+       "saved_event_target#74",
+       "saved_event_target#75",
+       "saved_event_target#76",
+       "saved_event_target#77",
+       "saved_event_target#78",
+       "saved_event_target#79",
+       "saved_event_target#80",
+       "saved_event_target#81",
+       "saved_event_target#82",
+       "saved_event_target#83",
+       "saved_event_target#84",
+       "saved_event_target#85",
+       "saved_event_target#86",
+       "saved_event_target#87",
+       "saved_event_target#88",
+       "saved_event_target#89",
+       "saved_event_target#90",
+       "saved_event_target#91",
+       "saved_event_target#92",
+       "saved_event_target#93",
+       "saved_event_target#94",
+       "saved_event_target#95",
+       "saved_event_target#96",
+       "saved_event_target#97",
+       "saved_event_target#98",
+       "saved_event_target#99",
+       "saved_event_target#100",
+       "saved_event_target#101",
+       "saved_event_target#102",
+       "saved_event_target#103",
+       "saved_event_target#104",
+       "saved_event_target#105",
+       "saved_event_target#106",
+       "saved_event_target#107",
+       "saved_event_target#108",
+       "saved_event_target#109",
+       "saved_event_target#110",
+       "saved_event_target#111",
+       "saved_event_target#112",
+       "saved_event_target#113",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "saved_event_target#116",
+       "saved_event_target#117",
+       "saved_event_target#118",
+       "saved_event_target#119",
+       "saved_event_target#120",
+       "saved_event_target#121",
+       "saved_event_target#122",
+       "saved_event_target#123",
+       "saved_event_target#124",
+       "saved_event_target#125",
+       "saved_event_target#126",
+       "saved_event_target#127",
+       "ship_design",
+       "pop_factions",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#34",
+       "used_species_portrait#34",
+       "random_count",
+       "galactic_community",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153158,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [
+       "message#6"
+      ],
+      "order_equal": false,
+      "right_only": [
+       "saved_event_target#128",
+       "saved_event_target#129"
+      ]
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A1",
+   "entries": {
+    "A1": {
+     "gamestate": "8219785a0c6c35f2eaa0fb46eba6296b508b2f2d6e40443bec4bfe4047e4e4ff",
+     "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+    },
+    "A2": {
+     "gamestate": "05f5ef69af603afbbcac7af913ed8f5f7310aa0766977e0e088c5883783ce78f",
+     "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+    },
+    "M1": {
+     "gamestate": "51f673f694df369c9ed416205ce94db04d389396a48b412c39c7999d15fd0c40",
+     "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+    },
+    "M2": {
+     "gamestate": "d512e2ff855639d889fcd02dd174a31a9853f3f23327d6dcb4cc9b9bd1d88133",
+     "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+    },
+    "R1": {
+     "gamestate": "f94c03bafcc99f729bc07eea8e325db857f381040b6faa5effbc6b5c605cb5b4",
+     "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+    },
+    "R2": {
+     "gamestate": "d08217a9cd15838ef48e518e1d522b15221978475b5cbf611535536ebfeefc59",
+     "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+    }
+   },
+   "position": {
+    "A1": {
+     "count": 1056148525,
+     "seed": 2043737909,
+     "tick": 4
+    },
+    "A2": {
+     "count": 1056148009,
+     "seed": 2043737909,
+     "tick": 4
+    },
+    "M1": {
+     "count": 1056150063,
+     "seed": 2043737909,
+     "tick": 4
+    },
+    "M2": {
+     "count": 1056147719,
+     "seed": 2043737909,
+     "tick": 4
+    },
+    "R1": {
+     "count": 1056149913,
+     "seed": 2043737909,
+     "tick": 4
+    },
+    "R2": {
+     "count": 1056147947,
+     "seed": 2043737909,
+     "tick": 4
+    }
+   }
+  },
+  "autosave_2275.01.01": {
+   "against_first": {
+    "A2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "last_created_country",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "ambient_object",
+       "last_created_ambient_object",
+       "message",
+       "message#2",
+       "message#3",
+       "message#4",
+       "last_event_id",
+       "player_event",
+       "open_player_event_selection_history",
+       "flags",
+       "saved_event_target#51",
+       "saved_event_target#52",
+       "saved_event_target#53",
+       "saved_event_target#54",
+       "saved_event_target#55",
+       "saved_event_target#56",
+       "saved_event_target#57",
+       "saved_event_target#58",
+       "saved_event_target#59",
+       "saved_event_target#60",
+       "saved_event_target#61",
+       "saved_event_target#62",
+       "saved_event_target#63",
+       "saved_event_target#64",
+       "saved_event_target#65",
+       "saved_event_target#66",
+       "saved_event_target#67",
+       "saved_event_target#68",
+       "saved_event_target#69",
+       "saved_event_target#70",
+       "saved_event_target#71",
+       "saved_event_target#72",
+       "saved_event_target#73",
+       "saved_event_target#74",
+       "saved_event_target#75",
+       "saved_event_target#76",
+       "saved_event_target#77",
+       "saved_event_target#78",
+       "saved_event_target#79",
+       "saved_event_target#80",
+       "saved_event_target#81",
+       "saved_event_target#82",
+       "saved_event_target#83",
+       "saved_event_target#84",
+       "saved_event_target#85",
+       "saved_event_target#86",
+       "saved_event_target#87",
+       "saved_event_target#88",
+       "saved_event_target#89",
+       "saved_event_target#90",
+       "saved_event_target#91",
+       "saved_event_target#92",
+       "saved_event_target#93",
+       "saved_event_target#94",
+       "saved_event_target#95",
+       "saved_event_target#96",
+       "saved_event_target#97",
+       "saved_event_target#98",
+       "saved_event_target#99",
+       "saved_event_target#100",
+       "saved_event_target#101",
+       "saved_event_target#102",
+       "saved_event_target#103",
+       "saved_event_target#104",
+       "saved_event_target#105",
+       "saved_event_target#106",
+       "saved_event_target#107",
+       "saved_event_target#108",
+       "saved_event_target#109",
+       "saved_event_target#110",
+       "saved_event_target#111",
+       "saved_event_target#112",
+       "saved_event_target#113",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "saved_event_target#116",
+       "saved_event_target#117",
+       "saved_event_target#118",
+       "saved_event_target#119",
+       "saved_event_target#120",
+       "saved_event_target#121",
+       "saved_event_target#122",
+       "saved_event_target#123",
+       "saved_event_target#124",
+       "saved_event_target#125",
+       "saved_event_target#126",
+       "saved_event_target#127",
+       "ship_design",
+       "pop_factions",
+       "megastructures",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#25",
+       "used_species_names#26",
+       "used_species_portrait#25",
+       "used_species_portrait#26",
+       "random_count",
+       "market",
+       "galactic_community",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153180,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [
+       "saved_event_target#128",
+       "saved_event_target#129"
+      ],
+      "order_equal": false,
+      "right_only": [
+       "message#5",
+       "player_event#2"
+      ]
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M1": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "ambient_object",
+       "last_created_ambient_object",
+       "message",
+       "message#2",
+       "message#3",
+       "message#4",
+       "last_notification_id",
+       "last_event_id",
+       "player_event",
+       "open_player_event_selection_history",
+       "flags",
+       "saved_event_target#51",
+       "saved_event_target#52",
+       "saved_event_target#53",
+       "saved_event_target#54",
+       "saved_event_target#55",
+       "saved_event_target#56",
+       "saved_event_target#57",
+       "saved_event_target#58",
+       "saved_event_target#59",
+       "saved_event_target#60",
+       "saved_event_target#61",
+       "saved_event_target#62",
+       "saved_event_target#63",
+       "saved_event_target#64",
+       "saved_event_target#65",
+       "saved_event_target#66",
+       "saved_event_target#67",
+       "saved_event_target#68",
+       "saved_event_target#69",
+       "saved_event_target#70",
+       "saved_event_target#71",
+       "saved_event_target#72",
+       "saved_event_target#73",
+       "saved_event_target#74",
+       "saved_event_target#75",
+       "saved_event_target#76",
+       "saved_event_target#77",
+       "saved_event_target#78",
+       "saved_event_target#79",
+       "saved_event_target#80",
+       "saved_event_target#81",
+       "saved_event_target#82",
+       "saved_event_target#83",
+       "saved_event_target#84",
+       "saved_event_target#85",
+       "saved_event_target#86",
+       "saved_event_target#87",
+       "saved_event_target#88",
+       "saved_event_target#89",
+       "saved_event_target#90",
+       "saved_event_target#91",
+       "saved_event_target#92",
+       "saved_event_target#93",
+       "saved_event_target#94",
+       "saved_event_target#95",
+       "saved_event_target#96",
+       "saved_event_target#97",
+       "saved_event_target#98",
+       "saved_event_target#99",
+       "saved_event_target#100",
+       "saved_event_target#101",
+       "saved_event_target#102",
+       "saved_event_target#103",
+       "saved_event_target#104",
+       "saved_event_target#105",
+       "saved_event_target#106",
+       "saved_event_target#107",
+       "saved_event_target#108",
+       "saved_event_target#109",
+       "saved_event_target#110",
+       "saved_event_target#111",
+       "saved_event_target#112",
+       "saved_event_target#113",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "saved_event_target#116",
+       "saved_event_target#117",
+       "saved_event_target#118",
+       "saved_event_target#119",
+       "saved_event_target#120",
+       "saved_event_target#121",
+       "saved_event_target#122",
+       "saved_event_target#123",
+       "saved_event_target#124",
+       "saved_event_target#125",
+       "saved_event_target#126",
+       "saved_event_target#127",
+       "ship_design",
+       "pop_factions",
+       "districts",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#25",
+       "used_species_portrait#25",
+       "random_count",
+       "galactic_community",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153180,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [
+       "saved_event_target#128",
+       "saved_event_target#129"
+      ],
+      "order_equal": false,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "exhibits",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message",
+       "message#2",
+       "message#3",
+       "message#4",
+       "player_event",
+       "saved_event_target#52",
+       "saved_event_target#114",
+       "ship_design",
+       "pop_factions",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#24",
+       "used_species_names#25",
+       "used_species_names#32",
+       "used_species_names#34",
+       "used_species_portrait#24",
+       "used_species_portrait#25",
+       "used_species_portrait#32",
+       "used_species_portrait#34",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "council_positions",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 152567,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": false,
+      "right_only": [
+       "message#5"
+      ]
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R1": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "last_created_country",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message",
+       "message#2",
+       "message#3",
+       "message#4",
+       "last_diplo_action_id",
+       "last_notification_id",
+       "last_event_id",
+       "player_event",
+       "open_player_event_selection_history",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "ship_design",
+       "pop_factions",
+       "buildings",
+       "districts",
+       "zones",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#25",
+       "used_species_names#29",
+       "used_species_names#30",
+       "used_species_portrait#25",
+       "used_species_portrait#29",
+       "used_species_portrait#30",
+       "random_count",
+       "market",
+       "galactic_community",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153180,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R2": {
+     "gamestate": {
+      "changed": [
+       "species_db",
+       "spy_networks",
+       "last_created_species_ref",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "astral_rifts",
+       "ideologies",
+       "country",
+       "construction",
+       "federation",
+       "leaders",
+       "saved_leaders",
+       "ships",
+       "fleet",
+       "fleet_template",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "war",
+       "debris",
+       "missile",
+       "strike_craft",
+       "message",
+       "message#2",
+       "message#3",
+       "message#4",
+       "last_notification_id",
+       "player_event",
+       "saved_event_target#52",
+       "saved_event_target#114",
+       "saved_event_target#115",
+       "ship_design",
+       "pop_factions",
+       "districts",
+       "resolution",
+       "archaeological_sites",
+       "espionage_operations",
+       "agreements",
+       "used_species_names#25",
+       "used_species_names#34",
+       "used_species_portrait#25",
+       "used_species_portrait#34",
+       "random_count",
+       "market",
+       "galactic_community",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 153180,
+      "first_keys": [
+       "name_list",
+       "name_list"
+      ],
+      "first_labels": [
+       "species_db",
+       "species_db"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A1",
+   "entries": {
+    "A1": {
+     "gamestate": "808e86a24c6eff1ad3917ceba0e1f15030bc6d040a475a31807e0a8e0764407a",
+     "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+    },
+    "A2": {
+     "gamestate": "89ee830ab5192aff41a239f09cbca566815d630d7da59ca29dd109ce45a85820",
+     "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+    },
+    "M1": {
+     "gamestate": "3cb4b1d812e9410de9981b2cc45f318a030f26bf6a0527b440424a9c150cdccd",
+     "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+    },
+    "M2": {
+     "gamestate": "191b11d7319045c00adc3b93b68e487b952896c1125346f1ec6f1b274a40495f",
+     "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+    },
+    "R1": {
+     "gamestate": "e81c6236c3db5f88c9cdb96b4fc6fb7c6f84e4812d2414f1cbad43574dd758b6",
+     "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+    },
+    "R2": {
+     "gamestate": "a9d8c9fb63cc17afc0df17d6b5e892873ecfaad1f331aa5f2b4739501572b7bd",
+     "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+    }
+   },
+   "position": {
+    "A1": {
+     "count": 1065794335,
+     "seed": 2043737909,
+     "tick": 2
+    },
+    "A2": {
+     "count": 1065799115,
+     "seed": 2043737909,
+     "tick": 2
+    },
+    "M1": {
+     "count": 1065802439,
+     "seed": 2043737909,
+     "tick": 2
+    },
+    "M2": {
+     "count": 1065892901,
+     "seed": 2043737909,
+     "tick": 2
+    },
+    "R1": {
+     "count": 1065801650,
+     "seed": 2043737909,
+     "tick": 2
+    },
+    "R2": {
+     "count": 1065796408,
+     "seed": 2043737909,
+     "tick": 2
+    }
+   }
+  }
+ },
+ "checkpoint": {
+  "A1": {
+   "controllers": 60,
+   "count": 1069331763,
+   "different": 0,
+   "fields": {}
+  },
+  "A2": {
+   "controllers": 60,
+   "count": 1069421126,
+   "different": 12,
+   "fields": {
+    "count": 12,
+    "sync_count": 1
+   }
+  },
+  "M1": {
+   "controllers": 60,
+   "count": 1069320841,
+   "different": 9,
+   "fields": {
+    "count": 9
+   }
+  },
+  "M2": {
+   "controllers": 60,
+   "count": 1069408371,
+   "different": 13,
+   "fields": {
+    "count": 13,
+    "sync_count": 1
+   }
+  },
+  "R1": {
+   "controllers": 60,
+   "count": 1069317847,
+   "different": 13,
+   "fields": {
+    "count": 13
+   }
+  },
+  "R2": {
+   "controllers": 60,
+   "count": 1069384641,
+   "different": 10,
+   "fields": {
+    "count": 10,
+    "sync_count": 1
+   }
+  }
+ },
+ "code": "m2274",
+ "day_step": {
+  "branches_checked": 49,
+  "conditional_calls": [
+   "0x118fd20",
+   "0x118fd80",
+   "0x801f30",
+   "0x977c60",
+   "0xb86870",
+   "0xb86980",
+   "0xdaeb80"
+  ],
+  "date": "0xb998cf",
+  "remainder": "0xb99795",
+  "reset": "0xb998b3",
+  "tick": "0xb996f0"
+ },
+ "effects": {
+  "A1": {
+   "change": false,
+   "first_dates": [
+    null,
+    null
+   ],
+   "shared": 2,
+   "total": 2
+  },
+  "A2": {
+   "change": true,
+   "first_dates": [
+    "2275.1.1",
+    "2275.1.1"
+   ],
+   "shared": 0,
+   "total": 2
+  },
+  "M1": {
+   "change": true,
+   "first_dates": [
+    "2275.1.1",
+    null
+   ],
+   "shared": 1,
+   "total": 1
+  },
+  "M2": {
+   "change": true,
+   "first_dates": [
+    "2275.1.1",
+    null
+   ],
+   "shared": 0,
+   "total": 0
+  },
+  "R1": {
+   "change": true,
+   "first_dates": [
+    "2275.1.1",
+    "2275.1.1"
+   ],
+   "shared": 0,
+   "total": 1
+  },
+  "R2": {
+   "change": true,
+   "first_dates": [
+    "2275.1.1",
+    null
+   ],
+   "shared": 0,
+   "total": 0
+  }
+ },
+ "groups": {
+  "0d4479d69c8f0b506ab2a313099c40ca5a73e49e9b154b2684a808c2b5ed20d2": [
+   "A2"
+  ],
+  "265f5ae4a10bf4a5c42bb1318d9c08ec626a7993666262ddd3cfef8970cb617e": [
+   "M2"
+  ],
+  "85231c16a999171423d1ce9d54b9eeb28312bc21fff7b9264fd6f9e7ebce16a8": [
+   "R2"
+  ],
+  "880374c2821b6a050a28aea5d86f330de67d3fc2ac51010926c19a20e6511ef8": [
+   "M1"
+  ],
+  "b38dca0fc21e6be3c902d145d733b3765a947d21f2bd7061bfcbaea0f66610ee": [
+   "A1"
+  ],
+  "fbf3534883f29bc533b141b113ad63a4bb5d9a1b073379615e3388e2ea81f51e": [
+   "R1"
+  ]
+ },
+ "order": [
+  "A1",
+  "R1",
+  "M1",
+  "M2",
+  "R2",
+  "A2"
+ ],
+ "profiles": {
+  "A1": {
+   "days": 360,
+   "retreats": 0,
+   "rows": 2289,
+   "sha256": "57c3c0aac55e0251c4eb0bb0a75f89ff6b2dcdd108a4a089f72621f690db546c",
+   "tick_retreats": 0
+  },
+  "A2": {
+   "days": 360,
+   "retreats": 0,
+   "rows": 2280,
+   "sha256": "d8240a18f4805c84cab6aee5777fcbf213a1366356e9526ea01c7c6d339b3e20",
+   "tick_retreats": 0
+  },
+  "M1": {
+   "days": 359,
+   "retreats": 0,
+   "rows": 2303,
+   "sha256": "8be20613a3ae3736282234425cc33bc01e863b6f63d718ca7061da1eaa7e8c3f",
+   "tick_retreats": 0
+  },
+  "M2": {
+   "days": 360,
+   "retreats": 0,
+   "rows": 2301,
+   "sha256": "580687bb4812d9085bfe1312768e6cbe8b62594af2cca642486e8dacbf35ba71",
+   "tick_retreats": 0
+  },
+  "R1": {
+   "days": 360,
+   "retreats": 0,
+   "rows": 2256,
+   "sha256": "f8c8eae73f2d430b24136e90b1c6931ce576986a96846c6a1d3f4446af48016b",
+   "tick_retreats": 0
+  },
+  "R2": {
+   "days": 359,
+   "retreats": 0,
+   "rows": 2271,
+   "sha256": "7c5582fa2e35c7f393227d18bd44e4ec7ba1c8c2e1f9c67f25b77bf21822d044",
+   "tick_retreats": 0
+  }
+ },
+ "sampler": {
+  "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+  "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+ },
+ "screen": "86ee42f8d5b452482b4306adee1806f0508341bcf09b0ecbeda0589224d1fc02",
+ "separation": {
+  "by_pair": {
+   "A1/A2": {
+    "day": 819027,
+    "gap": 3085
+   },
+   "A1/M1": null,
+   "A1/M2": {
+    "day": 818922,
+    "gap": 2230
+   },
+   "A1/R1": null,
+   "A1/R2": {
+    "day": 819062,
+    "gap": 4066
+   },
+   "M1/A2": {
+    "day": 819028,
+    "gap": 2550
+   },
+   "M1/M2": {
+    "day": 818922,
+    "gap": 3095
+   },
+   "M1/R2": {
+    "day": 819061,
+    "gap": 7312
+   },
+   "M2/A2": {
+    "day": 818922,
+    "gap": 4934
+   },
+   "M2/R2": {
+    "day": 818922,
+    "gap": 4762
+   },
+   "R1/A2": {
+    "day": 819028,
+    "gap": 3823
+   },
+   "R1/M1": null,
+   "R1/M2": {
+    "day": 818922,
+    "gap": 3964
+   },
+   "R1/R2": {
+    "day": 819060,
+    "gap": 1084
+   },
+   "R2/A2": {
+    "day": 819026,
+    "gap": 2365
+   }
+  },
+  "first": {
+   "bounds": {
+    "A1": {
+     "after": 1061593913,
+     "before": 1061561181,
+     "day_witnesses": [
+      818921,
+      818922
+     ],
+     "reads": [
+      1410,
+      1411,
+      1412,
+      1413
+     ]
+    },
+    "A2": {
+     "after": 1061591209,
+     "before": 1061558444,
+     "day_witnesses": [
+      818921,
+      818922
+     ],
+     "reads": [
+      1390,
+      1391,
+      1392,
+      1393
+     ]
+    },
+    "M1": {
+     "after": 1061593048,
+     "before": 1061560291,
+     "day_witnesses": [
+      818921,
+      818922
+     ],
+     "reads": [
+      1404,
+      1405,
+      1406,
+      1407
+     ]
+    },
+    "M2": {
+     "after": 1061626315,
+     "before": 1061596143,
+     "day_witnesses": [
+      818921,
+      818922
+     ],
+     "reads": [
+      1404,
+      1405,
+      1406,
+      1407
+     ]
+    },
+    "R1": {
+     "after": 1061592179,
+     "before": 1061559421,
+     "day_witnesses": [
+      818921,
+      818922
+     ],
+     "reads": [
+      1390,
+      1391,
+      1392,
+      1393
+     ]
+    },
+    "R2": {
+     "after": 1061591381,
+     "before": 1061558696,
+     "day_witnesses": [
+      818921,
+      818922
+     ],
+     "reads": [
+      1398,
+      1399,
+      1400,
+      1401
+     ]
+    }
+   },
+   "connected": [
+    {
+     "lower": 1061558444,
+     "tags": [
+      "A2",
+      "R2",
+      "R1",
+      "M1",
+      "A1"
+     ],
+     "upper": 1061593913
+    },
+    {
+     "lower": 1061596143,
+     "tags": [
+      "M2"
+     ],
+     "upper": 1061626315
+    }
+   ],
+   "day": 818922,
+   "gap": 4934
+  },
+  "insufficient": [],
+  "largest": {
+   "bounds": {
+    "A1": {
+     "after": 1062995103,
+     "before": 1062962257,
+     "day_witnesses": [
+      818947,
+      818948
+     ],
+     "reads": [
+      1562,
+      1563,
+      1564,
+      1565
+     ]
+    },
+    "A2": {
+     "after": 1062991972,
+     "before": 1062959093,
+     "day_witnesses": [
+      818947,
+      818948
+     ],
+     "reads": [
+      1548,
+      1549,
+      1550,
+      1551
+     ]
+    },
+    "M1": {
+     "after": 1063007528,
+     "before": 1062974688,
+     "day_witnesses": [
+      818947,
+      818948
+     ],
+     "reads": [
+      1566,
+      1567,
+      1568,
+      1569
+     ]
+    },
+    "M2": {
+     "after": 1063106199,
+     "before": 1063078108,
+     "day_witnesses": [
+      818947,
+      818948
+     ],
+     "reads": [
+      1564,
+      1565,
+      1566,
+      1567
+     ]
+    },
+    "R1": {
+     "after": 1062988579,
+     "before": 1062960863,
+     "day_witnesses": [
+      818947,
+      818948
+     ],
+     "reads": [
+      1550,
+      1551,
+      1552,
+      1553
+     ]
+    },
+    "R2": {
+     "after": 1062995681,
+     "before": 1062962596,
+     "day_witnesses": [
+      818947,
+      818948
+     ],
+     "reads": [
+      1553,
+      1554,
+      1555,
+      1556
+     ]
+    }
+   },
+   "connected": [
+    {
+     "lower": 1062959093,
+     "tags": [
+      "A2",
+      "R1",
+      "A1",
+      "R2",
+      "M1"
+     ],
+     "upper": 1063007528
+    },
+    {
+     "lower": 1063078108,
+     "tags": [
+      "M2"
+     ],
+     "upper": 1063106199
+    }
+   ],
+   "day": 818948,
+   "gap": 89529
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "motion": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+ "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "variants": {
+  "B": {
+   "helper": "ed3ca63044959e9e4cf75ab75ab3fd8333fc4caf86b87217d6b01797fb0447d0",
+   "image": "f24e45c4df32382c412c15e29817b635890bb20a200e253c26d8e9ccba0ec586",
+   "instructions": 72,
+   "mapping": "604ebe791e05378263eca5b9f06347f29b40c12d88fe6c47862286991866eb3c",
+   "negatives": {
+    "K": 16,
+    "T": 16
+   },
+   "paired": {
+    "counts": {
+     "all_events": 27892,
+     "callbacks": 608,
+     "fault_key": 38,
+     "fault_row": 38,
+     "faults": 76,
+     "full": 76,
+     "full_both": 38,
+     "full_key": 76,
+     "interior": 38,
+     "new_buffer": 38,
+     "overlap": 38,
+     "popped_slot": 38,
+     "private_slot": 38,
+     "publish": 38,
+     "red_zone": 38,
+     "tail": 38,
+     "writes": 2964
+    },
+    "trace": "9b34366d2847fefed315626be36af4c4ee2c138a0792e6b3548e9dac98f39f97"
+   },
+   "parent": {
+    "totals": {
+     "change_flag": 4,
+     "insertions": 9936,
+     "instructions_M": 731290,
+     "instructions_O": 741226,
+     "key_buffer": 4,
+     "memory": 428592,
+     "moved_row": 4,
+     "public": 164304,
+     "record_buffer": 4,
+     "row_count": 4,
+     "source": 4,
+     "stable": 204
+    },
+    "trace": "178ca22e8f79281f84c3b7a273785bc9b0a79a9fda7ddccdede6577fed07970a"
+   }
+  },
+  "K": {
+   "helper": "e80bd5282254cb64a536d2bc65ebd2353720f6417e8bc3016e6596bf0ca1deb7",
+   "image": "5f01eff3aef2fb6c69a7ac97867bf363983d923947fbd5b77f6074a27f956908",
+   "instructions": 31,
+   "mapping": "9cb3e69ecaad670597f69ee819a141204af3fbadc071f978d9ea162138526654",
+   "negatives": {
+    "K": 16
+   },
+   "paired": {
+    "counts": {
+     "all_events": 27892,
+     "callbacks": 608,
+     "fault_key": 38,
+     "fault_row": 38,
+     "faults": 76,
+     "full": 76,
+     "full_both": 38,
+     "full_key": 76,
+     "interior": 38,
+     "new_buffer": 38,
+     "overlap": 38,
+     "popped_slot": 38,
+     "private_slot": 38,
+     "publish": 38,
+     "red_zone": 38,
+     "tail": 38,
+     "writes": 2964
+    },
+    "trace": "9b34366d2847fefed315626be36af4c4ee2c138a0792e6b3548e9dac98f39f97"
+   },
+   "parent": {
+    "totals": {
+     "change_flag": 4,
+     "insertions": 9936,
+     "instructions_M": 731290,
+     "instructions_O": 741226,
+     "key_buffer": 4,
+     "memory": 428592,
+     "moved_row": 4,
+     "public": 164304,
+     "record_buffer": 4,
+     "row_count": 4,
+     "source": 4,
+     "stable": 204
+    },
+    "trace": "178ca22e8f79281f84c3b7a273785bc9b0a79a9fda7ddccdede6577fed07970a"
+   }
+  },
+  "T": {
+   "helper": "89ea3c61b7affff3edb3d13d8318b51cae4a081a97469468ebae9dc3fdbd7a0e",
+   "image": "5fc6ea16f552f48d244dcca9ee5c73f47f84823237d2f486bbf1897045f21ffb",
+   "instructions": 41,
+   "mapping": "143c1787622eaa3d99426936447d791b6e84131d1b6c0a290669e5a3ba9a5ea7",
+   "negatives": {
+    "T": 16
+   },
+   "paired": {
+    "counts": {
+     "all_events": 27892,
+     "callbacks": 608,
+     "fault_key": 38,
+     "fault_row": 38,
+     "faults": 76,
+     "full": 76,
+     "full_both": 38,
+     "full_key": 76,
+     "interior": 38,
+     "new_buffer": 38,
+     "overlap": 38,
+     "popped_slot": 38,
+     "private_slot": 38,
+     "publish": 38,
+     "red_zone": 38,
+     "tail": 38,
+     "writes": 2964
+    },
+    "trace": "9b34366d2847fefed315626be36af4c4ee2c138a0792e6b3548e9dac98f39f97"
+   },
+   "parent": {
+    "totals": {
+     "change_flag": 4,
+     "insertions": 9936,
+     "instructions_M": 731290,
+     "instructions_O": 741226,
+     "key_buffer": 4,
+     "memory": 428592,
+     "moved_row": 4,
+     "public": 164304,
+     "record_buffer": 4,
+     "row_count": 4,
+     "source": 4,
+     "stable": 204
+    },
+    "trace": "178ca22e8f79281f84c3b7a273785bc9b0a79a9fda7ddccdede6577fed07970a"
+   }
+  }
+ }
+}

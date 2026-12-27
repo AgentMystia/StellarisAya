@@ -1,0 +1,173 @@
+{
+ "controllers": [
+  1386023,
+  1386023
+ ],
+ "image": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+ "paired": 6,
+ "supplemental": {
+  "2307.03.17": {
+   "archival_match": false,
+   "asynchronous": 5357,
+   "digest": "a40854226785713c30ca5e9020ac1018caab465b33e0450a7bab7473e1030e17",
+   "peak_drop": 0,
+   "prediction": {
+    "A": true,
+    "J": true
+   },
+   "reference": "eq30y2307A1"
+  },
+  "2311.01.01": {
+   "archival_match": false,
+   "asynchronous": 8577,
+   "digest": "ca4214941f5335490c5f463fde5010f6e773308a6bae13cca7b9ab789923f44b",
+   "peak_drop": 0,
+   "prediction": {
+    "A": false,
+    "J": false
+   },
+   "reference": "eq11y2311A1"
+  }
+ },
+ "ticks": 21576,
+ "years": {
+  "2200.01.01": {
+   "controllers": [
+    221504,
+    221504
+   ],
+   "differences": [],
+   "digest": "ea85e7531925215db80318700bd502c8de60c8619fb2a8fc138accbe152a3b60",
+   "end_counts": [
+    8534975,
+    8534975
+   ],
+   "first": null,
+   "same": true,
+   "tags": [
+    "eq03s2200A",
+    "eq30s2200J"
+   ],
+   "ticks": 3600,
+   "unattached": [
+    216,
+    216
+   ]
+  },
+  "2274.03.07": {
+   "controllers": [
+    218864,
+    218864
+   ],
+   "differences": [],
+   "digest": "c3bf8e476d09e41f95ed18ebbb245d5e9cbd3783b09d8a72fce94fe9b7896aef",
+   "end_counts": [
+    1069321608,
+    1069321608
+   ],
+   "first": null,
+   "same": true,
+   "tags": [
+    "eq03s2274A",
+    "eq30s2274J"
+   ],
+   "ticks": 3594,
+   "unattached": [
+    0,
+    0
+   ]
+  },
+  "2307.03.17": {
+   "controllers": [
+    203191,
+    203191
+   ],
+   "differences": [],
+   "digest": "348a42ff917b77f133ae52a8a047fc89a9bd99f56c591d72847edc237e410299",
+   "end_counts": [
+    155193703,
+    155193703
+   ],
+   "first": null,
+   "same": true,
+   "tags": [
+    "eq31s2307A",
+    "eq31s2307J"
+   ],
+   "ticks": 3596,
+   "unattached": [
+    0,
+    0
+   ]
+  },
+  "2310.03.25": {
+   "controllers": [
+    243142,
+    243142
+   ],
+   "differences": [],
+   "digest": "3492bc93bd7db625e0c8d7da8596f91ae98b8b2e9e4dd1031221342d3352b787",
+   "end_counts": [
+    670358565,
+    670358565
+   ],
+   "first": null,
+   "same": true,
+   "tags": [
+    "eq03s2310A",
+    "eq30s2310J"
+   ],
+   "ticks": 3594,
+   "unattached": [
+    0,
+    0
+   ]
+  },
+  "2311.01.01": {
+   "controllers": [
+    250762,
+    250762
+   ],
+   "differences": [],
+   "digest": "d5a3ff8b724f0a179645c5401b61a8af03fd0d1354a1d8ac501417b0705a876b",
+   "end_counts": [
+    50475419,
+    50475419
+   ],
+   "first": null,
+   "same": true,
+   "tags": [
+    "eq31s2311A",
+    "eq31s2311J"
+   ],
+   "ticks": 3598,
+   "unattached": [
+    0,
+    0
+   ]
+  },
+  "2320.03.25": {
+   "controllers": [
+    248560,
+    248560
+   ],
+   "differences": [],
+   "digest": "7711977bee3d8627739a8a8542f05b8bbb9c026de2ff044bd258805135bb5790",
+   "end_counts": [
+    972239057,
+    972239057
+   ],
+   "first": null,
+   "same": true,
+   "tags": [
+    "eq03s2320A",
+    "eq30s2320J"
+   ],
+   "ticks": 3594,
+   "unattached": [
+    0,
+    0
+   ]
+  }
+ }
+}

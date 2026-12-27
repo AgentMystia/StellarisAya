@@ -258,7 +258,9 @@ int main(int argc, char** argv) {
     const bool ordered = stack || current || std::strcmp(argv[2], "ordered") == 0 ||
                          std::strcmp(argv[2], "v11") == 0;
     const bool release = ordered || std::strcmp(argv[2], "release") == 0;
-    require(release || std::strcmp(argv[2], "original") == 0, "mode");
+    const bool composed = std::strcmp(argv[2], "v23s") == 0;
+    const bool refined = std::strcmp(argv[2], "v21b") == 0 || composed;
+    require(release || refined || std::strcmp(argv[2], "original") == 0, "mode");
     void* handle = dlopen(argv[1], RTLD_NOW | RTLD_LOCAL);
     if (!handle) {
         std::fprintf(stderr, "%s\n", dlerror());
@@ -270,12 +272,12 @@ int main(int argc, char** argv) {
     Dl_info info{};
     require(dladdr(reinterpret_cast<void*>(wrapper), &info), "load bias");
     const auto base = reinterpret_cast<Address>(info.dli_fbase);
-    const auto count = serial ? 147582u : current ? 147562u : ordered ? 147563u : release ? 147565u : 147531u;
-    const auto hdr = serial ? 0x57d0720 : current ? 0x57d0460 : ordered ? 0x57d04a0 : release ? 0x57d04c8 : 0x3b55cb8;
+    const auto count = composed ? 147569u : refined ? 147572u : serial ? 147582u : current ? 147562u : ordered ? 147563u : release ? 147565u : 147531u;
+    const auto hdr = composed ? 0x57d05c8 : refined ? 0x57d0600 : serial ? 0x57d0720 : current ? 0x57d0460 : ordered ? 0x57d04a0 : release ? 0x57d04c8 : 0x3b55cb8;
     const auto gaps = check_index(base, base + hdr, count);
     // v11s append_pair ends exactly at 0x3829730, the following FDE start.
     // v13 aligns the compare loops and places their entries back-to-back.
-    require(gaps == (precise ? 141641u : serial ? 141676u : current ? 141656u : stack ? 141656u : ordered ? 141657u : release ? 141659u : 141626u),
+    require(gaps == (composed ? 141629u : refined ? 141632u : precise ? 141641u : serial ? 141676u : current ? 141656u : stack ? 141656u : ordered ? 141657u : release ? 141659u : 141626u),
             "index gap count");
     unsigned trials{};
     for (const Address ret : {0x124ae93, 0x2d753e7, 0x2d7541a}) {
@@ -294,7 +296,7 @@ int main(int argc, char** argv) {
             }
         }
     }
-    if (release) sample(handle,base);
+    if (release || refined) sample(handle,base);
     require(dlclose(handle) == 0, "fixture close");
     std::printf("%s %u FDE endpoints, %u gap endpoints, %u callback paths\n",
                 argv[2], 2*count, 2*gaps, trials);

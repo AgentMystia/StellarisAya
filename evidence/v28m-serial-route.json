@@ -1,0 +1,687 @@
+{
+ "distinct": 3,
+ "rows": {
+  "eq11y2311A1": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50475419,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35871873,
+    50475419
+   ],
+   "identity": "6d5f39d3e44678e10c68f820a5ed5173370426951bd68c66fd014f3b395cb24d",
+   "july": {
+    "count": 35871873,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": true,
+   "reference": "eq11y2311A1"
+  },
+  "eq11y2311A2": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50390925,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35881574,
+    50390925
+   ],
+   "identity": "da804bc6c7b4f35dce27af84d99e8aa93af9b96fcb596a405ba92b3212ea89ae",
+   "july": {
+    "count": 35881574,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": false,
+   "reference": "eq11y2311A2"
+  },
+  "eq11y2311G1": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50475419,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35871873,
+    50475419
+   ],
+   "identity": "6d5f39d3e44678e10c68f820a5ed5173370426951bd68c66fd014f3b395cb24d",
+   "july": {
+    "count": 35871873,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": true,
+   "reference": "eq11y2311A1"
+  },
+  "eq11y2311G2": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50390925,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35881574,
+    50390925
+   ],
+   "identity": "da804bc6c7b4f35dce27af84d99e8aa93af9b96fcb596a405ba92b3212ea89ae",
+   "july": {
+    "count": 35881574,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": false,
+   "reference": "eq11y2311A2"
+  },
+  "eq11y2311R1": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50475419,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35871873,
+    50475419
+   ],
+   "identity": "6d5f39d3e44678e10c68f820a5ed5173370426951bd68c66fd014f3b395cb24d",
+   "july": {
+    "count": 35871873,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": true,
+   "reference": "eq11y2311A1"
+  },
+  "eq11y2311R2": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50390925,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35881574,
+    50390925
+   ],
+   "identity": "da804bc6c7b4f35dce27af84d99e8aa93af9b96fcb596a405ba92b3212ea89ae",
+   "july": {
+    "count": 35881574,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": false,
+   "reference": "eq11y2311A2"
+  },
+  "eq25y2311A1": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "changed": [
+       "fleet"
+      ],
+      "equal": false,
+      "first_byte": 49445331,
+      "first_keys": [
+       "order_id",
+       "order_id"
+      ],
+      "first_labels": [
+       "fleet",
+       "fleet"
+      ],
+      "left_only": [],
+      "order_digits": [
+       {
+        "depth": 2,
+        "handle": 268436558,
+        "offset": 49445331,
+        "values": [
+         5,
+         6
+        ]
+       },
+       {
+        "depth": 4,
+        "handle": 268436558,
+        "offset": 49445977,
+        "values": [
+         4,
+         5
+        ]
+       },
+       {
+        "depth": 2,
+        "handle": 117441763,
+        "offset": 49773102,
+        "values": [
+         3,
+         5
+        ]
+       }
+      ],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "changed": [
+       "fleet"
+      ],
+      "equal": false,
+      "first_byte": 49689780,
+      "first_keys": [
+       "order_id",
+       "order_id"
+      ],
+      "first_labels": [
+       "fleet",
+       "fleet"
+      ],
+      "left_only": [],
+      "order_digits": [
+       {
+        "depth": 2,
+        "handle": 268436558,
+        "offset": 49689780,
+        "values": [
+         5,
+         6
+        ]
+       },
+       {
+        "depth": 4,
+        "handle": 268436558,
+        "offset": 49690426,
+        "values": [
+         4,
+         5
+        ]
+       }
+      ],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "changed": [
+       "fleet"
+      ],
+      "equal": false,
+      "first_byte": 49445331,
+      "first_keys": [
+       "order_id",
+       "order_id"
+      ],
+      "first_labels": [
+       "fleet",
+       "fleet"
+      ],
+      "left_only": [],
+      "order_digits": [
+       {
+        "depth": 2,
+        "handle": 268436558,
+        "offset": 49445331,
+        "values": [
+         5,
+         6
+        ]
+       },
+       {
+        "depth": 4,
+        "handle": 268436558,
+        "offset": 49445977,
+        "values": [
+         4,
+         5
+        ]
+       },
+       {
+        "depth": 2,
+        "handle": 117441763,
+        "offset": 49773102,
+        "values": [
+         3,
+         5
+        ]
+       }
+      ],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [
+    "end",
+    "autosaves"
+   ],
+   "end": {
+    "count": 50475419,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35871873,
+    50475419
+   ],
+   "identity": "ae0fd5b46a86c2333a9b65ff5e2e179b10ecf199a021804fed096b638e78d40f",
+   "july": {
+    "count": 35871873,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": true,
+   "reference": "eq11y2311A1"
+  },
+  "eq25y2311A2": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50390925,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35881574,
+    50390925
+   ],
+   "identity": "da804bc6c7b4f35dce27af84d99e8aa93af9b96fcb596a405ba92b3212ea89ae",
+   "july": {
+    "count": 35881574,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": false,
+   "reference": "eq11y2311A2"
+  },
+  "eq25y2311M1": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50390925,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35881574,
+    50390925
+   ],
+   "identity": "da804bc6c7b4f35dce27af84d99e8aa93af9b96fcb596a405ba92b3212ea89ae",
+   "july": {
+    "count": 35881574,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": false,
+   "reference": "eq11y2311A2"
+  },
+  "eq25y2311M2": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50390925,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35881574,
+    50390925
+   ],
+   "identity": "da804bc6c7b4f35dce27af84d99e8aa93af9b96fcb596a405ba92b3212ea89ae",
+   "july": {
+    "count": 35881574,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": false,
+   "reference": "eq11y2311A2"
+  },
+  "eq25y2311R1": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50475419,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35871873,
+    50475419
+   ],
+   "identity": "6d5f39d3e44678e10c68f820a5ed5173370426951bd68c66fd014f3b395cb24d",
+   "july": {
+    "count": 35871873,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": true,
+   "reference": "eq11y2311A1"
+  },
+  "eq25y2311R2": {
+   "archives": {
+    "2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "different": [],
+   "end": {
+    "count": 50390925,
+    "seed": 828326330,
+    "tick": 0
+   },
+   "expected": [
+    35881574,
+    50390925
+   ],
+   "identity": "da804bc6c7b4f35dce27af84d99e8aa93af9b96fcb596a405ba92b3212ea89ae",
+   "july": {
+    "count": 35881574,
+    "seed": 828326330,
+    "tick": 4
+   },
+   "positive": false,
+   "reference": "eq11y2311A2"
+  }
+ },
+ "sources": {
+  "v25g": "f5fe6baad8f345a14826e020dc3e25daa45b1c28f4f62359002f5526c1a5c607",
+  "v28m": "b53e9f7d0bec5a8efd0829d9d6858cebe3429f658c43263449c45c14f5fa1752"
+ }
+}

@@ -617,6 +617,40 @@ lookup_link:
 .p2align 5
 lookup_release_hint:
     original_frame release_hint
+#ifdef EXACT_RELEASE
+    /* All three +0x60 slots are R_X86_64_RELATIVE pointers to the
+       one-instruction RET in read-only relocated tables. Test the vptr
+       already loaded for this row. Unknown slots are never probed. */
+.Ldrop_next:
+    mov rdi, [r12+rbx]
+    mov rax, [rdi]
+    lea rsi, [rip+static_release+(0x4561b28-0xa35030)]
+    cmp rax, rsi
+    jne .Ldrop_other
+.Ldrop_empty:
+    /* CALL followed by RET leaves this word even after RSP is restored. */
+    lea rsi, [rip+release_hint_hit]
+    mov [rsp-8], rsi
+    mov rsi, r15                /* restore before any next-row fault */
+    add rbx, 32
+    cmp r13, rbx
+    jne .Ldrop_next
+    jmp release_hint_hit+9     /* after the same ADD, CMP, JNE */
+.Ldrop_other:
+    lea rsi, [rip+static_release+(0x45861b8-0xa35030)]
+    cmp rax, rsi
+    je .Ldrop_empty
+    lea rsi, [rip+static_release+(0x44f32a8-0xa35030)]
+    cmp rax, rsi
+    je .Ldrop_empty
+    /* Restore even the flags at the original call. The first iteration
+       follows XOR EBX,EBX. Other iterations follow CMP R13,RBX. */
+    mov rsi, r15
+    test rbx, rbx
+    je release_hint_miss
+    cmp r13, rbx
+    jmp release_hint_miss
+#else
     lea rsi, [rip+static_release]
 .Ldrop_next:
 #ifndef CURRENT_ROWS
@@ -637,6 +671,7 @@ lookup_release_hint:
     sub rbx, 32
     mov rsi, r15
     jmp release_hint_hit
+#endif
     .cfi_endproc
 #endif
 
@@ -818,6 +853,31 @@ lookup_visibility:
     mov [rsp+0x10], rdi
     test rdi, rdi
     je visibility_miss
+#ifdef EXACT_VISIBILITY
+    /* Reuse the caller's own saved receiver. Keep RAX intact until its
+       native load, including the cross-page fault path. */
+    and edi, 0xfff
+    cmp edi, 4095-0xb9
+    mov rdi, [rsp+0x10]
+    ja visibility_miss
+    mov rax, [rdi]
+    lea rdi, [rip+visible_getter]
+    cmp [rax+0x80], rdi
+    jne .Lvisibility_call
+    /* Match the CALL's stack word and TEST's flags. The accepted getter
+       reads one byte in the same mapped page and preserves the upper RAX. */
+    lea rdi, [rip+visibility_hit]
+    mov [rsp-8], rdi
+    mov rdi, [rsp+0x10]
+    test rdi, rdi
+    mov al, [rdi+0xb9]
+    jmp visibility_hit
+.Lvisibility_call:
+    /* Keep the captured vptr. The native call rereads its RELRO slot. */
+    mov rdi, [rsp+0x10]
+    test rdi, rdi
+    jmp visibility_hit-6
+#else
 #ifdef PRECISE_READS
     /* If the getter could touch a second page, retain its native call
        frame and fault site. No child or sibling loads precede the call. */
@@ -860,6 +920,7 @@ lookup_visibility:
 #endif
     mov al, [rdi+0xb9]
     jmp visibility_hit
+#endif
     .cfi_endproc
 #endif
 

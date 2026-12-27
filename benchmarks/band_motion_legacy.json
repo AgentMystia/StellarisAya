@@ -1,0 +1,1569 @@
+{
+  "records": [
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 9769451,
+          "turn": 1
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 20236212,
+          "turn": 0
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 22162438,
+          "turn": 2
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9029030,
+          "turn": 3
+        }
+      },
+      "image": "stock",
+      "position": 0,
+      "round": 0
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3458758,
+          "turn": 1
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8720496,
+          "turn": 0
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8634690,
+          "turn": 2
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9071931,
+          "turn": 3
+        }
+      },
+      "image": "v9",
+      "position": 1,
+      "round": 0
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3185635,
+          "turn": 1
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8345918,
+          "turn": 0
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8213459,
+          "turn": 2
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9073543,
+          "turn": 3
+        }
+      },
+      "image": "band",
+      "position": 2,
+      "round": 0
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3109172,
+          "turn": 1
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8293959,
+          "turn": 0
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8019146,
+          "turn": 2
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9083006,
+          "turn": 3
+        }
+      },
+      "image": "ra",
+      "position": 3,
+      "round": 0
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3452488,
+          "turn": 2
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8692331,
+          "turn": 3
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8630879,
+          "turn": 1
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9070562,
+          "turn": 0
+        }
+      },
+      "image": "v9",
+      "position": 0,
+      "round": 1
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3114282,
+          "turn": 2
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8301797,
+          "turn": 3
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8042150,
+          "turn": 1
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9053978,
+          "turn": 0
+        }
+      },
+      "image": "ra",
+      "position": 1,
+      "round": 1
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 9534706,
+          "turn": 2
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 20274349,
+          "turn": 3
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 22231201,
+          "turn": 1
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9073074,
+          "turn": 0
+        }
+      },
+      "image": "stock",
+      "position": 2,
+      "round": 1
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3175388,
+          "turn": 2
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8329200,
+          "turn": 3
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8202412,
+          "turn": 1
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9056666,
+          "turn": 0
+        }
+      },
+      "image": "band",
+      "position": 3,
+      "round": 1
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3113601,
+          "turn": 2
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8291578,
+          "turn": 1
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8006677,
+          "turn": 3
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9064780,
+          "turn": 0
+        }
+      },
+      "image": "ra",
+      "position": 0,
+      "round": 2
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3176187,
+          "turn": 2
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 7620898,
+          "turn": 1
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 7370941,
+          "turn": 3
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9067683,
+          "turn": 0
+        }
+      },
+      "image": "band",
+      "position": 1,
+      "round": 2
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3447209,
+          "turn": 2
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8707839,
+          "turn": 1
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8583413,
+          "turn": 3
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9054571,
+          "turn": 0
+        }
+      },
+      "image": "v9",
+      "position": 2,
+      "round": 2
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 9531775,
+          "turn": 2
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 20265904,
+          "turn": 1
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 22189963,
+          "turn": 3
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9050010,
+          "turn": 0
+        }
+      },
+      "image": "stock",
+      "position": 3,
+      "round": 2
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3188813,
+          "turn": 1
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8341910,
+          "turn": 2
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8239435,
+          "turn": 0
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9065961,
+          "turn": 3
+        }
+      },
+      "image": "band",
+      "position": 0,
+      "round": 3
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 9521798,
+          "turn": 1
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 20299487,
+          "turn": 2
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 22215981,
+          "turn": 0
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9081951,
+          "turn": 3
+        }
+      },
+      "image": "stock",
+      "position": 1,
+      "round": 3
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3106420,
+          "turn": 1
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8288643,
+          "turn": 2
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8020580,
+          "turn": 0
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9060589,
+          "turn": 3
+        }
+      },
+      "image": "ra",
+      "position": 2,
+      "round": 3
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3450086,
+          "turn": 1
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8702260,
+          "turn": 2
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8651904,
+          "turn": 0
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9064390,
+          "turn": 3
+        }
+      },
+      "image": "v9",
+      "position": 3,
+      "round": 3
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3445672,
+          "turn": 3
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8697660,
+          "turn": 2
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8662449,
+          "turn": 0
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9087826,
+          "turn": 1
+        }
+      },
+      "image": "v9",
+      "position": 0,
+      "round": 4
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3108060,
+          "turn": 3
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8278535,
+          "turn": 2
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8046738,
+          "turn": 0
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9075081,
+          "turn": 1
+        }
+      },
+      "image": "ra",
+      "position": 1,
+      "round": 4
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 9536854,
+          "turn": 3
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 20272287,
+          "turn": 2
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 22248613,
+          "turn": 0
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9067988,
+          "turn": 1
+        }
+      },
+      "image": "stock",
+      "position": 2,
+      "round": 4
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3196048,
+          "turn": 3
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8332467,
+          "turn": 2
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8229739,
+          "turn": 0
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9059047,
+          "turn": 1
+        }
+      },
+      "image": "band",
+      "position": 3,
+      "round": 4
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 9551469,
+          "turn": 0
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 20295883,
+          "turn": 1
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 22228417,
+          "turn": 3
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9073715,
+          "turn": 2
+        }
+      },
+      "image": "stock",
+      "position": 0,
+      "round": 5
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3468559,
+          "turn": 0
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8771109,
+          "turn": 1
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8689064,
+          "turn": 3
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9061722,
+          "turn": 2
+        }
+      },
+      "image": "v9",
+      "position": 1,
+      "round": 5
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3193002,
+          "turn": 0
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8361250,
+          "turn": 1
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8198387,
+          "turn": 3
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9072783,
+          "turn": 2
+        }
+      },
+      "image": "band",
+      "position": 2,
+      "round": 5
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3126618,
+          "turn": 0
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8306286,
+          "turn": 1
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8014675,
+          "turn": 3
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9064200,
+          "turn": 2
+        }
+      },
+      "image": "ra",
+      "position": 3,
+      "round": 5
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3195026,
+          "turn": 0
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8324228,
+          "turn": 3
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8247005,
+          "turn": 1
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9077853,
+          "turn": 2
+        }
+      },
+      "image": "band",
+      "position": 0,
+      "round": 6
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 9541299,
+          "turn": 0
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 20271990,
+          "turn": 3
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 22210669,
+          "turn": 1
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9067012,
+          "turn": 2
+        }
+      },
+      "image": "stock",
+      "position": 1,
+      "round": 6
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3113232,
+          "turn": 0
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8294506,
+          "turn": 3
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8046640,
+          "turn": 1
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9083795,
+          "turn": 2
+        }
+      },
+      "image": "ra",
+      "position": 2,
+      "round": 6
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3467015,
+          "turn": 0
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8686566,
+          "turn": 3
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8655781,
+          "turn": 1
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9062955,
+          "turn": 2
+        }
+      },
+      "image": "v9",
+      "position": 3,
+      "round": 6
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3120094,
+          "turn": 3
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8303615,
+          "turn": 0
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8030789,
+          "turn": 2
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9069397,
+          "turn": 1
+        }
+      },
+      "image": "ra",
+      "position": 0,
+      "round": 7
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3204792,
+          "turn": 3
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8370921,
+          "turn": 0
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8195469,
+          "turn": 2
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9074714,
+          "turn": 1
+        }
+      },
+      "image": "band",
+      "position": 1,
+      "round": 7
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 3457227,
+          "turn": 3
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 8735760,
+          "turn": 0
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 8648680,
+          "turn": 2
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9050992,
+          "turn": 1
+        }
+      },
+      "image": "v9",
+      "position": 2,
+      "round": 7
+    },
+    {
+      "groups": {
+        "legacy_a": {
+          "calls": 131075,
+          "check": 2261230797414635756,
+          "ns": 9553197,
+          "turn": 3
+        },
+        "legacy_all": {
+          "calls": 131072,
+          "check": 16486141764657767277,
+          "ns": 20280392,
+          "turn": 0
+        },
+        "legacy_bc": {
+          "calls": 131150,
+          "check": 6742032510221379510,
+          "ns": 22210783,
+          "turn": 2
+        },
+        "legacy_other": {
+          "calls": 131083,
+          "check": 7482878457021752011,
+          "ns": 9077059,
+          "turn": 1
+        }
+      },
+      "image": "stock",
+      "position": 3,
+      "round": 7
+    }
+  ],
+  "result": {
+    "legacy_a": {
+      "band": {
+        "ra": {
+          "clear": "slower",
+          "faster": 0,
+          "max_pct": 2.83096,
+          "median_pct": 2.54329,
+          "min_pct": 1.96212,
+          "slower": 8
+        },
+        "stock": {
+          "clear": "faster",
+          "faster": 8,
+          "max_pct": -66.4532,
+          "median_pct": -66.54214,
+          "min_pct": -67.39187,
+          "slower": 0
+        },
+        "v9": {
+          "clear": "faster",
+          "faster": 8,
+          "max_pct": -7.24457,
+          "median_pct": -7.85356,
+          "min_pct": -8.0261,
+          "slower": 0
+        }
+      },
+      "ns": {
+        "band": 24.34414,
+        "ra": 23.75294,
+        "stock": 72.77571,
+        "v9": 26.35787
+      },
+      "tail": {
+        "band": 24.45006,
+        "ra": 23.85366,
+        "stock": 74.53329,
+        "v9": 26.4624
+      }
+    },
+    "legacy_all": {
+      "band": {
+        "ra": {
+          "clear": "mixed",
+          "faster": 1,
+          "max_pct": 0.81056,
+          "median_pct": 0.63456,
+          "min_pct": -8.08869,
+          "slower": 7
+        },
+        "stock": {
+          "clear": "faster",
+          "faster": 8,
+          "max_pct": -58.72407,
+          "median_pct": -58.90153,
+          "min_pct": -62.39547,
+          "slower": 0
+        },
+        "v9": {
+          "clear": "faster",
+          "faster": 8,
+          "max_pct": -4.14088,
+          "median_pct": -4.18818,
+          "min_pct": -12.48233,
+          "slower": 0
+        }
+      },
+      "ns": {
+        "band": 63.6077,
+        "ra": 63.27997,
+        "stock": 154.67314,
+        "v9": 66.41426
+      },
+      "tail": {
+        "band": 63.86506,
+        "ra": 63.37193,
+        "stock": 154.8728,
+        "v9": 66.91825
+      }
+    },
+    "legacy_bc": {
+      "band": {
+        "ra": {
+          "clear": "mixed",
+          "faster": 1,
+          "max_pct": 2.72867,
+          "median_pct": 2.28321,
+          "min_pct": -7.94007,
+          "slower": 7
+        },
+        "stock": {
+          "clear": "faster",
+          "faster": 8,
+          "max_pct": -62.86917,
+          "median_pct": -63.05575,
+          "min_pct": -66.78254,
+          "slower": 0
+        },
+        "v9": {
+          "clear": "faster",
+          "faster": 8,
+          "max_pct": -4.72258,
+          "median_pct": -4.97979,
+          "min_pct": -14.12576,
+          "slower": 0
+        }
+      },
+      "ns": {
+        "band": 62.58433,
+        "ra": 61.1947,
+        "stock": 169.37386,
+        "v9": 65.95724
+      },
+      "tail": {
+        "band": 62.88223,
+        "ra": 61.35523,
+        "stock": 169.64249,
+        "v9": 66.25287
+      }
+    },
+    "legacy_other": {
+      "band": {
+        "ra": {
+          "clear": "mixed",
+          "faster": 3,
+          "max_pct": 0.09469,
+          "median_pct": 0.03086,
+          "min_pct": -0.17668,
+          "slower": 5
+        },
+        "stock": {
+          "clear": "mixed",
+          "faster": 5,
+          "max_pct": 0.493,
+          "median_pct": -0.01805,
+          "min_pct": -0.18084,
+          "slower": 3
+        },
+        "v9": {
+          "clear": "mixed",
+          "faster": 2,
+          "max_pct": 0.26209,
+          "median_pct": 0.06992,
+          "min_pct": -0.31668,
+          "slower": 6
+        }
+      },
+      "ns": {
+        "band": 69.19458,
+        "ra": 69.17059,
+        "stock": 69.19685,
+        "v9": 69.14453
+      },
+      "tail": {
+        "band": 69.25271,
+        "ra": 69.29804,
+        "stock": 69.28397,
+        "v9": 69.32879
+      }
+    }
+  },
+  "setup": {
+    "checks": [
+      [
+        131072,
+        16486141764657767277
+      ],
+      [
+        131075,
+        2261230797414635756
+      ],
+      [
+        131150,
+        6742032510221379510
+      ],
+      [
+        131083,
+        7482878457021752011
+      ]
+    ],
+    "cohort": "legacy",
+    "fixtures": {
+      "band": {
+        "binary_sha256": "7ff7f78ab12f13d370852895a5c529991d9df0eaae864431720f8f1b5694a715",
+        "image_sha256": "4dba94b15fc1089aec5ca81bedafb100df937bfd480a9873aa4d8921c51a8f8b",
+        "runner_sha256": "d919f9d3dc49df396244858d9852cd01282611e9d1b0a39c75d6922e1e3754d5",
+        "spans": [
+          [
+            10320768,
+            10320776,
+            5
+          ],
+          [
+            20695184,
+            20695300,
+            5
+          ],
+          [
+            20697216,
+            20697275,
+            5
+          ],
+          [
+            29537744,
+            29538384,
+            5
+          ],
+          [
+            29538384,
+            29545356,
+            5
+          ],
+          [
+            55123968,
+            55128064,
+            5
+          ],
+          [
+            61829120,
+            61833216,
+            4
+          ],
+          [
+            58889856,
+            58890161,
+            5
+          ],
+          [
+            58890176,
+            58890496,
+            5
+          ],
+          [
+            58890496,
+            58891179,
+            5
+          ]
+        ]
+      },
+      "ra": {
+        "binary_sha256": "285a80a680dec241ce0dfb68933f69dbc7b6e2ccd6a984b9b64b67c4ca246611",
+        "image_sha256": "6babeae12cc0e0b54d2327532c7efcc31324498ab842cc87dcb373bb1d61279f",
+        "runner_sha256": "d919f9d3dc49df396244858d9852cd01282611e9d1b0a39c75d6922e1e3754d5",
+        "spans": [
+          [
+            10320768,
+            10320776,
+            5
+          ],
+          [
+            20695184,
+            20695300,
+            5
+          ],
+          [
+            20697216,
+            20697275,
+            5
+          ],
+          [
+            29537744,
+            29538384,
+            5
+          ],
+          [
+            29538384,
+            29545356,
+            5
+          ],
+          [
+            55123968,
+            55128064,
+            5
+          ],
+          [
+            61829120,
+            61833216,
+            4
+          ],
+          [
+            58889856,
+            58890161,
+            5
+          ],
+          [
+            58890176,
+            58890496,
+            5
+          ],
+          [
+            58890496,
+            58890907,
+            5
+          ]
+        ]
+      },
+      "stock": {
+        "binary_sha256": "c5cd1bfe00a4e76bcd7ae9eb154ee0d972fdfe5ce05b134a9a20113f53373d1f",
+        "image_sha256": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "runner_sha256": "d919f9d3dc49df396244858d9852cd01282611e9d1b0a39c75d6922e1e3754d5",
+        "spans": [
+          [
+            10320768,
+            10320776,
+            5
+          ],
+          [
+            20695184,
+            20695300,
+            5
+          ],
+          [
+            20697216,
+            20697275,
+            5
+          ],
+          [
+            29537744,
+            29538384,
+            5
+          ],
+          [
+            29538384,
+            29545356,
+            5
+          ],
+          [
+            55123968,
+            55128064,
+            5
+          ],
+          [
+            61829120,
+            61833216,
+            4
+          ]
+        ]
+      },
+      "v9": {
+        "binary_sha256": "e895ccc7cad0bb6654334efb8a96ea0c094ce673fc97b6ceccd19dbf3d5e07d6",
+        "image_sha256": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+        "runner_sha256": "d919f9d3dc49df396244858d9852cd01282611e9d1b0a39c75d6922e1e3754d5",
+        "spans": [
+          [
+            10320768,
+            10320776,
+            5
+          ],
+          [
+            20695184,
+            20695300,
+            5
+          ],
+          [
+            20697216,
+            20697275,
+            5
+          ],
+          [
+            29537744,
+            29538384,
+            5
+          ],
+          [
+            29538384,
+            29545356,
+            5
+          ],
+          [
+            55123968,
+            55128064,
+            5
+          ],
+          [
+            61829120,
+            61833216,
+            4
+          ],
+          [
+            93392448,
+            93392500,
+            5
+          ],
+          [
+            93392512,
+            93392564,
+            5
+          ],
+          [
+            93392576,
+            93392628,
+            5
+          ]
+        ]
+      }
+    },
+    "groups": [
+      "legacy_all",
+      "legacy_a",
+      "legacy_bc",
+      "legacy_other"
+    ],
+    "opportunities": {
+      "legacy_a": {
+        "calls": {
+          "hit": 35
+        },
+        "visits": {
+          "a": {
+            "hit": 35
+          },
+          "b": {},
+          "c": {}
+        }
+      },
+      "legacy_all": {
+        "calls": {
+          "hit": 35,
+          "hit/hit": 430,
+          "no_root": 47
+        },
+        "visits": {
+          "a": {
+            "hit": 35
+          },
+          "b": {
+            "hit": 430
+          },
+          "c": {
+            "hit": 430
+          }
+        }
+      },
+      "legacy_bc": {
+        "calls": {
+          "hit/hit": 430
+        },
+        "visits": {
+          "a": {},
+          "b": {
+            "hit": 430
+          },
+          "c": {
+            "hit": 430
+          }
+        }
+      },
+      "legacy_other": {
+        "calls": {
+          "no_root": 47
+        },
+        "visits": {
+          "a": {},
+          "b": {},
+          "c": {}
+        }
+      }
+    },
+    "order": [
+      [
+        "stock",
+        "v9",
+        "band",
+        "ra"
+      ],
+      [
+        "v9",
+        "ra",
+        "stock",
+        "band"
+      ],
+      [
+        "ra",
+        "band",
+        "v9",
+        "stock"
+      ],
+      [
+        "band",
+        "stock",
+        "ra",
+        "v9"
+      ],
+      [
+        "v9",
+        "ra",
+        "stock",
+        "band"
+      ],
+      [
+        "stock",
+        "v9",
+        "band",
+        "ra"
+      ],
+      [
+        "band",
+        "stock",
+        "ra",
+        "v9"
+      ],
+      [
+        "ra",
+        "band",
+        "v9",
+        "stock"
+      ]
+    ],
+    "outputs": "199f94c8980ea029241234fac948e93d8648a688c55dd6c969062f1777199d1e",
+    "payload": "d765c11e6f5b05370d7a7921810770f54f9c87a33da7f70fa81b901f1711db39",
+    "plan": "216534bb4f848b0884967114876e81440abd09b1be6bb9705681a1cdcc5b7f26",
+    "prior": "e14779374e54b7659b66ba39166a6aff37894e02ea2a52a115ea39b61493744a",
+    "proof": {
+      "band": "da0ea50eeff16b35892d48a2a53cf338521c85312bc7e437fffd0073e2b5dce8",
+      "ra": "39b0703cc5c78a3d0bb2ae76b916eb8f379877307e4d924183be3dd41d0d80be"
+    },
+    "replays": {
+      "legacy": {
+        "calls": 512,
+        "db": {
+          "bounds": 221,
+          "found": 209,
+          "unused": 82
+        },
+        "detailed": true,
+        "events_per_image": 501560,
+        "first_reads": [
+          {
+            "angle": true,
+            "count": 35,
+            "factor": false,
+            "route": "a"
+          },
+          {
+            "angle": true,
+            "count": 430,
+            "factor": true,
+            "route": "bc"
+          },
+          {
+            "angle": false,
+            "count": 47,
+            "factor": false,
+            "route": "other"
+          }
+        ],
+        "images": [
+          "stock",
+          "v9",
+          "ra",
+          "band"
+        ],
+        "input_output_sha256": "a9fd6e18aa261215f2ae49e1f354cfbdcf6b497f44d8e0cee084343355e2aded",
+        "ordered_roots_sha256": "d933e293eb1141c867329961f831b39a8faf864aa7e2455291a70ae9f5622547",
+        "roots": {
+          "a": 35,
+          "b": 430,
+          "c": 430
+        },
+        "routes": {
+          "a": 35,
+          "bc": 430,
+          "other": 47
+        }
+      }
+    },
+    "runner_source": "baa1cf0ee389f22ef99f1228fa9c944f84ed732eb368b37ce611c6bea240c107"
+  },
+  "started": {
+    "cpu": 31,
+    "setup": "78f62aba7117b33db28f467f31df700656b1870a9924b092f24c32b2595832ed"
+  }
+}

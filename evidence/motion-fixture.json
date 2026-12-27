@@ -1,0 +1,21 @@
+{
+ "count": 512,
+ "internal_hits": [
+  {
+   "root_a": 35,
+   "root_b": 430,
+   "root_c": 430
+  },
+  {
+   "root_b": 430,
+   "root_c": 430
+  }
+ ],
+ "root_visits": 895,
+ "routes": {
+  "a": 35,
+  "bc": 430,
+  "other": 47
+ },
+ "sample": "edd5605e6772c47d6cd9efd057e08ddf4cfc5a0698b22c5ecca76845dd7777c3"
+}

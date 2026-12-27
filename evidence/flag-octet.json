@@ -1,0 +1,280 @@
+{
+ "faults_per_program": 1232,
+ "helper": "20b0bb6e457f09ba42e84603251ec316a886d60f22713f9a14e16211cfc40254",
+ "inherited": {
+  "0": {
+   "query": "9f5a6e89de0486cb64632539b97f47bdf5fddcd21eda8bad5787cfb71298bfb8",
+   "status": "unsat"
+  },
+  "1": {
+   "query": "94ca39372cd2f614ecf6bad2876f5e82506a1ddadd1627c2b0cfd8229510ef55",
+   "status": "unsat"
+  },
+  "2": {
+   "query": "c4652441fdc4a673639a88c5cabfec1bc2476e4f22a7fc2595ade04437c993e0",
+   "status": "unsat"
+  },
+  "3": {
+   "query": "7d2830689c4ce6fde12a9ffb085633f3545dde889b604728f4b9adbcb1d99530",
+   "status": "unsat"
+  },
+  "4": {
+   "query": "621b4697dedbf08fa2599b6d49a8dfa300e0beb977ba45d8cf46fd5599c6abfe",
+   "status": "unsat"
+  },
+  "5": {
+   "query": "7d67f463adbccddaed1c7a3135ae4baa08f98bb9491e1d89659a1a1397b9fdbe",
+   "status": "unsat"
+  },
+  "6": {
+   "query": "55612036bfe8307944e6bc0d21b950db3448a36989510fd5577e2d2c2b5b9067",
+   "status": "unsat"
+  },
+  "7": {
+   "query": "fa5c49ba8112817b967659bda52732f115d8307ee47c1fdd4d02ccfea9dcab2c",
+   "status": "unsat"
+  },
+  "alignment": {
+   "query": "ca0d57867285bf47ac320e33a3f0831c732fc0ff03eb68ef1235b74fad0c8294",
+   "status": "unsat"
+  },
+  "guard": {
+   "query": "2bbd973bbb504d477d9a95bf34f7d4115b216c0530354983fd657fd483a419dd",
+   "status": "unsat"
+  },
+  "head": {
+   "query": "3c39f70956abfa0a189ddc28b6f58b48c789ec5e8ef775d7e02643d0d408e48d",
+   "status": "unsat"
+  },
+  "predecessor": {
+   "query": "c9dc16f1bee878a66ee1d613c5a40b96beca5403d441e298e4a8ae89e95392a7",
+   "status": "unsat"
+  },
+  "tail": {
+   "query": "3c1213513e092df8250cc417b6fe284746e28c73a44f54de6c0e0d21415873bb",
+   "status": "unsat"
+  }
+ },
+ "negative": {
+  "first_native_flags": [
+   "0x10202",
+   "0x10a83"
+  ],
+  "flags": [
+   "0x202",
+   "0xa83"
+  ],
+  "n": 297,
+  "native_changed": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "offset": 3836,
+  "readable": 130,
+  "signal_source": "3f06d7a1ad5de4d3a1a9263fdf1f213cbdeef918441fcf10433a07b59453f6ae"
+ },
+ "parent": "e093b6e5b2af47ea1e2a84d134f2b520172f451403efe1612df85a768c1e65a2",
+ "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "stock_faults": {
+  "output": "8fec6c3c449b22c16a1232fdb96054df1085361a7e2a89b3d4831faec868e011",
+  "runner": "76cf00a2ef148ee93ec7e426f68b6adf9726c1fe3516a72ec1cccfbe877dea4a"
+ },
+ "variants": {
+  "minus": {
+   "cases": {
+    "changed": 60,
+    "failed": 306,
+    "full": 612
+   },
+   "changed": {
+    "query": "3e33891e3b8a7fe0a9f960c2528183d448d4edbb8a3ad5347d63e4ecaaa25ce7",
+    "status": "sat"
+   },
+   "predicate": "2716b824082494fad3d64c0e1195da42f5f3952c16c5ef01687ab46e73782df5",
+   "proof": {
+    "empty": {
+     "branches": 5,
+     "cuts": [
+      "0x2d7f2f0",
+      "0x2d7f2ff",
+      "0x3829c16",
+      "0x3829c97"
+     ],
+     "instructions": 19,
+     "path_lengths": [
+      6,
+      10,
+      11,
+      12,
+      12
+     ]
+    },
+    "gate": {
+     "branches": 5,
+     "cuts": [
+      "0x2d7f2f0",
+      "0x2d7f2ff",
+      "0x2d7f307",
+      "0x3829c00"
+     ],
+     "instructions": 8,
+     "path_lengths": [
+      1,
+      5,
+      5,
+      5,
+      6
+     ]
+    },
+    "queries": {
+     "cursor": {
+      "query": "60854b7731cbad0356dd14e8c564fe8f626f7fb0b1d91468ffc374444ba191ab",
+      "status": "unsat"
+     },
+     "exhausted": {
+      "query": "e35db18e4feec8d2085757bbb95677c8bd5f6345d4bde4f763c11bda870bae53",
+      "status": "unsat"
+     }
+    }
+   },
+   "signals": {
+    "output": "8fec6c3c449b22c16a1232fdb96054df1085361a7e2a89b3d4831faec868e011",
+    "runner": "78c02e47fdbf4901e36593e0354494e5c3a9d9b82ae3de0cf74a6aa5fbd2cdfe"
+   }
+  },
+  "plus": {
+   "cases": {
+    "changed": 60,
+    "failed": 306,
+    "full": 612
+   },
+   "changed": {
+    "query": "3e33891e3b8a7fe0a9f960c2528183d448d4edbb8a3ad5347d63e4ecaaa25ce7",
+    "status": "sat"
+   },
+   "predicate": "3fb4a54b036309e6eed487c46f10f6954f5f164a4720e3d68bbc99e8ef6ef178",
+   "proof": {
+    "empty": {
+     "branches": 5,
+     "cuts": [
+      "0x2d7f2f0",
+      "0x2d7f2ff",
+      "0x3829c16",
+      "0x3829c97"
+     ],
+     "instructions": 19,
+     "path_lengths": [
+      6,
+      10,
+      11,
+      12,
+      12
+     ]
+    },
+    "gate": {
+     "branches": 5,
+     "cuts": [
+      "0x2d7f2f0",
+      "0x2d7f2ff",
+      "0x2d7f307",
+      "0x3829c00"
+     ],
+     "instructions": 8,
+     "path_lengths": [
+      1,
+      5,
+      5,
+      5,
+      6
+     ]
+    },
+    "queries": {
+     "cursor": {
+      "query": "60854b7731cbad0356dd14e8c564fe8f626f7fb0b1d91468ffc374444ba191ab",
+      "status": "unsat"
+     },
+     "exhausted": {
+      "query": "e35db18e4feec8d2085757bbb95677c8bd5f6345d4bde4f763c11bda870bae53",
+      "status": "unsat"
+     }
+    }
+   },
+   "signals": {
+    "output": "8fec6c3c449b22c16a1232fdb96054df1085361a7e2a89b3d4831faec868e011",
+    "runner": "6999b31376e17b40789819dba7af3849f22782b859b31e6df6210c6989bec3f0"
+   }
+  },
+  "step": {
+   "cases": {
+    "changed": 60,
+    "failed": 306,
+    "full": 612
+   },
+   "changed": {
+    "query": "3e33891e3b8a7fe0a9f960c2528183d448d4edbb8a3ad5347d63e4ecaaa25ce7",
+    "status": "sat"
+   },
+   "predicate": "cb606b663067ef3c98d534aebfead0192ef74f9a3c2108cb03bde6651c59858b",
+   "proof": {
+    "empty": {
+     "branches": 5,
+     "cuts": [
+      "0x2d7f2f0",
+      "0x2d7f2ff",
+      "0x3829c16",
+      "0x3829c97"
+     ],
+     "instructions": 19,
+     "path_lengths": [
+      6,
+      10,
+      11,
+      12,
+      12
+     ]
+    },
+    "gate": {
+     "branches": 5,
+     "cuts": [
+      "0x2d7f2f0",
+      "0x2d7f2ff",
+      "0x2d7f307",
+      "0x3829c00"
+     ],
+     "instructions": 8,
+     "path_lengths": [
+      1,
+      5,
+      5,
+      5,
+      6
+     ]
+    },
+    "queries": {
+     "cursor": {
+      "query": "60854b7731cbad0356dd14e8c564fe8f626f7fb0b1d91468ffc374444ba191ab",
+      "status": "unsat"
+     },
+     "exhausted": {
+      "query": "e35db18e4feec8d2085757bbb95677c8bd5f6345d4bde4f763c11bda870bae53",
+      "status": "unsat"
+     }
+    }
+   },
+   "signals": {
+    "output": "8fec6c3c449b22c16a1232fdb96054df1085361a7e2a89b3d4831faec868e011",
+    "runner": "522a05e220325c1d7bfdc6ba03c7ebaa0b33b7bc60c6379d825f8176a31644b6"
+   }
+  }
+ }
+}

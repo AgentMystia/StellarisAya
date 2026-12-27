@@ -1,0 +1,242 @@
+{
+ "sources": {
+  "verification/capacity_last_audit.py": "0b57e5035a3c639b393b326b01bb624019b2117fd665592ebfaf998f1f50926c",
+  "verification/capacity_last.py": "7255a08a852ab8da841dcaa78df27e75d8612b880d21452f20a769fe3ab819ed",
+  "evidence/capacity-order.json": "f484cb5022ac6dbf0d1c2f34dd745ceb4c2d21526b709d95ae1411dce576f124",
+  "evidence/capacity-terminal.json": "86e1d9aaa9a23187c24011e13f855d4f34012d3a8c750c0ac98166984cf1952c"
+ },
+ "variants": {
+  "L16": {
+   "pieces": {
+    "page": "b630288cdf73abfe442321d3f266096361ec39e1551a2c83cd881d0e0f3cf063",
+    "helpers": {
+     "dd": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6",
+     "de": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6",
+     "last": "1e4c26deb44b12b37231f9460e4c59e2922447bd13ff61ea9b7d2865ad6740e0"
+    }
+   },
+   "gate": {
+    "dispatch": {
+     "status": "unsat",
+     "query": "beba41c34a3639ed79afc8c5ad069a73674ecb8277a3325559ba78ae550d55b9"
+    },
+    "first_touch": {
+     "status": "unsat",
+     "query": "6b51c0d6a2941fadbbafe5819d9134bf31e3cc687b4525a01d4ad5b9e45e68d5"
+    },
+    "initial_limit": {
+     "status": "unsat",
+     "query": "65bf812334e81a889de8e2ac285b1bf9e95c273774526a130ac588aec03e4171"
+    },
+    "low_equal": {
+     "status": "unsat",
+     "query": "290b43b07913bf6b7bfa0b5e4c092ab41b253529d29f7c87c689e94ab28b9055"
+    },
+    "short": {
+     "status": "unsat",
+     "query": "00427364917fe789ddfdbb70b73f8e606fa2c77823ff31631e1e0122d61085fb"
+    }
+   },
+   "clamp": {
+    "clamp": {
+     "status": "unsat",
+     "query": "e7f257213113d32c5e894b4b1546c619f06e9cdc97510bdd22e5ce9ae7300293"
+    }
+   },
+   "controls": {
+    "answers": [
+     0,
+     100000
+    ],
+    "query": {
+     "clamp": {
+      "status": "sat",
+      "query": "d2dd82ad2c75123ed3efd1d10f115872b42e6a848cc5ad6e135a03f8e42d39f9"
+     }
+    }
+   },
+   "cases": {
+    "nonpositive": 3,
+    "miss": 50,
+    "hit": 723,
+    "fault": 284,
+    "last_read": 280,
+    "amount": 132,
+    "publish": 30,
+    "amount_fault": 60
+   },
+   "visits": {
+    "0": [
+     0,
+     0
+    ],
+    "1": [
+     1,
+     0
+    ],
+    "2": [
+     2,
+     0
+    ],
+    "3": [
+     3,
+     0
+    ],
+    "4": [
+     4,
+     0
+    ],
+    "7": [
+     7,
+     0
+    ],
+    "8": [
+     8,
+     0
+    ],
+    "15": [
+     15,
+     0
+    ],
+    "31": [
+     31,
+     0
+    ],
+    "32": [
+     1,
+     1
+    ],
+    "63": [
+     1,
+     1
+    ],
+    "64": [
+     1,
+     1
+    ],
+    "65": [
+     1,
+     1
+    ],
+    "337": [
+     17,
+     1
+    ]
+   }
+  },
+  "P16": {
+   "pieces": {
+    "page": "1169072c592ee10e8d91c99bd9c3361c6dddc25524c96d2b2a0ab593cf85f39e",
+    "helpers": {
+     "dd": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6",
+     "de": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6",
+     "last": "1e4c26deb44b12b37231f9460e4c59e2922447bd13ff61ea9b7d2865ad6740e0"
+    }
+   },
+   "gate": {
+    "dispatch": {
+     "status": "unsat",
+     "query": "59a0c667a6b8f0be81ea5e81d55df54d3ae052a1442bb5531afd2c6591a5e260"
+    },
+    "first_touch": {
+     "status": "unsat",
+     "query": "3d1e290a883d240573ef48fd286efbdf27911329514d64cc0894fe3149c661e4"
+    },
+    "short": {
+     "status": "unsat",
+     "query": "7ce4f424b6874fff1589b50f6de5575808cc6b5bce422a811fa958a8918a2503"
+    }
+   },
+   "clamp": {
+    "clamp": {
+     "status": "unsat",
+     "query": "e7f257213113d32c5e894b4b1546c619f06e9cdc97510bdd22e5ce9ae7300293"
+    }
+   },
+   "controls": {
+    "answers": [
+     0,
+     100000
+    ],
+    "query": {
+     "clamp": {
+      "status": "sat",
+      "query": "d2dd82ad2c75123ed3efd1d10f115872b42e6a848cc5ad6e135a03f8e42d39f9"
+     }
+    }
+   },
+   "cases": {
+    "nonpositive": 3,
+    "miss": 50,
+    "hit": 723,
+    "fault": 284,
+    "last_read": 280,
+    "amount": 132,
+    "publish": 30,
+    "amount_fault": 60
+   },
+   "visits": {
+    "0": [
+     0,
+     0
+    ],
+    "1": [
+     1,
+     0
+    ],
+    "2": [
+     2,
+     0
+    ],
+    "3": [
+     3,
+     0
+    ],
+    "4": [
+     1,
+     1
+    ],
+    "7": [
+     1,
+     1
+    ],
+    "8": [
+     2,
+     1
+    ],
+    "15": [
+     3,
+     1
+    ],
+    "31": [
+     1,
+     1
+    ],
+    "32": [
+     2,
+     1
+    ],
+    "63": [
+     3,
+     1
+    ],
+    "64": [
+     1,
+     1
+    ],
+    "65": [
+     1,
+     1
+    ],
+    "337": [
+     2,
+     1
+    ]
+   }
+  }
+ },
+ "native": {
+  "count": 5184,
+  "output": "be0512747e6176772ccb0dce5e1f6546ec7aac34af55b62173b9ba39c7345d66"
+ }
+}

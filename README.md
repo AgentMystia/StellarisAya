@@ -2,7 +2,11 @@
 
 [简体中文](README.zh-CN.md) · [v17 results](docs/v17.md) · [Development method](docs/methodology.md) · [v9 engineering](docs/engineering.md) · [v9 benchmarks](benchmarks/README.md)
 
-**v20 is the current research build. The installer still defaults to v9.** [v20](docs/v20.zh-CN.md) restores original-width, ordered reads at all 36 search sites. It replaces the last 17 wide searches in [v19](docs/v19.zh-CN.md) with four-way scalar loops. New tests exercise intervening writes. The [v17 timing data](docs/v17.md) and [v18 cloud observations](benchmarks/live.zh-CN.md) apply only to those images. Equivalence across whole games and all DLC sets remains open.
+**Current research uses the local full-DLC setup. The installer still defaults to v9.** The [local research log](docs/optimization.zh-CN.md) separates function proofs, replay of external responses and native timings. [K and E](docs/register-paths.zh-CN.md) change only register computations. [T](docs/word-steps.zh-CN.md) also preserves individual instruction addresses and lengths. [H](docs/bridge-roots.zh-CN.md) and [I](docs/page-roots.zh-CN.md) have identical executable code with different unwind metadata. Each report includes commands for a fresh, isolated output directory via `aya.py research`.
+
+[v29cb results](docs/flag-carry-product.zh-CN.md) cover six fixed full-DLC histories. The two paired 2307 trials took 1.62% less time than stock and 9.99% more than v9. Recompute the [six comparisons](evidence/v29cb-six.json) and [timing summary](evidence/v29cb-screen.json) with `python3 -B -m benchmarks.six_histories` and `python3 -B -m benchmarks.carry_game`. The local capture tools under `.local-dev/` and `static-recompile/` and the original saves are outside this repository.
+
+The [v23 comparison](docs/v23.zh-CN.md) retains both improvements over stock and regressions against v9. The [clock experiment](docs/clock-observations.zh-CN.md) distinguishes two stock histories and tests replay with common responses. The v20 commands below reproduce earlier work.
 
 After [setup](#build-and-verify), run these commands from the directory containing `aya.py`. The first recomputes the published measurements. The others use your own Linux executable without installing or launching it.
 

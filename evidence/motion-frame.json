@@ -1,0 +1,542 @@
+{
+ "calls": {
+  "0x1c2b86d": "0x9d7b80",
+  "0x1c2b8e3": "0x3492320",
+  "0x1c2b8ee": "0x3492460",
+  "0x1c2b989": "0x3492ab0",
+  "0x1c2b9a7": "0x3492320",
+  "0x1c2b9b2": "0x3492460",
+  "0x1c2c624": "0x13bd080",
+  "0x1c2c638": "0x13bc890",
+  "0x1c2c654": "0x1c2b5d0",
+  "0x1c2c6c3": "0x3492320",
+  "0x1c2c6ce": "0x3492460",
+  "0x1c2cb8d": "0x1c2b5d0",
+  "0x1c2cc13": "0x3492320",
+  "0x1c2cc1e": "0x3492460",
+  "0x1c2d364": "0x13bd080",
+  "0x1c2d378": "0x13bc890"
+ },
+ "candidate": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+ "controls": {
+  "repeat_pair": {
+   "pc": "0x1c2b8fc",
+   "rejection": [
+    "invalid prefix",
+    "0x1c2b8e0",
+    "DxyD"
+   ],
+   "target": "0x1c2b8e0"
+  },
+  "same_paths": {
+   "pc": "0x1c2b8c4",
+   "rejection": [
+    "different frame",
+    "edges"
+   ],
+   "target": "0x1c2b914"
+  },
+  "skip_sine": {
+   "pc": "0x1c2b8c4",
+   "rejection": [
+    "invalid prefix",
+    "0x1c2b8ee",
+    "y"
+   ],
+   "target": "0x1c2b8e8"
+  },
+  "wrong_helper": {
+   "pc": "0x1c2b8e3",
+   "rejection": [
+    "invalid prefix",
+    "0x1c2b8e3",
+    "Dy"
+   ],
+   "target": "0x3492460"
+  }
+ },
+ "edges": 1931,
+ "frame": [
+  "0x1c2b850",
+  "0x1c2d38c"
+ ],
+ "graph": "e0c901c61f9003e1af4fa63a153bcf84671ca17144acadd4553f7d14e38b0e70",
+ "input_branches": {
+  "0x1c2b8fc": "0x1c2b9e9",
+  "0x1c2b905": "0x1c2b9e9",
+  "0x1c2b96a": "0x1c2ba44",
+  "0x1c2b9c0": "0x1c2bb4d",
+  "0x1c2b9c9": "0x1c2bb4d",
+  "0x1c2c6dc": "0x1c2c6ec",
+  "0x1c2c6e1": "0x1c2c6ec",
+  "0x1c2cc2c": "0x1c2cc4a",
+  "0x1c2cc31": "0x1c2cc4a"
+ },
+ "instructions": 1798,
+ "joins": {
+  "a": [
+   "0x1c2c6fd",
+   "0x1c2c74c"
+  ],
+  "b": [
+   "0x1c2bb5e",
+   "0x1c2bce9"
+  ],
+  "c": [
+   "0x1c2cc5b",
+   "0x1c2ccc4"
+  ],
+  "d": [
+   "0x1c2b9fa",
+   "0x1c2ba9b"
+  ],
+  "e": [
+   "0x1c2ba44",
+   "0x1c2bbbb"
+  ]
+ },
+ "labels": {
+  "0x1c2b8e0": "D",
+  "0x1c2b8e3": "x",
+  "0x1c2b8ee": "y",
+  "0x1c2b99d": "B",
+  "0x1c2b9a7": "x",
+  "0x1c2b9b2": "y",
+  "0x1c2b9fa": "d",
+  "0x1c2ba44": "e",
+  "0x1c2bb5e": "b",
+  "0x1c2c6c0": "A",
+  "0x1c2c6c3": "x",
+  "0x1c2c6ce": "y",
+  "0x1c2c6fd": "a",
+  "0x1c2cc10": "C",
+  "0x1c2cc13": "x",
+  "0x1c2cc1e": "y",
+  "0x1c2cc5b": "c"
+ },
+ "paths": [
+  "BxyCxy",
+  "BxyCxyc",
+  "BxybCxy",
+  "BxybCxyc",
+  "Dxy",
+  "Dxyd",
+  "eAxy",
+  "eAxya"
+ ],
+ "proof": "1c51311dc86d3e5e156c7d998a74e8d8f04080478240b0280b260f328aedc33e",
+ "states": 2889,
+ "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "witnesses": {
+  "BxyCxy": {
+   "before_c": [
+    -42,
+    -146,
+    -8,
+    0,
+    0,
+    6,
+    2,
+    0,
+    0
+   ],
+   "delta": [
+    -84,
+    -292,
+    -16,
+    0,
+    0,
+    12,
+    4,
+    0,
+    0
+   ],
+   "events": 728,
+   "history": "80bd744e6ebb91e93f1cedc551952fb292e5385c8ffb79cc182402498f0c354b",
+   "inputs": [
+    [
+     0,
+     -157080
+    ],
+    [
+     0,
+     -157080
+    ]
+   ],
+   "output": {
+    "angle": 69832,
+    "factor": 0,
+    "point": [
+     15054249,
+     6549928,
+     0,
+     4294967295,
+     0,
+     0
+    ],
+    "vector": [
+     0,
+     0
+    ]
+   },
+   "roots": [],
+   "template": 1
+  },
+  "BxyCxyc": {
+   "before_c": [
+    -42,
+    -146,
+    -8,
+    0,
+    0,
+    6,
+    2,
+    0,
+    0
+   ],
+   "delta": [
+    -96,
+    -313,
+    -16,
+    -2,
+    1,
+    12,
+    4,
+    0,
+    0
+   ],
+   "events": 758,
+   "history": "3c474922388dbf9007b2f9ebf14ef877df6ad794802ff1f82eb3b6bc30424cea",
+   "inputs": [
+    [
+     0,
+     -157080
+    ],
+    [
+     3,
+     -157080
+    ]
+   ],
+   "output": {
+    "angle": 69832,
+    "factor": 0,
+    "point": [
+     15054249,
+     6549928,
+     0,
+     4294967295,
+     0,
+     0
+    ],
+    "vector": [
+     -100000,
+     0
+    ]
+   },
+   "roots": [
+    [
+     "c",
+     9
+    ]
+   ],
+   "template": 1
+  },
+  "BxybCxy": {
+   "before_c": [
+    -46,
+    -149,
+    -6,
+    -1,
+    0,
+    6,
+    2,
+    0,
+    0
+   ],
+   "delta": [
+    -88,
+    -295,
+    -14,
+    -1,
+    0,
+    12,
+    4,
+    0,
+    0
+   ],
+   "events": 761,
+   "history": "e0688ba7702b72ef355c8e2265c77e81e10cda620b27b8ef58a4b5b8c90078ea",
+   "inputs": [
+    [
+     1,
+     -157079
+    ],
+    [
+     0,
+     -157080
+    ]
+   ],
+   "output": {
+    "angle": 69832,
+    "factor": 630182,
+    "point": [
+     15054249,
+     6549928,
+     0,
+     4294967295,
+     0,
+     0
+    ],
+    "vector": [
+     0,
+     0
+    ]
+   },
+   "roots": [
+    [
+     "b",
+     2
+    ]
+   ],
+   "template": 1
+  },
+  "BxybCxyc": {
+   "before_c": [
+    -46,
+    -149,
+    -6,
+    -1,
+    0,
+    6,
+    2,
+    0,
+    0
+   ],
+   "delta": [
+    -100,
+    -316,
+    -14,
+    -3,
+    1,
+    12,
+    4,
+    0,
+    0
+   ],
+   "events": 791,
+   "history": "548aac0de567291421c14af3b01635c789aa20bb92623c31cf1cb97d310434ab",
+   "inputs": [
+    [
+     1,
+     -157079
+    ],
+    [
+     3,
+     -157080
+    ]
+   ],
+   "output": {
+    "angle": 69832,
+    "factor": 630182,
+    "point": [
+     14991231,
+     6549928,
+     0,
+     4294967295,
+     0,
+     0
+    ],
+    "vector": [
+     -100000,
+     0
+    ]
+   },
+   "roots": [
+    [
+     "b",
+     2
+    ],
+    [
+     "c",
+     9
+    ]
+   ],
+   "template": 1
+  },
+  "Dxy": {
+   "delta": [
+    -42,
+    -146,
+    -8,
+    0,
+    0,
+    6,
+    2,
+    0,
+    0
+   ],
+   "events": 216,
+   "history": "32fd4d4f9786e5b66dbd32b77236a4200f84cf6827d1e6a7bf45eb14d70e770b",
+   "inputs": [
+    [
+     0,
+     -157080
+    ]
+   ],
+   "output": {
+    "angle": -91703,
+    "factor": 0,
+    "point": [
+     7672477,
+     2787144,
+     0,
+     0,
+     0,
+     0
+    ],
+    "vector": [
+     0,
+     0
+    ]
+   },
+   "roots": [],
+   "template": 0
+  },
+  "Dxyd": {
+   "delta": [
+    -53,
+    -168,
+    -10,
+    0,
+    0,
+    6,
+    2,
+    0,
+    0
+   ],
+   "events": 248,
+   "history": "e5e3d59ccfa0a9184e25786d12e6c40a92c4f5358ae1eb2a1262a4667d40b46d",
+   "inputs": [
+    [
+     3,
+     -157080
+    ]
+   ],
+   "output": {
+    "angle": -91703,
+    "factor": 0,
+    "point": [
+     7672477,
+     2787144,
+     0,
+     0,
+     0,
+     0
+    ],
+    "vector": [
+     -100000,
+     0
+    ]
+   },
+   "roots": [
+    [
+     "d",
+     9
+    ]
+   ],
+   "template": 0
+  },
+  "eAxy": {
+   "delta": [
+    -42,
+    -146,
+    -8,
+    0,
+    0,
+    6,
+    2,
+    0,
+    0
+   ],
+   "events": 339,
+   "history": "905dd4d0f0760176b573304441df380fa1ecfd54df2fd740e13578457a03d7fb",
+   "inputs": [
+    [
+     0,
+     -157080
+    ]
+   ],
+   "output": {
+    "angle": -221985,
+    "factor": 0,
+    "point": [
+     -11181585,
+     -2785631,
+     0,
+     1,
+     0,
+     0
+    ],
+    "vector": [
+     0,
+     0
+    ]
+   },
+   "roots": [
+    [
+     "e",
+     1
+    ]
+   ],
+   "template": 5
+  },
+  "eAxya": {
+   "delta": [
+    -54,
+    -166,
+    -8,
+    -2,
+    1,
+    6,
+    2,
+    0,
+    0
+   ],
+   "events": 370,
+   "history": "ab05ec440317e0aae4ad3595abea3644ab6ca0ccadac545654c772f8ad8c4a4d",
+   "inputs": [
+    [
+     3,
+     -157080
+    ]
+   ],
+   "output": {
+    "angle": -221985,
+    "factor": 0,
+    "point": [
+     -11181585,
+     -2785631,
+     0,
+     1,
+     0,
+     0
+    ],
+    "vector": [
+     -100000,
+     0
+    ]
+   },
+   "roots": [
+    [
+     "e",
+     1
+    ],
+    [
+     "a",
+     9
+    ]
+   ],
+   "template": 5
+  }
+ }
+}

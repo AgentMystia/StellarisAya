@@ -1,0 +1,542 @@
+{
+ "inputs": {
+  "cfa": {
+   "0xa2b3b0": 8,
+   "0xa2b3b5": 32,
+   "0xa2b3ba": 56
+  },
+  "copy_calls": 2,
+  "key_calls": 20,
+  "merge_calls": 16,
+  "relations": {
+   "0x13700c2": {
+    "extra_stores": [
+     "0x13700a4"
+    ],
+    "from": [
+     "0x137009c"
+    ],
+    "parent": "0x136e4b0",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 7
+   },
+   "0x1873ab8": {
+    "extra_stores": [
+     "0x1873aa0"
+    ],
+    "from": [
+     "0x1873b6f"
+    ],
+    "parent": "0x1873000",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [
+     "0x1873a9d"
+    ],
+    "unknown_jump": [],
+    "visited": 39
+   },
+   "0x187bf8d": {
+    "extra_stores": [
+     "0x187bf6f"
+    ],
+    "from": [
+     "0x187bedf"
+    ],
+    "parent": "0x187ba60",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 37
+   },
+   "0x187f7bd": {
+    "extra_stores": [
+     "0x187f79f"
+    ],
+    "from": [
+     "0x187f70f"
+    ],
+    "parent": "0x187f330",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 37
+   },
+   "0x1880189": {
+    "extra_stores": [
+     "0x188016d"
+    ],
+    "from": [
+     "0x18800dd"
+    ],
+    "parent": "0x187fd10",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 37
+   },
+   "0x189537e": {
+    "extra_stores": [
+     "0x1895362"
+    ],
+    "from": [
+     "0x18952d2"
+    ],
+    "parent": "0x1895060",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 37
+   },
+   "0x1895a4e": {
+    "extra_stores": [
+     "0x1895a32"
+    ],
+    "from": [
+     "0x18959a2"
+    ],
+    "parent": "0x1895730",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 37
+   },
+   "0x189611e": {
+    "extra_stores": [
+     "0x1896102"
+    ],
+    "from": [
+     "0x1896072"
+    ],
+    "parent": "0x1895e00",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 37
+   },
+   "0x1c3f01a": {
+    "extra_stores": [
+     "0x1c3f000"
+    ],
+    "from": [
+     "0x1c3eff8"
+    ],
+    "parent": "0x1c3a320",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 7
+   },
+   "0x1c3f157": {
+    "extra_stores": [
+     "0x1c3f142"
+    ],
+    "from": [
+     "0x1c3f13a"
+    ],
+    "parent": "0x1c3a320",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 7
+   },
+   "0x22335a3": {
+    "extra_stores": [
+     "0x223358f"
+    ],
+    "from": [
+     "0x22334f0"
+    ],
+    "parent": "0x2231880",
+    "saved_changes": [
+     "rbx"
+    ],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 37
+   },
+   "0xa2ae5a": {
+    "extra_stores": [],
+    "from": [
+     "0xa2ae48"
+    ],
+    "parent": "0xa2acb0",
+    "saved_changes": [],
+    "target": "0xa2b3b0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 4
+   },
+   "0xa2af11": {
+    "extra_stores": [],
+    "from": [
+     "0xa2aeff"
+    ],
+    "parent": "0xa2acb0",
+    "saved_changes": [],
+    "target": "0xa2b3b0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 4
+   },
+   "0xa37d4c": {
+    "extra_stores": [
+     "0xa37d35"
+    ],
+    "from": [
+     "0xa37d2d"
+    ],
+    "parent": "0xa37c90",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 7
+   },
+   "0xa380e2": {
+    "extra_stores": [
+     "0xa380d0"
+    ],
+    "from": [
+     "0xa3802b"
+    ],
+    "parent": "0xa37fc0",
+    "saved_changes": [
+     "r15"
+    ],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 46
+   },
+   "0xf5b56b": {
+    "extra_stores": [
+     "0xf5b54d"
+    ],
+    "from": [
+     "0xf5b49f"
+    ],
+    "parent": "0xf59e50",
+    "saved_changes": [
+     "rbp"
+    ],
+    "target": "0xa381c0",
+    "unaccounted": [
+     "0xf5b4ee"
+    ],
+    "unknown_jump": [],
+    "visited": 48
+   },
+   "0xf5b7db": {
+    "extra_stores": [
+     "0xf5b7bd"
+    ],
+    "from": [
+     "0xf5b70f"
+    ],
+    "parent": "0xf59e50",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 47
+   },
+   "0xf85b68": {
+    "extra_stores": [
+     "0xf85b51"
+    ],
+    "from": [
+     "0xf85b48"
+    ],
+    "parent": "0xf854a0",
+    "saved_changes": [],
+    "target": "0xa381c0",
+    "unaccounted": [],
+    "unknown_jump": [],
+    "visited": 7
+   }
+  }
+ },
+ "motion": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "proof": {
+  "G": "90a0a91da46ca4568f210c8f11d25585926d73da18fcb28a200dd39e4b6b5c71",
+  "L": "cf74629a64481bc69948979d2c506a7937461cb3032a994424fb0e8a08c37dff",
+  "S": "e3cc9a50e8ecb69db2bd6c627674ae4d742fc96f4d9dbd6da9aef7a1be33bf13"
+ },
+ "variants": {
+  "G": {
+   "counts": {
+    "callbacks": 608,
+    "events": 23256,
+    "fault_key": 38,
+    "fault_row": 38,
+    "faults": 76,
+    "full": 76,
+    "full_both": 38,
+    "full_key": 76,
+    "interior": 38,
+    "new_buffer": 38,
+    "overlap": 38,
+    "popped_slot": 38,
+    "private_slot": 38,
+    "publish": 38,
+    "restored": 2736,
+    "tail": 38
+   },
+   "overwrites": {
+    "copy/r12": {
+     "changed": [],
+     "slot": 48
+    },
+    "copy/r13": {
+     "changed": [],
+     "slot": 40
+    },
+    "copy/r14": {
+     "changed": [],
+     "slot": 32
+    },
+    "copy/r15": {
+     "changed": [],
+     "slot": 24
+    },
+    "copy/rbp": {
+     "changed": [],
+     "slot": 16
+    },
+    "copy/rbx": {
+     "changed": [],
+     "slot": 56
+    },
+    "scaled/r12": {
+     "changed": [],
+     "slot": 48
+    },
+    "scaled/r13": {
+     "changed": [],
+     "slot": 40
+    },
+    "scaled/r14": {
+     "changed": [],
+     "slot": 32
+    },
+    "scaled/r15": {
+     "changed": [],
+     "slot": 24
+    },
+    "scaled/rbp": {
+     "changed": [],
+     "slot": 16
+    },
+    "scaled/rbx": {
+     "changed": [],
+     "slot": 56
+    }
+   },
+   "signature": "c4839476df65dac266d9b80e79da636fbb1eaf54655cb494533b3120a06cfb05"
+  },
+  "L": {
+   "counts": {
+    "callbacks": 608,
+    "events": 23256,
+    "fault_key": 38,
+    "fault_row": 38,
+    "faults": 76,
+    "full": 76,
+    "full_both": 38,
+    "full_key": 76,
+    "interior": 38,
+    "new_buffer": 38,
+    "overlap": 38,
+    "popped_slot": 38,
+    "private_slot": 38,
+    "publish": 38,
+    "restored": 2736,
+    "tail": 38
+   },
+   "overwrites": {
+    "copy/r12": {
+     "changed": [
+      "r12"
+     ],
+     "slot": 48
+    },
+    "copy/r13": {
+     "changed": [
+      "r13"
+     ],
+     "slot": 40
+    },
+    "copy/r14": {
+     "changed": [
+      "r14"
+     ],
+     "slot": 32
+    },
+    "copy/r15": {
+     "changed": [
+      "r15"
+     ],
+     "slot": 24
+    },
+    "copy/rbp": {
+     "changed": [
+      "rbp"
+     ],
+     "slot": 16
+    },
+    "copy/rbx": {
+     "changed": [
+      "rbx"
+     ],
+     "slot": 56
+    },
+    "scaled/r12": {
+     "changed": [
+      "r12"
+     ],
+     "slot": 48
+    },
+    "scaled/r13": {
+     "changed": [
+      "r13"
+     ],
+     "slot": 40
+    },
+    "scaled/r14": {
+     "changed": [
+      "r14"
+     ],
+     "slot": 32
+    },
+    "scaled/r15": {
+     "changed": [
+      "r15"
+     ],
+     "slot": 24
+    },
+    "scaled/rbp": {
+     "changed": [
+      "rbp"
+     ],
+     "slot": 16
+    },
+    "scaled/rbx": {
+     "changed": [
+      "rbx"
+     ],
+     "slot": 56
+    }
+   },
+   "signature": "c4839476df65dac266d9b80e79da636fbb1eaf54655cb494533b3120a06cfb05"
+  },
+  "S": {
+   "counts": {
+    "callbacks": 608,
+    "events": 23256,
+    "fault_key": 38,
+    "fault_row": 38,
+    "faults": 76,
+    "full": 76,
+    "full_both": 38,
+    "full_key": 76,
+    "interior": 38,
+    "new_buffer": 38,
+    "overlap": 38,
+    "popped_slot": 38,
+    "private_slot": 38,
+    "publish": 38,
+    "restored": 2736,
+    "tail": 38
+   },
+   "overwrites": {
+    "copy/r12": {
+     "changed": [
+      "r12"
+     ],
+     "slot": 48
+    },
+    "copy/r13": {
+     "changed": [
+      "r13"
+     ],
+     "slot": 40
+    },
+    "copy/r14": {
+     "changed": [
+      "r14"
+     ],
+     "slot": 32
+    },
+    "copy/r15": {
+     "changed": [
+      "r15"
+     ],
+     "slot": 24
+    },
+    "copy/rbp": {
+     "changed": [
+      "rbp"
+     ],
+     "slot": 16
+    },
+    "copy/rbx": {
+     "changed": [
+      "rbx"
+     ],
+     "slot": 56
+    },
+    "scaled/r12": {
+     "changed": [
+      "r12"
+     ],
+     "slot": 48
+    },
+    "scaled/r13": {
+     "changed": [
+      "r13"
+     ],
+     "slot": 40
+    },
+    "scaled/r14": {
+     "changed": [
+      "r14"
+     ],
+     "slot": 32
+    },
+    "scaled/r15": {
+     "changed": [
+      "r15"
+     ],
+     "slot": 24
+    },
+    "scaled/rbp": {
+     "changed": [
+      "rbp"
+     ],
+     "slot": 16
+    },
+    "scaled/rbx": {
+     "changed": [
+      "rbx"
+     ],
+     "slot": 56
+    }
+   },
+   "signature": "c4839476df65dac266d9b80e79da636fbb1eaf54655cb494533b3120a06cfb05"
+  }
+ }
+}

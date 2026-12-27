@@ -1,0 +1,127 @@
+{
+ "code": {
+  "fast": "00141a5626016017c98296d2a6e98efd4454f4504848f21114337a439f19958e",
+  "modified_bytes": 51,
+  "regions": {
+   "0x1ca2b09": {
+    "bytes": 5,
+    "identity": "051df9d549bd9944baae2f1ea0708fe75dd6c4e2a5d85b4cfafb14a5f9bbbed2"
+   },
+   "0x1ca2c09": {
+    "bytes": 5,
+    "identity": "2250cda2f3eff076b8e8151faa16d40fd6ea8ee52da46c5bd9700607b1eab6fd"
+   },
+   "0xa37dd9": {
+    "bytes": 5,
+    "identity": "a6b9f34c19a39160b9f7c699dac5f65866374f6f587b01aa122c766f3b9dc640"
+   },
+   "0xa3801d": {
+    "bytes": 5,
+    "identity": "0f3d24b3f6b4dff91ee131cadc94c08b19702483d4f68927086b9bda381d7d12"
+   },
+   "0xde0a81": {
+    "bytes": 2,
+    "identity": "249fc4c77d5b9fc0cf920093e6d9c1268dbec279e4accd3fafc969ebf679ce54"
+   },
+   "0xde0a99": {
+    "bytes": 16,
+    "identity": "0ab642baf52b9b8d6fc2fc77e2d61351498a9120aec451543c5b9e7ee76bc48a"
+   },
+   "0xde1ac3": {
+    "bytes": 2,
+    "identity": "05292b25783aaf4e4f66300d2a83cc809bae6ec68927bf615cedbfd4ca174e6f"
+   },
+   "0xde1ae9": {
+    "bytes": 16,
+    "identity": "c31dc14e7850cea97f2f8465b8be6ae578e2501adb95f2aaf4576d36d1d00865"
+   }
+  }
+ },
+ "economy": {
+  "econ_category": {
+   "changes": {
+    "0xde0a81": "249fc4c77d5b9fc0cf920093e6d9c1268dbec279e4accd3fafc969ebf679ce54",
+    "0xde0a99": "0ab642baf52b9b8d6fc2fc77e2d61351498a9120aec451543c5b9e7ee76bc48a"
+   },
+   "relay": "0xde0aa3",
+   "sha256": "b8fabead18746f027f47048b837e16050dd424485a1f00d483bccf7617dc4c36",
+   "size": 405,
+   "start": "0x3829b40",
+   "stop": "0x3829cd5",
+   "width": 8
+  },
+  "econ_resource": {
+   "changes": {
+    "0xde1ac3": "05292b25783aaf4e4f66300d2a83cc809bae6ec68927bf615cedbfd4ca174e6f",
+    "0xde1ae9": "c31dc14e7850cea97f2f8465b8be6ae578e2501adb95f2aaf4576d36d1d00865"
+   },
+   "relay": "0xde1af4",
+   "sha256": "2678e8b2e252fdd1f46d6d881ae2eafbcd80a0b88812b91715baf32a37cd7150",
+   "size": 405,
+   "start": "0x3829da0",
+   "stop": "0x3829f35",
+   "width": 8
+  }
+ },
+ "edges": {
+  "decoded": {
+   "0x2829f92": {
+    "begin": "0x2829f8f",
+    "opcode": "mov"
+   },
+   "0x38299d4": {
+    "begin": "0x38299d3",
+    "opcode": "shr"
+   }
+  },
+  "edges": 160,
+  "embedded": 51,
+  "guarded_bytes": 1939
+ },
+ "frames": {
+  "added": {
+   "0x3829680": {
+    "bytes": 1205,
+    "cfa": 128
+   },
+   "0x3829b40": {
+    "bytes": 405,
+    "cfa": 272
+   },
+   "0x3829da0": {
+    "bytes": 405,
+    "cfa": 272
+   },
+   "0x5910000": {
+    "bytes": 282,
+    "cfa": 24
+   },
+   "0x5910200": {
+    "bytes": 283,
+    "cfa": 24
+   },
+   "0x5910400": {
+    "bytes": 282,
+    "cfa": 48
+   },
+   "0x5910600": {
+    "bytes": 282,
+    "cfa": 144
+   }
+  },
+  "original": 147531,
+  "positions": 3144
+ },
+ "modifier": "3f3397ea519e4b9736a930d92f37648a3d7e484175725d24b5b6d2a1bb7d5160",
+ "motion": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "product": "5951e9750c116e1cfc52a35da8ecefde397bdcc06a8220b5c2990ac7fae89924",
+ "rejected": {
+  "0x3829681": "wrong M interval",
+  "0x3829b41": "wrong linked helper",
+  "0x5910001": "changed modifier helpers",
+  "0xde0a98": "different adjacent instruction",
+  "0xde0a99": "wrong in-place section"
+ },
+ "width": 8
+}

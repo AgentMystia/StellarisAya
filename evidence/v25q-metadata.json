@@ -1,0 +1,46 @@
+{
+ "v25q": {
+  "adjacent": {
+   "first_zero": 30,
+   "offset": -31,
+   "slot": "0x47c5880"
+  },
+  "candidates": 1149,
+  "decoded": [
+   {
+    "address": "0x3b55c83",
+    "mnemonic": "lea",
+    "pc": "0x3827a36",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c8e",
+    "mnemonic": "lea",
+    "pc": "0x3827b4d",
+    "width": 8
+   },
+   {
+    "address": "0x3b55c73",
+    "mnemonic": "lea",
+    "pc": "0x382806e",
+    "width": 8
+   }
+  ],
+  "functions": 970,
+  "identity": "10f83d295b94fe952c28ccccf91c1d053308625e5410b4ca3902b11e7b6bdba0",
+  "kinds": {
+   "1": 21434,
+   "6": 44,
+   "7": 673,
+   "8": 325486,
+   "18": 2
+  },
+  "overlaps": 0,
+  "relocations": {
+   ".rela.dyn": 346966,
+   ".rela.plt": 673
+  },
+  "stop": "0x3829a40",
+  "symbols": 765
+ }
+}

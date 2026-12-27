@@ -17,7 +17,15 @@
 .endm
 #endif
 
-#ifdef RARITY
+#ifdef NAME_LENGTH
+/* Only the four-byte CMOVA at 0x107620f is replaced. The preceding SUB
+   tested the complete 64-bit lengths. A prefix cannot make different
+   lengths equal. Keep the native bcmp, validity check and membership
+   call at their original PCs for all possible matches. */
+.section .site_rarity, "ax", @progbits
+    jne . - (0x107620f - 0x10761f7)
+    xchg ax, ax
+#elif defined(RARITY)
 .section .site_rarity, "ax", @progbits
     mov rdi, [rax + 0x40]
     mov esi, ebx
@@ -487,6 +495,12 @@ lookup_\site:
     .if \simd
         .set .Llanes_\site, 4
     .endif
+#endif
+#ifdef EXACT_CURSOR
+    /* A branch into the retained stock suffix can resume at any cursor.
+       Keep the stock one-at-a-time loop, including modulo-2^64 wrap. */
+    test \off, \off
+    jnz 7f
 #endif
     cmp \end, .Llanes_\site*\step
     jb 7f

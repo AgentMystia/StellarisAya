@@ -1,0 +1,148 @@
+{
+ "sources": {
+  "verification/capacity_negative.py": "524dee0adfb9dd2a3c7c57cd4c745cf9b3edffeedec50dac599d4178087b0b5e",
+  "evidence/capacity-last.json": "40ebda809b962916911326560ddfd7f11d811cd37e25b84686b687299c8733fe",
+  "evidence/capacity-terminal.json": "86e1d9aaa9a23187c24011e13f855d4f34012d3a8c750c0ac98166984cf1952c"
+ },
+ "pieces": {
+  "page": "60df88c0797a432181de1c5fb746a3fcae31af49e80132bf2ed51b04e7d7bb66",
+  "helpers": {
+   "dd": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6",
+   "de": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6",
+   "last": "1e4c26deb44b12b37231f9460e4c59e2922447bd13ff61ea9b7d2865ad6740e0"
+  }
+ },
+ "gate": {
+  "dispatch": {
+   "status": "unsat",
+   "query": "59a0c667a6b8f0be81ea5e81d55df54d3ae052a1442bb5531afd2c6591a5e260"
+  },
+  "first_touch": {
+   "status": "unsat",
+   "query": "3d1e290a883d240573ef48fd286efbdf27911329514d64cc0894fe3149c661e4"
+  },
+  "short": {
+   "status": "unsat",
+   "query": "7ce4f424b6874fff1589b50f6de5575808cc6b5bce422a811fa958a8918a2503"
+  }
+ },
+ "negative": {
+  "negative": {
+   "status": "unsat",
+   "query": "fb01eab69fcdf6b4d3ce82d32b7bdd89bc298d2c4f9b64869f354ac7618c47da"
+  }
+ },
+ "native": {
+  "count": 5184,
+  "output": "be0512747e6176772ccb0dce5e1f6546ec7aac34af55b62173b9ba39c7345d66"
+ },
+ "cases": {
+  "nonpositive": 3,
+  "miss": 50,
+  "hit": 723,
+  "fault": 284,
+  "last_read": 280,
+  "amount": 132,
+  "publish": 30,
+  "amount_fault": 60
+ },
+ "dd": {
+  "other": 816,
+  "negative": 96,
+  "published_fault": 32
+ },
+ "routes": {
+  "O/0": [
+   "0x14e7f53",
+   "0x14e7f56",
+   "0x14e7f5c"
+  ],
+  "O/1": [
+   "0x14e7f53",
+   "0x14e7f56"
+  ],
+  "N16/0": [
+   "0x14e7f53",
+   "0x14e7b6c",
+   "0x14e7b6f"
+  ],
+  "N16/1": [
+   "0x14e7f53",
+   "0x14e7b6c",
+   "0x14e7b6f"
+  ]
+ },
+ "visits": {
+  "0": [
+   0,
+   0
+  ],
+  "1": [
+   1,
+   0
+  ],
+  "2": [
+   2,
+   0
+  ],
+  "3": [
+   3,
+   0
+  ],
+  "4": [
+   1,
+   1
+  ],
+  "7": [
+   1,
+   1
+  ],
+  "8": [
+   2,
+   1
+  ],
+  "15": [
+   3,
+   1
+  ],
+  "31": [
+   1,
+   1
+  ],
+  "32": [
+   2,
+   1
+  ],
+  "63": [
+   3,
+   1
+  ],
+  "64": [
+   1,
+   1
+  ],
+  "65": [
+   1,
+   1
+  ],
+  "337": [
+   2,
+   1
+  ]
+ },
+ "same_paths": {
+  "0/0": 7,
+  "1/-9223372036854775808": 21,
+  "1/-1": 21,
+  "1/0": 23,
+  "1/100000": 23,
+  "1/100001": 23,
+  "1/9223372036854775807": 23,
+  "337/-9223372036854775808": 21,
+  "337/-1": 21,
+  "337/0": 23,
+  "337/100000": 23,
+  "337/100001": 23,
+  "337/9223372036854775807": 23
+ }
+}

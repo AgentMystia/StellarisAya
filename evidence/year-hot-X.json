@@ -1,0 +1,85 @@
+{
+ "base": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+ "candidate": "1529b386563b069f7062714c2e10f9805516ce016b467deebff4d9f14f0bc46a",
+ "edges": {
+  "original": {
+   "edges": 0,
+   "embedded": 1,
+   "guarded_bytes": 52
+  },
+  "trial": {
+   "edges": 1,
+   "embedded": 2,
+   "guarded_bytes": 49
+  }
+ },
+ "isolated": {
+  "count": 2059,
+  "mutations": {
+   "byte": {
+    "at": "0x1ca2b77",
+    "condition": {
+     "negative": {
+      "query": "593f2cf290210e768199b39be1e154554763b7e951b79bc704f2cbf50fa8e6b6",
+      "status": "sat"
+     }
+    },
+    "key": 65536
+   },
+   "direction": {
+    "at": "0x1ca2b74",
+    "condition": {
+     "negative": {
+      "query": "d7a551a3750c1b6e07d4ea68c17e3f74b86d967393d1354fb3177165c73a6b8f",
+      "status": "sat"
+     }
+    },
+    "key": 65536
+   },
+   "mask": {
+    "at": "0x1ca2b73",
+    "condition": {
+     "negative": {
+      "query": "394871bcab4f4490d4581d5553dbcb308ebc5f1ff429c49f941db96146c78234",
+      "status": "sat"
+     }
+    },
+    "key": 65536
+   },
+   "square": {
+    "at": "0x1ca2b6b",
+    "condition": {
+     "negative": {
+      "query": "1a4618fb57d4743571019c5984d29780cdafb1399bbfc5d8afc17a1d79edd18c",
+      "status": "sat"
+     }
+    },
+    "key": 0
+   }
+  }
+ },
+ "kind": "X",
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "proof": {
+  "nonzero": {
+   "query": "14fd950d0be21db58241385910428cfe3e81c85c0d8356d078c7e4ffd89a8388",
+   "status": "unsat"
+  },
+  "partition": {
+   "query": "32ce4281277eafa82cbec25cbcd438e0db9592bdb09c7a5ecdd736bd76de6066",
+   "status": "unsat"
+  },
+  "zero": {
+   "query": "6690f1d00202e04d953b7d4a150a0973b61588003d212176596c2977a86e2516",
+   "status": "unsat"
+  },
+  "zero_key_high": {
+   "query": "5ded44c16c1b12c0035e69260b999215dbd534d244722ac304f8aa110cc0eb9a",
+   "status": "unsat"
+  }
+ },
+ "ships": {
+  "calls": 324,
+  "paired_data_events": 23484
+ }
+}

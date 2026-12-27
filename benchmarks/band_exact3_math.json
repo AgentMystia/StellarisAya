@@ -1,0 +1,44 @@
+{
+  "bins": 1048576,
+  "bins_sha256": "5ca4a37f6ce6b7c0825168de43494f51715ef208e4b89775ec136eab641f0330",
+  "boundaries": 122922,
+  "counterexamples": {
+    "curve": {
+      "d": 519937,
+      "expected": 131003,
+      "n": 17162047488,
+      "p": 131005,
+      "result": 131004,
+      "sum": 262008
+    },
+    "high": {
+      "d": -524284,
+      "expected": 113511,
+      "n": 12884918272,
+      "p": 113513,
+      "result": 113512,
+      "sum": 227024
+    },
+    "low": {
+      "d": -490315,
+      "expected": 114123,
+      "n": 13024059391,
+      "p": 114122,
+      "result": 114122,
+      "sum": 228246
+    }
+  },
+  "covered": 4294967296,
+  "domain": [
+    12884901888,
+    17179869184
+  ],
+  "max_absolute_product": 3038954565413109760,
+  "max_absolute_sum": 624999914389504,
+  "p_equals_r": 2241486876,
+  "p_equals_r_plus_one": 2053480420,
+  "unsigned_pre_shift_bounds": [
+    1859787699,
+    2157810883
+  ]
+}

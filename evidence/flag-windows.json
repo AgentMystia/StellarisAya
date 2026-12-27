@@ -1,0 +1,556 @@
+{
+ "comparison": {
+  "first": [
+   {
+    "change": 0,
+    "fields": [
+     "items",
+     "key",
+     "literal",
+     "observed",
+     "offset",
+     "size"
+    ],
+    "window": 0
+   },
+   {
+    "change": 0,
+    "fields": [
+     "offset"
+    ],
+    "window": 1
+   },
+   {
+    "change": 0,
+    "fields": [
+     "offset"
+    ],
+    "window": 2
+   }
+  ],
+  "same_history": true,
+  "same_observations": false,
+  "steps": {
+   "ai_changes": 0,
+   "first": null,
+   "global_changes": 0,
+   "ticks": 3598
+  }
+ },
+ "date": "2311.01.01",
+ "display": {
+  "dlc_hz": 90,
+  "serial_hz": 320
+ },
+ "dlc": {
+  "controllers": 68,
+  "date": "2310.03.25",
+  "descriptors": 33,
+  "global_count": 642627511,
+  "host": {
+   "disabled": [],
+   "enabled": [
+    "Plantoids Species Pack",
+    "Leviathans Story Pack",
+    "Horizon Signal",
+    "Anniversary Portraits",
+    "Apocalypse",
+    "Distant Stars Story Pack",
+    "Megacorp",
+    "Ancient Relics Story Pack",
+    "Lithoids Species Pack",
+    "Federations",
+    "Necroids Species Pack",
+    "Nemesis",
+    "Aquatics Species Pack",
+    "Overlord",
+    "Toxoids Species Pack",
+    "First Contact Story Pack",
+    "Galactic Paragons",
+    "Astral Planes",
+    "The Machine Age",
+    "Cosmic Storms",
+    "Grand Archive",
+    "Rick The Cube Species Portrait",
+    "BioGenesis",
+    "Shadows of the Shroud",
+    "Infernals Species Pack",
+    "Stargazer Species Portrait",
+    "Nomads",
+    "Willpower",
+    "Vipra the Vapor Species Portrait"
+   ],
+   "unknown": [
+    "Arachnoid Portrait Pack",
+    "Utopia",
+    "Synthetic Dawn Story Pack",
+    "Humanoids Species Pack"
+   ]
+  },
+  "images": [
+   {
+    "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "probe": "295991472e9041fd21e3de9d9ef03e927c55c7ade14d0c146af767bb0d0f049a",
+    "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+    "tag": "eq01dlcA"
+   },
+   {
+    "image": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc",
+    "probe": "295991472e9041fd21e3de9d9ef03e927c55c7ade14d0c146af767bb0d0f049a",
+    "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+    "tag": "eq15dlcRA"
+   }
+  ],
+  "local": {
+   "disabled": [],
+   "enabled": [
+    "Plantoids Species Pack",
+    "Leviathans Story Pack",
+    "Horizon Signal",
+    "Anniversary Portraits",
+    "Apocalypse",
+    "Distant Stars Story Pack",
+    "Megacorp",
+    "Ancient Relics Story Pack",
+    "Lithoids Species Pack",
+    "Federations",
+    "Necroids Species Pack",
+    "Nemesis",
+    "Aquatics Species Pack",
+    "Overlord",
+    "Toxoids Species Pack",
+    "First Contact Story Pack",
+    "Galactic Paragons",
+    "Astral Planes",
+    "The Machine Age",
+    "Cosmic Storms",
+    "Grand Archive",
+    "Rick The Cube Species Portrait",
+    "BioGenesis",
+    "Shadows of the Shroud",
+    "Infernals Species Pack",
+    "Stargazer Species Portrait",
+    "Nomads",
+    "Willpower",
+    "Vipra the Vapor Species Portrait"
+   ],
+   "unknown": [
+    "Arachnoid Portrait Pack",
+    "Utopia",
+    "Synthetic Dawn Story Pack",
+    "Humanoids Species Pack"
+   ]
+  },
+  "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+  "script": "c09bc84d61a58fecfedbaee5cf0c629c4e687bcbd240da6a38a34f4a0cd81088",
+  "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+  "tick": 6,
+  "unresolved_members": {
+   "Arachnoid Portrait Pack": {},
+   "Humanoids Species Pack": {
+    "music": 5,
+    "sound": 239
+   },
+   "Synthetic Dawn Story Pack": {
+    "music": 7
+   },
+   "Utopia": {
+    "music": 10
+   }
+  }
+ },
+ "methods": [
+  "387d30196c402f59524678124093d7bfa55945c081ec88546b2ad04f1140a5f5",
+  "099ebc70b5275cebc7ce13e715f4d5d235a0a1c8014a5b8e6d9c4d95711501a1"
+ ],
+ "runs": [
+  {
+   "actions": [
+    "832055 2 Return"
+   ],
+   "annual": [
+    {
+     "ai_count": 68,
+     "ai_sha256": "c431270b520e2af2ea441952d40db3aac98797e9b02d908e49cfade812d8b3e0",
+     "archive": {
+      "gamestate": {
+       "bytes": 68147101,
+       "sha256": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      }
+     },
+     "count": 50475419,
+     "date": "2312.01.01",
+     "paused_sha256": "0c1ec23a408ab1fcdef18f0fc4d648a4f63041278720413efb8b02237ccb9939"
+    }
+   ],
+   "automatic": {
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "bytes": 69315926,
+      "sha256": "143a85b9ddef7715c78087c4b7fc2256378ae8cfe1a48f71ab3bfa211a8f3338"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "bytes": 68147101,
+      "sha256": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+     }
+    }
+   },
+   "controllers": 250762,
+   "history": "ee8269b4f7dab23cee235c0650aa3462ea409a573d332d4c6d8e86415dc20ab4",
+   "log": "03ee5577954b5102de6b0f4f31bac026077662919efd68816208610ffbbbee00",
+   "product": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "steps": 3598,
+   "tag": "eq21fO",
+   "windows": [
+    {
+     "count": 512,
+     "details": {
+      "crossing_prefixes": 452,
+      "crossing_tables": 453,
+      "duplicate_tables": 0,
+      "repeated_match": 0
+     },
+     "digest": "9100e1e055af15a917a1b0c13b6627a994784bf616da253e974eb0a53e47de50",
+     "distinct_keys": 4,
+     "first_step": 31,
+     "indices": {
+      "-1": 511,
+      "140": 1
+     },
+     "last_step": 31,
+     "lengths": {
+      "128": 18,
+      "135": 2,
+      "153": 23,
+      "215": 2,
+      "243": 8,
+      "272": 8,
+      "275": 6,
+      "297": 445
+     },
+     "offsets": {
+      "1760": 23,
+      "2160": 6,
+      "2784": 8,
+      "352": 2,
+      "3632": 2,
+      "3680": 445,
+      "4048": 8,
+      "576": 18
+     },
+     "reads": 144302,
+     "replay": {
+      "count": 0,
+      "trace": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     "scope": {
+      "other/expression": 67,
+      "other/literal": 445
+     },
+     "table_states": 8
+    },
+    {
+     "count": 512,
+     "details": {
+      "crossing_prefixes": 433,
+      "crossing_tables": 434,
+      "duplicate_tables": 0,
+      "repeated_match": 0
+     },
+     "digest": "ea55044bfcfbf4f82cd93808226cdd1353020d2e00fef0ad5048c2c271b8f630",
+     "distinct_keys": 4,
+     "first_step": 1801,
+     "indices": {
+      "-1": 511,
+      "140": 1
+     },
+     "last_step": 1801,
+     "lengths": {
+      "128": 32,
+      "135": 17,
+      "153": 7,
+      "216": 2,
+      "273": 10,
+      "275": 2,
+      "298": 424,
+      "309": 18
+     },
+     "offsets": {
+      "1760": 7,
+      "2160": 2,
+      "352": 2,
+      "3632": 17,
+      "3680": 424,
+      "4048": 10,
+      "576": 32,
+      "736": 18
+     },
+     "reads": 142931,
+     "replay": {
+      "count": 0,
+      "trace": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     "scope": {
+      "other/expression": 88,
+      "other/literal": 424
+     },
+     "table_states": 8
+    },
+    {
+     "count": 512,
+     "details": {
+      "crossing_prefixes": 435,
+      "crossing_tables": 436,
+      "duplicate_tables": 0,
+      "repeated_match": 0
+     },
+     "digest": "19694263fb6bdba8805dcb89424d54622d838cb0f5e847fec8a948d1ed6c60ab",
+     "distinct_keys": 4,
+     "first_step": 3451,
+     "indices": {
+      "-1": 511,
+      "140": 1
+     },
+     "last_step": 3451,
+     "lengths": {
+      "127": 4,
+      "133": 15,
+      "153": 4,
+      "214": 1,
+      "257": 29,
+      "273": 3,
+      "276": 12,
+      "296": 424,
+      "308": 20
+     },
+     "offsets": {
+      "1760": 4,
+      "2160": 3,
+      "3104": 29,
+      "352": 1,
+      "3632": 15,
+      "3680": 424,
+      "4048": 12,
+      "576": 4,
+      "736": 20
+     },
+     "reads": 146422,
+     "replay": {
+      "count": 0,
+      "trace": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     "scope": {
+      "other/expression": 88,
+      "other/literal": 424
+     },
+     "table_states": 9
+    }
+   ]
+  },
+  {
+   "actions": [
+    "832055 2 Return"
+   ],
+   "annual": [
+    {
+     "ai_count": 68,
+     "ai_sha256": "c431270b520e2af2ea441952d40db3aac98797e9b02d908e49cfade812d8b3e0",
+     "archive": {
+      "gamestate": {
+       "bytes": 68147101,
+       "sha256": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed"
+      },
+      "meta": {
+       "bytes": 1048,
+       "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      }
+     },
+     "count": 50475419,
+     "date": "2312.01.01",
+     "paused_sha256": "0c1ec23a408ab1fcdef18f0fc4d648a4f63041278720413efb8b02237ccb9939"
+    }
+   ],
+   "automatic": {
+    "autosave_2311.07.01": {
+     "gamestate": {
+      "bytes": 69315926,
+      "sha256": "143a85b9ddef7715c78087c4b7fc2256378ae8cfe1a48f71ab3bfa211a8f3338"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+     }
+    },
+    "autosave_2312.01.01": {
+     "gamestate": {
+      "bytes": 68147101,
+      "sha256": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+     }
+    }
+   },
+   "controllers": 250762,
+   "history": "ee8269b4f7dab23cee235c0650aa3462ea409a573d332d4c6d8e86415dc20ab4",
+   "log": "9e41457038ac919f4ade557c62e1f58fe399fb9aeb63b601cb56669b1071ae24",
+   "product": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc",
+   "steps": 3598,
+   "tag": "eq21fRA",
+   "windows": [
+    {
+     "count": 512,
+     "details": {
+      "crossing_prefixes": 511,
+      "crossing_tables": 512,
+      "duplicate_tables": 0,
+      "repeated_match": 0
+     },
+     "digest": "41b0cd3d0dd6ca1572fc39eda38b9982eca87e0de67b148bf398b7c6079e7b05",
+     "distinct_keys": 3,
+     "first_step": 31,
+     "indices": {
+      "-1": 511,
+      "140": 1
+     },
+     "last_step": 31,
+     "lengths": {
+      "297": 512
+     },
+     "offsets": {
+      "3680": 512
+     },
+     "reads": 151908,
+     "replay": {
+      "count": 0,
+      "trace": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     "scope": {
+      "other/literal": 512
+     },
+     "table_states": 1
+    },
+    {
+     "count": 512,
+     "details": {
+      "crossing_prefixes": 423,
+      "crossing_tables": 424,
+      "duplicate_tables": 0,
+      "repeated_match": 0
+     },
+     "digest": "31c7f2ebc46c869ebba925e36ac17dc5618a4a09f7f6328eb574e2f274a68d02",
+     "distinct_keys": 4,
+     "first_step": 1801,
+     "indices": {
+      "-1": 511,
+      "140": 1
+     },
+     "last_step": 1801,
+     "lengths": {
+      "128": 32,
+      "135": 17,
+      "153": 7,
+      "216": 2,
+      "273": 10,
+      "275": 2,
+      "298": 424,
+      "309": 18
+     },
+     "offsets": {
+      "1280": 10,
+      "1632": 2,
+      "1824": 32,
+      "1984": 18,
+      "2720": 7,
+      "3440": 2,
+      "3680": 424,
+      "864": 17
+     },
+     "reads": 142931,
+     "replay": {
+      "count": 0,
+      "trace": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     "scope": {
+      "other/expression": 88,
+      "other/literal": 424
+     },
+     "table_states": 8
+    },
+    {
+     "count": 512,
+     "details": {
+      "crossing_prefixes": 423,
+      "crossing_tables": 424,
+      "duplicate_tables": 0,
+      "repeated_match": 0
+     },
+     "digest": "3233a84631f0d3453612bfad0421abf0cc2dfb67d0ea5401f1c7d44486ec5ef3",
+     "distinct_keys": 4,
+     "first_step": 3451,
+     "indices": {
+      "-1": 511,
+      "140": 1
+     },
+     "last_step": 3451,
+     "lengths": {
+      "127": 4,
+      "133": 15,
+      "153": 4,
+      "214": 1,
+      "257": 29,
+      "273": 3,
+      "276": 12,
+      "296": 424,
+      "308": 20
+     },
+     "offsets": {
+      "1280": 12,
+      "1632": 1,
+      "1824": 4,
+      "1984": 20,
+      "2720": 4,
+      "304": 29,
+      "3440": 3,
+      "3680": 424,
+      "864": 15
+     },
+     "reads": 146422,
+     "replay": {
+      "count": 0,
+      "trace": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     "scope": {
+      "other/expression": 88,
+      "other/literal": 424
+     },
+     "table_states": 9
+    }
+   ]
+  }
+ ],
+ "save": "0cf6bfd5e3b31df9e3be0be6f7019f9968d888ea872a35f6a6ed26595c9eeaa3",
+ "settings": {
+  "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+  "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+  "settings.txt": "22b37f22e13eca73ec96346c2f419e733f7ca6a516732bb208be3e17fa33d3c1"
+ },
+ "start": "238dd5d03d8f852eca23adea84c8b4f8871f553ff9e99fea6add848d8ce403f2"
+}

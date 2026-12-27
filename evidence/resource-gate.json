@@ -1,0 +1,554 @@
+{
+ "fixtures": {
+  "A": {
+   "cases": {
+    "failed": 204,
+    "late": 204,
+    "normal": 627,
+    "publication": 1047
+   },
+   "fragment": "0d60a0a1335695d84cb0537925bb2283c2c1747e049e4e22ebe93db85015ace7",
+   "intermediate": {
+    "instructions": 2512,
+    "observed": "b5da589f76e3f7d4250aff47702d19f63e268db937e53d1f645e841117641afc"
+   },
+   "mutation": {
+    "answer": {
+     "query": "4a1e70e49a1524c9785ea56c6edac8a04b1f59659a9d72c7d8996255411e5fb2",
+     "status": "sat"
+    },
+    "diff": [
+     "eflags"
+    ],
+    "pc": "0xde1ae9"
+   },
+   "native": {
+    "all": "31fd1145a4fa44f48bd5b0c062c27628cc0a69ea8429c6359fda13f8a4e4d487",
+    "binary": "a5bc01b14efbc2b20adec2ddbfa181bf78801d6a482fbcaf29c8b767189b2c00",
+    "resource": 1728
+   },
+   "parent": "O",
+   "scope": "fixture",
+   "symbolic": {
+    "answers": {
+     "request": {
+      "query": "6483120210f2ed266e87a76bb8a3a1020e6447c4097cd1e89cf22ca856d5b723",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "28ba24a17f992b89cdbc13aba9f58f3cd89bb230445648d30c311ec3576e62bf",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 3,
+     "cuts": [
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 5,
+     "path_lengths": [
+      1,
+      4,
+      5
+     ]
+    },
+    "same_boundaries": true
+   }
+  },
+  "D": {
+   "cases": {
+    "failed": 204,
+    "late": 204,
+    "normal": 627,
+    "publication": 1047
+   },
+   "fragment": "0b5128954cc326ac022c516cb01fe70ad94bf3c1cdd5754344a557c41dfba671",
+   "intermediate": {
+    "instructions": 2512,
+    "observed": "b5da589f76e3f7d4250aff47702d19f63e268db937e53d1f645e841117641afc"
+   },
+   "mutation": {
+    "answer": {
+     "query": "4a1e70e49a1524c9785ea56c6edac8a04b1f59659a9d72c7d8996255411e5fb2",
+     "status": "sat"
+    },
+    "diff": [
+     "eflags"
+    ],
+    "pc": "0xde1ae9"
+   },
+   "native": {
+    "all": "31fd1145a4fa44f48bd5b0c062c27628cc0a69ea8429c6359fda13f8a4e4d487",
+    "binary": "5a54e5bae1e897f527a4e6c7b36b1815703f60f34e33fc39f231bdd6bcbb22c0",
+    "resource": 1728
+   },
+   "parent": "O",
+   "scope": "fixture",
+   "symbolic": {
+    "answers": {
+     "request": {
+      "query": "c39011e9fcaac4fd0fa63dfb167f49287cb0933c503f20ad90226d1a68295b56",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "28ba24a17f992b89cdbc13aba9f58f3cd89bb230445648d30c311ec3576e62bf",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 3,
+     "cuts": [
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 5,
+     "path_lengths": [
+      1,
+      4,
+      5
+     ]
+    },
+    "same_boundaries": true
+   }
+  },
+  "H": {
+   "cases": {
+    "failed": 204,
+    "late": 204,
+    "normal": 627,
+    "publication": 1047
+   },
+   "fragment": "4ad3c7a7fbe44d379cf36a978fcee2ab529a3048dfa8e464b3dfda35ab1dbb00",
+   "intermediate": {
+    "instructions": 2512,
+    "observed": "b5da589f76e3f7d4250aff47702d19f63e268db937e53d1f645e841117641afc"
+   },
+   "mutation": {
+    "answer": {
+     "query": "4a1e70e49a1524c9785ea56c6edac8a04b1f59659a9d72c7d8996255411e5fb2",
+     "status": "sat"
+    },
+    "diff": [
+     "eflags"
+    ],
+    "pc": "0xde1ae9"
+   },
+   "native": {
+    "all": "31fd1145a4fa44f48bd5b0c062c27628cc0a69ea8429c6359fda13f8a4e4d487",
+    "binary": "d631016f52a372c69fe47a2e514e22ec0ad04cccdb630cefe5722ee252ebee08",
+    "resource": 1728
+   },
+   "parent": "O",
+   "scope": "fixture",
+   "symbolic": {
+    "answers": {
+     "request": {
+      "query": "6483120210f2ed266e87a76bb8a3a1020e6447c4097cd1e89cf22ca856d5b723",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "28ba24a17f992b89cdbc13aba9f58f3cd89bb230445648d30c311ec3576e62bf",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 3,
+     "cuts": [
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 5,
+     "path_lengths": [
+      1,
+      4,
+      5
+     ]
+    },
+    "same_boundaries": true
+   }
+  },
+  "L16": {
+   "cases": {
+    "failed": 204,
+    "late": 204,
+    "normal": 627,
+    "publication": 1047
+   },
+   "fragment": "bbecbd0fb94ab52eadec3cccc0fc214fd7e8ba51bcdf24ef53945af99308af27",
+   "intermediate": null,
+   "mutation": {
+    "answer": {
+     "query": "012f8288d65eb99a88b133c857c7494b4c8fa7c7ae81db78c5aa3871bd1e965e",
+     "status": "sat"
+    },
+    "diff": [
+     "eflags"
+    ],
+    "pc": "0xde1adb"
+   },
+   "native": {
+    "all": "31fd1145a4fa44f48bd5b0c062c27628cc0a69ea8429c6359fda13f8a4e4d487",
+    "binary": "5ae3660b246516f9b09f421f27b50c170cbf27bb5e665478509be0f0c829830f",
+    "resource": 1728
+   },
+   "parent": "W16",
+   "scope": "fixture",
+   "symbolic": {
+    "answers": {
+     "request": {
+      "query": "c39011e9fcaac4fd0fa63dfb167f49287cb0933c503f20ad90226d1a68295b56",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "6cc9812ad9d5cb936f1ef2c634a6a0c59e1a1bb2cb593143e1c2acf1f15c7188",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 4,
+     "cuts": [
+      "0x5910000",
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 8,
+     "path_lengths": [
+      1,
+      6,
+      6,
+      6
+     ]
+    },
+    "same_boundaries": false
+   }
+  },
+  "L8": {
+   "cases": {
+    "failed": 204,
+    "late": 204,
+    "normal": 627,
+    "publication": 1047
+   },
+   "fragment": "bbecbd0fb94ab52eadec3cccc0fc214fd7e8ba51bcdf24ef53945af99308af27",
+   "intermediate": null,
+   "mutation": {
+    "answer": {
+     "query": "012f8288d65eb99a88b133c857c7494b4c8fa7c7ae81db78c5aa3871bd1e965e",
+     "status": "sat"
+    },
+    "diff": [
+     "eflags"
+    ],
+    "pc": "0xde1adb"
+   },
+   "native": {
+    "all": "31fd1145a4fa44f48bd5b0c062c27628cc0a69ea8429c6359fda13f8a4e4d487",
+    "binary": "64c3d531a0c4f692b868b5c92ebd99a6b0eab56c75d8eab80a00e0d2f0de2e56",
+    "resource": 1728
+   },
+   "parent": "W8",
+   "scope": "fixture",
+   "symbolic": {
+    "answers": {
+     "request": {
+      "query": "c39011e9fcaac4fd0fa63dfb167f49287cb0933c503f20ad90226d1a68295b56",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "6cc9812ad9d5cb936f1ef2c634a6a0c59e1a1bb2cb593143e1c2acf1f15c7188",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 4,
+     "cuts": [
+      "0x5910000",
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 8,
+     "path_lengths": [
+      1,
+      6,
+      6,
+      6
+     ]
+    },
+    "same_boundaries": false
+   }
+  },
+  "P16": {
+   "cases": {
+    "failed": 204,
+    "late": 204,
+    "normal": 627,
+    "publication": 1047
+   },
+   "fragment": "6f730c9c50c6e0e0e25212c3c41a844829a0e571efa961c8ab64ac31d549a3b0",
+   "intermediate": null,
+   "mutation": {
+    "answer": {
+     "query": "6a00b07700c59b64770122cbda5afc5fbd7c70f6c4f42a35bca7db384d7327db",
+     "status": "sat"
+    },
+    "diff": [
+     "eflags"
+    ],
+    "pc": "0xde1adb"
+   },
+   "native": {
+    "all": "31fd1145a4fa44f48bd5b0c062c27628cc0a69ea8429c6359fda13f8a4e4d487",
+    "binary": "c2333657cf9bfa8de6b6152ca9f4b78fd200dcd3275329bef9bd9a7f1b32d7f1",
+    "resource": 1728
+   },
+   "parent": "W16",
+   "scope": "fixture",
+   "symbolic": {
+    "answers": {
+     "request": {
+      "query": "c39011e9fcaac4fd0fa63dfb167f49287cb0933c503f20ad90226d1a68295b56",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "2c52b2d1c111e06acd9a4356532e21864b05ac39f5a48ef2a281df31a71b3c1d",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 4,
+     "cuts": [
+      "0x5910000",
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 6,
+     "path_lengths": [
+      1,
+      4,
+      5,
+      5
+     ]
+    },
+    "same_boundaries": false
+   }
+  },
+  "P8": {
+   "cases": {
+    "failed": 204,
+    "late": 204,
+    "normal": 627,
+    "publication": 1047
+   },
+   "fragment": "6f730c9c50c6e0e0e25212c3c41a844829a0e571efa961c8ab64ac31d549a3b0",
+   "intermediate": null,
+   "mutation": {
+    "answer": {
+     "query": "6a00b07700c59b64770122cbda5afc5fbd7c70f6c4f42a35bca7db384d7327db",
+     "status": "sat"
+    },
+    "diff": [
+     "eflags"
+    ],
+    "pc": "0xde1adb"
+   },
+   "native": {
+    "all": "31fd1145a4fa44f48bd5b0c062c27628cc0a69ea8429c6359fda13f8a4e4d487",
+    "binary": "c6c8230b16016cd124e42ba492fd9f36872fb44d171caa365c80505b03a54c2c",
+    "resource": 1728
+   },
+   "parent": "W8",
+   "scope": "fixture",
+   "symbolic": {
+    "answers": {
+     "request": {
+      "query": "c39011e9fcaac4fd0fa63dfb167f49287cb0933c503f20ad90226d1a68295b56",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "2c52b2d1c111e06acd9a4356532e21864b05ac39f5a48ef2a281df31a71b3c1d",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 4,
+     "cuts": [
+      "0x5910000",
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 6,
+     "path_lengths": [
+      1,
+      4,
+      5,
+      5
+     ]
+    },
+    "same_boundaries": false
+   }
+  },
+  "T16": {
+   "cases": {
+    "failed": 204,
+    "late": 204,
+    "normal": 627,
+    "publication": 1047
+   },
+   "fragment": "3aa3a1868ae47bb3a66b2eca08f3abac27cfe0d9867ca2b812fa547d882a41a9",
+   "intermediate": null,
+   "mutation": {
+    "answer": {
+     "query": "9e0365784f3e40b4400927feac644024d17ef2a68c8e4455c6118928c656bbe6",
+     "status": "sat"
+    },
+    "diff": [
+     "eflags"
+    ],
+    "pc": "0xde1adb"
+   },
+   "native": {
+    "all": "31fd1145a4fa44f48bd5b0c062c27628cc0a69ea8429c6359fda13f8a4e4d487",
+    "binary": "f6e464f97909b45964a1c240bc41b4b2af39d65cf4afb76f07350f0be4ecf9d8",
+    "resource": 1728
+   },
+   "parent": "W16",
+   "scope": "fixture",
+   "symbolic": {
+    "answers": {
+     "request": {
+      "query": "c39011e9fcaac4fd0fa63dfb167f49287cb0933c503f20ad90226d1a68295b56",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "29f3fba19cdeb335ac7fbc048e2f63679df65eec295432c5a42495fa01468bad",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 4,
+     "cuts": [
+      "0x5910000",
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 8,
+     "path_lengths": [
+      1,
+      6,
+      6,
+      6
+     ]
+    },
+    "same_boundaries": false
+   }
+  },
+  "T8": {
+   "cases": {
+    "failed": 204,
+    "late": 204,
+    "normal": 627,
+    "publication": 1047
+   },
+   "fragment": "3aa3a1868ae47bb3a66b2eca08f3abac27cfe0d9867ca2b812fa547d882a41a9",
+   "intermediate": null,
+   "mutation": {
+    "answer": {
+     "query": "9e0365784f3e40b4400927feac644024d17ef2a68c8e4455c6118928c656bbe6",
+     "status": "sat"
+    },
+    "diff": [
+     "eflags"
+    ],
+    "pc": "0xde1adb"
+   },
+   "native": {
+    "all": "31fd1145a4fa44f48bd5b0c062c27628cc0a69ea8429c6359fda13f8a4e4d487",
+    "binary": "5c215655d2d750ac966f143f2d5bbafcd601b86e580304ed05e2c6f65c6770a6",
+    "resource": 1728
+   },
+   "parent": "W8",
+   "scope": "fixture",
+   "symbolic": {
+    "answers": {
+     "request": {
+      "query": "c39011e9fcaac4fd0fa63dfb167f49287cb0933c503f20ad90226d1a68295b56",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "29f3fba19cdeb335ac7fbc048e2f63679df65eec295432c5a42495fa01468bad",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 4,
+     "cuts": [
+      "0x5910000",
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 8,
+     "path_lengths": [
+      1,
+      6,
+      6,
+      6
+     ]
+    },
+    "same_boundaries": false
+   }
+  }
+ },
+ "parents": {
+  "O": {
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "proof": {
+    "answers": {
+     "request": {
+      "query": "c39011e9fcaac4fd0fa63dfb167f49287cb0933c503f20ad90226d1a68295b56",
+      "status": "unsat"
+     },
+     "successors": {
+      "query": "28ba24a17f992b89cdbc13aba9f58f3cd89bb230445648d30c311ec3576e62bf",
+      "status": "unsat"
+     }
+    },
+    "paths": {
+     "branches": 3,
+     "cuts": [
+      "0xde1ae0",
+      "0xde1b03",
+      "0xde1b3c"
+     ],
+     "instructions": 5,
+     "path_lengths": [
+      1,
+      4,
+      5
+     ]
+    },
+    "same_boundaries": true
+   }
+  },
+  "W16": {
+   "checks": 19,
+   "image": "bf35af4be4b833557055dd34918573a01390c289f790e7e5f330b27184d46829",
+   "receipt": "dee2b95730eee460f822043ec576eed5c2cbe8b1e16d07530725a227678cc26b"
+  },
+  "W8": {
+   "checks": 11,
+   "image": "8c5e2627958a6418adaacbe62eef0a23711358848c5a8f30324bfc60dc547e5e",
+   "receipt": "a8d8307f4d626f8daaee95c57ca02cc94867e6e2e558da9b75c47c045fc72112"
+  }
+ },
+ "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1"
+}

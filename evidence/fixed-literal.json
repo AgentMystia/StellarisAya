@@ -1,0 +1,320 @@
+{
+ "arithmetic": "bc1ac37356fd8b7914ded84f49e45ce66074a3f6b7afe022a1babe9543d49550",
+ "checks": {
+  "checksum": "0x15a1afb8284485a4",
+  "faults": 2688,
+  "faults_per_mode": 672,
+  "normal": 1811616,
+  "observed": "335d5a6a25cba3d951a66a4af0245595e6c0d6a8f5df0cd126d7bf512680ab8c",
+  "overlap": 10080
+ },
+ "observations": "44f45eca971f47c34c0cef318d4ded26b7c8b6d1488df9bdc3f39dcd09dfbe0e",
+ "programs": {
+  "O": {
+   "binary": "d4973cd280389549b1fbfd5848122cdfffdb4df6659d65160d6357c91e80fee0",
+   "digest": "e39038c40d510f14f39da13633e735319b4dffc6baa7116c2941e273ce7276f1",
+   "high": 2,
+   "instructions": 22,
+   "length": 81,
+   "low": 1
+  },
+  "U": {
+   "binary": "e1f8e620693ccacf72533a03cbfdcf45fa4e03a482c047890f788c10940daa23",
+   "closure": {
+    "frame": {
+     "frames": {
+      "0x3492820": {
+       "calls": [],
+       "direct": 1,
+       "end": "0x3492871",
+       "instructions": 22,
+       "landing_pads": []
+      }
+     },
+     "guarded_entries": {
+      "coordinate": "0x3492823"
+     },
+     "relocations": {
+      ".rela.dyn": 346966,
+      ".rela.plt": 673
+     },
+     "symbols": 765
+    },
+    "incoming": {
+     "embedded": [],
+     "local_back_edges": [],
+     "other_embedded": [],
+     "other_sites": [
+      "coordinate"
+     ],
+     "rel32": 0,
+     "relocation_addends": 0
+    },
+    "references": {
+     "actual_rip_operands": 0,
+     "possible_bases": 56949,
+     "possible_tables": 5080,
+     "relative_slots": 15255951,
+     "rip_candidates": 0
+    }
+   },
+   "digest": "b5c9b16d9f4eb36c6e8719101e1c61364fc6e4fc8e7b2da9f2f0039cb3212ac2",
+   "guard": {
+    "steps": 18,
+    "taken": {
+     "r8": 3022314549036572937,
+     "rax": 0,
+     "rcx": "x",
+     "rdx": 0,
+     "rsi": "q<<15"
+    },
+    "test": "r"
+   },
+   "mutants": {
+    "high": {
+     "actual": {
+      "eflags": [
+       132,
+       133
+      ],
+      "rdx": [
+       18446744073709518848,
+       18446744073709502463
+      ]
+     },
+     "program": "9cfbeb0608ad556df1c32512a90a2dc7b7fa2fc20042244e6347acb0d0fa7196",
+     "x": -100000
+    },
+    "stale": {
+     "actual": {
+      "eflags": [
+       0,
+       68
+      ],
+      "rax": [
+       0,
+       7
+      ],
+      "rdx": [
+       2,
+       0
+      ]
+     },
+     "program": "de814aeff2b6e81db87e0a077b9af433c619b7c9d598d7446f0bbfd530e8dd12",
+     "x": 7
+    }
+   },
+   "steps": 22,
+   "terms": {
+    "add": [
+     "fraction",
+     [
+      "shl",
+      "q",
+      15
+     ]
+    ],
+    "gpr": 16,
+    "rules": [
+     "low_half",
+     "residual",
+     "whole_sign",
+     "whole_trunc"
+    ]
+   }
+  },
+  "V": {
+   "binary": "0aaa683930f8759f4d5e524b5db27957d84e498341524ea9bbb56c0f9bcc63a1",
+   "closure": {
+    "frame": {
+     "frames": {
+      "0x3492820": {
+       "calls": [],
+       "direct": 0,
+       "end": "0x3492871",
+       "instructions": 21,
+       "landing_pads": []
+      }
+     },
+     "guarded_entries": {
+      "coordinate": "0x3492823"
+     },
+     "relocations": {
+      ".rela.dyn": 346966,
+      ".rela.plt": 673
+     },
+     "symbols": 765
+    },
+    "incoming": {
+     "embedded": [],
+     "local_back_edges": [],
+     "other_embedded": [],
+     "other_sites": [
+      "coordinate"
+     ],
+     "rel32": 0,
+     "relocation_addends": 0
+    },
+    "references": {
+     "actual_rip_operands": 0,
+     "possible_bases": 56949,
+     "possible_tables": 5080,
+     "relative_slots": 15255951,
+     "rip_candidates": 0
+    }
+   },
+   "digest": "cc660e176745922f437f0b900ce0300f0721fb3007a6186637b50809c60c45ce",
+   "guard": null,
+   "mutants": {
+    "negative_multiple": {
+     "actual": {
+      "eflags": [
+       132,
+       128
+      ],
+      "rax": [
+       0,
+       1
+      ],
+      "rdx": [
+       18446744073709518848,
+       18446744073709518849
+      ]
+     },
+     "program": "794e8bcd628b321e15d37ecfd03b069d7b72185f4fde0f9e4653c72a326ba779",
+     "x": -100000
+    },
+    "order": {
+     "actual": {
+      "eflags": [
+       68,
+       85
+      ]
+     },
+     "program": "668984db25923496480e599e2b3e595642be2a40dcc648a58685f936389883c0",
+     "x": -1
+    }
+   },
+   "steps": 21,
+   "terms": {
+    "add": [
+     "fraction",
+     [
+      "shl",
+      "q",
+      15
+     ]
+    ],
+    "gpr": 16,
+    "rules": [
+     "low_half",
+     "residual",
+     "whole_sign",
+     "whole_trunc"
+    ]
+   }
+  },
+  "X": {
+   "binary": "e39db5aae0b979ac5ab56cae5b6c153d1d54556326375284a252b14f8595b21b",
+   "digest": "1607d5b34ae6570f3744b0bc336a7d6f69828f65613d652430b44dee43c3cac4",
+   "high": 1,
+   "instructions": 21,
+   "length": 81,
+   "low": 2
+  },
+  "Z": {
+   "binary": "5c8c28241b80846c61e78fc13edf83117e801b1226118c2391b42586e51a6a0c",
+   "closure": {
+    "frame": {
+     "frames": {
+      "0x3492820": {
+       "calls": [],
+       "direct": 1,
+       "end": "0x3492871",
+       "instructions": 22,
+       "landing_pads": []
+      }
+     },
+     "guarded_entries": {
+      "coordinate": "0x3492823"
+     },
+     "relocations": {
+      ".rela.dyn": 346966,
+      ".rela.plt": 673
+     },
+     "symbols": 765
+    },
+    "incoming": {
+     "embedded": [],
+     "local_back_edges": [],
+     "other_embedded": [],
+     "other_sites": [
+      "coordinate"
+     ],
+     "rel32": 0,
+     "relocation_addends": 0
+    },
+    "references": {
+     "actual_rip_operands": 0,
+     "possible_bases": 56949,
+     "possible_tables": 5080,
+     "relative_slots": 15255951,
+     "rip_candidates": 0
+    }
+   },
+   "digest": "e28cc7a5c57768095b9b11c0e5484061c4fc2c01be250eaa48e62e9732498e3c",
+   "guard": {
+    "steps": 11,
+    "taken": {
+     "r8": 3022314549036572937,
+     "rax": 0,
+     "rcx": 0,
+     "rdx": 0,
+     "rsi": 0
+    },
+    "test": "x"
+   },
+   "mutants": {
+    "word": {
+     "actual": {
+      "eflags": [
+       0,
+       4
+      ],
+      "rax": [
+       0,
+       4294967296
+      ],
+      "rdx": [
+       1407374883,
+       4294967296
+      ],
+      "rsi": [
+       1407352832,
+       4294967296
+      ]
+     },
+     "program": "eb022f967d53e8ef1cb82d32a4c617213934d54426649f142942f94b08fd9152",
+     "x": 4294967296
+    }
+   },
+   "steps": 22,
+   "terms": {
+    "add": [
+     "fraction",
+     [
+      "shl",
+      "q",
+      15
+     ]
+    ],
+    "gpr": 16,
+    "rules": [
+     "low_half",
+     "residual",
+     "whole_trunc"
+    ]
+   }
+  }
+ }
+}

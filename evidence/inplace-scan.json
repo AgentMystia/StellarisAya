@@ -1,0 +1,133 @@
+{
+  "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "candidate": "848f2bcf6bc1a4553b957de33df4b40df1b1f1efb772dfd5306c82b6fa31ae9b",
+  "shape": {
+    "calls": [
+      "0xde1b70",
+      "0xde1b81",
+      "0xde1bff",
+      "0xde1c08",
+      "0xde1c69",
+      "0xde1ce7",
+      "0xde1cf1",
+      "0xde1d0b",
+      "0xde1d39",
+      "0xde1d59",
+      "0xde1d7b",
+      "0xde1da3",
+      "0xde1dbd",
+      "0xde1dcf",
+      "0xde1dd7",
+      "0xde1de8",
+      "0xde1df0",
+      "0xde1e2d",
+      "0xde1e82",
+      "0xde1e8a",
+      "0xde1ea3",
+      "0xde1ec3",
+      "0xde1ee5",
+      "0xde1f11",
+      "0xde1f1e",
+      "0xde1f26",
+      "0xde1f8b",
+      "0xde1f93"
+    ],
+    "frame": [
+      [
+        272,
+        {
+          "16": -8,
+          "3": -56,
+          "12": -48,
+          "13": -40,
+          "14": -32,
+          "15": -24,
+          "6": -16
+        }
+      ],
+      70471828
+    ],
+    "edges": {
+      "stock": {
+        "edges": 2,
+        "embedded": 3,
+        "guarded_bytes": 64
+      },
+      "candidate": {
+        "edges": 5,
+        "embedded": 3,
+        "guarded_bytes": 64
+      }
+    },
+    "interval": [
+      "0xde1ac3",
+      "0xde1b03"
+    ],
+    "bytes": 64,
+    "isolated": true
+  },
+  "proof": {
+    "restore": "unsat",
+    "test_cl": "unsat",
+    "first_cannot_exhaust": "unsat",
+    "phase_flips": "unsat",
+    "second_request": "unsat",
+    "second_end": "unsat",
+    "negative_bit3": "sat",
+    "negative_limit32": "sat",
+    "negative_ignore_cursor": "sat"
+  },
+  "vectors": {
+    "normal": 751,
+    "faults": 442,
+    "writes": 12,
+    "count_paths": 18
+  },
+  "controls": {
+    "wrong_bit": "0xde1ad9",
+    "lost_first": "0xde1ae8",
+    "truncate": "0xde1ada"
+  },
+  "fault_context": {
+    "0": {
+      "count": 1,
+      "rdi": 0,
+      "rcx": 4,
+      "pc": [
+        "0xde1ae0",
+        "0xde1aed"
+      ],
+      "status": [
+        "0x44",
+        "0x0"
+      ]
+    },
+    "1": {
+      "count": 4,
+      "rdi": 4,
+      "rcx": 16,
+      "pc": [
+        "0xde1ae0",
+        "0xde1aed"
+      ],
+      "status": [
+        "0x14",
+        "0x0"
+      ]
+    },
+    "2": {
+      "count": 4,
+      "rdi": 8,
+      "rcx": 16,
+      "pc": [
+        "0xde1ae0",
+        "0xde1ae4"
+      ],
+      "status": [
+        "0x10",
+        "0x10"
+      ]
+    }
+  },
+  "scope": "Two ordered 32-bit probes per loop at the original economy resource site.\n\nThe probes preserve each memory request and may receive fresh values or\nfaults on each read. Compare all GP registers and arithmetic flags at the\nstock normal exits. The PC and processor state of an asynchronous interrupt\nor a fault handler are outside this relation."
+}

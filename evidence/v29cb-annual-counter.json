@@ -1,0 +1,1307 @@
+{
+ "clock_slots": 12,
+ "fixed": {
+  "2200.01.01": {
+   "asynchronous_only": {
+    "actual_inside_including_initial": 3600,
+    "checks": 3599,
+    "first_open": [
+     792000,
+     1,
+     2058620,
+     2065180
+    ],
+    "fixed": 0,
+    "intervals": "6a1c55f472e85c37047a407792635ebe0895d060e419ad28935aa23abdaeaf23",
+    "max_width": 37040,
+    "open": 3599,
+    "streams": [
+     "A",
+     "J"
+    ],
+    "widest": [
+     792149,
+     0,
+     4689697,
+     4726737
+    ]
+   },
+   "controllers": 221504,
+   "joint": {
+    "max_observed_drop": 0,
+    "minimum_peak_drop": 0,
+    "placements": "3515d2a6cc5e6084be708422c50bf60a00d8fc8f8599270e50200c75b26da97d",
+    "rows": 5898,
+    "streams": [
+     "A",
+     "J",
+     "sync"
+    ]
+   },
+   "profiles": {
+    "A": {
+     "days": 357,
+     "retreats": 0,
+     "rows": 1144,
+     "sha256": "50ec8cb12fd6862c06e1ca96327af5b19ac686d94cf7da5da9bafc7408d23701",
+     "tick_retreats": 0
+    },
+    "J": {
+     "days": 358,
+     "retreats": 0,
+     "rows": 1154,
+     "sha256": "260e1423b24022fda9da33f916c202d71b6de9c75c0d6af5132878f6d2cb04ff",
+     "tick_retreats": 0
+    }
+   },
+   "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+   "ticks": 3600,
+   "ticks_sha256": "0a5126b8ca649ad75c15b967df507d64fe4309cea375f730eafdbb63d8ad4bdf"
+  },
+  "2274.03.07": {
+   "asynchronous_only": {
+    "actual_inside_including_initial": 3594,
+    "checks": 3593,
+    "first_open": [
+     818706,
+     7,
+     1050092464,
+     1050114426
+    ],
+    "fixed": 0,
+    "intervals": "388c034bda0103996600c020eaf8ec745a82dc21082d0668c9d83a9c240fafa7",
+    "max_width": 75464,
+    "open": 3593,
+    "streams": [
+     "A",
+     "J"
+    ],
+    "widest": [
+     818965,
+     0,
+     1063874535,
+     1063949999
+    ]
+   },
+   "controllers": 218864,
+   "joint": {
+    "max_observed_drop": 0,
+    "minimum_peak_drop": 0,
+    "placements": "127a0cf66c4f66f1a424b171b10529ca6c0b2b8060bf1b2a30465576f268d415",
+    "rows": 8613,
+    "streams": [
+     "A",
+     "J",
+     "sync"
+    ]
+   },
+   "profiles": {
+    "A": {
+     "days": 361,
+     "retreats": 0,
+     "rows": 2499,
+     "sha256": "4ab1e8556cd045c79dfb168ea47518cc56c6bdf2c7a363ccdf2bc3a7efbdabfd",
+     "tick_retreats": 0
+    },
+    "J": {
+     "days": 361,
+     "retreats": 0,
+     "rows": 2520,
+     "sha256": "daa77c064e2c8a20ddbb94baed470e87fb0b2dfec1d31e179ebe8cacd77580d7",
+     "tick_retreats": 0
+    }
+   },
+   "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+   "ticks": 3594,
+   "ticks_sha256": "5d89c00bd97bbd4088c438cfef5b7f1b1b797c7e0b5329ff0d2c79ecb1bee069"
+  },
+  "2310.03.25": {
+   "asynchronous_only": {
+    "actual_inside_including_initial": 3594,
+    "checks": 3593,
+    "first_open": [
+     831684,
+     7,
+     642627511,
+     642658794
+    ],
+    "fixed": 0,
+    "intervals": "6395e02408cd677c1cc495c4f81ff171e83696a3da4b61401fa93fc28f130cca",
+    "max_width": 109837,
+    "open": 3593,
+    "streams": [
+     "A",
+     "J"
+    ],
+    "widest": [
+     831905,
+     0,
+     659593178,
+     659703015
+    ]
+   },
+   "controllers": 243142,
+   "joint": {
+    "max_observed_drop": 0,
+    "minimum_peak_drop": 0,
+    "placements": "07bc8b0a8879cd5cf92cb472dbad205c73d187c5ab989fb35b319d14412155e8",
+    "rows": 11916,
+    "streams": [
+     "A",
+     "J",
+     "sync"
+    ]
+   },
+   "profiles": {
+    "A": {
+     "days": 360,
+     "retreats": 0,
+     "rows": 4163,
+     "sha256": "3d91ac9cddb6254279fc22ef41238170d684fe3fbb73af3bba073645a0a28806",
+     "tick_retreats": 0
+    },
+    "J": {
+     "days": 360,
+     "retreats": 0,
+     "rows": 4159,
+     "sha256": "7674838390c803655b9436d043efccd0f27cc561ddc6487d9ee1cb73f462ed1a",
+     "tick_retreats": 0
+    }
+   },
+   "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+   "ticks": 3594,
+   "ticks_sha256": "a9e308be2f9277ca82d97fd838da47f30385f094245368c6dd324c1261ea28b6"
+  },
+  "2320.03.25": {
+   "asynchronous_only": {
+    "actual_inside_including_initial": 3594,
+    "checks": 3593,
+    "first_open": [
+     835284,
+     7,
+     939858769,
+     939894055
+    ],
+    "fixed": 0,
+    "intervals": "79d6e2f958321ba2b2eb4fde51cb5ae3722fc93d0816860b8326ed1e9dae213a",
+    "max_width": 88195,
+    "open": 3593,
+    "streams": [
+     "A",
+     "J"
+    ],
+    "widest": [
+     835570,
+     4,
+     965696465,
+     965784660
+    ]
+   },
+   "controllers": 248560,
+   "joint": {
+    "max_observed_drop": 0,
+    "minimum_peak_drop": 0,
+    "placements": "c23b12ce73484acbc46c3ce089dae521905e5a0c9290cd454f98fa0338d195b1",
+    "rows": 13535,
+    "streams": [
+     "A",
+     "J",
+     "sync"
+    ]
+   },
+   "profiles": {
+    "A": {
+     "days": 361,
+     "retreats": 0,
+     "rows": 4971,
+     "sha256": "0e6ae68c4d4b8e98605e506042fc86ab124df3d72c28507b3104dcd8031ab575",
+     "tick_retreats": 0
+    },
+    "J": {
+     "days": 361,
+     "retreats": 0,
+     "rows": 4970,
+     "sha256": "fc781f253ece30e4833820c4069e5a8848d149ad10062efb52a1b806b5dde89a",
+     "tick_retreats": 0
+    }
+   },
+   "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+   "ticks": 3594,
+   "ticks_sha256": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245"
+  }
+ },
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "product": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+ "serial": {
+  "mode": "serialtime",
+  "pairs": {
+   "A1/A2": {
+    "day_only": {
+     "first": null,
+     "largest": 0,
+     "separate": 0,
+     "usable": 359
+    },
+    "different_parts": [],
+    "identical_history": true,
+    "max_observed_drop": 0,
+    "minimum_peak_drop": 0,
+    "placements": "614afa7e845c840093cc1d8a036909172bb3aaee28aa3b66d0c4ae6e7b02adcc",
+    "rows": 5330,
+    "same_saved_counter_different_state": [],
+    "streams": [
+     "A1",
+     "A2"
+    ]
+   },
+   "A1/J1": {
+    "day_only": {
+     "first": null,
+     "largest": 0,
+     "separate": 0,
+     "usable": 359
+    },
+    "different_parts": [],
+    "identical_history": true,
+    "max_observed_drop": 0,
+    "minimum_peak_drop": 0,
+    "placements": "77d4df2362764616d5d15905c35c141c1da88adccf4b49fd647b5bee136ee072",
+    "rows": 5345,
+    "same_saved_counter_different_state": [],
+    "streams": [
+     "A1",
+     "J1"
+    ]
+   },
+   "A1/J1/J2/A2": {
+    "identical_history": true,
+    "max_observed_drop": 0,
+    "minimum_peak_drop": 0,
+    "placements": "f1e910aec51534c1a21a69ede962aaf2380f0ab41b86c449ce07b72c9f8e67ca",
+    "rows": 10665,
+    "streams": [
+     "A1",
+     "J1",
+     "J2",
+     "A2"
+    ]
+   },
+   "A2/J2": {
+    "day_only": {
+     "first": null,
+     "largest": 0,
+     "separate": 0,
+     "usable": 359
+    },
+    "different_parts": [],
+    "identical_history": true,
+    "max_observed_drop": 0,
+    "minimum_peak_drop": 0,
+    "placements": "fb8def75c229e84ffc1ccb663cfaa932931d880bf87d2928eab69728f42f9830",
+    "rows": 5320,
+    "same_saved_counter_different_state": [],
+    "streams": [
+     "A2",
+     "J2"
+    ]
+   },
+   "J1/J2": {
+    "day_only": {
+     "first": null,
+     "largest": 0,
+     "separate": 0,
+     "usable": 359
+    },
+    "different_parts": [],
+    "identical_history": true,
+    "max_observed_drop": 0,
+    "minimum_peak_drop": 0,
+    "placements": "dde2160bcaa610ef3630623dc3ef8d1bf2418bd2b3e9a63e50fbe8be38fad2ef",
+    "rows": 5335,
+    "same_saved_counter_different_state": [],
+    "streams": [
+     "J1",
+     "J2"
+    ]
+   }
+  },
+  "profiles": {
+   "A1": {
+    "history": "0fcf79115bb8589e81d7dc3cae71ae2f4b4b998e2cb0c838fa612a3793c7a0ae",
+    "profile": {
+     "days": 360,
+     "retreats": 0,
+     "rows": 2666,
+     "sha256": "9059902e44cab7564ee1ece3d1b1f93c676b46d4dce4bc101f90f97c670dd2f8",
+     "tick_retreats": 0
+    },
+    "tag": "eq30y2307A1"
+   },
+   "A2": {
+    "history": "0fcf79115bb8589e81d7dc3cae71ae2f4b4b998e2cb0c838fa612a3793c7a0ae",
+    "profile": {
+     "days": 360,
+     "retreats": 0,
+     "rows": 2664,
+     "sha256": "f66b7f01eb59b077fb90e9b06d039bea62f5f15ab81c062a89571d9b95ef2015",
+     "tick_retreats": 0
+    },
+    "tag": "eq30y2307A2"
+   },
+   "J1": {
+    "history": "0fcf79115bb8589e81d7dc3cae71ae2f4b4b998e2cb0c838fa612a3793c7a0ae",
+    "profile": {
+     "days": 360,
+     "retreats": 0,
+     "rows": 2679,
+     "sha256": "a2d7382fed094578d7473d570b9707c64aa7c36ecef29b32219fa103a97d8113",
+     "tick_retreats": 0
+    },
+    "tag": "eq30y2307J1"
+   },
+   "J2": {
+    "history": "0fcf79115bb8589e81d7dc3cae71ae2f4b4b998e2cb0c838fa612a3793c7a0ae",
+    "profile": {
+     "days": 361,
+     "retreats": 0,
+     "rows": 2656,
+     "sha256": "b5f87985fd01fa4d253ff46ad33e091f4998d2de88d985c2ce03984d135b11b5",
+     "tick_retreats": 0
+    },
+    "tag": "eq30y2307J2"
+   }
+  },
+  "sampler": {
+   "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+   "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+  },
+  "screen": "dbede5835a5cc2d48f941fc198787bc133386e1a202efb82aa8cfceecac0bb12",
+  "with_saved_points": {
+   "checks": 3595,
+   "first_open": [
+    830596,
+    5,
+    133279174,
+    133308116
+   ],
+   "fixed": 0,
+   "intervals": "fba06485f0f1d857626efea1c053a2c37077f93db648811cdca83112f0fd171c",
+   "max_width": 128371,
+   "open": 3595,
+   "streams": [
+    "A1",
+    "A2",
+    "J1",
+    "J2",
+    "saves"
+   ],
+   "widest": [
+    830743,
+    2,
+    142652779,
+    142781150
+   ]
+  },
+  "without_saved_points": {
+   "checks": 3595,
+   "first_open": [
+    830596,
+    5,
+    133279174,
+    133308116
+   ],
+   "fixed": 0,
+   "intervals": "72bcc36882df08a13404f7f8a4d0457a15230c6cabed43bd8169f401868b63ce",
+   "max_width": 128371,
+   "open": 3595,
+   "streams": [
+    "A1",
+    "A2",
+    "J1",
+    "J2"
+   ],
+   "widest": [
+    830743,
+    2,
+    142652779,
+    142781150
+   ]
+  }
+ },
+ "v29cb_default_years_in_this_batch": [],
+ "worker_controls": {
+  "v25g-2200": {
+   "mode": "sim",
+   "pairs": {
+    "A1/A2": {
+     "day_only": {
+      "first": null,
+      "largest": 0,
+      "separate": 0,
+      "usable": 359
+     },
+     "different_parts": [
+      "end",
+      "autosaves"
+     ],
+     "identical_history": false,
+     "max_observed_drop": 0,
+     "minimum_peak_drop": 0,
+     "placements": "72d768e116f1ebf6f8eb2160bc20e9eacb81a6c804f5e86411bd8db5c0ccdcd5",
+     "rows": 2242,
+     "same_saved_counter_different_state": [],
+     "streams": [
+      "A1",
+      "A2"
+     ]
+    },
+    "A1/R2": {
+     "day_only": {
+      "first": null,
+      "largest": 0,
+      "separate": 0,
+      "usable": 359
+     },
+     "different_parts": [
+      "end",
+      "autosaves"
+     ],
+     "identical_history": false,
+     "max_observed_drop": 0,
+     "minimum_peak_drop": 0,
+     "placements": "77ac6d01af98e029b4f0c871534614fb18af64bf1b74ff8025980f5f7844e36c",
+     "rows": 2266,
+     "same_saved_counter_different_state": [
+      "autosave_2200.07.01"
+     ],
+     "streams": [
+      "A1",
+      "R2"
+     ]
+    }
+   },
+   "profiles": {
+    "A1": {
+     "history": "9a186f85468c5d65026c8d9af639508bf13e8d3760d6b2d10f3cfa56b38a79b1",
+     "profile": {
+      "days": 351,
+      "retreats": 0,
+      "rows": 1124,
+      "sha256": "d3ba20fab157116a2e7f54f7f336840ab214ca276cdc66a06fe635d74bbbb880",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2200A1"
+    },
+    "A2": {
+     "history": "fc6a34c839798f8151d89c29b87f16e110e50b543df692cc72588e510557b166",
+     "profile": {
+      "days": 354,
+      "retreats": 0,
+      "rows": 1118,
+      "sha256": "b542a44cdbb7c252709ff5c5cc017266621f353186e2d8e59224a17e0ae346f4",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2200A2"
+    },
+    "R2": {
+     "history": "3db2825b309d9e7253e3ed5753672042628695e8fc0fe64c9218ae2ae1ac4a1c",
+     "profile": {
+      "days": 357,
+      "retreats": 0,
+      "rows": 1142,
+      "sha256": "bad82f837d48b820d6553596858f8fe62fac45d129a7a0f673233403b7727673",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2200R2"
+    }
+   },
+   "sampler": {
+    "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+    "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+   },
+   "screen": "2c110a8656a04e21e3966140b434427f15ee5e8bdbbe4b893f6ef6a0badf4bb5"
+  },
+  "v25g-2274": {
+   "mode": "sim",
+   "pairs": {
+    "A1/A2": {
+     "day_only": {
+      "first": [
+       818919,
+       7310
+      ],
+      "largest": 7821,
+      "separate": 11,
+      "usable": 359
+     },
+     "different_parts": [
+      "end",
+      "actions",
+      "decisions",
+      "effects",
+      "autosaves",
+      "game_log"
+     ],
+     "first_incompatible_prefix_through_day": 818836,
+     "identical_history": false,
+     "lower": {
+      "chain": [
+       [
+        "A2",
+        1381,
+        "day",
+        818920
+       ],
+       [
+        "A2",
+        1382,
+        "tick",
+        2
+       ],
+       [
+        "A2",
+        1383,
+        "tick",
+        4
+       ],
+       [
+        "A2",
+        1384,
+        "counter",
+        1061494561
+       ],
+       [
+        "A1",
+        1393,
+        "counter",
+        1061514097
+       ],
+       [
+        "A1",
+        1394,
+        "tick",
+        3
+       ],
+       [
+        "A1",
+        1395,
+        "day",
+        818920
+       ]
+      ],
+      "nodes": 7,
+      "reason": "clock",
+      "sha256": "fd5f9f98e3980ebb467cc7987d4078296e805a47b1f53288b4e385a6881aee19"
+     },
+     "max_observed_drop": 0,
+     "minimum_peak_drop": 19536,
+     "placements": "e9feea85f2c5a346638e0cf0d045cf900fbf09f8e66487934fc0d63e60ff8ba7",
+     "rows": 4535,
+     "same_saved_counter_different_state": [],
+     "streams": [
+      "A1",
+      "A2"
+     ]
+    }
+   },
+   "profiles": {
+    "A1": {
+     "history": "fef4a2654b0f4640850c17af60cad37c049e2f77f6618c27bddcba9d03e2de73",
+     "profile": {
+      "days": 359,
+      "retreats": 0,
+      "rows": 2269,
+      "sha256": "6d09c69e524278feb0ef8517bf7541df7c28c610efec902465eaaf367210613e",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2274A1"
+    },
+    "A2": {
+     "history": "2268cf36df6d8d5bae558bad60c8d0a20318b9568ed079f3802798c842f22523",
+     "profile": {
+      "days": 360,
+      "retreats": 0,
+      "rows": 2266,
+      "sha256": "1132c9ddefbc6e8bbca9923bede21983984fba996529feefc8437c53b44a0960",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2274A2"
+    }
+   },
+   "sampler": {
+    "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+    "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+   },
+   "screen": "d201e72a1fe342957f53d01978174523ab1e49409987e165a9735430ce123b50"
+  },
+  "v25g-2310": {
+   "mode": "sim",
+   "pairs": {
+    "A1/A2": {
+     "day_only": {
+      "first": [
+       831878,
+       1391
+      ],
+      "largest": 280523,
+      "separate": 145,
+      "usable": 359
+     },
+     "different_parts": [
+      "end",
+      "actions",
+      "decisions",
+      "effects",
+      "autosaves",
+      "game_log",
+      "errors"
+     ],
+     "first_incompatible_prefix_through_day": 831854,
+     "identical_history": false,
+     "lower": {
+      "chain": [
+       [
+        "A1",
+        2305,
+        "day",
+        831928
+       ],
+       [
+        "A1",
+        2306,
+        "tick",
+        2
+       ],
+       [
+        "A1",
+        2307,
+        "tick",
+        4
+       ],
+       [
+        "A1",
+        2308,
+        "counter",
+        661366338
+       ],
+       [
+        "A2",
+        2339,
+        "counter",
+        661671270
+       ],
+       [
+        "A2",
+        2340,
+        "tick",
+        3
+       ],
+       [
+        "A2",
+        2341,
+        "day",
+        831928
+       ]
+      ],
+      "nodes": 7,
+      "reason": "clock",
+      "sha256": "3a0534995d202de0f4fabe6215cb8b657891ea422ceb58aa42acfcd2f2f5b129"
+     },
+     "max_observed_drop": 0,
+     "minimum_peak_drop": 304932,
+     "placements": "a3ce801109f98fdc4a3290bb9979938ee1403a9a1bfaae13b2aa7875d84253a9",
+     "rows": 6788,
+     "same_saved_counter_different_state": [],
+     "streams": [
+      "A1",
+      "A2"
+     ]
+    },
+    "R2/A2": {
+     "day_only": {
+      "first": null,
+      "largest": 0,
+      "separate": 0,
+      "usable": 359
+     },
+     "different_parts": [
+      "end",
+      "effects",
+      "autosaves",
+      "game_log",
+      "errors"
+     ],
+     "first_incompatible_prefix_through_day": 831980,
+     "identical_history": false,
+     "lower": {
+      "chain": [
+       [
+        "R2",
+        3104,
+        "day",
+        832017
+       ],
+       [
+        "R2",
+        3105,
+        "tick",
+        2
+       ],
+       [
+        "R2",
+        3106,
+        "tick",
+        4
+       ],
+       [
+        "R2",
+        3107,
+        "day",
+        832017
+       ],
+       [
+        "R2",
+        3108,
+        "tick",
+        5
+       ],
+       [
+        "R2",
+        3109,
+        "counter",
+        668629061
+       ],
+       [
+        "A2",
+        3153,
+        "counter",
+        668633950
+       ],
+       [
+        "A2",
+        3154,
+        "tick",
+        4
+       ],
+       [
+        "A2",
+        3155,
+        "day",
+        832017
+       ]
+      ],
+      "nodes": 9,
+      "reason": "clock",
+      "sha256": "a47aed409238ccfcd7a0ac44faf980a3746289ad420c73c1338df1d6fe7172a8"
+     },
+     "max_observed_drop": 0,
+     "minimum_peak_drop": 4889,
+     "placements": "6452cebcc88d99af69165a9fc360556345d9b01ab746ea116fd6211c01dfa8bd",
+     "rows": 6719,
+     "same_saved_counter_different_state": [],
+     "streams": [
+      "R2",
+      "A2"
+     ]
+    }
+   },
+   "profiles": {
+    "A1": {
+     "history": "49137a1dd4993b3e666ce888585f733d8bfce3fe45b952333fcc071b38520db9",
+     "profile": {
+      "days": 361,
+      "retreats": 0,
+      "rows": 3399,
+      "sha256": "5e6a0734110965aebdc6bb96fa0be3bb1701d6328bea573ccb1a9f0efb072164",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2310A1"
+    },
+    "A2": {
+     "history": "02b5596421e80ae4dab1775846efabc70e4c412394619914c60330a2ec04f098",
+     "profile": {
+      "days": 360,
+      "retreats": 0,
+      "rows": 3389,
+      "sha256": "1f088acf8a407a2b7941a09d56a48af654b59c71bef64e21a41196d0fa2b6d64",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2310A2"
+    },
+    "R2": {
+     "history": "607a0a7393d6f6fda81f32f2aac67d0d4f13e878014edfd63d530de8da46773b",
+     "profile": {
+      "days": 360,
+      "retreats": 0,
+      "rows": 3330,
+      "sha256": "8cc89f05133290d6cc97c4018e43505fdb23f559e61972b299ac465ddd4298e5",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2310R2"
+    }
+   },
+   "sampler": {
+    "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+    "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+   },
+   "screen": "afaf438d4a5f572a7f92f7b6bb9ca715da76ffcf5dcf30ecd2ddac5705cb46f4"
+  },
+  "v25g-2320": {
+   "mode": "sim",
+   "pairs": {
+    "A1/A2": {
+     "day_only": {
+      "first": [
+       835421,
+       9221
+      ],
+      "largest": 292686,
+      "separate": 166,
+      "usable": 359
+     },
+     "different_parts": [
+      "end",
+      "effects",
+      "autosaves",
+      "game_log",
+      "errors"
+     ],
+     "first_incompatible_prefix_through_day": 835390,
+     "identical_history": false,
+     "lower": {
+      "chain": [
+       [
+        "A2",
+        2202,
+        "day",
+        835496
+       ],
+       [
+        "A2",
+        2203,
+        "tick",
+        2
+       ],
+       [
+        "A2",
+        2204,
+        "tick",
+        4
+       ],
+       [
+        "A2",
+        2205,
+        "day",
+        835496
+       ],
+       [
+        "A2",
+        2206,
+        "day",
+        835496
+       ],
+       [
+        "A2",
+        2207,
+        "day",
+        835496
+       ],
+       [
+        "A2",
+        2208,
+        "day",
+        835496
+       ],
+       [
+        "A2",
+        2209,
+        "tick",
+        5
+       ],
+       [
+        "A2",
+        2210,
+        "counter",
+        958426989
+       ],
+       [
+        "A1",
+        2200,
+        "counter",
+        958738485
+       ],
+       [
+        "A1",
+        2201,
+        "tick",
+        4
+       ],
+       [
+        "A1",
+        2202,
+        "day",
+        835496
+       ]
+      ],
+      "nodes": 12,
+      "reason": "clock",
+      "sha256": "acc2fc5bcbaaf73b8b94c6618c793ae4aed64d0add4d7a68eb2783c440518865"
+     },
+     "max_observed_drop": 0,
+     "minimum_peak_drop": 311496,
+     "placements": "9381246b69fe23e15d1174c1fcb5fea7114df46a11367764f27f14128856ec13",
+     "rows": 7337,
+     "same_saved_counter_different_state": [],
+     "streams": [
+      "A1",
+      "A2"
+     ]
+    }
+   },
+   "profiles": {
+    "A1": {
+     "history": "a33cd8431173cf579c36ce9bb7f4d06681f2e8e0ddf63b443f19b62fa1a63825",
+     "profile": {
+      "days": 360,
+      "retreats": 0,
+      "rows": 3660,
+      "sha256": "f2119818ecb99053fe4bda65646f8bcb37dcb7a9ceb8003f98e7f8c4c4d82dca",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2320A1"
+    },
+    "A2": {
+     "history": "79011b545ba964b0f7741a623cbb9582cee338b421b7dcb701cc196237bd0952",
+     "profile": {
+      "days": 360,
+      "retreats": 0,
+      "rows": 3677,
+      "sha256": "1abfb1ecad406000307ad58abec1c425950440b20ab5288655f2c4aeba0d99f0",
+      "tick_retreats": 0
+     },
+     "tag": "eq11m2320A2"
+    }
+   },
+   "sampler": {
+    "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+    "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+   },
+   "screen": "3a773e6b9d9caf5d31650cf95b300289651c59cb764df2a3a396d46ecfd9c8da"
+  },
+  "v28m-2200": {
+   "mode": "sim",
+   "pairs": {
+    "A1/A2": {
+     "day_only": {
+      "first": null,
+      "largest": 0,
+      "separate": 0,
+      "usable": 359
+     },
+     "different_parts": [
+      "end",
+      "autosaves"
+     ],
+     "identical_history": false,
+     "max_observed_drop": 0,
+     "minimum_peak_drop": 0,
+     "placements": "6a3243d1ad087be2ad7f5f9f728b8469b99899ea04b790ef8b8672b18e2dedb6",
+     "rows": 2285,
+     "same_saved_counter_different_state": [
+      "autosave_2200.07.01"
+     ],
+     "streams": [
+      "A1",
+      "A2"
+     ]
+    }
+   },
+   "profiles": {
+    "A1": {
+     "history": "2101707403a07eb59ad27150586ddf32f67eb98b1591eeb6426f40751b7930de",
+     "profile": {
+      "days": 355,
+      "retreats": 0,
+      "rows": 1147,
+      "sha256": "4699f7ef97fc6da79725142351d5e70ea9dfeca6c1c98670fd54c44197d82742",
+      "tick_retreats": 0
+     },
+     "tag": "eq25m2200A1"
+    },
+    "A2": {
+     "history": "24b714a64a4c415ed36b49a8e8fcdad544a7d17adc13ab0c6f3fc59fdabb0c70",
+     "profile": {
+      "days": 356,
+      "retreats": 0,
+      "rows": 1138,
+      "sha256": "f803f5a91f30aaa1632322baaecd1bf33f963a3bfc81638fb18877e97c2e2abb",
+      "tick_retreats": 0
+     },
+     "tag": "eq25m2200A2"
+    }
+   },
+   "sampler": {
+    "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+    "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+   },
+   "screen": "fca4eb392ec8a67dc300bfef78bb8b50e8de760649c9707957d3572c93b2d9c5"
+  },
+  "v28m-2274": {
+   "mode": "sim",
+   "pairs": {
+    "A1/A2": {
+     "day_only": {
+      "first": [
+       819027,
+       3085
+      ],
+      "largest": 73433,
+      "separate": 39,
+      "usable": 359
+     },
+     "different_parts": [
+      "end",
+      "actions",
+      "decisions",
+      "effects",
+      "autosaves",
+      "game_log",
+      "errors"
+     ],
+     "first_incompatible_prefix_through_day": 819023,
+     "identical_history": false,
+     "lower": {
+      "chain": [
+       [
+        "A1",
+        2233,
+        "day",
+        819057
+       ],
+       [
+        "A1",
+        2234,
+        "tick",
+        2
+       ],
+       [
+        "A1",
+        2235,
+        "tick",
+        4
+       ],
+       [
+        "A1",
+        2236,
+        "day",
+        819057
+       ],
+       [
+        "A1",
+        2237,
+        "day",
+        819057
+       ],
+       [
+        "A1",
+        2238,
+        "day",
+        819057
+       ],
+       [
+        "A1",
+        2239,
+        "tick",
+        5
+       ],
+       [
+        "A1",
+        2240,
+        "counter",
+        1068876259
+       ],
+       [
+        "A2",
+        2229,
+        "counter",
+        1068960232
+       ],
+       [
+        "A2",
+        2230,
+        "tick",
+        4
+       ],
+       [
+        "A2",
+        2231,
+        "day",
+        819057
+       ]
+      ],
+      "nodes": 11,
+      "reason": "clock",
+      "sha256": "cdbd5692f7e1ab5615442ec4053a70d54f57d57af594b326c3b67c2dc6a301e2"
+     },
+     "max_observed_drop": 0,
+     "minimum_peak_drop": 83973,
+     "placements": "43a5e00b6d1fd92190c5d36e9703fc94d430f8c85f242354fe866c934174451e",
+     "rows": 4569,
+     "same_saved_counter_different_state": [],
+     "streams": [
+      "A1",
+      "A2"
+     ]
+    }
+   },
+   "profiles": {
+    "A1": {
+     "history": "b38dca0fc21e6be3c902d145d733b3765a947d21f2bd7061bfcbaea0f66610ee",
+     "profile": {
+      "days": 360,
+      "retreats": 0,
+      "rows": 2289,
+      "sha256": "57c3c0aac55e0251c4eb0bb0a75f89ff6b2dcdd108a4a089f72621f690db546c",
+      "tick_retreats": 0
+     },
+     "tag": "eq25m2274A1"
+    },
+    "A2": {
+     "history": "0d4479d69c8f0b506ab2a313099c40ca5a73e49e9b154b2684a808c2b5ed20d2",
+     "profile": {
+      "days": 360,
+      "retreats": 0,
+      "rows": 2280,
+      "sha256": "d8240a18f4805c84cab6aee5777fcbf213a1366356e9526ea01c7c6d339b3e20",
+      "tick_retreats": 0
+     },
+     "tag": "eq25m2274A2"
+    }
+   },
+   "sampler": {
+    "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+    "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+   },
+   "screen": "86ee42f8d5b452482b4306adee1806f0508341bcf09b0ecbeda0589224d1fc02"
+  },
+  "v28m-2310": {
+   "mode": "sim",
+   "pairs": {
+    "A1/A2": {
+     "day_only": {
+      "first": [
+       831925,
+       643
+      ],
+      "largest": 163099,
+      "separate": 114,
+      "usable": 359
+     },
+     "different_parts": [
+      "end",
+      "actions",
+      "effects",
+      "autosaves",
+      "game_log",
+      "errors"
+     ],
+     "first_incompatible_prefix_through_day": 831900,
+     "identical_history": false,
+     "lower": {
+      "chain": [
+       [
+        "A1",
+        3329,
+        "day",
+        832037
+       ],
+       [
+        "A1",
+        3330,
+        "tick",
+        2
+       ],
+       [
+        "A1",
+        3331,
+        "tick",
+        3
+       ],
+       [
+        "A1",
+        3332,
+        "tick",
+        4
+       ],
+       [
+        "A1",
+        3333,
+        "counter",
+        669825066
+       ],
+       [
+        "A2",
+        3308,
+        "counter",
+        670005445
+       ],
+       [
+        "A2",
+        3309,
+        "tick",
+        3
+       ],
+       [
+        "A2",
+        3310,
+        "day",
+        832037
+       ]
+      ],
+      "nodes": 8,
+      "reason": "clock",
+      "sha256": "105b384b222eabbb7bf567b7d38014198d8c23f861ff2ef46bf330725ec34a40"
+     },
+     "max_observed_drop": 0,
+     "minimum_peak_drop": 180379,
+     "placements": "b4ada114e653c84c8b648062f4b0ef302fc97fca9e23f69fe93666228ea516e1",
+     "rows": 6762,
+     "same_saved_counter_different_state": [],
+     "streams": [
+      "A1",
+      "A2"
+     ]
+    }
+   },
+   "profiles": {
+    "A1": {
+     "history": "a2eca688fbf0bfb0e832ff4a6b31105b3238b694c0072a012da6e7ef88fa263c",
+     "profile": {
+      "days": 360,
+      "retreats": 0,
+      "rows": 3390,
+      "sha256": "71ca72d744d82c5e2ba16e485b335d490abfe20b2ce5c68c9145138a16af5ea6",
+      "tick_retreats": 0
+     },
+     "tag": "eq25m2310A1"
+    },
+    "A2": {
+     "history": "91a2237e43813bf06abadcbb20a07c8dec99793d9f7725aaf78368deb6809a35",
+     "profile": {
+      "days": 360,
+      "retreats": 0,
+      "rows": 3372,
+      "sha256": "3bd7fbe96c0beb01d9bac198ff22e61aea95a05c153f52b21fdd1054ac34859a",
+      "tick_retreats": 0
+     },
+     "tag": "eq25m2310A2"
+    }
+   },
+   "sampler": {
+    "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+    "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+   },
+   "screen": "4df194c7704978427525490f68cfec5f4f97282e953a85de8b2d16cbbfea60c0"
+  }
+ }
+}

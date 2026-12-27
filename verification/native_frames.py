@@ -23,6 +23,8 @@ import patcher
 
 IMAGES = {
     **patcher.RESEARCH,
+    "v21b": patcher.V21B,
+    "v23s": patcher.V23S,
     "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
     "release": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
     "ordered": "7599d49059f60d456fa1b9b1b7348ec7029d3da926f1ae14cc3843a9438d35cf",
@@ -196,8 +198,9 @@ def counterexamples(directory, tables, groups, mode="release"):
                 link_fixture(directory,tables,[row],corrupt=distance)
                 run_fixture(directory,mode,[row],expected_error=93)
                 slots += 1
-    require(slots==3,"incomplete red-zone diagnostics")
-    print("detected omitted cleanup and three overwritten red-zone words")
+    expected = 0 if mode in ("v21b","v23s") else 3
+    require(slots == expected,"incomplete red-zone diagnostics")
+    print("detected omitted cleanup and", slots, "overwritten red-zone words")
 
 
 def product_mode(data):
@@ -217,9 +220,22 @@ def verify(original, release):
         tag = product_mode(candidate)
         for mode,data in (("original",raw),(tag,candidate)):
             tables = metadata(data,mode)
-            groups = (native_samples.batches(raw,data,serial=mode in patcher.SERIAL_BUILDS,
-                                             current=mode in patcher.CURRENT_BUILDS,ordered=mode!="release")
-                      if mode!="original" else [[]])
+            if mode in ("v21b","v23s"):
+                from patcher import composed, refined
+                features = refined.GROUPS if mode=="v21b" else composed.BASE_GROUPS
+                selected = set(refined.selection(features)[0]) - {"rarity"}
+                fixed = ()
+                if mode=="v23s":
+                    from verification import linear_roots, name_walk
+                    linear_roots.shape(raw,data)
+                    name_walk.check_flow(raw,data)
+                    fixed = tuple(composed.inplace.ROOTS)
+                groups = native_samples.batches(raw, data, serial=True, selected=selected, fixed=fixed)
+            elif mode == "original":
+                groups = [[]]
+            else:
+                groups = native_samples.batches(raw,data,serial=mode in patcher.SERIAL_BUILDS,
+                                                current=mode in patcher.CURRENT_BUILDS,ordered=mode!="release")
             for group in groups:
                 link_fixture(directory,tables,group)
                 run_fixture(directory,mode,group)

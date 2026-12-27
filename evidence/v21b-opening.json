@@ -1,0 +1,87 @@
+{
+ "images": {
+  "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B",
+  "f93568d019fd72d1694921781f17d0e37d848c15652e14a5bc633329209811e6": "C"
+ },
+ "mode": "serialai",
+ "pairs": [
+  {
+   "annual_differences": {},
+   "autosave_differences": [],
+   "control_differences": [],
+   "controls_match": true,
+   "game_log_match": true,
+   "observations_equal": true,
+   "order": "BC",
+   "synchronous": {
+    "ai_changes": 0,
+    "first": null,
+    "global_changes": 0,
+    "ticks": 3600
+   },
+   "tags": [
+    "eq02s2200A",
+    "eq02s2200C"
+   ],
+   "visible_differences": []
+  }
+ ],
+ "runs": [
+  {
+   "ai": "ec054c6409a001b3ddc840ad618ced5f9fbc6000dd271b72e9a444b105ed94e2",
+   "autosaves": 2,
+   "autosaves_sha256": "a9bd481a54d635a7a735cd247011d5c27c1b46eb64c8903f55b3ef20bb7c3e27",
+   "controllers": 61,
+   "counter": 8534975,
+   "effects": 0,
+   "effects_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "end": "2201.01.01",
+   "errors_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+   "game": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a",
+   "inputs": 0,
+   "log_sha256": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+   "paused": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+   "role": "B",
+   "selections": 0,
+   "tag": "eq02s2200A",
+   "ticks_sha256": "0a5126b8ca649ad75c15b967df507d64fe4309cea375f730eafdbb63d8ad4bdf"
+  },
+  {
+   "ai": "ec054c6409a001b3ddc840ad618ced5f9fbc6000dd271b72e9a444b105ed94e2",
+   "autosaves": 2,
+   "autosaves_sha256": "a9bd481a54d635a7a735cd247011d5c27c1b46eb64c8903f55b3ef20bb7c3e27",
+   "controllers": 61,
+   "counter": 8534975,
+   "effects": 0,
+   "effects_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "end": "2201.01.01",
+   "errors_sha256": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+   "game": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a",
+   "inputs": 0,
+   "log_sha256": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+   "paused": "f42805a71ed98586dba61425abebc3978d60246fce0597db15aef223a3a45f4e",
+   "role": "C",
+   "selections": 0,
+   "tag": "eq02s2200C",
+   "ticks_sha256": "0a5126b8ca649ad75c15b967df507d64fe4309cea375f730eafdbb63d8ad4bdf"
+  }
+ ],
+ "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+ "settings": {
+  "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+  "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+  "settings.txt": "22b37f22e13eca73ec96346c2f419e733f7ca6a516732bb208be3e17fa33d3c1"
+ },
+ "start": {
+  "count": 2058620,
+  "date": "2200.01.01",
+  "day": 792000,
+  "seed": 1898371333,
+  "tick": 0
+ },
+ "start_sha256": "42dc08ad828dcc2312bd91d3a9bff57bc70fa75dfaa501baef116664787d655b"
+}

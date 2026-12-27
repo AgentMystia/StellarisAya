@@ -72,7 +72,7 @@ def leaf(dis, image, start, length):
         yield Range(f"leaf_{a:x}",start+a,start+b,stack,popped=popped)
 
 
-def ranges(raw, image, *, ordered=False, current=False, serial=False):
+def ranges(raw, image, *, ordered=False, current=False, serial=False, selected=None, fixed=()):
     original,release = (ELFFile(io.BytesIO(blob)) for blob in (raw,image))
     old = unwind.index(original)
     pending = dict(unwind.index(release)[len(old):])
@@ -82,6 +82,12 @@ def ranges(raw, image, *, ordered=False, current=False, serial=False):
     dis.detail = True
     sites = (build.SITES | build.SERIAL_SCANS) if serial else build.SITES
     for name,(_,pc,end,*_) in sites.items():
+        if selected is not None and name not in selected:
+            # The caller has independently checked the fixed intervals.
+            # They reuse the native FDE and have no additional frame.
+            if name != "rarity" and name not in fixed and raw[pc:end] != image[pc:end]:
+                raise ValueError("unexpected edit outside probe set", name)
+            continue
         if (ordered and name in ("mark_merge","mark_scale")) or (current and name=="update_hint"):
             if image[pc:end] != raw[pc:end]:
                 raise ValueError("modified native site",name)
@@ -115,17 +121,22 @@ def ranges(raw, image, *, ordered=False, current=False, serial=False):
         raise ValueError("missing probe",pending)
 
 
-def batches(raw, image, *, ordered=False, current=False, serial=False):
+def batches(raw, image, *, ordered=False, current=False, serial=False, selected=None, fixed=()):
     # A jump back to the restoring epilogue needs five bytes. Closely
     # spaced probes use separate libraries to avoid overlapping code.
     groups = []
-    for row in sorted(ranges(raw,image,ordered=ordered,current=current,serial=serial),key=lambda item:item.first):
+    probes = ranges(raw, image, ordered=ordered, current=current, serial=serial, selected=selected, fixed=fixed)
+    for row in sorted(probes,key=lambda item:item.first):
         for group in groups:
             if group[-1].last+5<=row.first:
                 group.append(row)
                 break
         else:
             groups.append([row])
-    if sum(map(len,groups)) != (37+len(build.SERIAL_SCANS) if serial else 37 if current else 38 if ordered else 40):
+    if selected is not None and {r.name for g in groups for r in g} != set(selected):
+        raise ValueError("incomplete selected frames")
+    expected = (len(selected) if selected is not None else
+                37+len(build.SERIAL_SCANS) if serial else 37 if current else 38 if ordered else 40)
+    if sum(map(len,groups)) != expected:
         raise ValueError("unexpected number of redirects and leaf ranges")
     return groups

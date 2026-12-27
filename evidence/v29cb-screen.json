@@ -1,0 +1,117 @@
+{
+ "groups": [
+  [
+   "A1",
+   "R1",
+   "J1",
+   "J2",
+   "R2",
+   "A2"
+  ]
+ ],
+ "image": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+ "rates": {
+  "A": {
+   "drag_ms": {
+    "change": -1.59351006808634,
+    "matched": 2,
+    "status": "faster",
+    "strict": "faster",
+    "worst_pair": -1.0683760683760646
+   },
+   "drag_worst_ms": {
+    "change": -1.461622807017543,
+    "matched": 2,
+    "status": "faster",
+    "strict": "faster",
+    "worst_pair": -0.6315789473684164
+   },
+   "frame_ms": {
+    "change": -0.6191065010217212,
+    "matched": 2,
+    "status": "faster",
+    "strict": "faster",
+    "worst_pair": -0.4951832557982594
+   },
+   "frame_p95": {
+    "change": -0.6891947344051963,
+    "matched": 2,
+    "status": "mixed",
+    "strict": "mixed",
+    "worst_pair": 0.023479690068106684
+   },
+   "idle_ms": {
+    "change": 0.025078019262791962,
+    "matched": 2,
+    "status": "mixed",
+    "strict": "mixed",
+    "worst_pair": 0.06686726847209279
+   },
+   "seconds": {
+    "change": -1.6210733899581775,
+    "matched": 2,
+    "status": "faster",
+    "strict": "faster",
+    "worst_pair": -1.4988464795724687
+   }
+  },
+  "R": {
+   "drag_ms": {
+    "change": 180.3030303030303,
+    "matched": 2,
+    "status": "slower",
+    "strict": "slower",
+    "worst_pair": 180.60606060606062
+   },
+   "drag_worst_ms": {
+    "change": 179.2426910884114,
+    "matched": 2,
+    "status": "slower",
+    "strict": "slower",
+    "worst_pair": 180.8383233532934
+   },
+   "frame_ms": {
+    "change": 296.5803293168459,
+    "matched": 2,
+    "status": "slower",
+    "strict": "slower",
+    "worst_pair": 301.8235376346482
+   },
+   "frame_p95": {
+    "change": 275.94793435200904,
+    "matched": 2,
+    "status": "slower",
+    "strict": "slower",
+    "worst_pair": 281.7204301075268
+   },
+   "idle_ms": {
+    "change": 0.010923818639108074,
+    "matched": 2,
+    "status": "mixed",
+    "strict": "mixed",
+    "worst_pair": 0.019394517484316864
+   },
+   "seconds": {
+    "change": 9.990615473416886,
+    "matched": 2,
+    "status": "slower",
+    "strict": "slower",
+    "worst_pair": 10.208880896389537
+   }
+  }
+ },
+ "receipts": {
+  "archives": "f220cba607dbd0ce7923156918345d9217e6f3432f978a98c4b24d1c21d4b85e",
+  "controls": "9eef26353de11a76e1c8c7249d46f3339bee489057f91bd9b4f2fd62677c0696",
+  "ui": "72d41bb495df4f53381eef1a05d3d7599f0c4fb6c3aa57a4c927e839138688f0",
+  "year": "dbede5835a5cc2d48f941fc198787bc133386e1a202efb82aa8cfceecac0bb12"
+ },
+ "slower_than_v9": [
+  "frame_ms",
+  "frame_p95",
+  "drag_ms",
+  "drag_worst_ms",
+  "seconds"
+ ],
+ "stop": []
+}

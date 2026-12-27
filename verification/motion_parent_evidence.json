@@ -1,0 +1,48 @@
+{
+  "calls": 8192,
+  "candidate": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc",
+  "guard_rvas": {
+    "root_a": "0x1c2c6fd",
+    "root_b": "0x1c2bb5e",
+    "root_c": "0x1c2cc5b"
+  },
+  "old_hits": {
+    "compact_ra": {
+      "root_a": 0,
+      "root_b": 6888,
+      "root_c": 6888
+    },
+    "stock": {
+      "root_a": 559,
+      "root_b": 6888,
+      "root_c": 6888
+    }
+  },
+  "old_rvas": {
+    "root_a": "0x1c2c703",
+    "root_b": "0x1c2bb68",
+    "root_c": "0x1c2cc61"
+  },
+  "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "seed": 20261222,
+  "shared_guard_hits": {
+    "root_a": 559,
+    "root_b": 6888,
+    "root_c": 6888
+  },
+  "state_sha256": "e24a46b1975a730e232c9d52e94a8f78108703d0807e9e7d8e7defbaead0618e",
+  "zero_or_one": {
+    "root_a": [
+      0,
+      0
+    ],
+    "root_b": [
+      0,
+      0
+    ],
+    "root_c": [
+      0,
+      0
+    ]
+  }
+}

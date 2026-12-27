@@ -1,0 +1,106 @@
+{
+  "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "structure": {
+    "fixed_names": 127,
+    "global_forms": {
+      "mov": 140,
+      "store": 2,
+      "cmp": 6
+    },
+    "writes": [
+      "0xa8f4e6",
+      "0xa9430a"
+    ],
+    "rarity_prefix": [
+      "0x107618e",
+      "0x1076440",
+      "0x1076547",
+      "0x23560a0",
+      "0x2549f7a"
+    ]
+  },
+  "observations": {
+    "reuse": [
+      {
+        "selected": "first",
+        "valid": 1,
+        "row_reads": [
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      {
+        "selected": "null",
+        "valid": 0,
+        "row_reads": [
+          [
+            0,
+            8
+          ]
+        ]
+      }
+    ],
+    "second": {
+      "selected": "second",
+      "valid": 1,
+      "row_reads": [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    "disabled": {
+      "selected": "null",
+      "valid": 0,
+      "row_reads": [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    "duplicate": [
+      {
+        "selected": "first",
+        "valid": 1,
+        "row_reads": [
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      {
+        "selected": "null",
+        "valid": 0,
+        "row_reads": [
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      {
+        "selected": "first",
+        "valid": 0,
+        "row_reads": [
+          [
+            0,
+            8
+          ]
+        ]
+      }
+    ]
+  }
+}

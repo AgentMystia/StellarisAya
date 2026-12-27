@@ -1,0 +1,1045 @@
+{
+ "archives": {
+  "2201.01.01": {
+   "against_first": {
+    "A2": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_army",
+       "army",
+       "deposit",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 61675,
+      "first_keys": [
+       "type",
+       "type"
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M1": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 61675,
+      "first_keys": [
+       "type",
+       "type"
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M2": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "army",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 62814,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R1": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "army",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 61675,
+      "first_keys": [
+       "type",
+       "type"
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R2": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 61644,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A1",
+   "entries": {
+    "A1": {
+     "gamestate": "427c2b6951822cc576b8a29ad61df17702a4b8545a81ad4ad62e5c5635763ffb",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "A2": {
+     "gamestate": "7adb05a564e6f2b0b6a23e084ff37ff19a8199dda2660268da92fa4157deb10c",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "M1": {
+     "gamestate": "6ab11df02f2c61a7c456c1fd6cefa9365d5b37dda735b342883d02db25b02a0d",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "M2": {
+     "gamestate": "a19c1a0ded562225be2181d18fbe9d793ab10c6262572fa9af8c6ab4165c60af",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "R1": {
+     "gamestate": "25ef51e5767b95f15800c3ea5e410e14954cc6307cb8261ea4fc2d6827a1500d",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "R2": {
+     "gamestate": "7c0dd8792b1d5a682ac2141187e9746151088a57dc32495449abfbbc86d1630c",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    }
+   },
+   "position": {
+    "A1": {
+     "count": 8534684,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "A2": {
+     "count": 8534735,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "M1": {
+     "count": 8534388,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "M2": {
+     "count": 8534364,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "R1": {
+     "count": 8534398,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "R2": {
+     "count": 8535059,
+     "seed": 1898371333,
+     "tick": 0
+    }
+   }
+  },
+  "autosave_2200.07.01": {
+   "against_first": {
+    "A2": {
+     "gamestate": {
+      "changed": [
+       "country"
+      ],
+      "equal": false,
+      "first_byte": 5821399,
+      "first_keys": [
+       "random_count",
+       "random_count"
+      ],
+      "first_labels": [
+       "country",
+       "country"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M1": {
+     "gamestate": {
+      "changed": [
+       "tick",
+       "pop_groups",
+       "pop_jobs",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "ships",
+       "fleet",
+       "strike_craft",
+       "random_count",
+       "situations"
+      ],
+      "equal": false,
+      "first_byte": 798,
+      "first_keys": [
+       "tick",
+       "tick"
+      ],
+      "first_labels": [
+       "tick",
+       "tick"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M2": {
+     "gamestate": {
+      "changed": [
+       "pop_groups",
+       "pop_jobs",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "ships",
+       "fleet",
+       "strike_craft",
+       "random_count",
+       "situations"
+      ],
+      "equal": false,
+      "first_byte": 138745,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "pop_groups",
+       "pop_groups"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R1": {
+     "gamestate": {
+      "changed": [
+       "pop_groups",
+       "pop_jobs",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "ships",
+       "fleet",
+       "strike_craft",
+       "random_count",
+       "situations"
+      ],
+      "equal": false,
+      "first_byte": 138745,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "pop_groups",
+       "pop_groups"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R2": {
+     "gamestate": {
+      "changed": [
+       "pop_groups",
+       "pop_jobs",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "ships",
+       "fleet",
+       "strike_craft",
+       "random_count",
+       "situations"
+      ],
+      "equal": false,
+      "first_byte": 138745,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "pop_groups",
+       "pop_groups"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A1",
+   "entries": {
+    "A1": {
+     "gamestate": "9c1bcd3dc468d63e5ae34c6ce31521d76f1e1e4bb0ec8320d9b93124e232f800",
+     "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+    },
+    "A2": {
+     "gamestate": "c28922c1e7d913b845a13fae61c966b64edca0c3a9f4685ef6a05d972d498521",
+     "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+    },
+    "M1": {
+     "gamestate": "6d05ae82b1f0a2b27c40098a991dbbbcc62dcd41fa2f530d230ecc2257c2595e",
+     "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+    },
+    "M2": {
+     "gamestate": "732d8087293e3095bf633ff85e8a6082884e6a3f3b0dd904d930755ce8e68555",
+     "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+    },
+    "R1": {
+     "gamestate": "c68b6da6d32b549baac537aad017d23cb3d438aeb091cb991895f4edc6a45dda",
+     "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+    },
+    "R2": {
+     "gamestate": "b2a728116bb99bade3f96b042102e00b047021613926099d82c3389bdffa71e6",
+     "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+    }
+   },
+   "position": {
+    "A1": {
+     "count": 5270828,
+     "seed": 1898371333,
+     "tick": 4
+    },
+    "A2": {
+     "count": 5270828,
+     "seed": 1898371333,
+     "tick": 4
+    },
+    "M1": {
+     "count": 5267471,
+     "seed": 1898371333,
+     "tick": 2
+    },
+    "M2": {
+     "count": 5270826,
+     "seed": 1898371333,
+     "tick": 4
+    },
+    "R1": {
+     "count": 5270827,
+     "seed": 1898371333,
+     "tick": 4
+    },
+    "R2": {
+     "count": 5270827,
+     "seed": 1898371333,
+     "tick": 4
+    }
+   }
+  },
+  "autosave_2201.01.01": {
+   "against_first": {
+    "A2": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_army",
+       "army",
+       "deposit",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 61675,
+      "first_keys": [
+       "type",
+       "type"
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M1": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 61675,
+      "first_keys": [
+       "type",
+       "type"
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "M2": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_leader",
+       "last_created_army",
+       "army",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 62814,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R1": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "army",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 61675,
+      "first_keys": [
+       "type",
+       "type"
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "R2": {
+     "gamestate": {
+      "changed": [
+       "focus_cards",
+       "pop_groups",
+       "pop_jobs",
+       "galactic_object",
+       "starbase_mgr",
+       "colony",
+       "planets",
+       "country",
+       "construction",
+       "leaders",
+       "ships",
+       "fleet",
+       "last_created_fleet",
+       "last_created_ship",
+       "last_created_army",
+       "last_created_design",
+       "army",
+       "deposit",
+       "debris",
+       "ship_design",
+       "random_count",
+       "market",
+       "first_contacts",
+       "situations",
+       "num_pops",
+       "num_sapient_pops",
+       "num_potential_followers"
+      ],
+      "equal": false,
+      "first_byte": 61644,
+      "first_keys": [
+       null,
+       null
+      ],
+      "first_labels": [
+       "focus_cards",
+       "focus_cards"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A1",
+   "entries": {
+    "A1": {
+     "gamestate": "427c2b6951822cc576b8a29ad61df17702a4b8545a81ad4ad62e5c5635763ffb",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "A2": {
+     "gamestate": "7adb05a564e6f2b0b6a23e084ff37ff19a8199dda2660268da92fa4157deb10c",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "M1": {
+     "gamestate": "6ab11df02f2c61a7c456c1fd6cefa9365d5b37dda735b342883d02db25b02a0d",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "M2": {
+     "gamestate": "a19c1a0ded562225be2181d18fbe9d793ab10c6262572fa9af8c6ab4165c60af",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "R1": {
+     "gamestate": "25ef51e5767b95f15800c3ea5e410e14954cc6307cb8261ea4fc2d6827a1500d",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    },
+    "R2": {
+     "gamestate": "7c0dd8792b1d5a682ac2141187e9746151088a57dc32495449abfbbc86d1630c",
+     "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+    }
+   },
+   "position": {
+    "A1": {
+     "count": 8534684,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "A2": {
+     "count": 8534735,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "M1": {
+     "count": 8534388,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "M2": {
+     "count": 8534364,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "R1": {
+     "count": 8534398,
+     "seed": 1898371333,
+     "tick": 0
+    },
+    "R2": {
+     "count": 8535059,
+     "seed": 1898371333,
+     "tick": 0
+    }
+   }
+  }
+ },
+ "checkpoint": {
+  "A1": {
+   "controllers": 61,
+   "count": 8534684,
+   "different": 0,
+   "fields": {}
+  },
+  "A2": {
+   "controllers": 61,
+   "count": 8534735,
+   "different": 2,
+   "fields": {
+    "count": 2
+   }
+  },
+  "M1": {
+   "controllers": 61,
+   "count": 8534388,
+   "different": 2,
+   "fields": {
+    "count": 2
+   }
+  },
+  "M2": {
+   "controllers": 61,
+   "count": 8534364,
+   "different": 2,
+   "fields": {
+    "count": 2
+   }
+  },
+  "R1": {
+   "controllers": 61,
+   "count": 8534398,
+   "different": 2,
+   "fields": {
+    "count": 2
+   }
+  },
+  "R2": {
+   "controllers": 61,
+   "count": 8535059,
+   "different": 2,
+   "fields": {
+    "count": 2
+   }
+  }
+ },
+ "code": "m2200",
+ "day_step": {
+  "branches_checked": 49,
+  "conditional_calls": [
+   "0x118fd20",
+   "0x118fd80",
+   "0x801f30",
+   "0x977c60",
+   "0xb86870",
+   "0xb86980",
+   "0xdaeb80"
+  ],
+  "date": "0xb998cf",
+  "remainder": "0xb99795",
+  "reset": "0xb998b3",
+  "tick": "0xb996f0"
+ },
+ "effects": {
+  "A1": {
+   "change": false,
+   "first_dates": [
+    null,
+    null
+   ],
+   "shared": 0,
+   "total": 0
+  },
+  "A2": {
+   "change": false,
+   "first_dates": [
+    null,
+    null
+   ],
+   "shared": 0,
+   "total": 0
+  },
+  "M1": {
+   "change": false,
+   "first_dates": [
+    null,
+    null
+   ],
+   "shared": 0,
+   "total": 0
+  },
+  "M2": {
+   "change": false,
+   "first_dates": [
+    null,
+    null
+   ],
+   "shared": 0,
+   "total": 0
+  },
+  "R1": {
+   "change": false,
+   "first_dates": [
+    null,
+    null
+   ],
+   "shared": 0,
+   "total": 0
+  },
+  "R2": {
+   "change": false,
+   "first_dates": [
+    null,
+    null
+   ],
+   "shared": 0,
+   "total": 0
+  }
+ },
+ "groups": {
+  "067e59ba906018c569e430549d404f0f8600432c748cba2ff3b147817481d32f": [
+   "M2"
+  ],
+  "2101707403a07eb59ad27150586ddf32f67eb98b1591eeb6426f40751b7930de": [
+   "A1"
+  ],
+  "24b714a64a4c415ed36b49a8e8fcdad544a7d17adc13ab0c6f3fc59fdabb0c70": [
+   "A2"
+  ],
+  "39929eaef6b58c0bd8149c3e6f90cdd9f1974add3c3eb4e2880200807174b353": [
+   "R1"
+  ],
+  "78132c9e483fabdcee259ea0dc7330eac110a2487a35a98f1c0606d8c8235ef2": [
+   "M1"
+  ],
+  "b7065376be579c23617949179468502be204e9fa83bcda3666607b83fd01dc04": [
+   "R2"
+  ]
+ },
+ "order": [
+  "A1",
+  "R1",
+  "M1",
+  "M2",
+  "R2",
+  "A2"
+ ],
+ "profiles": {
+  "A1": {
+   "days": 355,
+   "retreats": 0,
+   "rows": 1147,
+   "sha256": "4699f7ef97fc6da79725142351d5e70ea9dfeca6c1c98670fd54c44197d82742",
+   "tick_retreats": 0
+  },
+  "A2": {
+   "days": 356,
+   "retreats": 0,
+   "rows": 1138,
+   "sha256": "f803f5a91f30aaa1632322baaecd1bf33f963a3bfc81638fb18877e97c2e2abb",
+   "tick_retreats": 0
+  },
+  "M1": {
+   "days": 354,
+   "retreats": 0,
+   "rows": 1117,
+   "sha256": "21f963ef76bb5244d081e31cdb31c3c17acd38eb8b797a7cdd4fdfb924212ca0",
+   "tick_retreats": 0
+  },
+  "M2": {
+   "days": 356,
+   "retreats": 0,
+   "rows": 1119,
+   "sha256": "cf3f125fffaade29ef331b8f342ad779de3f8b1c3bcbdcc14e040277c9b52357",
+   "tick_retreats": 0
+  },
+  "R1": {
+   "days": 352,
+   "retreats": 0,
+   "rows": 1100,
+   "sha256": "801877d23cb0742b990d155b8f84da1938a55a60d5413cddff4b24b48d419997",
+   "tick_retreats": 0
+  },
+  "R2": {
+   "days": 352,
+   "retreats": 0,
+   "rows": 1091,
+   "sha256": "29f03dbe39e7f321c6c5aef1d2ba528c849cf9486fb280efc5a092604ff59490",
+   "tick_retreats": 0
+  }
+ },
+ "sampler": {
+  "read": "df770417842517bac8274c31ee6ba45d9b7de182a385b329a1ead7aecd155434",
+  "wait_year": "def043fdf6ea30acc4b9f7a6aa64995e15dd5187f5813c1edbc51fb3a8e51c44"
+ },
+ "screen": "fca4eb392ec8a67dc300bfef78bb8b50e8de760649c9707957d3572c93b2d9c5",
+ "separation": {
+  "by_pair": {
+   "A1/A2": null,
+   "A1/M1": null,
+   "A1/M2": null,
+   "A1/R1": null,
+   "A1/R2": null,
+   "M1/A2": null,
+   "M1/M2": null,
+   "M1/R2": null,
+   "M2/A2": null,
+   "M2/R2": null,
+   "R1/A2": null,
+   "R1/M1": null,
+   "R1/M2": null,
+   "R1/R2": null,
+   "R2/A2": null
+  },
+  "first": null,
+  "insufficient": [],
+  "largest": null
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "coefficients": {
+    "b": 2851192839,
+    "c": 522185088,
+    "constant": 815239958162128064,
+    "linear": 146497020
+  },
+  "coverage": {
+    "distinct_endpoints": 62492,
+    "first_root": 92681,
+    "inputs": 4294967296,
+    "last_root": 113511,
+    "squares": 20831
+  },
+  "model": {
+    "band_hit": {
+      "branches": 3,
+      "depth_imul3": 12,
+      "depth_unit": 8,
+      "imul": 2,
+      "instructions": 19
+    },
+    "band_miss_to_loop": {
+      "branches": 3,
+      "depth_imul3": 5,
+      "depth_unit": 3,
+      "imul": 1,
+      "instructions": 8
+    },
+    "quartic": {
+      "branches": 2,
+      "depth_imul3": 19,
+      "depth_unit": 13,
+      "imul": 4,
+      "instructions": 26
+    },
+    "quartic_after_miss": {
+      "branches": 4,
+      "depth_imul3": 19,
+      "depth_unit": 13,
+      "imul": 4,
+      "instructions": 30
+    }
+  },
+  "ranges": {
+    "lower_margin": 18531,
+    "p_max": 113511,
+    "p_min": 92682,
+    "sum_max": 998459600585547460,
+    "upper_margin": 41255,
+    "w_max": 55545344,
+    "w_product_max": 25919665104551936,
+    "x_max": 1073741823,
+    "x_product_max": 1908523494213042168
+  }
+}

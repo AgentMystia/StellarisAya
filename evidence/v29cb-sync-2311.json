@@ -1,0 +1,386 @@
+{
+ "archives": {
+  "2312.01.01": {
+   "against_first": {
+    "J": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "older": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A",
+   "entries": {
+    "A": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "J": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "older": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    }
+   },
+   "position": {
+    "A": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "J": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "older": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    }
+   }
+  },
+  "autosave_2311.07.01": {
+   "against_first": {
+    "J": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "older": {
+     "gamestate": {
+      "changed": [
+       "tick",
+       "country",
+       "ships",
+       "fleet",
+       "random_count"
+      ],
+      "equal": false,
+      "first_byte": 800,
+      "first_keys": [
+       "tick",
+       "tick"
+      ],
+      "first_labels": [
+       "tick",
+       "tick"
+      ],
+      "left_only": [],
+      "order_equal": true,
+      "right_only": []
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A",
+   "entries": {
+    "A": {
+     "gamestate": "143a85b9ddef7715c78087c4b7fc2256378ae8cfe1a48f71ab3bfa211a8f3338",
+     "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+    },
+    "J": {
+     "gamestate": "143a85b9ddef7715c78087c4b7fc2256378ae8cfe1a48f71ab3bfa211a8f3338",
+     "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+    },
+    "older": {
+     "gamestate": "eda77c56c08b6dbb7f7317a5ee67a00c67d369f1931836f1be05ac80db1b4fa9",
+     "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+    }
+   },
+   "position": {
+    "A": {
+     "count": 35856466,
+     "seed": 828326330,
+     "tick": 2
+    },
+    "J": {
+     "count": 35856466,
+     "seed": 828326330,
+     "tick": 2
+    },
+    "older": {
+     "count": 35871873,
+     "seed": 828326330,
+     "tick": 4
+    }
+   }
+  },
+  "autosave_2312.01.01": {
+   "against_first": {
+    "J": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    },
+    "older": {
+     "gamestate": {
+      "equal": true
+     },
+     "meta": {
+      "equal": true
+     }
+    }
+   },
+   "anchor": "A",
+   "entries": {
+    "A": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "J": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    },
+    "older": {
+     "gamestate": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+     "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+    }
+   },
+   "position": {
+    "A": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "J": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    },
+    "older": {
+     "count": 50475419,
+     "seed": 828326330,
+     "tick": 0
+    }
+   }
+  }
+ },
+ "comparison": {
+  "display": {
+   "dlc_hz": 90,
+   "serial_hz": 320
+  },
+  "images": {
+   "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1": "B",
+   "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2": "C"
+  },
+  "mode": "serialai",
+  "observer": {
+   "day_mod_30": 0,
+   "requested_ms": 125,
+   "runs": {
+    "eq31s2311A": {
+     "count": 11,
+     "log_sha256": "f278710cd3a6901593073dd201136b5201330bebc717cce5d0725c1ebc66ad86",
+     "max_ns": 125179984,
+     "min_ns": 125059806
+    },
+    "eq31s2311J": {
+     "count": 11,
+     "log_sha256": "861492732d8899f63d5788ab2fad3a91a445b803b5bfd4dab4f35b9f0156e14c",
+     "max_ns": 125095991,
+     "min_ns": 125028915
+    }
+   },
+   "tick": 1
+  },
+  "pairs": [
+   {
+    "annual_differences": {},
+    "autosave_differences": [],
+    "control_differences": [],
+    "controls_match": true,
+    "game_log_match": true,
+    "observations_equal": true,
+    "order": "BC",
+    "synchronous": {
+     "ai_changes": 0,
+     "first": null,
+     "global_changes": 0,
+     "ticks": 3598
+    },
+    "tags": [
+     "eq31s2311A",
+     "eq31s2311J"
+    ],
+    "visible_differences": []
+   }
+  ],
+  "runs": [
+   {
+    "ai": "c431270b520e2af2ea441952d40db3aac98797e9b02d908e49cfade812d8b3e0",
+    "autosaves": 2,
+    "autosaves_sha256": "f6258c8cb161571e3f7492a0a5c9eaa325711627b563dd23e5643c8782edd82c",
+    "controller_records": 250762,
+    "controllers": 68,
+    "counter": 50475419,
+    "effects": 8,
+    "effects_sha256": "00c003e931a777485f4a59b1118ca6bf3f90c7f9154a5ace78c80113daa3f254",
+    "end": "2312.01.01",
+    "errors_sha256": "fa7829260af7dcf51705a3b002a67f4a8ff49a9a30c6527a17d86dc92dddc3d7",
+    "game": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+    "history": "ee8269b4f7dab23cee235c0650aa3462ea409a573d332d4c6d8e86415dc20ab4",
+    "input_sha256": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+    "inputs": 1,
+    "log_sha256": "5a9df64bd5a0f5f4d94eaac5056302369c6b2009a87dc5b6a6c505d514700896",
+    "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9",
+    "paused": "0c1ec23a408ab1fcdef18f0fc4d648a4f63041278720413efb8b02237ccb9939",
+    "role": "B",
+    "selection_sha256": "5d7ee992159a47712e7c329d307c5a6bd55b6d910aaed675b009cc622c8b76b0",
+    "selections": 1,
+    "tag": "eq31s2311A",
+    "ticks_sha256": "60ae5e79f54c85d44cf295cb3f887a1c579a446c8486ee92b46a295fefaf0ae9",
+    "unattached_ids": 0
+   },
+   {
+    "ai": "c431270b520e2af2ea441952d40db3aac98797e9b02d908e49cfade812d8b3e0",
+    "autosaves": 2,
+    "autosaves_sha256": "f6258c8cb161571e3f7492a0a5c9eaa325711627b563dd23e5643c8782edd82c",
+    "controller_records": 250762,
+    "controllers": 68,
+    "counter": 50475419,
+    "effects": 8,
+    "effects_sha256": "00c003e931a777485f4a59b1118ca6bf3f90c7f9154a5ace78c80113daa3f254",
+    "end": "2312.01.01",
+    "errors_sha256": "fa7829260af7dcf51705a3b002a67f4a8ff49a9a30c6527a17d86dc92dddc3d7",
+    "game": "95eea2845512deaed90214a2e6fc7cafafea27d232ee0757aa1b77de560adbed",
+    "history": "ee8269b4f7dab23cee235c0650aa3462ea409a573d332d4c6d8e86415dc20ab4",
+    "input_sha256": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+    "inputs": 1,
+    "log_sha256": "5a9df64bd5a0f5f4d94eaac5056302369c6b2009a87dc5b6a6c505d514700896",
+    "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9",
+    "paused": "0c1ec23a408ab1fcdef18f0fc4d648a4f63041278720413efb8b02237ccb9939",
+    "role": "C",
+    "selection_sha256": "5d7ee992159a47712e7c329d307c5a6bd55b6d910aaed675b009cc622c8b76b0",
+    "selections": 1,
+    "tag": "eq31s2311J",
+    "ticks_sha256": "60ae5e79f54c85d44cf295cb3f887a1c579a446c8486ee92b46a295fefaf0ae9",
+    "unattached_ids": 0
+   }
+  ],
+  "same_history": true,
+  "save": "0cf6bfd5e3b31df9e3be0be6f7019f9968d888ea872a35f6a6ed26595c9eeaa3",
+  "settings": {
+   "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+   "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+   "settings.txt": "22b37f22e13eca73ec96346c2f419e733f7ca6a516732bb208be3e17fa33d3c1"
+  },
+  "start": {
+   "count": 21567809,
+   "date": "2311.01.01",
+   "day": 831960,
+   "seed": 828326330,
+   "tick": 2
+  },
+  "start_sha256": "b88fbe67d446757cb211cfefd7fb726af1d9e9c20d28d8c9ef84b4d7d8b117c3"
+ },
+ "connection": null,
+ "date": "2311.01.01",
+ "earlier": {
+  "A": {
+   "different": [
+    "autosaves"
+   ],
+   "prediction": false
+  },
+  "J": {
+   "different": [
+    "autosaves"
+   ],
+   "prediction": false
+  }
+ },
+ "individual": {
+  "A": {
+   "day_only": {
+    "first": null,
+    "largest": 0,
+    "separate": 0,
+    "usable": 359
+   },
+   "max_observed_drop": 0,
+   "minimum_peak_drop": 0,
+   "placements": "c65cb3577ead5123cb307b4b3630686ff52a6a9db38bb46c9c5699738304d85f",
+   "rows": 7843,
+   "streams": [
+    "A",
+    "A-sync"
+   ]
+  },
+  "J": {
+   "day_only": {
+    "first": null,
+    "largest": 0,
+    "separate": 0,
+    "usable": 359
+   },
+   "max_observed_drop": 0,
+   "minimum_peak_drop": 0,
+   "placements": "f30008b09e8a748cfafc7a887e7df8da95273ce0af51756f74000eda56b9fec0",
+   "rows": 7930,
+   "streams": [
+    "J",
+    "J-sync"
+   ]
+  }
+ },
+ "joint": {
+  "max_observed_drop": 0,
+  "minimum_peak_drop": 0,
+  "placements": "2cbd0dca9eccdda89f92952fe6fd8487d5d947c64d9b3722cc6eb629ae8af15f",
+  "rows": 15773,
+  "streams": [
+   "A",
+   "J",
+   "A-sync",
+   "J-sync"
+  ]
+ },
+ "matches_older": false,
+ "profiles": {
+  "A": {
+   "days": 360,
+   "retreats": 0,
+   "rows": 4245,
+   "sha256": "f0680fa12dae964f954e428260cc3cb92d13d5617f36434e4daaf935a0c71972",
+   "tick_retreats": 0
+  },
+  "J": {
+   "days": 360,
+   "retreats": 0,
+   "rows": 4332,
+   "sha256": "1dbf64cf993d4dc5b7d2387c16855c2f752e8fb61e92b0c5afb3e5f8ed70fe38",
+   "tick_retreats": 0
+  }
+ },
+ "reference": "eq11y2311A1",
+ "same_ticks": true,
+ "signs": {
+  "A": true,
+  "J": true
+ },
+ "timed": "f5fe6baad8f345a14826e020dc3e25daa45b1c28f4f62359002f5526c1a5c607"
+}

@@ -1,0 +1,32 @@
+{
+ "decoded": 8637,
+ "form": {
+  "cmova/cmp/32": 65,
+  "cmova/cmp/64": 80,
+  "cmova/copy_sub/64": 2370,
+  "cmovbe/cmp/32": 9,
+  "cmovbe/cmp/64": 9,
+  "cmovbe/copy_sub/64": 278,
+  "cmovg/cmp/32": 532,
+  "cmovg/cmp/64": 765,
+  "cmovg/copy_sub/32": 2,
+  "cmovle/cmp/32": 342,
+  "cmovle/cmp/64": 46
+ },
+ "frames_with_encoding": 5095,
+ "matches": 4498,
+ "parents": 3037,
+ "partial": 0,
+ "sites": "1c6f56d6b0b49d85b291bdbaf0df07e569ff9a19143422a51079f73e326c3b83",
+ "source": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "ui": {
+  "active": {
+   "inside": 147,
+   "instructions": 0,
+   "sequences": 3
+  },
+  "main": 13737,
+  "name_selection": 127,
+  "trace": "a4d94b74e3523a045460967b4c9379ab57fb9549b225193ce89ecb022775ae9a"
+ }
+}

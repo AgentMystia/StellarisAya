@@ -1,0 +1,12 @@
+{
+ "image": "f93568d019fd72d1694921781f17d0e37d848c15652e14a5bc633329209811e6",
+ "output": [
+  "original 295062 FDE endpoints, 283252 gap endpoints, 18 callback paths",
+  "signal samples 3123 in 22 ranges",
+  "v21b 295144 FDE endpoints, 283264 gap endpoints, 18 callback paths",
+  "signal samples 2788 in 19 ranges",
+  "v21b 295144 FDE endpoints, 283264 gap endpoints, 18 callback paths",
+  "detected omitted cleanup and 0 overwritten red-zone words",
+  "Marker unwind controls {'original': 21, 'v21b': 21, 'omitted_pad_detected': 2}"
+ ]
+}

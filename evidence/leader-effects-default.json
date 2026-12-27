@@ -1,0 +1,3129 @@
+{
+ "inputs": {
+  "conflicting_lists": 2,
+  "effect_line": 615,
+  "initial": 3600,
+  "opposite_index": 2,
+  "scripts": {
+   "relics/relics.txt": "fbf68333ea3c51bdde1b0a706dc9184c0499960344f3a2559dca5653b5e60cb9",
+   "scripted_variables/00_scripted_variables.txt": "64477b08a1413675aef0ecce439797662649b5b6c3a95c444bd6454c056648ed",
+   "traits/00_scientist_traits.txt": "ae63be148dd8da845b4a88c83e72e0c7b1ebb501908fb12123874cb9de743a86"
+  },
+  "traits": "2d9017a7c7044b8eea3c00448d9bf2f2cebf87c990265a66334a205a0e016ff0"
+ },
+ "mode": "default",
+ "pairs": [
+  {
+   "labels": [
+    "A1",
+    "M1"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3070,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "M2"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3068,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "A2"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3068,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "M3"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3056,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "A3"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3077,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "A4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3071,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "M4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3220,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "A5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3051,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "M5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3076,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3069,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A1",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3072,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "M2"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3074,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "A2"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3071,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "M3"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3067,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "A3"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3019,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "A4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3069,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "M4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3216,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "A5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3067,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "M5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3070,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3070,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M1",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3020,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M2",
+    "A2"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3080,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M2",
+    "M3"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3069,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M2",
+    "A3"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3075,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M2",
+    "A4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3079,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M2",
+    "M4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3226,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M2",
+    "A5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3069,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M2",
+    "M5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3078,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M2",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3077,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M2",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3070,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A2",
+    "M3"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3073,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A2",
+    "A3"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3060,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A2",
+    "A4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 2925,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A2",
+    "M4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3226,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A2",
+    "A5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3076,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A2",
+    "M5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3011,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A2",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 2924,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A2",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3068,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M3",
+    "A3"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3080,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M3",
+    "A4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3074,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M3",
+    "M4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3219,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M3",
+    "A5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3012,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M3",
+    "M5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3072,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M3",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3074,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M3",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3076,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A3",
+    "A4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3065,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A3",
+    "M4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3216,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A3",
+    "A5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3080,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A3",
+    "M5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3057,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A3",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3065,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A3",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 2998,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A4",
+    "M4"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3226,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A4",
+    "A5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3076,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A4",
+    "M5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3006,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A4",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 2686,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A4",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3071,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M4",
+    "A5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3198,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M4",
+    "M5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3224,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M4",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3225,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M4",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3586,
+    "first": {
+     "counts": [
+      1050135170,
+      1050135170
+     ],
+     "day": 818707,
+     "index": 8,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3216,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A5",
+    "M5"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3070,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A5",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3076,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "A5",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3080,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M5",
+    "M6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3006,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M5",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3071,
+    "ticks": 3594
+   }
+  },
+  {
+   "labels": [
+    "M6",
+    "A6"
+   ],
+   "same_history": false,
+   "synchronous": {
+    "ai_changes": 3516,
+    "first": {
+     "counts": [
+      1050505983,
+      1050505983
+     ],
+     "day": 818714,
+     "index": 78,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3070,
+    "ticks": 3594
+   }
+  }
+ ],
+ "runs": [
+  {
+   "annual": 1069316178,
+   "controllers": 218884,
+   "effects": [],
+   "elapsed_bounds": [],
+   "granted": [],
+   "history": "4b03a1a0db8d4b6e91aaece4691427430a5aa48dc38287b1e58f182fcec27440",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "issues": [],
+   "label": "A1",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "c6e007e4e9277b220b3bc0860cab19d67264b18f018e8e035d11faeaa4157acc",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "f841a69c39065dabf967ff0b5e85c6187bceb9914fca6d81794b8c84eb0cabbc",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "6512a6f4f9c1d22e6e73846bc7cfdc9578b269615c789bab19ace3b6ae8b6508",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "positions": [],
+   "raw": "0966c8cb3bc5a0d61ef1157b1fd814cbb5175651dc95b15d05770075dd4f1838",
+   "role": "A",
+   "snapshot_prediction": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "steps": 3594,
+   "tag": "eq26mA1",
+   "tally": 0,
+   "trace": "48ab3bce510d19d1ce20d30bd02f30396095587898aa3ebe850c7aa033756ed2"
+  },
+  {
+   "annual": 1069323572,
+   "controllers": 218874,
+   "effects": [],
+   "elapsed_bounds": [],
+   "granted": [],
+   "history": "b8933a68137707eed4b25b98d29c4a6641110f31db6d35db688413d2e3116de8",
+   "image": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+   "issues": [],
+   "label": "M1",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "feb6d8af9081ffa927b42bf809cd8275d1da9b69c318fb65e23e437cbbe560a8",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "d63be90883aecb5adebb504b878c71d62311aa70054cc471433c85e474802686",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "e5f84e92147e7c38b7f1675a659d1c89efff7e45da28e80c4f71efb3c0d5f123",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "positions": [],
+   "raw": "0966c8cb3bc5a0d61ef1157b1fd814cbb5175651dc95b15d05770075dd4f1838",
+   "role": "M",
+   "snapshot_prediction": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "steps": 3594,
+   "tag": "eq26mM1",
+   "tally": 0,
+   "trace": "13373dd4ffca717346869f0dd940af0734c8861aba8cd7037cd83ac17567069a"
+  },
+  {
+   "annual": 1069325224,
+   "controllers": 218864,
+   "effects": [],
+   "elapsed_bounds": [],
+   "granted": [],
+   "history": "014c64fac7ff332e2a224be0d5c9ff0996c961feeeb21b9998022c2fdfc242e8",
+   "image": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+   "issues": [],
+   "label": "M2",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "7599f8dbfd267dbb25fc995265024805ce0da038f6528797f7d54847d94b171c",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "dcf71569f97a4a3df855d21405e24d59dc48dc0a46a829e2e29c7f0ff48357a1",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "b090dc44144af1e160cde088ea692256ff57bbdb8b8257215f6106cabbb12323",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "positions": [],
+   "raw": "0966c8cb3bc5a0d61ef1157b1fd814cbb5175651dc95b15d05770075dd4f1838",
+   "role": "M",
+   "snapshot_prediction": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "steps": 3594,
+   "tag": "eq26mM2",
+   "tally": 0,
+   "trace": "cd1df7ba6ceb1ee72d130cd5ffb61aedb4599e9a22e9cc530ff89195e6a2364b"
+  },
+  {
+   "annual": 1069315190,
+   "controllers": 218864,
+   "effects": [
+    {
+     "between": true,
+     "call": {
+      "count": 1061122140,
+      "flags": 0,
+      "index": 1,
+      "kind": "call",
+      "prior": {
+       "count": 4,
+       "first": "next",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         2,
+         null
+        ]
+       ],
+       "present": []
+      },
+      "step": 2068
+     },
+     "effect": {
+      "direct": true,
+      "index": 1,
+      "kind": "effect",
+      "other": 31,
+      "owned": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "position": 3,
+      "step": 2068,
+      "valid": true,
+      "vtable": true
+     },
+     "following": [
+      818913,
+      4,
+      1061122142
+     ],
+     "previous": [
+      818913,
+      3,
+      1061116925
+     ],
+     "returned": {
+      "accepted": true,
+      "after": {
+       "count": 5,
+       "first": "existing",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         true,
+         2,
+         null
+        ]
+       ],
+       "present": [
+        1
+       ]
+      },
+      "count": 1061122140,
+      "index": 1,
+      "kind": "return",
+      "reason": "empty",
+      "step": 2068
+     },
+     "same_counter": true
+    }
+   ],
+   "elapsed_bounds": [
+    [
+     153
+    ]
+   ],
+   "granted": [
+    3
+   ],
+   "history": "e2e831bc1e856360002e8c2e1080a543d645cc41f88e8401b5133329cc65dac3",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "issues": [],
+   "label": "A2",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "86a782c1c83b19eddda93c3ed753dced5f056617c0d5896b8b0283b769e4c61b",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": true,
+     "archive": "ddc2b0d66ad9664a147e64d70426978433bf89ed38e7813662d972e87c91a243",
+     "days": 3513,
+     "excluded": [
+      3
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      3
+     ],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "04e2f599566e5ab97d6056ee8f44575a5a5bc10ac8591560f346d1d8fb391836",
+     "days": 3447,
+     "excluded": [
+      3
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      3
+     ],
+     "tick": 0
+    }
+   ],
+   "positions": [
+    3
+   ],
+   "raw": "7887c0b3ad571bd9d56d38423a24ed045e0b2962af71e4a9870746a4b67d3be2",
+   "role": "A",
+   "snapshot_prediction": {
+    "elapsed": 153,
+    "issues": [
+     "position"
+    ],
+    "status": "granted"
+   },
+   "steps": 3594,
+   "tag": "eq26mA2",
+   "tally": 0,
+   "trace": "d7759cf57083789c724298be76352fa63bdd64fdaba8e963ca59acdfabc5b8c5"
+  },
+  {
+   "annual": 1069322804,
+   "controllers": 218874,
+   "effects": [
+    {
+     "between": true,
+     "call": {
+      "count": 1061120942,
+      "flags": 0,
+      "index": 1,
+      "kind": "call",
+      "prior": {
+       "count": 4,
+       "first": "next",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         2,
+         null
+        ]
+       ],
+       "present": []
+      },
+      "step": 2068
+     },
+     "effect": {
+      "direct": true,
+      "index": 1,
+      "kind": "effect",
+      "other": 39,
+      "owned": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "position": 3,
+      "step": 2068,
+      "valid": true,
+      "vtable": true
+     },
+     "following": [
+      818913,
+      4,
+      1061120944
+     ],
+     "previous": [
+      818913,
+      3,
+      1061115733
+     ],
+     "returned": {
+      "accepted": true,
+      "after": {
+       "count": 5,
+       "first": "existing",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         true,
+         2,
+         null
+        ]
+       ],
+       "present": [
+        1
+       ]
+      },
+      "count": 1061120942,
+      "index": 1,
+      "kind": "return",
+      "reason": "empty",
+      "step": 2068
+     },
+     "same_counter": true
+    }
+   ],
+   "elapsed_bounds": [
+    [
+     153
+    ]
+   ],
+   "granted": [
+    3
+   ],
+   "history": "665939a909becc6ff8be157c2a8fbd9b3399474225c693da28ca14c3c244e6e8",
+   "image": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+   "issues": [],
+   "label": "M3",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "bb15d881bdfeb88c957045eb8a11fcba77494e18ed3e8f145aff01ea310a8693",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": true,
+     "archive": "2db7de8bb396f826e1cd61736fdc7e19468b4e53e6c3cf63d14ebd95f006db9c",
+     "days": 3513,
+     "excluded": [
+      3
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      3
+     ],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "2b489814329a3f8392cf15ae9e7b7382cbcd31062aaeb1055502d1b7f1618696",
+     "days": 3447,
+     "excluded": [
+      3
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      3
+     ],
+     "tick": 0
+    }
+   ],
+   "positions": [
+    3
+   ],
+   "raw": "1623d58ea305a5067008561e8b75bc82fb91c0371931883d908d1b3f3bfa92cf",
+   "role": "M",
+   "snapshot_prediction": {
+    "elapsed": 153,
+    "issues": [
+     "position"
+    ],
+    "status": "granted"
+   },
+   "steps": 3594,
+   "tag": "eq26mM3",
+   "tally": 0,
+   "trace": "04b643cfb348f1d57aa1bdacabae33b8864c24c985135aabd423898a2217981d"
+  },
+  {
+   "annual": 1069304505,
+   "controllers": 218864,
+   "effects": [],
+   "elapsed_bounds": [],
+   "granted": [],
+   "history": "2773c618994c000688c9f9830f31ac7832c0787fd2aa0f4746b114a714bc6df8",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "issues": [],
+   "label": "A3",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "406164c46fc3f59bddde08526e0e642e6bc27761f5bba659152264b7cebd828b",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "aecf86911b4ed4b36c0f4eee0e993cbd38245cc779339e55c452e93634315256",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "c0aabfbcac5950cb022815c8897565114c5ed0a858720ac59d93f96a2b3ade7b",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "positions": [],
+   "raw": "0966c8cb3bc5a0d61ef1157b1fd814cbb5175651dc95b15d05770075dd4f1838",
+   "role": "A",
+   "snapshot_prediction": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "steps": 3594,
+   "tag": "eq26mA3",
+   "tally": 0,
+   "trace": "dea9b515bf1e2c9de97079e71a7c2fa77362c2ec0bf501a1d5612674b1c5f950"
+  },
+  {
+   "annual": 1069448873,
+   "controllers": 218864,
+   "effects": [],
+   "elapsed_bounds": [],
+   "granted": [],
+   "history": "9b3c93ada63eeea9da0433f8a026c375567ae1e5ea375ade05b6123073a31986",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "issues": [],
+   "label": "A4",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "c7c2a888940df515acd453769bc71729a06e7533a9ac874583e4aebbe32d93db",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "d4b01d56984e4c8942d22255643e43246dd3905d21afcee4b83cf95d4fe8a47c",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "c5426cd9c70f66c76b193094e4c2f3494d10ec65354793d8df8e84d4daf7be02",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "positions": [],
+   "raw": "0966c8cb3bc5a0d61ef1157b1fd814cbb5175651dc95b15d05770075dd4f1838",
+   "role": "A",
+   "snapshot_prediction": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "steps": 3594,
+   "tag": "eq26mA4",
+   "tally": 0,
+   "trace": "885a82cfb1b2a4d590116e8e16a6e60d6034485d0a78fca3886d814c75e35db2"
+  },
+  {
+   "annual": 1069395478,
+   "controllers": 218854,
+   "effects": [],
+   "elapsed_bounds": [],
+   "granted": [],
+   "history": "043d55d14bfd94a8709962ecdc0c309662eb3d4ddc3e7c7e665e44c69a5d5bb4",
+   "image": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+   "issues": [],
+   "label": "M4",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "4ff8b73fa93eed818f935cb2dfe3cf67a972e325e3b88431e9b7db6b9a09d8f2",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "1bbb04ad2b1bfb09fe4cc82b74ea28c70761645bdd17363ca2e4ad9b3745b72a",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "b99c9c486da9415c2c9a5ec60fb8778fec5cc0fb4c0c6524329b82de057bf6c4",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "positions": [],
+   "raw": "0966c8cb3bc5a0d61ef1157b1fd814cbb5175651dc95b15d05770075dd4f1838",
+   "role": "M",
+   "snapshot_prediction": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "steps": 3594,
+   "tag": "eq26mM4",
+   "tally": 0,
+   "trace": "af25257944a55c81cac0a4356b0d6672160340f7bf358fcbba01451350de0048"
+  },
+  {
+   "annual": 1069310997,
+   "controllers": 218864,
+   "effects": [
+    {
+     "between": true,
+     "call": {
+      "count": 1066762905,
+      "flags": 0,
+      "index": 1,
+      "kind": "call",
+      "prior": {
+       "count": 6,
+       "first": "opposite",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         4,
+         null
+        ],
+        [
+         false,
+         6,
+         1
+        ]
+       ],
+       "present": []
+      },
+      "step": 3118
+     },
+     "effect": {
+      "direct": true,
+      "index": 1,
+      "kind": "effect",
+      "other": 168,
+      "owned": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "position": 0,
+      "step": 3118,
+      "valid": true,
+      "vtable": true
+     },
+     "following": [
+      819018,
+      4,
+      1066762907
+     ],
+     "previous": [
+      819018,
+      3,
+      1066757703
+     ],
+     "returned": {
+      "accepted": false,
+      "after": {
+       "count": 6,
+       "first": "opposite",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         4,
+         null
+        ],
+        [
+         false,
+         6,
+         1
+        ]
+       ],
+       "present": []
+      },
+      "count": 1066762905,
+      "index": 1,
+      "kind": "return",
+      "reason": "opposite",
+      "step": 3118
+     },
+     "same_counter": true
+    }
+   ],
+   "elapsed_bounds": [
+    [
+     48
+    ]
+   ],
+   "granted": [],
+   "history": "ea33ca24e8dee815eadbb6a5b2c4707d72e9e709960d3f7615849cd33d4a7095",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "issues": [],
+   "label": "A5",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "e2eaf503b6106cafdf3391d86b00ff3af4d34c6640f22d48eee6756ae5da7f62",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "1700fbe5da6d2119a0ecf593be00063f6228351b8b11ee233c9377284ef0d5d9",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "fca28e058238f20ab55a1aa8d87e6eb481d4ae550278d0b4cdeb811ee7f1dcf0",
+     "days": 3552,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": true,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "positions": [
+    0
+   ],
+   "raw": "f9f3cf7b8ec257b2043d7fa802c102c6811445edb13ebed421d2d926e21d3b2b",
+   "role": "A",
+   "snapshot_prediction": {
+    "elapsed": 48,
+    "issues": [],
+    "status": "refusal"
+   },
+   "steps": 3594,
+   "tag": "eq26mA5",
+   "tally": 1,
+   "trace": "fb28bf0cfae644f3edef794bc8a472332685d269d4efa10a1ef728e68355fb23"
+  },
+  {
+   "annual": 1069319482,
+   "controllers": 218864,
+   "effects": [],
+   "elapsed_bounds": [],
+   "granted": [],
+   "history": "73de594ff283396f568785819bc69dc3342e963ff3f03ac5515507f59f36f76d",
+   "image": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+   "issues": [],
+   "label": "M5",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "de1e2293d9060f03e2cc08ed671e4eaa06d30a5390603706ac9fb832e7e33f9a",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "601006406eafd4886271142e0667885c489177a24a4529cb5c84a1840a1ac164",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": false,
+     "archive": "fcb6188ce50a49b6723395eb074c4a2ee01cb5cc1857c9babc63f77e55520283",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 0
+    }
+   ],
+   "positions": [],
+   "raw": "0966c8cb3bc5a0d61ef1157b1fd814cbb5175651dc95b15d05770075dd4f1838",
+   "role": "M",
+   "snapshot_prediction": {
+    "elapsed": null,
+    "issues": [],
+    "status": "inactive"
+   },
+   "steps": 3594,
+   "tag": "eq26mM5",
+   "tally": 0,
+   "trace": "24e41bac44cbb153f53c658a65ea453a314a22c3082087f6d406af3cac9b35cb"
+  },
+  {
+   "annual": 1069317968,
+   "controllers": 218864,
+   "effects": [
+    {
+     "between": true,
+     "call": {
+      "count": 1066771525,
+      "flags": 0,
+      "index": 1,
+      "kind": "call",
+      "prior": {
+       "count": 4,
+       "first": "next",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ]
+       ],
+       "present": []
+      },
+      "step": 3118
+     },
+     "effect": {
+      "direct": true,
+      "index": 1,
+      "kind": "effect",
+      "other": 156,
+      "owned": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "position": 2,
+      "step": 3118,
+      "valid": true,
+      "vtable": true
+     },
+     "following": [
+      819018,
+      4,
+      1066771527
+     ],
+     "previous": [
+      819018,
+      3,
+      1066766323
+     ],
+     "returned": {
+      "accepted": true,
+      "after": {
+       "count": 5,
+       "first": "existing",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         true,
+         2,
+         null
+        ]
+       ],
+       "present": [
+        1
+       ]
+      },
+      "count": 1066771525,
+      "index": 1,
+      "kind": "return",
+      "reason": "empty",
+      "step": 3118
+     },
+     "same_counter": true
+    }
+   ],
+   "elapsed_bounds": [
+    [
+     48
+    ]
+   ],
+   "granted": [
+    2
+   ],
+   "history": "7f04c49695f223e3ed27a239069e7be7ed991c7446a9bec54c5bc2db3acdec07",
+   "image": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+   "issues": [],
+   "label": "M6",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "e5d42ea80df3fe03f3b7de8908afc783c7545610182a3d726285a221a2451dd2",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "1445fb71e0cc167bf747caf661c51ec809074a67bfc17290c87ddc1afdf6be19",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "df0dd3602399c1d900265a14d65b98cc540c00c95ab7dbf84117a6eb9c8fd95c",
+     "days": 3552,
+     "excluded": [
+      2
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": true,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      2
+     ],
+     "tick": 0
+    }
+   ],
+   "positions": [
+    2
+   ],
+   "raw": "5dd8fe995ea278e652019789b94e0b67f0fd04102e8a47cb6c34d4afd33dce96",
+   "role": "M",
+   "snapshot_prediction": {
+    "elapsed": 48,
+    "issues": [
+     "position"
+    ],
+    "status": "granted"
+   },
+   "steps": 3594,
+   "tag": "eq26mM6",
+   "tally": 0,
+   "trace": "e089c66865630476238c005990ea28e5743ce6400df9d07866d18aa483c713b3"
+  },
+  {
+   "annual": 1069330789,
+   "controllers": 218864,
+   "effects": [
+    {
+     "between": true,
+     "call": {
+      "count": 1066781073,
+      "flags": 0,
+      "index": 1,
+      "kind": "call",
+      "prior": {
+       "count": 4,
+       "first": "next",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         false,
+         2,
+         null
+        ]
+       ],
+       "present": []
+      },
+      "step": 3118
+     },
+     "effect": {
+      "direct": true,
+      "index": 1,
+      "kind": "effect",
+      "other": 155,
+      "owned": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "position": 1,
+      "step": 3118,
+      "valid": true,
+      "vtable": true
+     },
+     "following": [
+      819018,
+      4,
+      1066781077
+     ],
+     "previous": [
+      819018,
+      3,
+      1066775847
+     ],
+     "returned": {
+      "accepted": true,
+      "after": {
+       "count": 5,
+       "first": "existing",
+       "observed": [
+        [
+         false,
+         0,
+         null
+        ],
+        [
+         true,
+         2,
+         null
+        ]
+       ],
+       "present": [
+        1
+       ]
+      },
+      "count": 1066781073,
+      "index": 1,
+      "kind": "return",
+      "reason": "empty",
+      "step": 3118
+     },
+     "same_counter": true
+    }
+   ],
+   "elapsed_bounds": [
+    [
+     48
+    ]
+   ],
+   "granted": [
+    1
+   ],
+   "history": "51fe0a92072572a1a2b176fe5395c7d3bfc0e7b8abc08681ba8f2be91ab2efae",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "issues": [],
+   "label": "A6",
+   "matches_fixed": false,
+   "points": [
+    {
+     "activated": false,
+     "archive": "73098bd7ddd93f7492416cb9512fa125f98951f58dd4610edf54e856d993b032",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 6
+    },
+    {
+     "activated": false,
+     "archive": "a86b3e0e57398a018d6655804264c2565a0df099ec015c21d1dd1e1933322da2",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 17,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 4
+    },
+    {
+     "activated": false,
+     "archive": "3d3892c7d51fc73ef07fb29079fd34767f699d7480981b2ee46942ca0bc7c872",
+     "days": null,
+     "excluded": [],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": false,
+     "received": false,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [],
+     "tick": 2
+    },
+    {
+     "activated": true,
+     "archive": "b2f219fb4d8eec99cbea42fa3dea96532ae669743ab67e1510877bb4d20f3b5b",
+     "days": 3552,
+     "excluded": [
+      1
+     ],
+     "opposite": [
+      0
+     ],
+     "owned": 18,
+     "present": true,
+     "received": true,
+     "roster": "95f0550d4f7ba91c94a9b55f1df9d3df5a1d351d526feeb468a424201f3de26a",
+     "scientists": 4,
+     "target": [
+      1
+     ],
+     "tick": 0
+    }
+   ],
+   "positions": [
+    1
+   ],
+   "raw": "0fc5cb9fe1c4dc55b8d0b46abf92938f126410566e910f93d3a3118fd8835fa8",
+   "role": "A",
+   "snapshot_prediction": {
+    "elapsed": 48,
+    "issues": [],
+    "status": "granted"
+   },
+   "steps": 3594,
+   "tag": "eq26mA6",
+   "tally": 0,
+   "trace": "c9e139112e55a84be9c67d8388e69112c03d2257fc2db149add1d5b551459ce8"
+  }
+ ],
+ "same_settings_as_fixed": true,
+ "settings": "e6d824f4e6e341126ba3385a2139c0908816f290ee7f4c4e368b18a8f0f88237",
+ "sites": {
+  "0x123caf0": "05fad448cfa1898c61bf99f2764003ad8e4b2a5f05c2e41bc98dfd82d2db1e84",
+  "0x2a4ddd0": "fc80615189392d3e53a2ef57cac4ab75c71466f132a5df078cba92bd65ab6f25",
+  "0x34b1da0": "cccab0bc9f29d9a023cf62f942585f74f4d283aef65163902f2dcee5513e64df",
+  "0xdfe490": "a5acbdcbb7723f382c59fb0b8f3194922c5941fe64c17335e5949e21a5530d6e",
+  "0xe0aee0": "b0ad33157c69af29eb82e6c19a696614272bd00a6d8cffe5fb7d8712240035d1"
+ },
+ "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+ "status": {
+  "conflicts": [],
+  "covered": [
+   "A",
+   "M"
+  ],
+  "outcomes": [
+   "granted",
+   "opposite"
+  ],
+  "stop": true
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "comparisons": "b5e93dbe0ceab6c9a8689c043549ec49a3d05c939bca1e143809896a58c7eb1f",
+ "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "ordered_fields": "de410a54d836869c1c073f3ab70ea7a393fa3c3024d362b70d489ec4f9ed1efc",
+ "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+ "queries": [
+  {
+   "common_prefix": [
+    [
+     0,
+     1836
+    ],
+    [
+     1,
+     259
+    ],
+    [
+     2,
+     67
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     27,
+     1
+    ]
+   ],
+   "equal_eight_and_length": 1,
+   "equal_length": 78,
+   "hits": [
+    2166
+   ],
+   "length": 27,
+   "rows": 2167
+  },
+  {
+   "common_prefix": [
+    [
+     0,
+     1836
+    ],
+    [
+     1,
+     259
+    ],
+    [
+     2,
+     67
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     25,
+     1
+    ]
+   ],
+   "equal_eight_and_length": 1,
+   "equal_length": 61,
+   "hits": [
+    2167
+   ],
+   "length": 25,
+   "rows": 2168
+  },
+  {
+   "common_prefix": [
+    [
+     0,
+     1836
+    ],
+    [
+     1,
+     259
+    ],
+    [
+     2,
+     67
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     21,
+     2
+    ],
+    [
+     25,
+     1
+    ]
+   ],
+   "equal_eight_and_length": 2,
+   "equal_length": 62,
+   "hits": [
+    2168
+   ],
+   "length": 25,
+   "rows": 2169
+  },
+  {
+   "common_prefix": [
+    [
+     0,
+     1836
+    ],
+    [
+     1,
+     259
+    ],
+    [
+     2,
+     67
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     21,
+     2
+    ],
+    [
+     22,
+     1
+    ],
+    [
+     32,
+     1
+    ]
+   ],
+   "equal_eight_and_length": 1,
+   "equal_length": 40,
+   "hits": [
+    2169
+   ],
+   "length": 32,
+   "rows": 2170
+  }
+ ],
+ "rows": 3320,
+ "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+ "selection": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e",
+ "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+ "tag": "eq04shapeA"
+}

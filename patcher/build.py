@@ -215,9 +215,14 @@ def make(folder, raw, *, ordered=False, v11=False, merge_prefetch=False, ui_pref
         active.add("ui_prefetch")
         options = options | {"UI_PREFETCH", f"PREFETCH_ROWS={ui_prefetch}"}
     fast_limit = 16384 if v11 in SIMD_BUILDS else 8192 if v11 else 4096
+    return _emit(folder, raw, sites, active, options, fast_limit)
+
+
+def _emit(folder, raw, sites, active, options, fast_limit):
     elf = ELFFile(io.BytesIO(raw))
     frames = unwind.directives(elf, sites, folder / "frames.inc")
-    trigger_slots.write(raw, folder)
+    if "validate" in active:
+        trigger_slots.write(raw, folder)
     chunks, linked = compile_code(folder, active, sites, options)
     modified = bytearray(raw)
     regions = []
@@ -266,10 +271,6 @@ def make(folder, raw, *, ordered=False, v11=False, merge_prefetch=False, ui_pref
     for name, a, b in [("phoff", 32, 40), ("phnum", 56, 58), ("phdr", unwind.PHDR, end)]:
         regions.append(dict(name=name, start=a, end=b,
                             old_sha=digest(raw[a:b]), new_sha=digest(modified[a:b])))
-    symbol, = linked.get_section_by_name(".symtab").get_symbol_by_name("eligible")
-    index = struct.pack("<256I", *trigger_slots.generate(raw))
-    location = symbol["st_value"]
-    assert modified[location:location + len(index)] == index
     manifest = dict(
         original=SHA,
         sha256=digest(modified),
@@ -277,11 +278,16 @@ def make(folder, raw, *, ordered=False, v11=False, merge_prefetch=False, ui_pref
         regions=regions,
         unwind=unwind_table,
         fast=dict(address=fast_start, size=len(fast), sha256=digest(fast)),
-        trigger_index=dict(address=location, bytes=len(index), sha256=digest(index),
-                           base=trigger_slots.FIRST, factor=trigger_slots.FACTOR),
         compiler=subprocess.check_output(["g++", "-dumpfullversion"], text=True).strip(),
     )
-    if ordered or v11:
+    if "validate" in active:
+        symbol, = linked.get_section_by_name(".symtab").get_symbol_by_name("eligible")
+        index = struct.pack("<256I", *trigger_slots.generate(raw))
+        location = symbol["st_value"]
+        assert modified[location:location + len(index)] == index
+        manifest["trigger_index"] = dict(address=location, bytes=len(index), sha256=digest(index),
+                                         base=trigger_slots.FIRST, factor=trigger_slots.FACTOR)
+    if options:
         manifest["options"] = sorted(options)
     for name, payload in [
         ("manifest.json", (json.dumps(manifest, indent=2) + "\n").encode()),

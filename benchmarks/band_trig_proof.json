@@ -1,0 +1,328 @@
+{
+ "images": {
+  "exact3": "e341ea400e6d3d4982f8097876e2e339259575abc9bcb1100a442f4f62230310",
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v25ra": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc"
+ },
+ "interleaved": {
+  "calls": 399,
+  "classes": {
+   "a": {
+    "0": 3,
+    "1": 3,
+    "2": 44,
+    "3": 3,
+    "4": 3,
+    "bypass": 1
+   },
+   "b": {
+    "0": 12,
+    "1": 12,
+    "2": 176,
+    "3": 12,
+    "4": 12,
+    "bypass": 4
+   },
+   "c": {
+    "0": 6,
+    "1": 6,
+    "2": 88,
+    "3": 6,
+    "4": 6,
+    "bypass": 2
+   }
+  },
+  "controls": [
+   {
+    "changed": [
+     "vector"
+    ],
+    "index": 5,
+    "mixed": 15091416434,
+    "reused": 10001222450,
+    "site": "a"
+   },
+   {
+    "changed": [],
+    "index": 1,
+    "mixed": 15091416434,
+    "reused": 10001222450,
+    "site": "b"
+   },
+   {
+    "changed": [
+     "point",
+     "factor"
+    ],
+    "index": 6,
+    "mixed": 15091416434,
+    "reused": 10001222450,
+    "site": "b"
+   },
+   {
+    "changed": [],
+    "index": 14,
+    "mixed": 15091416434,
+    "reused": 10001222450,
+    "site": "b"
+   },
+   {
+    "changed": [],
+    "index": 19,
+    "mixed": 15091416434,
+    "reused": 10001222450,
+    "site": "b"
+   },
+   {
+    "changed": [
+     "point",
+     "vector"
+    ],
+    "index": 1,
+    "mixed": 15091416434,
+    "reused": 10001222450,
+    "site": "c"
+   },
+   {
+    "changed": [
+     "point",
+     "vector"
+    ],
+    "index": 19,
+    "mixed": 15091416434,
+    "reused": 10001222450,
+    "site": "c"
+   }
+  ],
+  "events_per_image": 384532,
+  "read_pairs": 57,
+  "results": "2d59f9eb278cbf1c4d07f3bdce9588500a5dcc8a6a89e3feca9f1edff830d875",
+  "same_square": [
+   {
+    "changed": [
+     "vector"
+    ],
+    "index": 5,
+    "site": "a"
+   },
+   {
+    "changed": [],
+    "index": 1,
+    "site": "b"
+   },
+   {
+    "changed": [],
+    "index": 6,
+    "site": "b"
+   },
+   {
+    "changed": [
+     "point",
+     "factor"
+    ],
+    "index": 14,
+    "site": "b"
+   },
+   {
+    "changed": [],
+    "index": 19,
+    "site": "b"
+   },
+   {
+    "changed": [
+     "point",
+     "vector"
+    ],
+    "index": 1,
+    "site": "c"
+   },
+   {
+    "changed": [
+     "point",
+     "vector"
+    ],
+    "index": 19,
+    "site": "c"
+   }
+  ],
+  "seed": 9281,
+  "templates": {
+   "a": [
+    5
+   ],
+   "b": [
+    1,
+    6,
+    14,
+    19
+   ],
+   "c": [
+    1,
+    19
+   ]
+  }
+ },
+ "math": "1f9884308695e9e9bea1e66ea99a712991122f5f507e7eb8d3bc75c6c54cbdc2",
+ "native": {
+  "crossed": 157080,
+  "exit": 0,
+  "pairs": 2513276,
+  "program": "6061f736c957a3d2ba1d4b4c67aff3cc5b2d0c031b0b47f426ea7c6561e54b74",
+  "quarter_inputs": 157081,
+  "source": "f462a4a03dcf5f49deed2b1ce075926e1f9ba01a9e986bde85850b78e65a8f15"
+ },
+ "negative": {
+  "first_different_sum": {
+   "angle": 9223372036854618729,
+   "native": 10080548552,
+   "widened": 10080537812
+  },
+  "offset": {
+   "changed": "bypass",
+   "expected_n": 1,
+   "input": [
+    0,
+    -157079
+   ],
+   "pc": "0x3492468"
+  }
+ },
+ "predecessors": {
+  "direct": {
+   "0x1c2b9c0": "0x1c2bb4d",
+   "0x1c2b9c9": "0x1c2bb4d",
+   "0x1c2c6dc": "0x1c2c6ec",
+   "0x1c2c6e1": "0x1c2c6ec",
+   "0x1c2cc2c": "0x1c2cc4a",
+   "0x1c2cc31": "0x1c2cc4a"
+  },
+  "near": 2,
+  "spans": {
+   "a": [
+    "0x1c2c6c0",
+    "0x1c2c6fd"
+   ],
+   "b": [
+    "0x1c2b99d",
+    "0x1c2b9e9"
+   ],
+   "b_product": [
+    "0x1c2bb4d",
+    "0x1c2bb5e"
+   ],
+   "c": [
+    "0x1c2cc10",
+    "0x1c2cc5b"
+   ]
+  }
+ },
+ "stable": {
+  "angles": 40,
+  "calls": 160,
+  "db": {
+   "bounds": 80,
+   "found": 80
+  },
+  "detailed": true,
+  "events_per_image": 167149,
+  "first_reads": [
+   {
+    "angle": true,
+    "count": 160,
+    "factor": true,
+    "route": "bc"
+   }
+  ],
+  "images": [
+   "stock",
+   "v25ra",
+   "exact3"
+  ],
+  "input_output_sha256": "a3c6ea4042bc47f81170bc42c20f17bd137d1839b1f342575b12ce7fd0f3533a",
+  "native": {
+   "exact3": "e402fc4400fc0b83bd6fe7c52ca03dfa0bc4af09030cb87e15b5529e203b7a5f",
+   "stock": "c5cd1bfe00a4e76bcd7ae9eb154ee0d972fdfe5ce05b134a9a20113f53373d1f",
+   "v25ra": "285a80a680dec241ce0dfb68933f69dbc7b6e2ccd6a984b9b64b67c4ca246611"
+  },
+  "ordered_roots_sha256": "246b0524d502c050f50bac27ff1f2adbdb4a14633f6e9dc5c5f36073dfdca884",
+  "output_bytes": "e4f97b72552fc74cdb635638751667f437ada37558f44cbdce1cb2824d6f62c5",
+  "roots": {
+   "b": 160,
+   "c": 160
+  },
+  "routes": {
+   "bc": 160
+  },
+  "same_roots": {
+   "468554": {
+    "output": {
+     "angle": -281310,
+     "factor": 793469,
+     "point": [
+      -8680237,
+      -12301165,
+      0,
+      0,
+      0,
+      0
+     ],
+     "vector": [
+      32236,
+      -94662
+     ]
+    },
+    "roots": [
+     {
+      "kind": "root",
+      "n": 10080543181,
+      "site": "b",
+      "tick": 14
+     },
+     {
+      "kind": "root",
+      "n": 10016758250,
+      "site": "c",
+      "tick": 14
+     }
+    ],
+    "route": "bc",
+    "tick": 14
+   },
+   "9223372036854618728": {
+    "output": {
+     "angle": -281310,
+     "factor": 765441,
+     "point": [
+      -8681141,
+      -12298512,
+      0,
+      0,
+      0,
+      0
+     ],
+     "vector": [
+      32236,
+      -94662
+     ]
+    },
+    "roots": [
+     {
+      "kind": "root",
+      "n": 10080543181,
+      "site": "b",
+      "tick": 14
+     },
+     {
+      "kind": "root",
+      "n": 10016758250,
+      "site": "c",
+      "tick": 14
+     }
+    ],
+    "route": "bc",
+    "tick": 14
+   }
+  },
+  "wrap_angles": 7
+ }
+}

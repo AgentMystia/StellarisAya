@@ -1,0 +1,435 @@
+{
+ "content": {
+  "disabled": [],
+  "enabled": [
+   "Plantoids Species Pack",
+   "Leviathans Story Pack",
+   "Horizon Signal",
+   "Anniversary Portraits",
+   "Apocalypse",
+   "Distant Stars Story Pack",
+   "Megacorp",
+   "Ancient Relics Story Pack",
+   "Lithoids Species Pack",
+   "Federations",
+   "Necroids Species Pack",
+   "Nemesis",
+   "Aquatics Species Pack",
+   "Overlord",
+   "Toxoids Species Pack",
+   "First Contact Story Pack",
+   "Galactic Paragons",
+   "Astral Planes",
+   "The Machine Age",
+   "Cosmic Storms",
+   "Grand Archive",
+   "Rick The Cube Species Portrait",
+   "BioGenesis",
+   "Shadows of the Shroud",
+   "Infernals Species Pack",
+   "Stargazer Species Portrait",
+   "Nomads",
+   "Willpower",
+   "Vipra the Vapor Species Portrait"
+  ],
+  "unknown": [
+   "Arachnoid Portrait Pack",
+   "Utopia",
+   "Synthetic Dawn Story Pack",
+   "Humanoids Species Pack"
+  ]
+ },
+ "date": "2320.03.25",
+ "mode": "sim",
+ "products": {
+  "A": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "M": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+  "R": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+ },
+ "runs": [
+  {
+   "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "autosaves": "0a9de66cbaeae349d5bee4d149e1d87919242cc80cfd3177d45eaa99ce0e04dc",
+   "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "end": {
+    "ai_count": 68,
+    "ai_sha256": "18b482fc072e09116dbf4db4a482930a28a458e743323844d65841bf3ea7535b",
+    "archive": {
+     "gamestate": {
+      "bytes": 73014881,
+      "sha256": "49fa2fa1f21206ef17291bc7e4292db8bf6a9cb44b02182a9c50f10bf3e95031"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     }
+    },
+    "count": 971196133,
+    "date": "2321.03.25",
+    "paused_sha256": "442c5763c8cf6b7f8d30f57a45deefccf2d67e2d86a8fd8b58146c6132cbdb64"
+   },
+   "errors": "f3eacf9419181de4bb8268054dd92feb43e56a9bdc020ad01b969f0c3b1e9dfa",
+   "game_log": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "inputs": 0,
+   "label": "A1",
+   "load_pct": 2.73,
+   "seconds": 67.304,
+   "selections": 0,
+   "tag": "eq25m2320A1"
+  },
+  {
+   "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "autosaves": "b247754de608b21345b838f7c9100157c26169dfb8b24a52a5179fa86b5a409c",
+   "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "end": {
+    "ai_count": 69,
+    "ai_sha256": "f6610c505128441f9a338ec7db3d3d85d243a60283ef106222e983265bda359f",
+    "archive": {
+     "gamestate": {
+      "bytes": 73389639,
+      "sha256": "669cbb0aa02a76eccf0eac805e2a39643c2a31c76d59877155e2f398e77c095b"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     }
+    },
+    "count": 971236331,
+    "date": "2321.03.25",
+    "paused_sha256": "568f13240897335f6278af5debbd6470a6188d8ddf2230569122de65caf52b36"
+   },
+   "errors": "2bdf859e1fee3c93bf269042632878d703005392673a88de6a2e55e5e4659259",
+   "game_log": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+   "inputs": 0,
+   "label": "R1",
+   "load_pct": 3.22,
+   "seconds": 58.55,
+   "selections": 0,
+   "tag": "eq25m2320R1"
+  },
+  {
+   "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "autosaves": "f3143cdb9516f095b7f0f7b93ba29e5c77226cca0cde1edd0fc9a6b3dfbfefc6",
+   "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "end": {
+    "ai_count": 69,
+    "ai_sha256": "870e1aea17052dff348a999e19f260bbea02a0f0045ab64cdf6738457f00672d",
+    "archive": {
+     "gamestate": {
+      "bytes": 73261565,
+      "sha256": "2347e164149869b85b1c686104385bf0700b8711388685a7747cd89c56135a4d"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     }
+    },
+    "count": 972326766,
+    "date": "2321.03.25",
+    "paused_sha256": "a2ab3cf4f9f40957d74973465488fcb0e6ca7ee3e0432c8e98445379e127bc46"
+   },
+   "errors": "c5e5745451c4b5bdf44dacd1e67cd55ad4e7766873200dda1c307df948831a44",
+   "game_log": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "image": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+   "inputs": 0,
+   "label": "M1",
+   "load_pct": 3.58,
+   "seconds": 68.585,
+   "selections": 0,
+   "tag": "eq25m2320M1"
+  },
+  {
+   "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "autosaves": "fdb9234c81e6e03cb1bf4d67972f0c149361eec7629123334a5e7d5123c68da3",
+   "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "effects": "d95ecfa62dbf6e81a611e04fdbb7fd941399f9ffdebd9678ca635dae973030be",
+   "end": {
+    "ai_count": 69,
+    "ai_sha256": "7ebc271c4aa6292e696890f137a7e140193f60311d288bfac514eaa7501b3fe8",
+    "archive": {
+     "gamestate": {
+      "bytes": 73323099,
+      "sha256": "be9868481702c230e3cc9ac1cc6979f521c4ece4553ee64a5dc2aceda6ec0b07"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     }
+    },
+    "count": 971735686,
+    "date": "2321.03.25",
+    "paused_sha256": "08f24e0ac287b07f20cc59955fe7b5d17ffcda75a742d162748d9a262d0658e6"
+   },
+   "errors": "c5e5745451c4b5bdf44dacd1e67cd55ad4e7766873200dda1c307df948831a44",
+   "game_log": "c7f4a28db1b82cc12cc389bc66b600f6dc0dcb9eeed6d4e8704af5a5113379a0",
+   "image": "a1b51cd5bb4695e89cda560a4ae5266f0a3aa81086ade6e69add433f614bc608",
+   "inputs": 0,
+   "label": "M2",
+   "load_pct": 1.61,
+   "seconds": 66.174,
+   "selections": 0,
+   "tag": "eq25m2320M2"
+  },
+  {
+   "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "autosaves": "98f15cba77732172a9b84acc29fc8e17fab9d9ce21166bbbf5716f4bdebc06c4",
+   "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "end": {
+    "ai_count": 68,
+    "ai_sha256": "b1f291da75e2640c23a195de31a46cb558525f1bc2c1871356401707c54652b0",
+    "archive": {
+     "gamestate": {
+      "bytes": 73186359,
+      "sha256": "1d1283cafccd953f5e8d1b1186f9d1a2c540622c04467fdaa53ec94aeed36d52"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     }
+    },
+    "count": 971647626,
+    "date": "2321.03.25",
+    "paused_sha256": "446c3e779eeaa3d5496e458a1d1903a036f240053bde59299995c244454dbf72"
+   },
+   "errors": "f9bc2fb0e6ea92a5f524470e54be8933b20f0618bfd405eae5fe1d790b375715",
+   "game_log": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+   "inputs": 0,
+   "label": "R2",
+   "load_pct": 1.36,
+   "seconds": 58.214,
+   "selections": 0,
+   "tag": "eq25m2320R2"
+  },
+  {
+   "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "autosaves": "49fec9f2ba3b6318a6648c555487f79d8f5cfe30d04787ac0902678af2ebcc3d",
+   "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "effects": "59c5a654b86666f4c499f4eb6cb4795f60725d5dafc60ce2b66f426a30343458",
+   "end": {
+    "ai_count": 69,
+    "ai_sha256": "6c60d61cd93d135858dc141366e3056262b1c67bb334ff82b65fd04c13c7b647",
+    "archive": {
+     "gamestate": {
+      "bytes": 73326715,
+      "sha256": "cb5da5c54596ca0ec4660fbe9f2469ee4200b13fcffd7561bc9fbf6c7daddf45"
+     },
+     "meta": {
+      "bytes": 1048,
+      "sha256": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+     }
+    },
+    "count": 971474848,
+    "date": "2321.03.25",
+    "paused_sha256": "dd95bbc1b8de1b8b8f1e0a2f5cf8d18c0c3df20a8ce609753433a30e6a73869b"
+   },
+   "errors": "c5e5745451c4b5bdf44dacd1e67cd55ad4e7766873200dda1c307df948831a44",
+   "game_log": "2c7782245dcbe0d8a09a4c5bd52ed87cef2b370ce9f18fddd69632ac8c51b41b",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "inputs": 0,
+   "label": "A2",
+   "load_pct": 1.86,
+   "seconds": 66.816,
+   "selections": 0,
+   "tag": "eq25m2320A2"
+  }
+ ],
+ "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+ "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+ "start": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+ "summary": {
+  "A": {
+   "seconds": {
+    "all_faster": false,
+    "direction": "mixed",
+    "matched": 0,
+    "matched_change_pct": null,
+    "matched_direction": null,
+    "matched_gain_pct": null,
+    "maxima": {
+     "A": 67.304,
+     "M": 68.585
+    },
+    "median_change_pct": 0.47122835434624255,
+    "median_gain_pct": -0.4487928935461405,
+    "medians": {
+     "A": 67.06,
+     "M": 67.37950000000001
+    },
+    "pairs": [
+     {
+      "both_match_original": false,
+      "change_pct": 1.9033044098418994,
+      "differences": [
+       "end",
+       "autosaves",
+       "errors"
+      ],
+      "gain_pct": -1.867755340088928,
+      "tags": [
+       "eq25m2320A1",
+       "eq25m2320M1"
+      ],
+      "values": [
+       67.304,
+       68.585
+      ]
+     },
+     {
+      "both_match_original": false,
+      "change_pct": -0.9608477011494143,
+      "differences": [
+       "end",
+       "effects",
+       "autosaves",
+       "game_log"
+      ],
+      "gain_pct": 0.970169552996647,
+      "tags": [
+       "eq25m2320A2",
+       "eq25m2320M2"
+      ],
+      "values": [
+       66.816,
+       66.174
+      ]
+     }
+    ],
+    "spread_pct": {
+     "A": 0.7277065314643596,
+     "M": 3.578239672303871
+    },
+    "worst_pair_change_pct": 1.9033044098418994,
+    "worst_run_change_pct": 1.9033044098418994
+   }
+  },
+  "R": {
+   "seconds": {
+    "all_faster": false,
+    "direction": "slower",
+    "matched": 0,
+    "matched_change_pct": null,
+    "matched_direction": null,
+    "matched_gain_pct": null,
+    "maxima": {
+     "M": 68.585,
+     "R": 58.55
+    },
+    "median_change_pct": 15.406442004656872,
+    "median_gain_pct": -13.330186354773504,
+    "medians": {
+     "M": 67.37950000000001,
+     "R": 58.382
+    },
+    "pairs": [
+     {
+      "both_match_original": false,
+      "change_pct": 17.139197267292914,
+      "differences": [
+       "end",
+       "autosaves",
+       "errors"
+      ],
+      "gain_pct": -14.631479186411022,
+      "tags": [
+       "eq25m2320R1",
+       "eq25m2320M1"
+      ],
+      "values": [
+       58.55,
+       68.585
+      ]
+     },
+     {
+      "both_match_original": false,
+      "change_pct": 13.67368674202083,
+      "differences": [
+       "end",
+       "effects",
+       "autosaves",
+       "game_log",
+       "errors"
+      ],
+      "gain_pct": -12.028893523135986,
+      "tags": [
+       "eq25m2320R2",
+       "eq25m2320M2"
+      ],
+      "values": [
+       58.214,
+       66.174
+      ]
+     }
+    ],
+    "spread_pct": {
+     "M": 3.578239672303871,
+     "R": 0.5755198520091784
+    },
+    "worst_pair_change_pct": 17.139197267292914,
+    "worst_run_change_pct": 17.139197267292914
+   }
+  },
+  "behavior": {
+   "against_original": {
+    "M": [
+     [
+      "end",
+      "autosaves",
+      "errors"
+     ],
+     [
+      "end",
+      "effects",
+      "autosaves",
+      "game_log"
+     ]
+    ],
+    "R": [
+     [
+      "end",
+      "autosaves",
+      "errors"
+     ],
+     [
+      "end",
+      "effects",
+      "autosaves",
+      "game_log",
+      "errors"
+     ]
+    ]
+   },
+   "within": {
+    "A": [
+     "end",
+     "effects",
+     "autosaves",
+     "game_log",
+     "errors"
+    ],
+    "M": [
+     "end",
+     "effects",
+     "autosaves",
+     "game_log"
+    ],
+    "R": [
+     "end",
+     "autosaves",
+     "errors"
+    ]
+   }
+  },
+  "gates": {
+   "matched_not_worse_than_v9": null,
+   "not_worse_than_v9": false,
+   "v28m_matches_original": false
+  }
+ }
+}

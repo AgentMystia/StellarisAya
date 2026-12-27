@@ -1,0 +1,415 @@
+{
+ "ai": 1,
+ "input": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+ "layout": "0x555555554000",
+ "mode": "sim",
+ "pairs": [
+  {
+   "annual_differences": {
+    "2201.01.01": [
+     "count",
+     "ai_sha256",
+     "paused_sha256",
+     "archive"
+    ]
+   },
+   "autosave_differences": [
+    "autosave_2200.07.01",
+    "autosave_2201.01.01"
+   ],
+   "control_differences": [],
+   "controls_match": true,
+   "equal_history": false,
+   "first_each": {
+    "controllers": {
+     "changes": {
+      "16777224": [
+       [
+        16777682,
+        16777224,
+        6,
+        30,
+        120,
+        3720345491,
+        16777224
+       ],
+       [
+        16777680,
+        16777224,
+        6,
+        30,
+        120,
+        3720345491,
+        16777224
+       ]
+      ]
+     },
+     "day": 792023,
+     "index": 234,
+     "tick": 4
+    },
+    "global": {
+     "counts": [
+      2613294,
+      2613295
+     ],
+     "day": 792031,
+     "index": 314,
+     "tick": 4
+    }
+   },
+   "game_log_match": true,
+   "order": "AA",
+   "synchronous": {
+    "ai_changes": 3366,
+    "first": {
+     "counts": [
+      2471042,
+      2471042
+     ],
+     "day": 792023,
+     "index": 234,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 2402,
+    "ticks": 3600
+   },
+   "tags": [
+    "eq04wA1",
+    "eq04wA2"
+   ],
+   "visible_differences": [
+    "annual",
+    "autosaves"
+   ]
+  },
+  {
+   "annual_differences": {
+    "2201.01.01": [
+     "count",
+     "ai_sha256",
+     "paused_sha256",
+     "archive"
+    ]
+   },
+   "autosave_differences": [
+    "autosave_2200.07.01",
+    "autosave_2201.01.01"
+   ],
+   "control_differences": [],
+   "controls_match": true,
+   "equal_history": false,
+   "first_each": {
+    "controllers": {
+     "changes": {
+      "16777224": [
+       [
+        16777681,
+        16777224,
+        6,
+        30,
+        120,
+        3720345491,
+        16777224
+       ],
+       [
+        16777680,
+        16777224,
+        6,
+        30,
+        120,
+        3720345491,
+        16777224
+       ]
+      ]
+     },
+     "day": 792023,
+     "index": 234,
+     "tick": 4
+    },
+    "global": {
+     "counts": [
+      2595691,
+      2595690
+     ],
+     "day": 792030,
+     "index": 304,
+     "tick": 4
+    }
+   },
+   "game_log_match": true,
+   "order": "PP",
+   "synchronous": {
+    "ai_changes": 3366,
+    "first": {
+     "counts": [
+      2471042,
+      2471042
+     ],
+     "day": 792023,
+     "index": 234,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3292,
+    "ticks": 3600
+   },
+   "tags": [
+    "eq04wP1",
+    "eq04wP2"
+   ],
+   "visible_differences": [
+    "annual",
+    "autosaves"
+   ]
+  },
+  {
+   "annual_differences": {
+    "2201.01.01": [
+     "count",
+     "ai_sha256",
+     "paused_sha256",
+     "archive"
+    ]
+   },
+   "autosave_differences": [
+    "autosave_2200.07.01",
+    "autosave_2201.01.01"
+   ],
+   "control_differences": [],
+   "controls_match": true,
+   "equal_history": false,
+   "first_each": {
+    "controllers": {
+     "changes": {
+      "16777224": [
+       [
+        16777682,
+        16777224,
+        6,
+        30,
+        120,
+        3720345491,
+        16777224
+       ],
+       [
+        16777681,
+        16777224,
+        6,
+        30,
+        120,
+        3720345491,
+        16777224
+       ]
+      ]
+     },
+     "day": 792023,
+     "index": 234,
+     "tick": 4
+    },
+    "global": {
+     "counts": [
+      2595690,
+      2595691
+     ],
+     "day": 792030,
+     "index": 304,
+     "tick": 4
+    }
+   },
+   "game_log_match": true,
+   "order": "AP",
+   "synchronous": {
+    "ai_changes": 3366,
+    "first": {
+     "counts": [
+      2471042,
+      2471042
+     ],
+     "day": 792023,
+     "index": 234,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 3215,
+    "ticks": 3600
+   },
+   "tags": [
+    "eq04wA1",
+    "eq04wP1"
+   ],
+   "visible_differences": [
+    "annual",
+    "autosaves"
+   ]
+  },
+  {
+   "annual_differences": {
+    "2201.01.01": [
+     "count",
+     "ai_sha256",
+     "paused_sha256",
+     "archive"
+    ]
+   },
+   "autosave_differences": [
+    "autosave_2200.07.01",
+    "autosave_2201.01.01"
+   ],
+   "control_differences": [],
+   "controls_match": true,
+   "equal_history": false,
+   "first_each": {
+    "controllers": {
+     "changes": {
+      "16777225": [
+       [
+        16777695,
+        16777225,
+        6,
+        30,
+        120,
+        4288892072,
+        16777225
+       ],
+       [
+        16777693,
+        16777225,
+        6,
+        30,
+        120,
+        4288892072,
+        16777225
+       ]
+      ]
+     },
+     "day": 792024,
+     "index": 244,
+     "tick": 4
+    },
+    "global": {
+     "counts": [
+      2613294,
+      2613295
+     ],
+     "day": 792031,
+     "index": 314,
+     "tick": 4
+    }
+   },
+   "game_log_match": true,
+   "order": "PA",
+   "synchronous": {
+    "ai_changes": 3356,
+    "first": {
+     "counts": [
+      2488651,
+      2488651
+     ],
+     "day": 792024,
+     "index": 244,
+     "same_controllers": false,
+     "tick": 4
+    },
+    "global_changes": 2287,
+    "ticks": 3600
+   },
+   "tags": [
+    "eq04wP2",
+    "eq04wA2"
+   ],
+   "visible_differences": [
+    "annual",
+    "autosaves"
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "autosaves": "5a7b1a4ea879b296e096a435c583ac0d10d226a61772b6ed1fe6bdfc68fc232c",
+   "controller_records": 221494,
+   "controllers": 61,
+   "effects": 0,
+   "errors": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+   "game": "a35481cd7d54c2a4da535134bf406267aea1d2e1c66108ed9aa1262e05275d8a",
+   "game_log": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "global_count": 8534558,
+   "history": "9118f30b706f5229b478d823ae4fc70001163fabba4c03553bf352e696f188db",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "inputs": 0,
+   "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+   "paused": "8f5244cfea361213c54190c8973a808f0d82c712a59549be5af74cd55f4ef2bb",
+   "selections": 0,
+   "tag": "eq04wA1",
+   "ticks": "a2af66366e481581c146a97ae21146b7d55be5c0cf87aeb38dfeaa963bdc2181",
+   "unattached_ids": 216
+  },
+  {
+   "autosaves": "7066b0f7e68593c8a84d7871bbeb1c756f5504900cd7e4a0c7c483a2b8d4b7d1",
+   "controller_records": 221494,
+   "controllers": 61,
+   "effects": 0,
+   "errors": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+   "game": "1c975cc92b975cc0661377bb8aa79405cd550342dcc5ff6112e91ec82858876f",
+   "game_log": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "global_count": 8534669,
+   "history": "02d3d554173270a05087411611c106984dd3209d2e74633f37b264096c3b8e9d",
+   "image": "08daba3a46d59b137861aab43b642a52a5407af45b16103acbaf143d218c9748",
+   "inputs": 0,
+   "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+   "paused": "1f37e5ed579555f34dde9a81dbf3d203d5e25e95bb47e6ff8c29f1b3394189cc",
+   "selections": 0,
+   "tag": "eq04wP1",
+   "ticks": "28da09fdca1afdd2bd4103b89c6ae9b8d78ea197b3fdabc3bf484689dd6ce5f7",
+   "unattached_ids": 216
+  },
+  {
+   "autosaves": "7bfab12fd26aaba0d73aa7cb036205e1751e407b5c80f7f36f474f57a1579276",
+   "controller_records": 221534,
+   "controllers": 61,
+   "effects": 0,
+   "errors": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+   "game": "cfa81030c0567f406f34230211c4037c9979c3f287f0fd496975494ea04b638a",
+   "game_log": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "global_count": 8535236,
+   "history": "0b485bff430aa18859043edf5e8bc0a74a460dd0fdab59adb2cd609aa115337b",
+   "image": "08daba3a46d59b137861aab43b642a52a5407af45b16103acbaf143d218c9748",
+   "inputs": 0,
+   "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+   "paused": "1ff9d1d160643b8e8a790a463ffb5f6fc74de9ff6a57cc293f0f781af112e70f",
+   "selections": 0,
+   "tag": "eq04wP2",
+   "ticks": "7f228c228a80c99b5299bc1a96aa3fdc6c35766806dfb39d422748d26b737aba",
+   "unattached_ids": 216
+  },
+  {
+   "autosaves": "6f12863619405315c0cc94053d7ab373fee51e9aa57382ea1ef23fa333e53cae",
+   "controller_records": 221534,
+   "controllers": 61,
+   "effects": 0,
+   "errors": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+   "game": "5e5fa1007869e1991c607fce4e49c10a7767dfae58042c50572964401e30bf8e",
+   "game_log": "0f62fdecfbd8efe7e7d384aba5c4ee2613ab7376851fbc28fb6e75966d338290",
+   "global_count": 8534982,
+   "history": "1c189f8df0a992194c63f695d50191c927dccbafb28f325356dd8c1c65e1eb39",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "inputs": 0,
+   "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc",
+   "paused": "146440300288038a253336ff7c0910dea99864c507f465d998d16c53cd84cbce",
+   "selections": 0,
+   "tag": "eq04wA2",
+   "ticks": "a90400c4b5292788b07183857adfbbe03755ac32fbd977e70d0fc9bb64b6243c",
+   "unattached_ids": 216
+  }
+ ],
+ "settings": {
+  "alert_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "dlc_load.json": "a9e53ef136630c6d8a0b151326d34f161ea5ab52c3e3e1be92fdfda03a641a5e",
+  "message_settings.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "pdx_settings.txt": "2ea59222d71126af46eab0d5db2e822513f56f1b4180d772c504b947fa67a101",
+  "settings.txt": "22b37f22e13eca73ec96346c2f419e733f7ca6a516732bb208be3e17fa33d3c1"
+ },
+ "start": "42dc08ad828dcc2312bd91d3a9bff57bc70fa75dfaa501baef116664787d655b",
+ "workers": 1
+}

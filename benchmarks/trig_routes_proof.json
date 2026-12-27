@@ -1,0 +1,614 @@
+{
+ "e_count": 50000006,
+ "groups": {
+  "legacy": {
+   "calls": 512,
+   "costs": {
+    "stock": {
+     "a": {
+      "calls": 35,
+      "dividing": 35,
+      "high_2": 35,
+      "narrow": 0,
+      "one": 0,
+      "wide": 700,
+      "zero": 0
+     },
+     "b": {
+      "calls": 430,
+      "dividing": 430,
+      "high_2": 430,
+      "narrow": 0,
+      "one": 0,
+      "wide": 8600,
+      "zero": 0
+     },
+     "c": {
+      "calls": 430,
+      "dividing": 430,
+      "high_2": 430,
+      "narrow": 0,
+      "one": 0,
+      "wide": 8600,
+      "zero": 0
+     },
+     "d": {
+      "calls": 47,
+      "dividing": 47,
+      "high_2": 47,
+      "narrow": 0,
+      "one": 0,
+      "wide": 940,
+      "zero": 0
+     },
+     "e": {
+      "calls": 35,
+      "dividing": 0,
+      "high_0": 35,
+      "narrow": 0,
+      "one": 24,
+      "wide": 0,
+      "zero": 11
+     }
+    },
+    "v25ra": {
+     "a": {
+      "calls": 35,
+      "dividing": 35,
+      "high_2": 35,
+      "narrow": 36,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "b": {
+      "calls": 430,
+      "dividing": 430,
+      "high_2": 430,
+      "narrow": 482,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "c": {
+      "calls": 430,
+      "dividing": 430,
+      "high_2": 430,
+      "narrow": 504,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "d": {
+      "calls": 47,
+      "dividing": 47,
+      "high_2": 47,
+      "narrow": 0,
+      "one": 0,
+      "wide": 940,
+      "zero": 0
+     },
+     "e": {
+      "calls": 35,
+      "dividing": 0,
+      "high_0": 35,
+      "narrow": 0,
+      "one": 24,
+      "wide": 0,
+      "zero": 11
+     }
+    }
+   },
+   "events": 501560,
+   "observed": "eafcac0317a012a73e796391907253c3d0ee46c1624bf19c459176b61acb89e7",
+   "visits": {
+    "bc": 430,
+    "d": 47,
+    "ea": 35
+   }
+  },
+  "synthetic_d": {
+   "calls": 14,
+   "costs": {
+    "stock": {
+     "a": {},
+     "b": {},
+     "c": {},
+     "d": {
+      "calls": 14,
+      "dividing": 14,
+      "high_2": 14,
+      "narrow": 0,
+      "one": 0,
+      "wide": 280,
+      "zero": 0
+     },
+     "e": {}
+    },
+    "v25ra": {
+     "a": {},
+     "b": {},
+     "c": {},
+     "d": {
+      "calls": 14,
+      "dividing": 14,
+      "high_2": 14,
+      "narrow": 0,
+      "one": 0,
+      "wide": 280,
+      "zero": 0
+     },
+     "e": {}
+    }
+   },
+   "events": 9592,
+   "observed": "2bfee9f98d21628f4f08bf52b2b72066f26fc654ac61b0eec67983c9f96e3f7d",
+   "visits": {
+    "d": 14
+   }
+  },
+  "synthetic_e": {
+   "calls": 110,
+   "costs": {
+    "stock": {
+     "a": {
+      "calls": 109,
+      "dividing": 109,
+      "high_2": 109,
+      "narrow": 0,
+      "one": 0,
+      "wide": 2180,
+      "zero": 0
+     },
+     "b": {
+      "calls": 1,
+      "dividing": 1,
+      "high_2": 1,
+      "narrow": 0,
+      "one": 0,
+      "wide": 20,
+      "zero": 0
+     },
+     "c": {
+      "calls": 1,
+      "dividing": 1,
+      "high_2": 1,
+      "narrow": 0,
+      "one": 0,
+      "wide": 20,
+      "zero": 0
+     },
+     "d": {},
+     "e": {
+      "calls": 109,
+      "dividing": 106,
+      "high_0": 109,
+      "narrow": 1083,
+      "one": 1,
+      "wide": 0,
+      "zero": 2
+     }
+    },
+    "v25ra": {
+     "a": {
+      "calls": 109,
+      "dividing": 109,
+      "high_2": 109,
+      "narrow": 109,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "b": {
+      "calls": 1,
+      "dividing": 1,
+      "high_2": 1,
+      "narrow": 1,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "c": {
+      "calls": 1,
+      "dividing": 1,
+      "high_2": 1,
+      "narrow": 2,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "d": {},
+     "e": {
+      "calls": 109,
+      "dividing": 106,
+      "high_0": 109,
+      "narrow": 1083,
+      "one": 1,
+      "wide": 0,
+      "zero": 2
+     }
+    }
+   },
+   "events": 73030,
+   "observed": "1658f51e6cebcc70c1cdd3d18ed3984750f72a4d9b721236f07e719e441eb8c4",
+   "visits": {
+    "bc": 1,
+    "ea": 109
+   }
+  },
+  "tick1801": {
+   "calls": 256,
+   "costs": {
+    "stock": {
+     "a": {
+      "calls": 246,
+      "dividing": 246,
+      "high_2": 246,
+      "narrow": 0,
+      "one": 0,
+      "wide": 4920,
+      "zero": 0
+     },
+     "b": {
+      "calls": 10,
+      "dividing": 10,
+      "high_2": 10,
+      "narrow": 0,
+      "one": 0,
+      "wide": 200,
+      "zero": 0
+     },
+     "c": {
+      "calls": 10,
+      "dividing": 10,
+      "high_2": 10,
+      "narrow": 0,
+      "one": 0,
+      "wide": 200,
+      "zero": 0
+     },
+     "d": {},
+     "e": {
+      "calls": 246,
+      "dividing": 0,
+      "high_0": 246,
+      "narrow": 0,
+      "one": 0,
+      "wide": 0,
+      "zero": 246
+     }
+    },
+    "v25ra": {
+     "a": {
+      "calls": 246,
+      "dividing": 246,
+      "high_2": 246,
+      "narrow": 267,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "b": {
+      "calls": 10,
+      "dividing": 10,
+      "high_2": 10,
+      "narrow": 12,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "c": {
+      "calls": 10,
+      "dividing": 10,
+      "high_2": 10,
+      "narrow": 12,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "d": {},
+     "e": {
+      "calls": 246,
+      "dividing": 0,
+      "high_0": 246,
+      "narrow": 0,
+      "one": 0,
+      "wide": 0,
+      "zero": 246
+     }
+    }
+   },
+   "events": 131306,
+   "observed": "c1f5045624ee3c32667bc7ec08d57c0878bd3758f7f811da91773529ecb13853",
+   "visits": {
+    "bc": 10,
+    "ea": 246
+   }
+  },
+  "tick31": {
+   "calls": 256,
+   "costs": {
+    "stock": {
+     "a": {
+      "calls": 250,
+      "dividing": 250,
+      "high_2": 250,
+      "narrow": 0,
+      "one": 0,
+      "wide": 5000,
+      "zero": 0
+     },
+     "b": {
+      "calls": 6,
+      "dividing": 6,
+      "high_2": 6,
+      "narrow": 0,
+      "one": 0,
+      "wide": 120,
+      "zero": 0
+     },
+     "c": {
+      "calls": 6,
+      "dividing": 6,
+      "high_2": 6,
+      "narrow": 0,
+      "one": 0,
+      "wide": 120,
+      "zero": 0
+     },
+     "d": {},
+     "e": {
+      "calls": 250,
+      "dividing": 0,
+      "high_0": 250,
+      "narrow": 0,
+      "one": 0,
+      "wide": 0,
+      "zero": 250
+     }
+    },
+    "v25ra": {
+     "a": {
+      "calls": 250,
+      "dividing": 250,
+      "high_2": 250,
+      "narrow": 272,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "b": {
+      "calls": 6,
+      "dividing": 6,
+      "high_2": 6,
+      "narrow": 6,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "c": {
+      "calls": 6,
+      "dividing": 6,
+      "high_2": 6,
+      "narrow": 6,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "d": {},
+     "e": {
+      "calls": 250,
+      "dividing": 0,
+      "high_0": 250,
+      "narrow": 0,
+      "one": 0,
+      "wide": 0,
+      "zero": 250
+     }
+    }
+   },
+   "events": 129058,
+   "observed": "3f50e553d47b0e486f2e30e99fca06dc0a084146a814c24147c90aac1889b904",
+   "visits": {
+    "bc": 6,
+    "ea": 250
+   }
+  },
+  "tick3451": {
+   "calls": 256,
+   "costs": {
+    "stock": {
+     "a": {
+      "calls": 245,
+      "dividing": 245,
+      "high_2": 245,
+      "narrow": 0,
+      "one": 0,
+      "wide": 4900,
+      "zero": 0
+     },
+     "b": {
+      "calls": 11,
+      "dividing": 11,
+      "high_2": 11,
+      "narrow": 0,
+      "one": 0,
+      "wide": 220,
+      "zero": 0
+     },
+     "c": {
+      "calls": 11,
+      "dividing": 11,
+      "high_2": 11,
+      "narrow": 0,
+      "one": 0,
+      "wide": 220,
+      "zero": 0
+     },
+     "d": {},
+     "e": {
+      "calls": 245,
+      "dividing": 0,
+      "high_0": 245,
+      "narrow": 0,
+      "one": 0,
+      "wide": 0,
+      "zero": 245
+     }
+    },
+    "v25ra": {
+     "a": {
+      "calls": 245,
+      "dividing": 245,
+      "high_2": 245,
+      "narrow": 266,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "b": {
+      "calls": 11,
+      "dividing": 11,
+      "high_2": 11,
+      "narrow": 11,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "c": {
+      "calls": 11,
+      "dividing": 11,
+      "high_2": 11,
+      "narrow": 12,
+      "one": 0,
+      "wide": 0,
+      "zero": 0
+     },
+     "d": {},
+     "e": {
+      "calls": 245,
+      "dividing": 0,
+      "high_0": 245,
+      "narrow": 0,
+      "one": 0,
+      "wide": 0,
+      "zero": 245
+     }
+    }
+   },
+   "events": 131877,
+   "observed": "a431124d8a837ef7c8982f74c52d50054366b1cbd6ed396f0b6768bbae106143",
+   "visits": {
+    "bc": 11,
+    "ea": 245
+   }
+  }
+ },
+ "images": {
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v25ra": "8b6cdc169b0c7ac64b3e6ea4744f12137fac261d83fa8300f966a479ec0cf6cc"
+ },
+ "inputs": "6bc4a678c8cb264585057a01cdff3d96ca6e16823a28c02b572e5ea188ef941c",
+ "layout": {
+  "abc": {
+   "direct": {
+    "0x1c2b9c0": "0x1c2bb4d",
+    "0x1c2b9c9": "0x1c2bb4d",
+    "0x1c2c6dc": "0x1c2c6ec",
+    "0x1c2c6e1": "0x1c2c6ec",
+    "0x1c2cc2c": "0x1c2cc4a",
+    "0x1c2cc31": "0x1c2cc4a"
+   },
+   "near": 2,
+   "spans": {
+    "a": [
+     "0x1c2c6c0",
+     "0x1c2c6fd"
+    ],
+    "b": [
+     "0x1c2b99d",
+     "0x1c2b9e9"
+    ],
+    "b_product": [
+     "0x1c2bb4d",
+     "0x1c2bb5e"
+    ],
+    "c": [
+     "0x1c2cc10",
+     "0x1c2cc5b"
+    ]
+   }
+  },
+  "constants": {
+   "0x3af7618": 10000,
+   "0x3af7758": 314200,
+   "0x3af7760": 628400
+  },
+  "de": {
+   "0x1c2b879": "0x1c2b914",
+   "0x1c2b8c4": "0x1c2b8e0",
+   "0x1c2b8fc": "0x1c2b9e9",
+   "0x1c2b905": "0x1c2b9e9",
+   "0x1c2b96a": "0x1c2ba44",
+   "0x1c2b9fe": "0x1c2ba98",
+   "0x1c2ba0a": "0x1c2ba2d",
+   "0x1c2ba2b": "0x1c2ba9b",
+   "0x1c2ba3a": "0x1c2ba10",
+   "0x1c2ba42": "0x1c2ba18",
+   "0x1c2ba48": "0x1c2bbb8",
+   "0x1c2ba54": "0x1c2ba81",
+   "0x1c2ba7b": "0x1c2bbbb",
+   "0x1c2ba8e": "0x1c2ba60",
+   "0x1c2ba96": "0x1c2ba68"
+  },
+  "near": 7
+ },
+ "native": {
+  "stock": "c5cd1bfe00a4e76bcd7ae9eb154ee0d972fdfe5ce05b134a9a20113f53373d1f",
+  "v25ra": "285a80a680dec241ce0dfb68933f69dbc7b6e2ccd6a984b9b64b67c4ca246611"
+ },
+ "outputs": "c76d8f8a4d6bbb1610fb6a2fd7c8ae32ab4bb0e8c29f28385354bc050faf5396",
+ "previous": "11f126eba0756139a70cd01ab6cf7ab5ea3dda0a3d694b289ae22d1c58204ab1",
+ "roots": {
+  "a": [
+   "rdi",
+   "0x1c2c6fd",
+   "0x1c2c744",
+   "0x1c2c710",
+   "0x1c2c72d",
+   "0x1c2c74c"
+  ],
+  "b": [
+   "rcx",
+   "0x1c2bb5e",
+   "0x1c2bce0",
+   "0x1c2bb80",
+   "0x1c2bba1",
+   "0x1c2bce9"
+  ],
+  "c": [
+   "rcx",
+   "0x1c2cc5b",
+   "0x1c2ccb4",
+   "0x1c2cc80",
+   "0x1c2cc9d",
+   "0x1c2ccc4"
+  ],
+  "d": [
+   "rdi",
+   "0x1c2b9fa",
+   "0x1c2ba98",
+   "0x1c2ba10",
+   "0x1c2ba2d",
+   "0x1c2ba9b"
+  ],
+  "e": [
+   "rdi",
+   "0x1c2ba44",
+   "0x1c2bbb8",
+   "0x1c2ba60",
+   "0x1c2ba81",
+   "0x1c2bbbb"
+  ]
+ }
+}

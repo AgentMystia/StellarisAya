@@ -1,0 +1,291 @@
+{
+ "faults": {
+  "count": 10720,
+  "output": "a3b706bba4e329b91c9166e8bd6aaa33d1bdd33aa0388ec2c6394c7cbba56c49",
+  "runner": "568008b9de2ccfcf55dfba37e73fe25b373896693504da1ae5f672b38e1046f6"
+ },
+ "inherited": {
+  "0": {
+   "query": "9f5a6e89de0486cb64632539b97f47bdf5fddcd21eda8bad5787cfb71298bfb8",
+   "status": "unsat"
+  },
+  "1": {
+   "query": "94ca39372cd2f614ecf6bad2876f5e82506a1ddadd1627c2b0cfd8229510ef55",
+   "status": "unsat"
+  },
+  "2": {
+   "query": "c4652441fdc4a673639a88c5cabfec1bc2476e4f22a7fc2595ade04437c993e0",
+   "status": "unsat"
+  },
+  "3": {
+   "query": "7d2830689c4ce6fde12a9ffb085633f3545dde889b604728f4b9adbcb1d99530",
+   "status": "unsat"
+  },
+  "4": {
+   "query": "621b4697dedbf08fa2599b6d49a8dfa300e0beb977ba45d8cf46fd5599c6abfe",
+   "status": "unsat"
+  },
+  "5": {
+   "query": "7d67f463adbccddaed1c7a3135ae4baa08f98bb9491e1d89659a1a1397b9fdbe",
+   "status": "unsat"
+  },
+  "6": {
+   "query": "55612036bfe8307944e6bc0d21b950db3448a36989510fd5577e2d2c2b5b9067",
+   "status": "unsat"
+  },
+  "7": {
+   "query": "fa5c49ba8112817b967659bda52732f115d8307ee47c1fdd4d02ccfea9dcab2c",
+   "status": "unsat"
+  },
+  "alignment": {
+   "query": "ca0d57867285bf47ac320e33a3f0831c732fc0ff03eb68ef1235b74fad0c8294",
+   "status": "unsat"
+  },
+  "guard": {
+   "query": "2bbd973bbb504d477d9a95bf34f7d4115b216c0530354983fd657fd483a419dd",
+   "status": "unsat"
+  },
+  "head": {
+   "query": "3c39f70956abfa0a189ddc28b6f58b48c789ec5e8ef775d7e02643d0d408e48d",
+   "status": "unsat"
+  },
+  "predecessor": {
+   "query": "c9dc16f1bee878a66ee1d613c5a40b96beca5403d441e298e4a8ae89e95392a7",
+   "status": "unsat"
+  },
+  "tail": {
+   "query": "3c1213513e092df8250cc417b6fe284746e28c73a44f54de6c0e0d21415873bb",
+   "status": "unsat"
+  }
+ },
+ "parent": "e093b6e5b2af47ea1e2a84d134f2b520172f451403efe1612df85a768c1e65a2",
+ "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "variants": {
+  "HC": {
+   "control": {
+    "flags": [
+     "0x602",
+     "0x606"
+    ],
+    "length": 9,
+    "query": {
+     "query": "6bc1054c5983648eb5e23ae22de79e54fc5966a8d30db02689bb2eb3b7294335",
+     "status": "sat"
+    },
+    "readable": 1
+   },
+   "events": {
+    "after": 194,
+    "erase": 194,
+    "fault": 272,
+    "insert": 194,
+    "last": 68,
+    "normal": 1299
+   },
+   "exits": {
+    "cases": 20510,
+    "flags": 68,
+    "runner": "86f3caf3e4c76bc75a78d5cfd998bd6613f359268098ec562178b0983cf2df24"
+   },
+   "helper": "326503a0fabcd32a420bc6c113596756c9e4e54ba009c231e911d5260ee3c3fb",
+   "link": {
+    "exits": [
+     "0x3829c7a",
+     "0x3829c91",
+     "0x3829caa"
+    ],
+    "join": {
+     "z8_entry": {
+      "query": "417abfe51336023196bda7b3801ef2446f585c41cd74347998c74d721584b229",
+      "status": "unsat"
+     }
+    }
+   },
+   "predicate": "fde3606f41d11c6f832f03dcef4d35e22fba758f677485fdca3d3fd1e9b1388a",
+   "proof": {
+    "paths": {
+     "branches": 5,
+     "cuts": [
+      "0x2d7f2f0",
+      "0x2d7f301",
+      "0x2d7f307",
+      "0x3829c00"
+     ],
+     "instructions": 13,
+     "path_lengths": [
+      1,
+      7,
+      7,
+      7,
+      8
+     ]
+    },
+    "queries": {
+     "all_short": {
+      "query": "88f51a3855a7a1d7101870ac0334b18ed17b5210dc91f7f0a45d73bcc3da3375",
+      "status": "unsat"
+     },
+     "auxiliary_zero": {
+      "query": "1e448b4fafdbf1d40fabfa8092b3657dbfa9d352f41189637d1b3c0d995f2c1a",
+      "status": "unsat"
+     },
+     "empty": {
+      "query": "9247876676df65cf51226963e8562609882d7811029ab771be51c909817fa646",
+      "status": "unsat"
+     },
+     "first": {
+      "query": "4af38f56e7ef98519e73dfdcd10e4d4290d149acfe8e04a10afa9eb20eec8b23",
+      "status": "unsat"
+     },
+     "high_byte_zero": {
+      "query": "326b667deaee573819ce48f9096223c7713cfdf22823bad1e2b86685ae289790",
+      "status": "sat"
+     },
+     "visible": {
+      "query": "79395a4188ad607019296930759c5988cb58d83e9281ed3ddc922430b0b3735a",
+      "status": "unsat"
+     }
+    }
+   },
+   "signals": {
+    "output": "a3b706bba4e329b91c9166e8bd6aaa33d1bdd33aa0388ec2c6394c7cbba56c49",
+    "runner": "e60496af1b44fc9c79af64999302ab612e9e24f446081b87911f4a1dbb83853b"
+   }
+  },
+  "LC": {
+   "control": {
+    "flags": [
+     "0x602",
+     "0x682"
+    ],
+    "length": 255,
+    "query": {
+     "query": "0ad792714436851a799d08e8561cb61631481b11d2d7944206ce39e90ddd5adf",
+     "status": "sat"
+    },
+    "readable": 1
+   },
+   "events": {
+    "after": 194,
+    "erase": 194,
+    "fault": 272,
+    "insert": 194,
+    "last": 68,
+    "normal": 1299
+   },
+   "exits": {
+    "cases": 20510,
+    "flags": 68,
+    "runner": "ea59b0b927399390b55db01e8be746f38af1533deae7b0d678f6536049e8cfb4"
+   },
+   "helper": "b6b67a295238e7acdb56161140145ef6e76f33dda61cb7e27754f0423afc59dd",
+   "link": {
+    "exits": [
+     "0x3829c7a",
+     "0x3829c91",
+     "0x3829caa",
+     "0x3829d6a"
+    ],
+    "join": {
+     "after_first_page_word": {
+      "query": "f12fb5e73c6df6e50b9957b19ac1ed92cd64abbae3961dd6eef090e0f18a73cf",
+      "status": "unsat"
+     },
+     "both_bytes": {
+      "query": "113cdbb3437e88b2b97b8e082beec66a665e036d3b9dc71bab2b55174c66ffb8",
+      "status": "unsat"
+     },
+     "byte_equal_before_end": {
+      "query": "6f94af633d5ff2327769c5dcd6de2bdd52b6f3644f961e5ab05eb0a8a9d43817",
+      "status": "sat"
+     },
+     "carry_witness": {
+      "query": "dee7073f3ca64b70ba0be530bf6dde6616598ff07a5b5a2250f37b1fdd982561",
+      "status": "sat"
+     },
+     "distance": {
+      "query": "8d6aa47ebe2fb4a55b67ee95b4940dcca9ce06fbc02e4e3e2b180633cb849274",
+      "status": "unsat"
+     },
+     "initial_flags": {
+      "query": "02504b38b4b0ea03106bf94b10aa03e88c04df0f4b83299b37afbcf4027f34f5",
+      "status": "unsat"
+     },
+     "last_byte": {
+      "query": "d5bf665edd844c53fdec83f2c650c72a00ae3606544c3b642398680f6bd83bc3",
+      "status": "unsat"
+     },
+     "page_tail": {
+      "query": "336461472ba23344dbe14eace2308b8d8bc38020e8cc4eaaee5ba1e15248bdc3",
+      "status": "unsat"
+     },
+     "preserve_range": {
+      "query": "17d41f1443c2efd10c7bef3661d80c468a1f19d6beef005728341e8e1ae316e4",
+      "status": "unsat"
+     },
+     "progress": {
+      "query": "d3922462cd6714d7deb47e3829810577752d17d91fcdc4a77ab1274254875738",
+      "status": "unsat"
+     },
+     "short": {
+      "query": "34d9cc63b25956e326b3a0f4f9ac304c0bb01a164ceacbc84abb9f23b3b8e70f",
+      "status": "unsat"
+     },
+     "tail_advance": {
+      "query": "396db4000d46d7344faf55098bab6e26788ee0a6ba6a3d2603432203e97fd877",
+      "status": "unsat"
+     }
+    }
+   },
+   "predicate": "d504bc592285141c5943538d43339a1afdac495b9266dedaa75783457d045254",
+   "proof": {
+    "paths": {
+     "branches": 4,
+     "cuts": [
+      "0x2d7f2f0",
+      "0x2d7f301",
+      "0x2d7f307",
+      "0x3829c00"
+     ],
+     "instructions": 10,
+     "path_lengths": [
+      1,
+      4,
+      7,
+      9
+     ]
+    },
+    "queries": {
+     "auxiliary_zero": {
+      "query": "9b9075f0320ffa0cfc2703f4f6f493b36df35e882fd99514bb1e8e4441b607e8",
+      "status": "unsat"
+     },
+     "empty": {
+      "query": "8a27b759c13d96c80494d91f3dca612c90dfe682b0427c5195edcbec450ad24d",
+      "status": "unsat"
+     },
+     "first": {
+      "query": "80a587711e75f2e45709349f6a356271cad41c222ebed268b109e68c90703796",
+      "status": "unsat"
+     },
+     "initial_flags": {
+      "query": "01191d4a15b03ed3cb7c27fbc26550d9c3f3933c81258fe795602cd8da8ac912",
+      "status": "unsat"
+     },
+     "preserve_range": {
+      "query": "f5bef0b7b16afb03390eab579f26729b3077045accec7f620394d73be595601e",
+      "status": "unsat"
+     },
+     "visible": {
+      "query": "b077a36a4f8ec6682e25a2a3c2205d6ef1909e882ce1c682c3ba166cf28ac0a7",
+      "status": "unsat"
+     }
+    }
+   },
+   "signals": {
+    "output": "a3b706bba4e329b91c9166e8bd6aaa33d1bdd33aa0388ec2c6394c7cbba56c49",
+    "runner": "a54aa7a9ba6a41bda564b65c35fdd083daeaab97c6961d243c88f03ea6ff5f1e"
+   }
+  }
+ }
+}

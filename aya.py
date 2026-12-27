@@ -168,7 +168,9 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
 
 
 def switch(action, target, *, v10=False, v11=False):
-    if v11 in ("v11s", "v12", "v12u", "v18", "v19", "v20"):
+    if v11 in ("v11s", "v12", "v12u", "v18", "v19", "v20", "v21b", "v22p", "v22q",
+               "v23l", "v23d", "v23w", "v23s", "v24k", "v24e", "v24t",
+               *patcher.ROOT_RESEARCH):
         raise ValueError(f"{v11} is for isolated trials only.")
     output, expected, _, _ = _variant(v10, v11)
     digest, st = install.identity(target)
@@ -199,11 +201,66 @@ def switch(action, target, *, v10=False, v11=False):
     print("Replaced" if changed else "Already in requested state", target)
 
 
+def research(source, variant, output):
+    """Rebuild and check an isolated image. Do not touch installation paths."""
+    from patcher import composed, inplace
+    from verification import inplace_evidence
+
+    if variant in patcher.ROOT_RESEARCH:
+        expected = patcher.ROOT_RESEARCH[variant]
+    elif variant in composed.IMAGES:
+        expected = composed.IMAGES[variant]
+    else:
+        expected, _ = inplace.VARIANTS[variant]
+    if os.path.lexists(output):
+        raise ValueError("Choose a new directory for the research result.")
+    install.checked(source, ORIGINAL)
+    with tempfile.TemporaryDirectory(prefix="aya-research-") as tmp:
+        folder = Path(tmp)
+        if variant in patcher.ROOT_RESEARCH:
+            folder = folder / "checked"
+            if variant in ("v25h","v25i"):
+                from verification import bridge_roots, page_roots
+                audit = {"v25h":bridge_roots, "v25i":page_roots}[variant]
+                report, proof = audit.checked_build(source,folder)
+            elif variant == "v26b":
+                from verification import band_compact
+                report, proof = band_compact.checked_build(source,folder)
+            else:
+                from verification import packed_roots
+                report, proof = packed_roots.checked_build(source,folder,variant)
+            if report["candidate"] != expected:
+                raise ValueError("Wrong arithmetic product.")
+            count = len(composed.sites("v24e"))
+        elif variant in composed.IMAGES:
+            from verification import composed_evidence
+            report, proof = composed_evidence.checked_build(source, folder, variant)
+            parts = report["inventory"]
+            count = len(parts["fixed_intervals"]) + parts.get("parent_layout", {}).get("edits", 0)
+        else:
+            report, proof = inplace_evidence.checked_build(source.read_bytes(), folder, variant)
+            count = len(report["layout"]["intervals"])
+        print("Verified", count, "intervals for", variant)
+        output.mkdir(parents=True, mode=0o700)
+        for name, data in (("manifest.json", (folder/"manifest.json").read_bytes()),
+                           (f"proof-{variant}.json", proof)):
+            with (output/name).open("xb") as f:
+                f.write(data)
+        with install.stage(output, folder/"stellaris", expected, 0o500) as staged:
+            os.link(staged, output/"stellaris")
+    print("Isolated research image", output/"stellaris")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Do not use Python optimization flags. Assertions are required.")
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
+    lab = commands.add_parser("research", help="Rebuild and verify an experiment outside the installation")
+    lab.add_argument("executable", type=Path, help="Unmodified Linux 27144646 executable")
+    lab.add_argument("variant", choices=("v22p", "v22q", "v23l", "v23d", "v23w", "v23s",
+                                         "v24k", "v24e", "v24t", *patcher.ROOT_RESEARCH))
+    lab.add_argument("output", type=Path, help="New directory for the image, edit map and proof")
     for action, help_text in (
         ("build", "Build the selected patch without changing the input"),
         ("verify", "Rebuild in temporary storage and test against the original"),
@@ -245,7 +302,9 @@ def main():
             )
     args = parser.parse_args()
     target = args.executable.expanduser().absolute()
-    if args.command in ("build", "verify"):
+    if args.command == "research":
+        research(target, args.variant, args.output.expanduser().absolute())
+    elif args.command in ("build", "verify"):
         if getattr(args, "count", 0) < 0:
             parser.error("--count must be nonnegative")
         compile_and_check(
