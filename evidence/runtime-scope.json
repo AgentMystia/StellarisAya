@@ -1,0 +1,960 @@
+{
+  "identities": {
+    "vendor/lib64Creamlinux.so": "65535dd39ec65e34eea020145328480275554fc14171655701ed2fa173bbe78c",
+    "vendor/libaya_anonymous.so": "936013a6934317c960db1a34f6c330a6737341d0f09bb6b28d140d93d70bf096",
+    "vendor/libaya_lifecycle.so": "f948a64881872bd1345faac7d513677670a7253a7d2abb4d6b6efd930dba6ba3",
+    "vendor/cream_api.ini": "f09e38be04b175af17d64393a89e603b8b9081098baf75725003b5d2f8db8214",
+    "src/sdk_readonly": "aca1e1cea402d120fbb2ad50eaaa628ccce37b1e3f9a9835aa62f64308e2b2e0",
+    "src/sdk_readonly.c": "e7e9c12871516fbd7caaa805bb1d86fd31b66075a6d1882ea0b622fd3102f2c3",
+    "sdk_readonly.py": "d2ab294145d56584f210572eb81a76748dc57f253b1103c301c2fa420c1943c0",
+    "audit_runtime.py": "5de667755810cdf45ae0da0bbd0f0a4d36c708938c4fcb853118c85a1cbddec1"
+  },
+  "diagnostic": "Private locked inputs. No online platform or broad runtime equivalence claim.",
+  "static": {
+    "stellaris": {
+      "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+      "intersections": {
+        "lib64Creamlinux.so": [
+          "SteamAPI_Init",
+          "SteamInternal_FindOrCreateUserInterface",
+          "dlsym"
+        ],
+        "libaya_anonymous.so": [
+          "SteamAPI_Init"
+        ],
+        "libaya_lifecycle.so": [
+          "SteamAPI_Init"
+        ],
+        "libaya_draw.so": [
+          "glClear",
+          "glDrawArrays",
+          "glDrawElements",
+          "glGetTexImage",
+          "glReadPixels",
+          "glXGetProcAddressARB"
+        ],
+        "libaya_clock.so": [
+          "time"
+        ],
+        "libaya_calendar.so": []
+      }
+    },
+    "libsteam_api.so": {
+      "image": "c0cc3d2802e5f2463bfa0046c41d2f65a6335baaeefbba6c7dbd5681d5ca7c46",
+      "intersections": {
+        "lib64Creamlinux.so": [
+          "dlsym"
+        ],
+        "libaya_anonymous.so": [],
+        "libaya_lifecycle.so": [],
+        "libaya_draw.so": [],
+        "libaya_clock.so": [],
+        "libaya_calendar.so": []
+      }
+    },
+    "libPDXSDK.so": {
+      "image": "24839e9195637397158120121a4451082c51e5c16f05766eb888b40b5965eba5",
+      "intersections": {
+        "lib64Creamlinux.so": [
+          "dlsym"
+        ],
+        "libaya_anonymous.so": [],
+        "libaya_lifecycle.so": [],
+        "libaya_draw.so": [],
+        "libaya_clock.so": [
+          "time"
+        ],
+        "libaya_calendar.so": []
+      }
+    },
+    "libnakama-sdk.so": {
+      "image": "b4dcb6449a691c0c337d5c497335678aa21bc4f6873836306d112ee383367ee5",
+      "intersections": {
+        "lib64Creamlinux.so": [],
+        "libaya_anonymous.so": [],
+        "libaya_lifecycle.so": [],
+        "libaya_draw.so": [],
+        "libaya_clock.so": [
+          "time"
+        ],
+        "libaya_calendar.so": []
+      }
+    }
+  },
+  "sdk": {
+    "controls": [
+      {
+        "mode": "default",
+        "info": {
+          "init_from": "libsteam_api.so",
+          "lookup_from": "libsteam_api.so",
+          "callbacks_from": "libsteam_api.so",
+          "shutdown_from": "libsteam_api.so",
+          "getdlc_from": "libsteam_api.so",
+          "running": "0",
+          "initialized": "0"
+        },
+        "sha256": "5ee0f1a9ae04d79ac188f15927a4b8ac5ed55ca753104aedb004ef6467dc13c7",
+        "cleanup": [],
+        "exit": 0,
+        "object_order": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "flat_results": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "mode": "sdk-anonymous",
+        "info": {
+          "init_from": "libsteam_api.so",
+          "lookup_from": "libsteam_api.so",
+          "callbacks_from": "libsteam_api.so",
+          "shutdown_from": "libsteam_api.so",
+          "getdlc_from": "libsteam_api.so",
+          "running": "0",
+          "initialized": "1",
+          "active": "1",
+          "apps_table": "steamclient.so",
+          "user_table": "steamclient.so",
+          "utils_table": "steamclient.so",
+          "storage_table": "steamclient.so",
+          "logged_on": "0",
+          "app": "281990",
+          "cloud_enabled": "1",
+          "dispatch_from": "libsteam_api.so",
+          "build": "0",
+          "language": "english",
+          "entries": "0",
+          "active_after": "1",
+          "active_shutdown": "0"
+        },
+        "sha256": "a7ff72bba0714172c532464e110e704d530673b4a1535d8a8b2b0cc7c578b177",
+        "cleanup": [],
+        "exit": 0,
+        "object_order": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "flat_results": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "mode": "initial",
+        "info": {
+          "init_from": "libaya_anonymous.so",
+          "lookup_from": "libsteam_api.so",
+          "callbacks_from": "libsteam_api.so",
+          "shutdown_from": "libsteam_api.so",
+          "getdlc_from": "libsteam_api.so",
+          "running": "0",
+          "initialized": "1",
+          "active": "1",
+          "apps_table": "steamclient.so",
+          "user_table": "steamclient.so",
+          "utils_table": "steamclient.so",
+          "storage_table": "steamclient.so",
+          "logged_on": "0",
+          "app": "281990",
+          "cloud_enabled": "1",
+          "dispatch_from": "libsteam_api.so",
+          "build": "0",
+          "language": "english",
+          "entries": "0",
+          "active_after": "1",
+          "active_shutdown": "0"
+        },
+        "sha256": "50d62af540f4ab5b22fa2629fe35a713b340994b90711bf816297bc7e4a0869f",
+        "cleanup": [],
+        "exit": 0,
+        "object_order": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "flat_results": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "mode": "with-exit",
+        "info": {
+          "init_from": "libaya_lifecycle.so",
+          "lookup_from": "libsteam_api.so",
+          "callbacks_from": "libsteam_api.so",
+          "shutdown_from": "libsteam_api.so",
+          "getdlc_from": "libsteam_api.so",
+          "running": "0",
+          "initialized": "1",
+          "active": "1",
+          "apps_table": "steamclient.so",
+          "user_table": "steamclient.so",
+          "utils_table": "steamclient.so",
+          "storage_table": "steamclient.so",
+          "logged_on": "0",
+          "app": "281990",
+          "cloud_enabled": "1",
+          "dispatch_from": "libsteam_api.so",
+          "build": "0",
+          "language": "english",
+          "entries": "0",
+          "active_after": "1",
+          "active_shutdown": "0"
+        },
+        "sha256": "94887b8d727b223ca9bcb169e86f4b9c4164e2b867b9439bce2cc7f25151e97f",
+        "cleanup": [
+          [
+            0,
+            0
+          ]
+        ],
+        "exit": 0,
+        "object_order": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "flat_results": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "mode": "initial-full",
+        "info": {
+          "init_from": "lib64Creamlinux.so",
+          "lookup_from": "lib64Creamlinux.so",
+          "callbacks_from": "libsteam_api.so",
+          "shutdown_from": "libsteam_api.so",
+          "getdlc_from": "lib64Creamlinux.so",
+          "running": "0",
+          "initialized": "1",
+          "active": "1",
+          "apps_table": "lib64Creamlinux.so",
+          "user_table": "lib64Creamlinux.so",
+          "utils_table": "steamclient.so",
+          "storage_table": "steamclient.so",
+          "logged_on": "0",
+          "app": "281990",
+          "cloud_enabled": "1",
+          "dispatch_from": "libsteam_api.so",
+          "build": "0",
+          "language": "english",
+          "entries": "29",
+          "active_after": "1",
+          "active_shutdown": "0"
+        },
+        "sha256": "1948553ef6e694d5897680a56b5519bbd6999f1621468b432d4efa6251e08177",
+        "cleanup": [],
+        "exit": 0,
+        "object_order": "44f931c90123e041826c34c84adfefc7aea439a1af4e723109d59a28f71b4977",
+        "flat_results": "a656331f5243ed4b76ec2f4ee6945322d0c8240f620b74b2157603b2c28b4b16"
+      },
+      {
+        "mode": "fixed-full",
+        "info": {
+          "init_from": "lib64Creamlinux.so",
+          "lookup_from": "lib64Creamlinux.so",
+          "callbacks_from": "libsteam_api.so",
+          "shutdown_from": "libsteam_api.so",
+          "getdlc_from": "lib64Creamlinux.so",
+          "running": "0",
+          "initialized": "1",
+          "active": "1",
+          "apps_table": "lib64Creamlinux.so",
+          "user_table": "lib64Creamlinux.so",
+          "utils_table": "steamclient.so",
+          "storage_table": "steamclient.so",
+          "logged_on": "0",
+          "app": "281990",
+          "cloud_enabled": "1",
+          "dispatch_from": "libsteam_api.so",
+          "build": "0",
+          "language": "english",
+          "entries": "29",
+          "active_after": "1",
+          "active_shutdown": "0"
+        },
+        "sha256": "2e24f39d7b26b80aace42a04cdbeba9809580536d41cd59d4488906ec76675ec",
+        "cleanup": [
+          [
+            0,
+            0
+          ]
+        ],
+        "exit": 0,
+        "object_order": "44f931c90123e041826c34c84adfefc7aea439a1af4e723109d59a28f71b4977",
+        "flat_results": "a656331f5243ed4b76ec2f4ee6945322d0c8240f620b74b2157603b2c28b4b16"
+      }
+    ],
+    "observed": {
+      "common": {
+        "running": "0",
+        "initialized": "1",
+        "active": "1",
+        "logged_on": "0",
+        "app": "281990",
+        "cloud_enabled": "1",
+        "build": "0",
+        "language": "english",
+        "active_after": "1",
+        "active_shutdown": "0"
+      },
+      "virtual_success": 29,
+      "flat_success": 0,
+      "virtual_and_flat_equivalent": false
+    },
+    "raw": "64e9acad2bb577d1394c3942aeb14b533af6c621fe08e989810a312026376e91",
+    "exits": {
+      "hashes": {
+        "vendor/libaya_anonymous.so": "936013a6934317c960db1a34f6c330a6737341d0f09bb6b28d140d93d70bf096",
+        "vendor/libaya_lifecycle.so": "f948a64881872bd1345faac7d513677670a7253a7d2abb4d6b6efd930dba6ba3",
+        "src/anonymous_lifecycle.c": "fab6f05560859b96626ffdddc3ab7792a3bef376a23e0a59bc6255abf078672e",
+        "src/lifecycle_contract.c": "07cb1b9b4587c5a75165260f80b6b461c1670c5c2649eefed6d0ef6ac5634ee8",
+        "src/lifecycle_contract": "842d68adaf53e9c59e56944a3fe1d231678c842b7d7a81c7a1236a6b88248b44",
+        "src/lifecycle_failure": "a5685d9b83bfc3097156b350b35b1287866af3a2ba9ef0a6350ab1f6e2e21ef4",
+        "lifecycle_cases.py": "b98355b658dd80001d1aa381fa647633819e5a415e4a062c415e42dd6dc99bfc"
+      },
+      "cases": {
+        "once": {
+          "anonymous": {
+            "events": [
+              "init",
+              "result 1",
+              "returning 1",
+              "late 1",
+              "early 1"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          },
+          "lifecycle": {
+            "events": [
+              "init",
+              "result 1",
+              "returning 1",
+              "late 1",
+              "read",
+              "shutdown",
+              "read",
+              "early 0"
+            ],
+            "stderr": "aya-sdk-exit pid=<child> before=1 after=0\n",
+            "compiled_registration_failure": false
+          }
+        },
+        "many": {
+          "anonymous": {
+            "events": [
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "returning 1",
+              "late 1",
+              "early 1"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          },
+          "lifecycle": {
+            "events": [
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "init",
+              "result 1",
+              "returning 1",
+              "late 1",
+              "read",
+              "shutdown",
+              "read",
+              "early 0"
+            ],
+            "stderr": "aya-sdk-exit pid=<child> before=1 after=0\n",
+            "compiled_registration_failure": false
+          }
+        },
+        "fail": {
+          "anonymous": {
+            "events": [
+              "init",
+              "result 0",
+              "returning 0",
+              "late 0",
+              "early 0"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          },
+          "lifecycle": {
+            "events": [
+              "init",
+              "result 0",
+              "returning 0",
+              "late 0",
+              "early 0"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          }
+        },
+        "retry": {
+          "anonymous": {
+            "events": [
+              "init",
+              "result 0",
+              "init",
+              "result 1",
+              "returning 1",
+              "late 1",
+              "early 1"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          },
+          "lifecycle": {
+            "events": [
+              "init",
+              "result 0",
+              "init",
+              "result 1",
+              "returning 1",
+              "late 1",
+              "read",
+              "shutdown",
+              "read",
+              "early 0"
+            ],
+            "stderr": "aya-sdk-exit pid=<child> before=1 after=0\n",
+            "compiled_registration_failure": false
+          }
+        },
+        "explicit": {
+          "anonymous": {
+            "events": [
+              "init",
+              "result 1",
+              "shutdown",
+              "returning 0",
+              "late 0",
+              "early 0"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          },
+          "lifecycle": {
+            "events": [
+              "init",
+              "result 1",
+              "shutdown",
+              "returning 0",
+              "late 0",
+              "read",
+              "read",
+              "early 0"
+            ],
+            "stderr": "aya-sdk-exit pid=<child> before=0 after=0\n",
+            "compiled_registration_failure": false
+          }
+        },
+        "restart": {
+          "anonymous": {
+            "events": [
+              "init",
+              "result 1",
+              "shutdown",
+              "init",
+              "result 1",
+              "returning 1",
+              "late 1",
+              "early 1"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          },
+          "lifecycle": {
+            "events": [
+              "init",
+              "result 1",
+              "shutdown",
+              "init",
+              "result 1",
+              "returning 1",
+              "late 1",
+              "read",
+              "shutdown",
+              "read",
+              "early 0"
+            ],
+            "stderr": "aya-sdk-exit pid=<child> before=1 after=0\n",
+            "compiled_registration_failure": false
+          }
+        },
+        "fork": {
+          "anonymous": {
+            "events": [
+              "init",
+              "result 1",
+              "child",
+              "late 1",
+              "early 1",
+              "parent",
+              "returning 1",
+              "late 1",
+              "early 1"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          },
+          "lifecycle": {
+            "events": [
+              "init",
+              "result 1",
+              "child",
+              "late 1",
+              "early 1",
+              "parent",
+              "returning 1",
+              "late 1",
+              "read",
+              "shutdown",
+              "read",
+              "early 0"
+            ],
+            "stderr": "aya-sdk-exit pid=<child> before=1 after=0\n",
+            "compiled_registration_failure": false
+          }
+        },
+        "unload": {
+          "anonymous": {
+            "events": [
+              "init",
+              "result 1",
+              "unloading",
+              "returning 1",
+              "late 1",
+              "early 1"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          },
+          "lifecycle": {
+            "events": [
+              "init",
+              "result 1",
+              "unloading",
+              "read",
+              "shutdown",
+              "read",
+              "returning 0",
+              "late 0",
+              "early 0"
+            ],
+            "stderr": "aya-sdk-exit pid=<child> before=1 after=0\n",
+            "compiled_registration_failure": false
+          }
+        },
+        "reject": {
+          "anonymous": {
+            "events": [
+              "init",
+              "result 1",
+              "returning 1",
+              "late 1",
+              "early 1"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": false
+          },
+          "lifecycle": {
+            "events": [
+              "init",
+              "reject",
+              "shutdown",
+              "result 0",
+              "returning 0",
+              "late 0",
+              "early 0"
+            ],
+            "stderr": "",
+            "compiled_registration_failure": true
+          }
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "offline.i1NlsQji",
+      "adapter": "libaya_anonymous.so",
+      "image_source": "image-observed.sha256",
+      "outcome": {
+        "signal": 11,
+        "code": 1,
+        "worker": true,
+        "offset": "0x3108760",
+        "dump_sha256": "84d9239a9e49bad84e038286a0230a674f0e59483fc918a9fd2f27ecb99f713c"
+      },
+      "checks": {
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "version": "4.6.2 (9281)",
+        "settings": "edc38ac45c3faa2b940e6cc6a2728f529deb8fb3c911c04c953e5f201d5477d3",
+        "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+        "content": "e3530b36ed453517d24a28acfb34f401bc2d2615cb6430944a47d2820779bab2",
+        "options": null,
+        "api": {
+          "objects": 87,
+          "installed": 87,
+          "flat": 0,
+          "order": "65825b53c82d8b8b9daa4ddd6817d7fac5fc77017c3e46256d6c9b32b83863ed"
+        },
+        "checkpoint": {
+          "meta": "ee4786f0432c0c76c4b5b4a6d9419ea8b281bf2a3041047bf2b963a0efa91963",
+          "gamestate": "bfc2e83ff721e71bfb21d722010f46759ed0fca5bbd9d18f4a05285be8f97a6b",
+          "bytes": [
+            1048,
+            66225281
+          ],
+          "date": "2310.03.25",
+          "tick": 6,
+          "seed": 1626943385,
+          "count": 642627511,
+          "controllers": 68,
+          "synced_sha256": "5a6d89469c1e18169f24b5d203e233ff3a7a83b98b606478da81a7ce23542a14",
+          "private": 68,
+          "private_sha256": "7cfaf8e3c33d9186dc3fe504f934cb1ff2124cabe16445d74606eb5e5bd03805"
+        },
+        "logs": {
+          "game": {
+            "lines": 71,
+            "sha256": "b3eeea33958f4b58792b5548bf7c69569ca112bc979d5769d19981c99d1002e0"
+          },
+          "error": {
+            "lines": 111,
+            "sha256": "65419abe333d3f9ceaffc389b5a55a6044d1b87c97910c984495f97dc510fb5b"
+          },
+          "event_data": {
+            "lines": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "ai": {
+            "lines": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "log_sha256": "a17f51d6656d7c70ca20b8ce3794d0b44c1109c0800dd9d2942865c01c84da93",
+      "checkpoint_sha256": "3b4f2a78c6679b9006001b6964dac0bf4b5cd766c5653420143a572c105d98da"
+    },
+    {
+      "id": "offline-stock.dGt8Qwlq",
+      "adapter": "libaya_trace.so",
+      "image_source": "image.sha256",
+      "outcome": {
+        "signal": 11,
+        "code": 1,
+        "worker": true,
+        "offset": "0x3108760",
+        "dump_sha256": "691f04207c6461d667a664735cac0b8c85a53f8c2e168316e749f66fa7b55b10"
+      },
+      "checks": {
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "version": "4.6.2 (9281)",
+        "settings": "edc38ac45c3faa2b940e6cc6a2728f529deb8fb3c911c04c953e5f201d5477d3",
+        "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+        "content": "e3530b36ed453517d24a28acfb34f401bc2d2615cb6430944a47d2820779bab2",
+        "options": [
+          "-loadrandomseed",
+          "-nointro",
+          "-nosound",
+          "-debug_mode",
+          "-continuelastsave"
+        ],
+        "api": {
+          "objects": 87,
+          "installed": 87,
+          "flat": 0,
+          "order": "65825b53c82d8b8b9daa4ddd6817d7fac5fc77017c3e46256d6c9b32b83863ed"
+        },
+        "checkpoint": {
+          "meta": "ee4786f0432c0c76c4b5b4a6d9419ea8b281bf2a3041047bf2b963a0efa91963",
+          "gamestate": "bfc2e83ff721e71bfb21d722010f46759ed0fca5bbd9d18f4a05285be8f97a6b",
+          "bytes": [
+            1048,
+            66225281
+          ],
+          "date": "2310.03.25",
+          "tick": 6,
+          "seed": 1626943385,
+          "count": 642627511,
+          "controllers": 68,
+          "synced_sha256": "5a6d89469c1e18169f24b5d203e233ff3a7a83b98b606478da81a7ce23542a14",
+          "private": 68,
+          "private_sha256": "7cfaf8e3c33d9186dc3fe504f934cb1ff2124cabe16445d74606eb5e5bd03805"
+        },
+        "logs": {
+          "game": {
+            "lines": 71,
+            "sha256": "b3eeea33958f4b58792b5548bf7c69569ca112bc979d5769d19981c99d1002e0"
+          },
+          "error": {
+            "lines": 111,
+            "sha256": "8de86b41e5f4d741787bc88623d58669ed04235fc9a76dd4cd831763c80fb650"
+          },
+          "event_data": {
+            "lines": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "ai": {
+            "lines": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "log_sha256": "ce8e877807f96d5d31ca11bce8db7bc0a1a421b9435a12f684677c035359ac73",
+      "checkpoint_sha256": "3b4f2a78c6679b9006001b6964dac0bf4b5cd766c5653420143a572c105d98da"
+    },
+    {
+      "id": "offline-stock.uhtirFbs",
+      "adapter": "libaya_lifecycle.so",
+      "image_source": "image-observed.sha256",
+      "outcome": {
+        "exit": 0,
+        "cleanup": [
+          1,
+          0
+        ]
+      },
+      "checks": {
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "version": "4.6.2 (9281)",
+        "settings": "edc38ac45c3faa2b940e6cc6a2728f529deb8fb3c911c04c953e5f201d5477d3",
+        "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+        "content": "e3530b36ed453517d24a28acfb34f401bc2d2615cb6430944a47d2820779bab2",
+        "options": [
+          "-loadrandomseed",
+          "-nointro",
+          "-nosound",
+          "-debug_mode",
+          "-continuelastsave"
+        ],
+        "api": {
+          "objects": 87,
+          "installed": 87,
+          "flat": 0,
+          "order": "65825b53c82d8b8b9daa4ddd6817d7fac5fc77017c3e46256d6c9b32b83863ed"
+        },
+        "checkpoint": {
+          "meta": "ee4786f0432c0c76c4b5b4a6d9419ea8b281bf2a3041047bf2b963a0efa91963",
+          "gamestate": "bfc2e83ff721e71bfb21d722010f46759ed0fca5bbd9d18f4a05285be8f97a6b",
+          "bytes": [
+            1048,
+            66225281
+          ],
+          "date": "2310.03.25",
+          "tick": 6,
+          "seed": 1626943385,
+          "count": 642627511,
+          "controllers": 68,
+          "synced_sha256": "5a6d89469c1e18169f24b5d203e233ff3a7a83b98b606478da81a7ce23542a14",
+          "private": 68,
+          "private_sha256": "7cfaf8e3c33d9186dc3fe504f934cb1ff2124cabe16445d74606eb5e5bd03805"
+        },
+        "logs": {
+          "game": {
+            "lines": 71,
+            "sha256": "b3eeea33958f4b58792b5548bf7c69569ca112bc979d5769d19981c99d1002e0"
+          },
+          "error": {
+            "lines": 111,
+            "sha256": "2c52311e8106ba8b9095fe007589f601d6a29a080bb8afd9e2f45d30e3a29656"
+          },
+          "event_data": {
+            "lines": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "ai": {
+            "lines": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "log_sha256": "e080f9b1a97b881f1ff52a454a79046c91cf58c272a8b0002d19cc570e758195",
+      "checkpoint_sha256": "3b4f2a78c6679b9006001b6964dac0bf4b5cd766c5653420143a572c105d98da"
+    },
+    {
+      "id": "offline-stock.x1qded2Y",
+      "adapter": "libaya_lifecycle.so",
+      "image_source": "image-observed.sha256",
+      "outcome": {
+        "exit": 0,
+        "cleanup": [
+          1,
+          0
+        ]
+      },
+      "checks": {
+        "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "version": "4.6.2 (9281)",
+        "settings": "edc38ac45c3faa2b940e6cc6a2728f529deb8fb3c911c04c953e5f201d5477d3",
+        "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+        "content": "e3530b36ed453517d24a28acfb34f401bc2d2615cb6430944a47d2820779bab2",
+        "options": [
+          "-loadrandomseed",
+          "-nointro",
+          "-nosound",
+          "-debug_mode",
+          "-continuelastsave",
+          "-threads=1"
+        ],
+        "api": {
+          "objects": 87,
+          "installed": 87,
+          "flat": 0,
+          "order": "65825b53c82d8b8b9daa4ddd6817d7fac5fc77017c3e46256d6c9b32b83863ed"
+        },
+        "checkpoint": {
+          "meta": "ee4786f0432c0c76c4b5b4a6d9419ea8b281bf2a3041047bf2b963a0efa91963",
+          "gamestate": "b53198a22a6e24edc1a5e81c09d03c73a53194a2ccd5bccdb622c9391b39e330",
+          "bytes": [
+            1048,
+            66224937
+          ],
+          "date": "2310.03.25",
+          "tick": 6,
+          "seed": 1626943385,
+          "count": 642627511,
+          "controllers": 68,
+          "synced_sha256": "5a6d89469c1e18169f24b5d203e233ff3a7a83b98b606478da81a7ce23542a14",
+          "private": 68,
+          "private_sha256": "7cfaf8e3c33d9186dc3fe504f934cb1ff2124cabe16445d74606eb5e5bd03805"
+        },
+        "logs": {
+          "game": {
+            "lines": 71,
+            "sha256": "b3eeea33958f4b58792b5548bf7c69569ca112bc979d5769d19981c99d1002e0"
+          },
+          "error": {
+            "lines": 111,
+            "sha256": "b30c8caab4effe7fb1fb727ddc46148052b6e89c30755295b92a387ec946a707"
+          },
+          "event_data": {
+            "lines": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "ai": {
+            "lines": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "log_sha256": "2e930b0b90c1a3f8ebfcab3b201ad9e2d9e8c1c190d006e6bd5d66d3cf1fafce",
+      "checkpoint_sha256": "ea61feafcddd607084152f94326edf2e1981aefc56d975cebe95becfdebc4828"
+    }
+  ],
+  "common": {
+    "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "version": "4.6.2 (9281)",
+    "settings": "edc38ac45c3faa2b940e6cc6a2728f529deb8fb3c911c04c953e5f201d5477d3",
+    "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+    "content": "e3530b36ed453517d24a28acfb34f401bc2d2615cb6430944a47d2820779bab2",
+    "api": {
+      "objects": 87,
+      "installed": 87,
+      "flat": 0,
+      "order": "65825b53c82d8b8b9daa4ddd6817d7fac5fc77017c3e46256d6c9b32b83863ed"
+    },
+    "checkpoint": {
+      "meta": "ee4786f0432c0c76c4b5b4a6d9419ea8b281bf2a3041047bf2b963a0efa91963",
+      "gamestate": "bfc2e83ff721e71bfb21d722010f46759ed0fca5bbd9d18f4a05285be8f97a6b",
+      "bytes": [
+        1048,
+        66225281
+      ],
+      "date": "2310.03.25",
+      "tick": 6,
+      "seed": 1626943385,
+      "count": 642627511,
+      "controllers": 68,
+      "synced_sha256": "5a6d89469c1e18169f24b5d203e233ff3a7a83b98b606478da81a7ce23542a14",
+      "private": 68,
+      "private_sha256": "7cfaf8e3c33d9186dc3fe504f934cb1ff2124cabe16445d74606eb5e5bd03805"
+    }
+  },
+  "log_comparisons": [
+    {
+      "id": "offline.i1NlsQji",
+      "differences": {
+        "game": null,
+        "error": {
+          "line": 2,
+          "source": [
+            "[pdx_audio_util.cpp:169",
+            "[pdx_audio_util.cpp:169"
+          ],
+          "equal_multiset": true,
+          "only_audio_order": true
+        },
+        "event_data": null,
+        "ai": null
+      }
+    },
+    {
+      "id": "offline-stock.dGt8Qwlq",
+      "differences": {
+        "game": null,
+        "error": {
+          "line": 2,
+          "source": [
+            "[pdx_audio_util.cpp:169",
+            "[pdx_audio_util.cpp:169"
+          ],
+          "equal_multiset": true,
+          "only_audio_order": true
+        },
+        "event_data": null,
+        "ai": null
+      }
+    }
+  ],
+  "negative_control": {
+    "offsets": [
+      837,
+      64838205
+    ],
+    "default": {
+      "cheated": "no",
+      "field": [
+        837,
+        856
+      ],
+      "achievement": {
+        "offset": 64838205,
+        "bytes": 345,
+        "sha256": "8a5fcfc5555896fed7b1946dd9d765a127fe63ba9e8c2dbf3525cc1df9a24e66",
+        "entries": 85
+      }
+    },
+    "serial": {
+      "cheated": "yes",
+      "field": [
+        837,
+        857
+      ],
+      "achievement": null
+    },
+    "raw": [
+      "bfc2e83ff721e71bfb21d722010f46759ed0fca5bbd9d18f4a05285be8f97a6b",
+      "b53198a22a6e24edc1a5e81c09d03c73a53194a2ccd5bccdb622c9391b39e330"
+    ]
+  },
+  "input_achievement": {
+    "cheated": "no",
+    "field": [
+      837,
+      856
+    ],
+    "achievement": {
+      "offset": 64672601,
+      "bytes": 345,
+      "sha256": "8a5fcfc5555896fed7b1946dd9d765a127fe63ba9e8c2dbf3525cc1df9a24e66",
+      "entries": 85
+    }
+  },
+  "ordered_ids_sha256": "b446031c4eb51dde7f655d2ac530a41cf1c3ac5e21561fb384b4c40022d54c0d"
+}

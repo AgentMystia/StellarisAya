@@ -1,0 +1,352 @@
+{
+  "identities": {
+    "measure_quick.py": "014c74b5d3948c431f486efd0e2b017c7c2a6bba5df7fc1c6fd39b6f5c5a8af7",
+    "country-regression-plan.zh-CN.md": "34b34f910e6afc736d41548d8863d0dd4fa0467c2fdfe19803ca4bcb08808a2c",
+    "country_regression.py": "2fdf5ff0f184be6c65ad6127acb59bfc061f99309c592983a54689e78fa63f93",
+    "observed_calls.py": "81ea7d728c6401c1d4d3915bcb289c34df9c5dc33dd7482c61370339d01eb974",
+    "observed_country.py": "2151a32e7e009c21c8f2a363f7a2b63d0938103e61547be87d5407ee88976457",
+    "change_scope.py": "29a5ff1233882f69f44f9884e9107e12f0bbdfd3c2e431e3525eb1d622cff8fb",
+    "cloud-calls.json": "58c0246eb65ba42dff595478f174cb3fb4856076226fdc59265a0ff971a21e00",
+    "cloud-v29cb.json": "4dbb089e456cd9816215674231d13fb25585c34fdae1c64416f13f86b01e6aaf",
+    "page-lifetime.json": "9632cf05a3ed83d00e858733f78102fa56d2706aac3ccadda5ae160763d28f38"
+  },
+  "runs": [
+    {
+      "control": {
+        "exit": 0,
+        "entry_ns": 15043651559548,
+        "stop_ns": 15046701899718,
+        "total_ns": 3050340170,
+        "periods": {
+          "run": 1692332873,
+          "setup": 1143727950
+        },
+        "readout": "d08cf265b974bc26708af63e7f73b7aa2d65de0d3037783f765b5aa873ac7ae4"
+      },
+      "one": {
+        "exit": 2,
+        "entry_ns": 15046702331860,
+        "stop_ns": 15047769089749,
+        "total_ns": 1066757889,
+        "periods": {
+          "run": 121348990,
+          "setup": 713985253
+        },
+        "readout": "a9e6aee08177ef2b4990c77bd27ff3220d50a8cd77ef7b956522b1b0c9e1b2e8"
+      }
+    },
+    {
+      "control": {
+        "exit": 0,
+        "entry_ns": 15047769513999,
+        "stop_ns": 15050303998683,
+        "total_ns": 2534484684,
+        "periods": {
+          "run": 1646705916,
+          "setup": 663479096
+        },
+        "readout": "2f36983fe36b28b50a842068aaa695c5963dbf6d8677cd42f3078a3a7857aa0c"
+      },
+      "one": {
+        "exit": 2,
+        "entry_ns": 15050305060344,
+        "stop_ns": 15051337511423,
+        "total_ns": 1032451079,
+        "periods": {
+          "run": 126823154,
+          "setup": 695332219
+        },
+        "readout": "daaf4a1f806c5f9dc5954a9a488553d2854434f6c5402bf8a6e82667592cd116"
+      }
+    }
+  ],
+  "checked": {
+    "base": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+    "cases": 87,
+    "controls": {
+      "borrow": {
+        "base": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+        "candidate": "30d8ed46d4c51a8965623ba1f0febba77fcb96b165ee56859602497cf5b21d10",
+        "changed": 1,
+        "counterexamples": {
+          "revoked": {
+            "case": "revoked",
+            "error_change": true,
+            "failed": [
+              true,
+              false
+            ],
+            "fields": [
+              "rax",
+              "rip",
+              "eflags"
+            ],
+            "first_access": 3,
+            "pc": [
+              "0x2d7f2f0",
+              "0x2d7f301"
+            ]
+          },
+          "stable": {
+            "case": "borrow",
+            "error_change": true,
+            "failed": [
+              true,
+              false
+            ],
+            "fields": [
+              "rax",
+              "rip",
+              "eflags"
+            ],
+            "first_access": 3,
+            "pc": [
+              "0x2d7f2f0",
+              "0x2d7f301"
+            ]
+          }
+        },
+        "evaluated": {
+          "revoked": 1,
+          "stable": 1
+        },
+        "instructions": 113
+      },
+      "empty": {
+        "base": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "candidate": "20bf11376ac4cc6ed5939890ecbb9512edea693fce6a712930813a9c2ab81f34",
+        "changed": 1,
+        "counterexamples": {
+          "stable": {
+            "case": "empty",
+            "incomplete": "unknown exit or work budget exceeded"
+          }
+        },
+        "evaluated": {
+          "revoked": 2,
+          "stable": 2
+        },
+        "instructions": 12
+      },
+      "extra_read": {
+        "base": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "candidate": "083139f709764120ba875d21970dfcd95219afd84c4080a37ec94c4f1e7042df",
+        "changed": 3,
+        "counterexamples": {
+          "revoked": {
+            "case": "revoked",
+            "incomplete": "external input at the wrong decision"
+          },
+          "stable": {
+            "case": "borrow",
+            "error_change": true,
+            "failed": [
+              true,
+              true
+            ],
+            "fields": [
+              "rax",
+              "rip",
+              "eflags"
+            ],
+            "first_access": 2,
+            "pc": [
+              "0x2d7f2f0",
+              "0x2d7f2ed"
+            ]
+          }
+        },
+        "evaluated": {
+          "revoked": 1,
+          "stable": 1
+        },
+        "instructions": 13
+      },
+      "hit": {
+        "base": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "candidate": "5829980441060e6cf4ef74fbeceeb866818b45179e35e33ddd729a09649d143d",
+        "changed": 1,
+        "counterexamples": {
+          "revoked": {
+            "case": "revoked",
+            "error_change": true,
+            "failed": [
+              true,
+              false
+            ],
+            "fields": [
+              "rax",
+              "rip",
+              "eflags"
+            ],
+            "first_access": 3,
+            "pc": [
+              "0x2d7f2f0",
+              "0x2d7f307"
+            ]
+          },
+          "stable": {
+            "case": "borrow",
+            "error_change": true,
+            "failed": [
+              true,
+              false
+            ],
+            "fields": [
+              "rax",
+              "rip",
+              "eflags"
+            ],
+            "first_access": 3,
+            "pc": [
+              "0x2d7f2f0",
+              "0x2d7f307"
+            ]
+          }
+        },
+        "evaluated": {
+          "revoked": 1,
+          "stable": 1
+        },
+        "instructions": 12
+      },
+      "original_scan": {
+        "base": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+        "candidate": "d571ca44006e96f4ab98355f2a7011a82bfbba1be184e5ebadddd5d127a1498f",
+        "changed": 22,
+        "counterexamples": {},
+        "evaluated": {
+          "revoked": 2,
+          "stable": 85
+        },
+        "instructions": 12
+      },
+      "other_encoding": {
+        "base": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+        "candidate": "c3488083117e1e58dce58c5792ab6f117abe67ba81de316960f3a8d7183a4350",
+        "changed": 2,
+        "counterexamples": {},
+        "evaluated": {
+          "revoked": 2,
+          "stable": 85
+        },
+        "instructions": 12
+      },
+      "product": {
+        "base": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+        "candidate": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+        "changed": 0,
+        "counterexamples": {
+          "revoked": {
+            "case": "revoked",
+            "error_change": false,
+            "failed": [
+              true,
+              true
+            ],
+            "fields": [
+              "rcx",
+              "rdx",
+              "rip",
+              "eflags"
+            ],
+            "first_access": null,
+            "pc": [
+              "0x2d7f2f0",
+              "0x3829c16"
+            ]
+          }
+        },
+        "evaluated": {
+          "revoked": 1,
+          "stable": 85
+        },
+        "instructions": 113
+      }
+    },
+    "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "real": 36,
+    "trials": [],
+    "verdict": "local counterexamples only",
+    "windows": {
+      "offline-stock.ADIr9v27/1801": {
+        "eligible": 202,
+        "indices": {
+          "cross": 145,
+          "hit": 0,
+          "hit2": 85,
+          "longest": 121,
+          "miss": 103,
+          "miss2": 104
+        },
+        "kept": 6,
+        "total": 512
+      },
+      "offline-stock.ADIr9v27/3451": {
+        "eligible": 279,
+        "indices": {
+          "cross": 138,
+          "hit": 0,
+          "hit2": 85,
+          "longest": 114,
+          "miss": 96,
+          "miss2": 97
+        },
+        "kept": 6,
+        "total": 512
+      },
+      "offline-stock.ADIr9v27/431": {
+        "eligible": 401,
+        "indices": {
+          "cross": 135,
+          "hit": 77,
+          "hit2": 78,
+          "longest": 111,
+          "miss": 93,
+          "miss2": 94
+        },
+        "kept": 6,
+        "total": 512
+      },
+      "offline-stock.pGfELOWZ/1801": {
+        "eligible": 314,
+        "indices": {
+          "cross": 280,
+          "hit": 43,
+          "hit2": 44,
+          "longest": 348,
+          "miss": 146,
+          "miss2": 147
+        },
+        "kept": 6,
+        "total": 512
+      },
+      "offline-stock.pGfELOWZ/31": {
+        "eligible": 473,
+        "indices": {
+          "cross": 72,
+          "hit": 0,
+          "hit2": 8,
+          "longest": 327,
+          "miss": 25,
+          "miss2": 26
+        },
+        "kept": 6,
+        "total": 512
+      },
+      "offline-stock.pGfELOWZ/3451": {
+        "eligible": 343,
+        "indices": {
+          "cross": 67,
+          "hit": 61,
+          "hit2": 62,
+          "longest": 239,
+          "miss": 1,
+          "miss2": 2
+        },
+        "kept": 6,
+        "total": 512
+      }
+    }
+  }
+}

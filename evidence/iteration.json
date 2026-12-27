@@ -1,0 +1,360 @@
+{
+ "cpu_list": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "driver": "1209dbe37ad1e6bf1e8a9b792b7a558b0e2d60c47f8151e9148afed4cc407b30",
+ "exercise": {
+  "changed": [],
+  "controls": {
+   "borrow": {
+    "bytes": 1,
+    "can_inherit_complete_receipt": false,
+    "changes": [
+     {
+      "blocks": 1,
+      "bytes": 1,
+      "first": 47706879,
+      "last": 47706879,
+      "region": "flag_loop"
+     }
+    ],
+    "joint": [
+     "entry graph",
+     "ELF and unwind",
+     "references",
+     "linked controls",
+     "whole image"
+    ],
+    "local": [
+     "country"
+    ],
+    "same_image": false,
+    "unknown_or_layout": false
+   },
+   "data": {
+    "bytes": 1,
+    "can_inherit_complete_receipt": false,
+    "changes": [
+     {
+      "blocks": 1,
+      "bytes": 1,
+      "first": 58892288,
+      "last": 58892288,
+      "region": "other"
+     }
+    ],
+    "joint": [
+     "entry graph",
+     "ELF and unwind",
+     "references",
+     "linked controls",
+     "whole image"
+    ],
+    "local": [
+     "kernel",
+     "roots",
+     "country",
+     "wave"
+    ],
+    "same_image": false,
+    "unknown_or_layout": true
+   },
+   "edge": {
+    "bytes": 1,
+    "can_inherit_complete_receipt": false,
+    "changes": [
+     {
+      "blocks": 1,
+      "bytes": 1,
+      "first": 55124183,
+      "last": 55124183,
+      "region": "other"
+     }
+    ],
+    "joint": [
+     "entry graph",
+     "ELF and unwind",
+     "references",
+     "linked controls",
+     "whole image"
+    ],
+    "local": [
+     "kernel",
+     "roots",
+     "country",
+     "wave"
+    ],
+    "same_image": false,
+    "unknown_or_layout": true
+   },
+   "gap": {
+    "bytes": 1,
+    "can_inherit_complete_receipt": false,
+    "changes": [
+     {
+      "blocks": 1,
+      "bytes": 1,
+      "first": 58891567,
+      "last": 58891567,
+      "region": "flag_helper"
+     }
+    ],
+    "joint": [
+     "entry graph",
+     "ELF and unwind",
+     "references",
+     "linked controls",
+     "whole image"
+    ],
+    "local": [
+     "kernel",
+     "roots",
+     "country",
+     "wave"
+    ],
+    "same_image": false,
+    "unknown_or_layout": true
+   },
+   "recovery": {
+    "bytes": 1,
+    "can_inherit_complete_receipt": false,
+    "changes": [
+     {
+      "blocks": 1,
+      "bytes": 1,
+      "first": 63397680,
+      "last": 63397680,
+      "region": "unwind_records"
+     }
+    ],
+    "joint": [
+     "entry graph",
+     "ELF and unwind",
+     "references",
+     "linked controls",
+     "whole image"
+    ],
+    "local": [
+     "kernel",
+     "roots",
+     "country",
+     "wave"
+    ],
+    "same_image": false,
+    "unknown_or_layout": true
+   },
+   "root": {
+    "bytes": 1,
+    "can_inherit_complete_receipt": false,
+    "changes": [
+     {
+      "blocks": 1,
+      "bytes": 1,
+      "first": 29538820,
+      "last": 29538820,
+      "region": "root_d"
+     }
+    ],
+    "joint": [
+     "entry graph",
+     "ELF and unwind",
+     "references",
+     "linked controls",
+     "whole image"
+    ],
+    "local": [
+     "roots"
+    ],
+    "same_image": false,
+    "unknown_or_layout": false
+   },
+   "root_alignment": {
+    "bytes": 1,
+    "can_inherit_complete_receipt": false,
+    "changes": [
+     {
+      "blocks": 1,
+      "bytes": 1,
+      "first": 58890907,
+      "last": 58890907,
+      "region": "root_helper"
+     }
+    ],
+    "joint": [
+     "entry graph",
+     "ELF and unwind",
+     "references",
+     "linked controls",
+     "whole image"
+    ],
+    "local": [
+     "kernel",
+     "roots",
+     "country",
+     "wave"
+    ],
+    "same_image": false,
+    "unknown_or_layout": true
+   },
+   "same": {
+    "bytes": 0,
+    "can_inherit_complete_receipt": false,
+    "changes": [],
+    "joint": [],
+    "local": [],
+    "same_image": true,
+    "unknown_or_layout": false
+   },
+   "size": {
+    "bytes": 1,
+    "can_inherit_complete_receipt": false,
+    "changes": [
+     {
+      "bytes": 1,
+      "first": 75410520,
+      "last": 75410520,
+      "region": "size"
+     }
+    ],
+    "joint": [
+     "entry graph",
+     "ELF and unwind",
+     "references",
+     "linked controls",
+     "whole image"
+    ],
+    "local": [
+     "kernel",
+     "roots",
+     "country",
+     "wave"
+    ],
+    "same_image": false,
+    "unknown_or_layout": true
+   },
+   "two": {
+    "bytes": 2,
+    "can_inherit_complete_receipt": false,
+    "changes": [
+     {
+      "blocks": 1,
+      "bytes": 1,
+      "first": 55124184,
+      "last": 55124184,
+      "region": "wave"
+     },
+     {
+      "blocks": 1,
+      "bytes": 1,
+      "first": 55223090,
+      "last": 55223090,
+      "region": "word_update"
+     }
+    ],
+    "joint": [
+     "entry graph",
+     "ELF and unwind",
+     "references",
+     "linked controls",
+     "whole image"
+    ],
+    "local": [
+     "kernel",
+     "wave"
+    ],
+    "same_image": false,
+    "unknown_or_layout": false
+   }
+  },
+  "fault": {
+   "candidate": "rejected",
+   "first_different_event": 2,
+   "mutation_offset": "0x2d7f2ff",
+   "negative": {
+    "altered": "0x2d7f301",
+    "eax": "0xffffff00",
+    "length": 257,
+    "original_fault": "0x2d7f2f0",
+    "query": {
+     "query": "117045a9c0d73ff45f71c0562abf079c809e32b3109af0c44ef3e0a26cf1f61f",
+     "status": "sat"
+    },
+    "readable": 1
+   },
+   "reads": [
+    2,
+    2,
+    1
+   ],
+   "stock_and_linked": "1170707382c1ecdb6f2c9c172a3d719e0c1d5b7bd2f15374512a463834bc6eef"
+  },
+  "pinned": "38cdba546bdff0df8f76bb9935bb9eaceefa19dbcbe9280e13ee77e0e0f903ed",
+  "scope": "conditional local proofs and static closure only"
+ },
+ "plan": "9fbe1c4d45e8d98270457efbadc12cd8971a933d2fcc85ccf215fa1bea4d387b",
+ "proof": "38cdba546bdff0df8f76bb9935bb9eaceefa19dbcbe9280e13ee77e0e0f903ed",
+ "quota": "400000 100000",
+ "repetitions": [
+  {
+   "batch": {
+    "elapsed_ns": 1190101244,
+    "start_ns": 10288286924261,
+    "stop_ns": 10289477025505
+   },
+   "cold": {
+    "elapsed_ns": 50473374165,
+    "start_ns": 10237036488203,
+    "stop_ns": 10287509862368
+   },
+   "imports": {
+    "elapsed_ns": 465084395,
+    "start_ns": 10289485374948,
+    "stop_ns": 10289950459343
+   },
+   "replay": {
+    "elapsed_ns": 762156212,
+    "start_ns": 10287517564369,
+    "stop_ns": 10288279720581
+   },
+   "stages_ns": {
+    "comparisons": [],
+    "controls": 170087360,
+    "fault": 252701392,
+    "ready": 687638495
+   }
+  },
+  {
+   "batch": {
+    "elapsed_ns": 1216253191,
+    "start_ns": 10341350486507,
+    "stop_ns": 10342566739698
+   },
+   "cold": {
+    "elapsed_ns": 50576205603,
+    "start_ns": 10289956295940,
+    "stop_ns": 10340532501543
+   },
+   "imports": {
+    "elapsed_ns": 487892309,
+    "start_ns": 10342574611325,
+    "stop_ns": 10343062503634
+   },
+   "replay": {
+    "elapsed_ns": 804690975,
+    "start_ns": 10340539833486,
+    "stop_ns": 10341344524461
+   },
+   "stages_ns": {
+    "comparisons": [],
+    "controls": 195667504,
+    "fault": 171017053,
+    "ready": 767916599
+   }
+  }
+ ],
+ "scope": "offline feedback only"
+}

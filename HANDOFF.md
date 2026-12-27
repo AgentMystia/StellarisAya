@@ -1,23 +1,73 @@
-# 本地接续开发 · Linux 4.6.2 (9281)
+# 群星 Linux 4.6.2（9281）开发交接
 
-[v20 证明与复核](docs/v20.zh-CN.md) · [实机条件](benchmarks/live.zh-CN.md) · [六进程计划](benchmarks/v20-plan.zh-CN.md) · [方法论](docs/methodology.zh-CN.md) · [v17 基线](docs/v17.zh-CN.md)
+工作分支 `work`，同步基点 `990819c78a9eb1482f2168f0c1be341e2e4d3716`。构建 27144646。A 为原版，J 为 v29cb，R 为 v9。只以 A 判行为，R 另作速度对照。**默认仍为 v9，J 只用于研究。** 保留原版安装、正式存档和 Windows 目录。开发只在本机副本内完成。旧 v20 交接保留在该基点的 Git 历史里。
 
-当前开发分支为 `work`，研究候选 v20，默认安装 v9。目标仍是让原版与候选在任意共同的 DLC 集合、设置、输入和可比较调度下保持可观察行为等价，同时达到默认发布标准。不要把不同 DLC 集合下的两局互相比对。不要为了通过样本增加针对存档、日期或 DLC 的游戏内分支。
+## 本轮结论
 
-## 本地从这里开始
+**J 的六档验证已跑完，完整等价判定未通过。** 见[云端对照、计数和分叉](docs/cloud-v29cb.zh-CN.md)与[逐臂摘要](evidence/cloud-v29cb.json)。六档每侧 21,576 刻、1,387,249 条实际控制器读数。另一次开局定位不计入。14 个年度进程都通过退出检查。2307、2274、2310、2311 的逐刻序列、年度操作、事件、效果和四份存档各自在本对内一致。完整日志六对均有顺序差异。2200 一刻计数分开再合流，舰队命令编号仍不同。2320 舰队 3407 寻路结果不同，之后 1,196 刻不同。2311 有相同终档却出现不同的中间表内容、查表实参和调用时的随机计数。入口状态不同的历史不能反过来证明补丁导致了差异。
 
-在独立的 Linux 游戏副本中使用 Build 27144646。按 [README](README.zh-CN.md#构建和验证) 安装构建和验证依赖，GAME 指向原版 ELF。交接前 228 项单元测试均已通过。以下命令不会覆盖游戏。
+[原生首错反例](docs/page-lifetime.zh-CN.md)独立于这些游戏历史。在第一次读取后撤销同页读权限，两边下次读同一地址时的故障 PC、RCX、RDX 与状态位可以不同。实机可达性未证。原有快路径仍缺页寿命前提，不能把 J 当作对所有输入安全的候选。M 保留这段原版字节，只验证了这个回退位置。
+
+**以后改一处先用[离线快查](docs/offline-replay.zh-CN.md)。** 固定原版 A、母版和候选字节身份，对照独立实参及输出，未知改写范围拒绝沿用旧证明。已获得 6,144 次查表和 3,072 次移动的可重放输入。国家查表选取 36 次实测加 51 个边界，含进程启动两次用时 1.067 与 1.032 秒即可检出 J 的既有反例。完整检查继续用全量及符号证明，不能只看快查返回值。下面的游戏入口用于重建环境或有新集成问题时使用。
+
+## 离线复现入口
+
+现有云端实验室位于 `/workspace/aya-lab`。进入该目录后先读复现记录 `README.zh-CN.md`、第一批计划 `proof/plan-01.zh-CN.md` 和年度计划 `proof/plan-02.zh-CN.md`。该目录独立于 Git，包含私有流程与原始证据。游戏、平台组件、存档、日志和转储都留在工作区。命令依赖已有的授权安装和工作区组件，无需在线登录或运行第三方下载脚本。
 
 ~~~bash
-python3 -B -m unittest discover
-python3 -B aya.py build "$GAME" --v20
-python3 -B -m verification.v17_evidence "$GAME" --version v20
+cd /workspace/aya-lab
+export GAME=/workspace/stellaris-dev/game/Stellaris/stellaris
+export AYA_SAVES=/workspace/stellaris-dev/game/saves
+sha256sum --check proof/inputs-after.sha256
+sha256sum --check vendor/SHA256SUMS
+./start-display.sh --hold
 ~~~
 
-- 输出 `build/v20/stellaris` 的 SHA-256 为 `98694bdda95f42d21c86b64f93d5ae5988fedfe2de1c470f5ff0cad9efd48c45`。重建回执位于 `build/v20/evidence/`，公开基准为[核验回执](evidence/proof-receipt-v20.json)。游戏、存档、平台数据和原始日志均未入库。
-- v18 消除 v17 首项和命中复读，v19 对全局标志恢复有序读取。v20 将其余 17 处宽读取改为四次展开，保留原有 19 处八次展开。36 处查找在约定的读事件模型中保持顺序。[两键移动实验](evidence/v20-move-key.json)与[实际标志写入](evidence/v20-flag-cut.json)均保留原版结果。另需核对 15 处其他改写的调用链、调度、对象释放、间接入口及异常清理。
-- [云端内容诊断](evidence/v20-dlc.json)核对了 33 份描述符和两种游戏内查询。原版、[v9](evidence/v9-dlc.json) 和 v20 都对 4 个名称报 unknown，另 29 项均关闭，正好是六份历史存档要求的集合。云端平台客户端没有登录。全 DLC 和部分 DLC 实机历史均未完成。[事件模型](evidence/v20-content-paths.json)和[标志重放](evidence/v20-save-flags.json)只核验已经给定条件和数据的路径。
-- 优先在本地原有平台环境下，用原版与 v20 各自核实全 DLC 启用集合、版本、加载后日期、随机流及界面选择。先做相同输入的短期行为对比，再对四起点 2200、2274、2310、2320、晚期历史、默认年度与十年、相对 v9 全部及匹配子集分别验收。对无 DLC 和部分 DLC 使用对应的兼容起点。见[历史验收函数](verification/v11_evidence.py)。
-- [云端四轮计时](benchmarks/v18-cloud.json)只对应 v18 本体局，严格匹配零对。v20 的六进程计划已登记，交接前尚未开始。云端使用 llvmpipe 软件渲染和 4 核 CPU 配额，勿将秒数外推到本地。X11 控制器要求专用显示器、英文 1280 × 800 窗口和指定菜单布局。使用现有平台客户端时支持 `--platform`。
+显示服务单独常驻。另一个终端使用同样的目录和两个环境变量。显示已持有时直接复用，每个批次指定新名称，避免覆盖。优先离线复核。下列第一条 Python 命令只复核存盘结果。后四条分别是默认与串行暂停验证、普通年度和带外部时钟年度的示范，只在新集成批次调用。
 
-The original and v13 each produced multiple outcomes in the 2311 scenario. The two default-thread comparisons of v13 differed in event choices or effects. See the [v13 report](docs/v13.zh-CN.md) and [v17 observations](docs/v17.md). Keep default-scheduler performance, whole-game equivalence and multiplayer compatibility open until the independent release checks pass.
+~~~bash
+cd /workspace/aya-lab
+py=/workspace/StellarisAya/.venv/bin/python
+"$py" -B compare.py runs/offline-stock.x1qded2Y runs/offline-v29cb.0EZMRS4y proof/serial-recheck.json
+"$py" -B freeze.py fresh-2310 2310.03.25 probe default
+"$py" -B freeze.py fresh-2310-serial 2310.03.25 probe serial
+"$py" -B freeze.py fresh-2307 2307.03.17 sync --draw --prompts
+"$py" -B freeze.py fresh-2310-clock 2310.03.25 sync --draw --prompts --wall
+~~~
+
+沙箱隔离网络，游戏、平台组件和预加载适配器只读，分进程保存独立的 HOME、存档副本和运行记录。无模组，英文 1280 × 800，llvmpipe，4 核配额。两臂都使用同一离线环境。只把 33 个描述符中在主机和本地触发器都确认启用、与存档要求完全相同的 29 项记为启用。4 个 unknown 逐项保留。不能据此断言在线平台、其他 DLC 组合或不同渲染器相同。
+
+## 退出与启动证据
+
+上游脚本文本快照的 SHA-256 为 `a5a3d4dd…564ad1ec`。未把下载内容送入 shell。脚本会从可变分支下载、覆盖和按清单删除文件，缓存侧文件不能保证下载载荷本身正确。离线库为 `65535dd3…73bbe78c`，退出库为 `f948a648…0dba6ba3`。静态检查没有识别出明确木马，无法排除未触及的动态行为。SDK 启动时有异常上报尝试，进程隔离网络，记录的是域名解析失败。不要将启动告警和实际退出崩溃混在一起。完整摘要和审计范围在实验室的 vendor/SHA256SUMS 与 README。
+
+**原版可执行文件与整个离线进程须分开判断。** [接口、存档与退出对照](docs/runtime-scope.zh-CN.md)中，清理前后原版三次退出前存档逐字节相同。匿名初始化、退出回调、接口绑定、DLC 应答都属于额外行为。相同适配器对象接口能查到 29 项，扁平接口是 0 项。实机加载时观测到 87 次对象查询，未观察到扁平查询。受控串行与默认准备的存档有作弊标志和 85 个成就编号的实际差异。只把 A 用作相同外部条件下的原版参考，不能由此证明在线、成就、画面、调度和本地完全一致。
+
+原版两份失败转储都指向 `steamclient.so+0x3108760` 的后台线程访问未映射地址。跟踪见进程退出阶段仍有活动用户，未调用 SDK 清理。实验室在匿名初始化成功后登记本进程的退出清理，SDK 用户仍有效才调用 `SteamAPI_Shutdown`。以真实菜单退出、进程状态、句柄 1 → 0 和无新转储共同验收。未吞信号。显式清理对照为 0 → 0。详细转储位置、SDK 既有启动告警、静态审计范围和重建命令见实验室记录。
+
+2310.03.25 第 6 刻、种子 1626943385、全局计数 642627511。默认与受控两组各取独立 A、J 进程，四次都正常退出。各组内解压的 meta 和 gamestate 逐字节相同，68 个控制器的两类随机状态相同。受控组核对实值 AI 开、任务池关。仅指定 `-threads=1` 不足以关闭任务池。两组内均有启动阶段缺失音轨告警顺序差异，四种完整有序日志的严格比较未通过。不得用同一多重集合替代有序记录。两份回执为 `proof/probe-default.json` 与 `proof/probe-serial-replay.json`。对比器退出 1 时先看首差和子进程记录。
+
+## 年度观测的边界
+
+沿用真实开始菜单和 one_year。启用 AI、关闭任务池和原版默认事件暂停，控制器逐次检查弹窗后按回车。原版及 J 各有独立新目录、完整的原始记录和正常退出检查。freeze.py 固定每对的控制器与依赖，存档副本不跨进程续用。以程序实际装载地址和校验过的入口为准。内核拒绝关闭 ASLR，保留布局差异。仅 2310 使用 --wall 读取本批原版在外交决定处提供的外部秒数，真实请求和决定另存。三个旧入口的时钟、刻和决策均用硬件断点观测。
+
+--draw 是软件显卡上的行为诊断条件。初始、事件检查、年末及存读档使用真实图形。在无人交互的年度段，暂时停止向 Mesa 提交常用三角形绘制，仍执行图形准备和交换，保留切换和读回计数。该组不能用于玩家耗时或图像结论。只在 --prompts 下执行默认事件操作。未加该开关的旧诊断关闭自动暂停，原版周年 155,596,488，首次响应 shroud.4406 后两种操作在 2307.03.29 第 0 刻相差四次全局取数。该旧诊断的 J 在发出年度命令前遇到控制器参数冲突，已留作未配对记录。
+
+## 离线开发与停止决定
+
+- [名称查找](docs/name-witness.zh-CN.md)复核了实际加载的比较实现和 3,320 行的长度、前缀与页布局。D 改变了下一次故障时的 RAX，P 在第一处信号处理改变权限后漏掉第二次故障。P 在复现页布局上少用 23.25%，在无归属和分散对象上反增约 9% 至 10%。停止两条路线，不能提前判断归属。
+- [分类和资源](docs/economy-bound.zh-CN.md)缩短了页内循环和各个命中分支，通过了逐项读取与首错检查。完整父调用在长表有收益，短表有五项明确退化，4 项资源未中多用 49.67%。相对已有的 T 没有可辨别的改进，停止推广。实验位置与 J 重叠。没有把它们并入成品或送去跑游戏。
+- 离线复算只需在仓库根目录运行下列命令。只要输入、工具约束、代码位置和真实调用者未变，优先重放已保存的观测和负例。若候选改变了对应契约，先重建相关证明，再做固定预算的完整调用比较。
+
+~~~bash
+.venv/bin/python -B -m unittest benchmarks.test_controlled_history benchmarks.test_calendar_stream verification.test_name_witness benchmarks.test_economy_bound
+.venv/bin/python -B -m benchmarks.economy_bound replay evidence/economy-bound
+~~~
+
+## 开发流程
+
+- [方法论](docs/methodology.zh-CN.md)与[行为证明范围](docs/flag-carry-product.zh-CN.md)。同一输入和外部事件下逐步核对原版输出、后继状态、随机数、发布与回调、首次错误、清理、存读档、时钟和联机同步。保留能推翻改动的负例。有限历史不能覆盖全域。
+- 先用独立原版机器码、实际数据形状和反例离线迭代。给出完整调用者的收益上限和停止线。通过局部证明及净收益筛选的最终成品才进入短程集成。跨月、跨年或长周期问题另行预登记。带观测器的年度只用于行为。相同对照仅使用一次，不丢失分叉或失败记录。
+- 既有本地 [J 同批筛选](evidence/v29cb-screen.json)相对 A 的暂停全选和推进一年耗时分别少 0.62% 和 1.62%，相对 R 多 296.58% 和 9.99%。[本地六档](evidence/v29cb-six.json)有每侧 21,576 刻及 1,386,023 控制器观测。云端另列，不合并计时或历史。[默认线程十年分叉](docs/v28m.zh-CN.md)属于 v28m。J 的默认调度、长期、多人与[完整组合证明](benchmarks/joint-product-plan.zh-CN.md)仍待核实。
+- [A 与 R 的年度采样](docs/cloud-profile.zh-CN.md)已完成。2307、2311 四个进程均正常退出，保留 150 秒、280 秒窗口及同进程全年。2307 对内存档相同。2311 的 A 在作答前已偏离旧的同版本历史。R 的年初和七月存档与此前 A、J 一致，次年一月与最终档的舰队 654313263 指令编号为 11，之前为 7。保留差异，不用该组比较相同工作量的速度。
+- [三个入口](docs/modifier-inputs.zh-CN.md)已核对。[两次尾插 C、Q](docs/paired-tail.zh-CN.md)均在原生错误处改变寄存器。离线快查 0.63 至 0.76 秒检出。即使在成功域内，80 个进程、224 种输入也没达到预定门槛。停止两者，不补测，不发版。

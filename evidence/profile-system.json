@@ -1,0 +1,1144 @@
+{
+ "bindings": {
+  "cloud-profile.json": "3666a36822ecaa1ba1f05a0145dcff70c979fc1fe9048428bc66e39a07143275",
+  "lab/profile_system.py": "213c82997e979bee2f99f3572b999747e3b0fc7450b3c6a5900943531348183f",
+  "plan-30.zh-CN.md": "8c83111cde0af754013592166d5a6d6a1e3de8a5451f3044928a639e4376552a",
+  "profile_system.py": "b7e39b98bafe44443488b40a3196cd89531aded2cd57bbdfbd7e351597df56d2"
+ },
+ "reports": {
+  "offline-stock.1hGVmRNz": {
+   "file": "321dc4d2440471d12a3f1bed38f7af0651115ecf3a7a26637e8d51285a3186ef",
+   "library": {
+    "build_ids": [
+     "5e5b51f4c39af9ac589408c1dc432ba390a273cc"
+    ],
+    "same_inode": true,
+    "sha256": "9792e3cbb541c8f44c7acf5f14f4022ea62998ecc787d326bed4d8b6547dfd92"
+   },
+   "maps": [
+    "68a6ca0f0d72c780de7bd91cfd9d65eb1fcf99830ee8ff859a9b1ffc77bc7fc3",
+    "0d3dbe1ee0dde509b512a73acbac62cb14bcc8a8c83b090c80ec7e4bf57e5ae1"
+   ],
+   "windows": {
+    "fixed": {
+     "counts": {
+      "at": 35751,
+      "next": 15900,
+      "other": 9496
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       35732,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       8849,
+       "next"
+      ],
+      [
+       "0x916ab",
+       5982,
+       "next"
+      ],
+      [
+       "0x9191b",
+       658,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       344,
+       "next"
+      ],
+      [
+       "0xff407",
+       29,
+       "next"
+      ],
+      [
+       "0x8fc23",
+       22,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       16,
+       "at"
+      ],
+      [
+       "0x8fbbb",
+       9,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       2,
+       "next"
+      ],
+      [
+       "0xff405",
+       2,
+       "at"
+      ],
+      [
+       "0x8fb66",
+       1,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       1,
+       "at"
+      ],
+      [
+       "0xffef7",
+       1,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ],
+      [
+       "0x10d3a7",
+       1,
+       "next"
+      ]
+     ],
+     "total": 61147
+    },
+    "moving": {
+     "counts": {
+      "at": 75810,
+      "next": 24443,
+      "other": 18451
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       75775,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       13525,
+       "next"
+      ],
+      [
+       "0x916ab",
+       9002,
+       "next"
+      ],
+      [
+       "0x9191b",
+       1225,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       564,
+       "next"
+      ],
+      [
+       "0x8fc23",
+       48,
+       "next"
+      ],
+      [
+       "0xff407",
+       37,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       30,
+       "at"
+      ],
+      [
+       "0x8fbbb",
+       28,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       8,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       5,
+       "at"
+      ],
+      [
+       "0x10cb62",
+       2,
+       "next"
+      ],
+      [
+       "0x8fb66",
+       1,
+       "next"
+      ],
+      [
+       "0xffef7",
+       1,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10d3a7",
+       1,
+       "next"
+      ]
+     ],
+     "total": 118704
+    },
+    "year": {
+     "counts": {
+      "at": 91926,
+      "next": 40506,
+      "other": 27998
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       91874,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       22569,
+       "next"
+      ],
+      [
+       "0x916ab",
+       14932,
+       "next"
+      ],
+      [
+       "0x9191b",
+       1750,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       1057,
+       "next"
+      ],
+      [
+       "0xff407",
+       82,
+       "next"
+      ],
+      [
+       "0x8fc23",
+       66,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       39,
+       "at"
+      ],
+      [
+       "0x8fbbb",
+       34,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       10,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       8,
+       "at"
+      ],
+      [
+       "0xff405",
+       5,
+       "at"
+      ],
+      [
+       "0x10cb62",
+       2,
+       "next"
+      ],
+      [
+       "0x8fb66",
+       1,
+       "next"
+      ],
+      [
+       "0xffef7",
+       1,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10d3a7",
+       1,
+       "next"
+      ]
+     ],
+     "total": 160430
+    }
+   }
+  },
+  "offline-stock.r7VoRfBX": {
+   "file": "f8852f841bd300a418438c30e4728875eae340387a6e35683345d7d402767a80",
+   "library": {
+    "build_ids": [
+     "5e5b51f4c39af9ac589408c1dc432ba390a273cc"
+    ],
+    "same_inode": true,
+    "sha256": "9792e3cbb541c8f44c7acf5f14f4022ea62998ecc787d326bed4d8b6547dfd92"
+   },
+   "maps": [
+    "17d08198eeb815018786b5a9e765e8ac716b8670f11dabc617a066f5b2631777",
+    "feea8157914114dba178bf720e970998126870f41ed3da4d3da3ec60cd79fdba"
+   ],
+   "windows": {
+    "fixed": {
+     "counts": {
+      "at": 12413,
+      "next": 16806,
+      "other": 25867
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       12373,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       9039,
+       "next"
+      ],
+      [
+       "0x916ab",
+       6980,
+       "next"
+      ],
+      [
+       "0x9191b",
+       711,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       39,
+       "at"
+      ],
+      [
+       "0x8fbbb",
+       24,
+       "next"
+      ],
+      [
+       "0x8fc23",
+       21,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       12,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       8,
+       "next"
+      ],
+      [
+       "0x1055b7",
+       7,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       1,
+       "at"
+      ],
+      [
+       "0xffec7",
+       1,
+       "next"
+      ],
+      [
+       "0xffef7",
+       1,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ]
+     ],
+     "total": 55086
+    },
+    "moving": {
+     "counts": {
+      "at": 16460,
+      "next": 24485,
+      "other": 33981
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       16415,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       12854,
+       "next"
+      ],
+      [
+       "0x916ab",
+       10488,
+       "next"
+      ],
+      [
+       "0x9191b",
+       1047,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       44,
+       "at"
+      ],
+      [
+       "0x8fbbb",
+       35,
+       "next"
+      ],
+      [
+       "0x8fc23",
+       26,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       14,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       12,
+       "next"
+      ],
+      [
+       "0x1055b7",
+       5,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       1,
+       "at"
+      ],
+      [
+       "0xffec7",
+       1,
+       "next"
+      ],
+      [
+       "0xffef7",
+       1,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ]
+     ],
+     "total": 74926
+    },
+    "year": {
+     "counts": {
+      "at": 23188,
+      "next": 33281,
+      "other": 55360
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       23122,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       18253,
+       "next"
+      ],
+      [
+       "0x916ab",
+       13430,
+       "next"
+      ],
+      [
+       "0x9191b",
+       1450,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       64,
+       "at"
+      ],
+      [
+       "0x8fc23",
+       52,
+       "next"
+      ],
+      [
+       "0x8fbbb",
+       49,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       18,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       17,
+       "next"
+      ],
+      [
+       "0x1055b7",
+       8,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       2,
+       "at"
+      ],
+      [
+       "0xffec7",
+       1,
+       "next"
+      ],
+      [
+       "0xffef7",
+       1,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ]
+     ],
+     "total": 111829
+    }
+   }
+  },
+  "offline-v9.Azvvujde": {
+   "file": "ca1542d5c09de8a63a87a553593f6385a9e2837bdf2f647eab30c4253ffee978",
+   "library": {
+    "build_ids": [
+     "5e5b51f4c39af9ac589408c1dc432ba390a273cc"
+    ],
+    "same_inode": true,
+    "sha256": "9792e3cbb541c8f44c7acf5f14f4022ea62998ecc787d326bed4d8b6547dfd92"
+   },
+   "maps": [
+    "87f9234ea2c1a7d14f604bfaaee2af3a9b1df47bbb944e21887978b3facc94f0",
+    "9546aef36b9570d14c3c83825eba8c5f5e23954b12ad7bd47518253d0e245e59"
+   ],
+   "windows": {
+    "fixed": {
+     "counts": {
+      "at": 32951,
+      "next": 15900,
+      "other": 10156
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       32916,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       8752,
+       "next"
+      ],
+      [
+       "0x916ab",
+       6442,
+       "next"
+      ],
+      [
+       "0x9191b",
+       654,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       32,
+       "at"
+      ],
+      [
+       "0x8fc23",
+       22,
+       "next"
+      ],
+      [
+       "0x8fbbb",
+       18,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       6,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       3,
+       "at"
+      ],
+      [
+       "0xffef7",
+       2,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       2,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ]
+     ],
+     "total": 59007
+    },
+    "moving": {
+     "counts": {
+      "at": 69240,
+      "next": 21579,
+      "other": 17717
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       69199,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       12398,
+       "next"
+      ],
+      [
+       "0x916ab",
+       7942,
+       "next"
+      ],
+      [
+       "0x9191b",
+       1137,
+       "next"
+      ],
+      [
+       "0x8fc23",
+       42,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       37,
+       "at"
+      ],
+      [
+       "0x8fbbb",
+       35,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       16,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       5,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       4,
+       "at"
+      ],
+      [
+       "0xffef7",
+       2,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ]
+     ],
+     "total": 108536
+    },
+    "year": {
+     "counts": {
+      "at": 83995,
+      "next": 36297,
+      "other": 25832
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       83942,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       20917,
+       "next"
+      ],
+      [
+       "0x916ab",
+       13633,
+       "next"
+      ],
+      [
+       "0x9191b",
+       1607,
+       "next"
+      ],
+      [
+       "0x8fc23",
+       62,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       46,
+       "at"
+      ],
+      [
+       "0x8fbbb",
+       43,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       19,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       12,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       7,
+       "at"
+      ],
+      [
+       "0xffef7",
+       2,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ]
+     ],
+     "total": 146124
+    }
+   }
+  },
+  "offline-v9.OLOIi7vl": {
+   "file": "932f5dff93c662af9a583182da66505b4e2bcc3e58123e04fa0bf4090294fd89",
+   "library": {
+    "build_ids": [
+     "5e5b51f4c39af9ac589408c1dc432ba390a273cc"
+    ],
+    "same_inode": true,
+    "sha256": "9792e3cbb541c8f44c7acf5f14f4022ea62998ecc787d326bed4d8b6547dfd92"
+   },
+   "maps": [
+    "71a0fd30921afbbae323a13a2b949fbf6e9baa10a3318ad21271017fd0ebe8e5",
+    "2b17898458f6b82a9520fff56d0a0fa88ae455b90c46d8c77c3fbba51b575ac4"
+   ],
+   "windows": {
+    "fixed": {
+     "counts": {
+      "at": 13428,
+      "next": 18319,
+      "other": 24690
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       13364,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       9771,
+       "next"
+      ],
+      [
+       "0x916ab",
+       7765,
+       "next"
+      ],
+      [
+       "0x9191b",
+       704,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       62,
+       "at"
+      ],
+      [
+       "0x8fbbb",
+       22,
+       "next"
+      ],
+      [
+       "0x8fc23",
+       21,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       14,
+       "next"
+      ],
+      [
+       "0x1055b7",
+       9,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       5,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       2,
+       "at"
+      ],
+      [
+       "0xffef7",
+       2,
+       "next"
+      ],
+      [
+       "0xdc623",
+       1,
+       "next"
+      ],
+      [
+       "0xff407",
+       1,
+       "next"
+      ],
+      [
+       "0xffec7",
+       1,
+       "next"
+      ],
+      [
+       "0x1033b7",
+       1,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ]
+     ],
+     "total": 56437
+    },
+    "moving": {
+     "counts": {
+      "at": 15619,
+      "next": 23741,
+      "other": 25443
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       15576,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       12289,
+       "next"
+      ],
+      [
+       "0x916ab",
+       10192,
+       "next"
+      ],
+      [
+       "0x9191b",
+       901,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       262,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       40,
+       "at"
+      ],
+      [
+       "0x8fc23",
+       33,
+       "next"
+      ],
+      [
+       "0x8fbbb",
+       31,
+       "next"
+      ],
+      [
+       "0xff407",
+       13,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       6,
+       "next"
+      ],
+      [
+       "0x1055b7",
+       6,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       2,
+       "at"
+      ],
+      [
+       "0xffef7",
+       2,
+       "next"
+      ],
+      [
+       "0x1033b7",
+       2,
+       "next"
+      ],
+      [
+       "0xdc623",
+       1,
+       "next"
+      ],
+      [
+       "0xff405",
+       1,
+       "at"
+      ],
+      [
+       "0xffec7",
+       1,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ]
+     ],
+     "total": 64803
+    },
+    "year": {
+     "counts": {
+      "at": 20371,
+      "next": 30388,
+      "other": 40368
+     },
+     "locations": [
+      [
+       "0x9a72c",
+       20299,
+       "at"
+      ],
+      [
+       "0x9a72e",
+       16213,
+       "next"
+      ],
+      [
+       "0x916ab",
+       12564,
+       "next"
+      ],
+      [
+       "0x9191b",
+       1180,
+       "next"
+      ],
+      [
+       "0xfff2a",
+       312,
+       "next"
+      ],
+      [
+       "0x8fbb9",
+       68,
+       "at"
+      ],
+      [
+       "0x8fbbb",
+       40,
+       "next"
+      ],
+      [
+       "0x8fc23",
+       37,
+       "next"
+      ],
+      [
+       "0xff407",
+       15,
+       "next"
+      ],
+      [
+       "0x1055b7",
+       10,
+       "next"
+      ],
+      [
+       "0xe3b27",
+       8,
+       "next"
+      ],
+      [
+       "0xe3b25",
+       3,
+       "at"
+      ],
+      [
+       "0xdc623",
+       2,
+       "next"
+      ],
+      [
+       "0xffef7",
+       2,
+       "next"
+      ],
+      [
+       "0x1033b7",
+       2,
+       "next"
+      ],
+      [
+       "0xff405",
+       1,
+       "at"
+      ],
+      [
+       "0xffec7",
+       1,
+       "next"
+      ],
+      [
+       "0x1046c7",
+       1,
+       "next"
+      ],
+      [
+       "0x10cb62",
+       1,
+       "next"
+      ]
+     ],
+     "total": 91127
+    }
+   }
+  }
+ }
+}

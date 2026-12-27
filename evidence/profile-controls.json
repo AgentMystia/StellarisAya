@@ -1,0 +1,1822 @@
+{
+ "dates": {
+  "2307.03.17": {
+   "additional_profile_input": "d308bff9d7c5ddf35273a8345c9611ef6501a6ecc9621d8b1537ef6982f0bb53",
+   "camera": {
+    "autosave_2307.07.01": {
+     "bytes": [
+      51772141,
+      51772126
+     ],
+     "offset": 41799657,
+     "only_camera": true,
+     "unique": true
+    },
+    "autosave_2308.01.01": {
+     "bytes": [
+      50844452,
+      50844437
+     ],
+     "offset": 41718496,
+     "only_camera": true,
+     "unique": true
+    },
+    "ayaend": {
+     "bytes": [
+      50865867,
+      50865852
+     ],
+     "offset": 41604648,
+     "only_camera": true,
+     "unique": true
+    },
+    "ayastart": {
+     "bytes": [
+      57588913,
+      57588898
+     ],
+     "offset": 47809177,
+     "only_camera": true,
+     "unique": true
+    }
+   },
+   "cross_mode_fleets": {},
+   "joins": {
+    "A_Ap": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-2"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-3"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-4"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-5"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-6"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-7"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": true,
+     "inputs": true,
+     "operations": true,
+     "saves": {
+      "autosave_2307.07.01": {
+       "count": [
+        140162764,
+        140162764
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2308.01.01": {
+       "count": [
+        150776114,
+        150776114
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        155193703,
+        155193703
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        133279174,
+        133279174
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "A_J": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-2"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-3"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-4"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-5"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-6"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-7"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": true,
+     "inputs": true,
+     "operations": true,
+     "saves": {
+      "autosave_2307.07.01": {
+       "count": [
+        140162764,
+        140162764
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2308.01.01": {
+       "count": [
+        150776114,
+        150776114
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        155193703,
+        155193703
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        133279174,
+        133279174
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "A_R": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-2"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-3"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-4"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-5"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-6"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-7"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": true,
+     "inputs": true,
+     "operations": true,
+     "saves": {
+      "autosave_2307.07.01": {
+       "count": [
+        140162764,
+        140162764
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2308.01.01": {
+       "count": [
+        150776114,
+        150776114
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        155193703,
+        155193703
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        133279174,
+        133279174
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "Ap_R": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-2"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-3"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-4"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-5"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-6"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-7"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": true,
+     "inputs": true,
+     "operations": true,
+     "saves": {
+      "autosave_2307.07.01": {
+       "count": [
+        140162764,
+        140162764
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2308.01.01": {
+       "count": [
+        150776114,
+        150776114
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        155193703,
+        155193703
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        133279174,
+        133279174
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "J_Ap": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-2"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-3"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-4"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-5"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-6"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-7"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": true,
+     "inputs": true,
+     "operations": true,
+     "saves": {
+      "autosave_2307.07.01": {
+       "count": [
+        140162764,
+        140162764
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2308.01.01": {
+       "count": [
+        150776114,
+        150776114
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        155193703,
+        155193703
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        133279174,
+        133279174
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "J_R": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-2"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-3"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-4"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-5"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-6"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-7"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": true,
+     "inputs": true,
+     "operations": true,
+     "saves": {
+      "autosave_2307.07.01": {
+       "count": [
+        140162764,
+        140162764
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2308.01.01": {
+       "count": [
+        150776114,
+        150776114
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        155193703,
+        155193703
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        133279174,
+        133279174
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    }
+   },
+   "rows": {
+    "A": {
+     "controls": "97ad834666db5fea4611a1810b33670a0e510d17db6f3fe6ee90609921943291",
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "ledger": "fc17df259b39083ed658e0ceb2c67b22416d0111e756a41e39c6f82b7eeb6597",
+     "negative": false,
+     "snapshots": {
+      "after": {
+       "all": "d554ec68888a64143981add04a46b13a43497962bf4d6d7d3459039792607e99",
+       "controllers": 56,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 155193703,
+        "day": 830956,
+        "seed": 557973504,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "before": {
+       "all": "ea0fe452aa1d973f334c6d5b25b5199b04992cd50792cde8ba9102ed5a5e9b8d",
+       "controllers": 57,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 133279174,
+        "day": 830596,
+        "seed": 557973504,
+        "tick": 4,
+        "workers": 0
+       }
+      },
+      "prompt-1": {
+       "all": "30fcad3b9070da8b2c5b46764de72b06908e8139a65f2bc8004bd87dd75d7a85",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 134036201,
+        "day": 830607,
+        "seed": 557973504,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "prompt-2": {
+       "all": "0916209ecd408425811ba5afda25d556883bf6b41efc513ca18421f1236acd95",
+       "controllers": 58,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 135610793,
+        "day": 830623,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-3": {
+       "all": "46b36e43b5a10259d3a5ceab0911625a49d971bbc80dd7c10ac5af0c787bef24",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 136739129,
+        "day": 830642,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-4": {
+       "all": "6a9164555d145a873269925ac21d9ba74a91a43d8f73cf3395d71a0c2a096a88",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 142652779,
+        "day": 830742,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-5": {
+       "all": "79be1ee4beea0b0c0c49d2dbf15f71f91698218ce1811b834df05cc283e4e27b",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 142711823,
+        "day": 830743,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-6": {
+       "all": "42ec8e7cfdd7f5684c836c97a0962e3cde1cb3a836f59cfa80b591f61d66be40",
+       "controllers": 56,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 150776114,
+        "day": 830880,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-7": {
+       "all": "e33292f3ca5e270a71ee6f4f6c5c2ea55efa1b0eb686acf96a35a6669d26e073",
+       "controllers": 56,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 154681597,
+        "day": 830947,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      }
+     }
+    },
+    "Ap": {
+     "controls": "97ad834666db5fea4611a1810b33670a0e510d17db6f3fe6ee90609921943291",
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "ledger": "b8975e767fe55693a3a13f5d79bf2a0618f74f8c62308875a0742358d5ff6462",
+     "negative": false,
+     "snapshots": {
+      "after": {
+       "all": "d554ec68888a64143981add04a46b13a43497962bf4d6d7d3459039792607e99",
+       "controllers": 56,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 155193703,
+        "day": 830956,
+        "seed": 557973504,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "before": {
+       "all": "ea0fe452aa1d973f334c6d5b25b5199b04992cd50792cde8ba9102ed5a5e9b8d",
+       "controllers": 57,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 133279174,
+        "day": 830596,
+        "seed": 557973504,
+        "tick": 4,
+        "workers": 0
+       }
+      },
+      "prompt-1": {
+       "all": "30fcad3b9070da8b2c5b46764de72b06908e8139a65f2bc8004bd87dd75d7a85",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 134036201,
+        "day": 830607,
+        "seed": 557973504,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "prompt-2": {
+       "all": "0916209ecd408425811ba5afda25d556883bf6b41efc513ca18421f1236acd95",
+       "controllers": 58,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 135610793,
+        "day": 830623,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-3": {
+       "all": "46b36e43b5a10259d3a5ceab0911625a49d971bbc80dd7c10ac5af0c787bef24",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 136739129,
+        "day": 830642,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-4": {
+       "all": "6a9164555d145a873269925ac21d9ba74a91a43d8f73cf3395d71a0c2a096a88",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 142652779,
+        "day": 830742,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-5": {
+       "all": "79be1ee4beea0b0c0c49d2dbf15f71f91698218ce1811b834df05cc283e4e27b",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 142711823,
+        "day": 830743,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-6": {
+       "all": "42ec8e7cfdd7f5684c836c97a0962e3cde1cb3a836f59cfa80b591f61d66be40",
+       "controllers": 56,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 150776114,
+        "day": 830880,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-7": {
+       "all": "e33292f3ca5e270a71ee6f4f6c5c2ea55efa1b0eb686acf96a35a6669d26e073",
+       "controllers": 56,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 154681597,
+        "day": 830947,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      }
+     }
+    },
+    "J": {
+     "controls": "97ad834666db5fea4611a1810b33670a0e510d17db6f3fe6ee90609921943291",
+     "image": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+     "ledger": "226313e18313b82d5132ca100f20e7abed1341862f60dd1d96fa820f42cda486",
+     "negative": false,
+     "snapshots": {
+      "after": {
+       "all": "d554ec68888a64143981add04a46b13a43497962bf4d6d7d3459039792607e99",
+       "controllers": 56,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 155193703,
+        "day": 830956,
+        "seed": 557973504,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "before": {
+       "all": "ea0fe452aa1d973f334c6d5b25b5199b04992cd50792cde8ba9102ed5a5e9b8d",
+       "controllers": 57,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 133279174,
+        "day": 830596,
+        "seed": 557973504,
+        "tick": 4,
+        "workers": 0
+       }
+      },
+      "prompt-1": {
+       "all": "30fcad3b9070da8b2c5b46764de72b06908e8139a65f2bc8004bd87dd75d7a85",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 134036201,
+        "day": 830607,
+        "seed": 557973504,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "prompt-2": {
+       "all": "0916209ecd408425811ba5afda25d556883bf6b41efc513ca18421f1236acd95",
+       "controllers": 58,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 135610793,
+        "day": 830623,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-3": {
+       "all": "46b36e43b5a10259d3a5ceab0911625a49d971bbc80dd7c10ac5af0c787bef24",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 136739129,
+        "day": 830642,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-4": {
+       "all": "6a9164555d145a873269925ac21d9ba74a91a43d8f73cf3395d71a0c2a096a88",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 142652779,
+        "day": 830742,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-5": {
+       "all": "79be1ee4beea0b0c0c49d2dbf15f71f91698218ce1811b834df05cc283e4e27b",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 142711823,
+        "day": 830743,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-6": {
+       "all": "42ec8e7cfdd7f5684c836c97a0962e3cde1cb3a836f59cfa80b591f61d66be40",
+       "controllers": 56,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 150776114,
+        "day": 830880,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-7": {
+       "all": "e33292f3ca5e270a71ee6f4f6c5c2ea55efa1b0eb686acf96a35a6669d26e073",
+       "controllers": 56,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 154681597,
+        "day": 830947,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      }
+     }
+    },
+    "R": {
+     "controls": "97ad834666db5fea4611a1810b33670a0e510d17db6f3fe6ee90609921943291",
+     "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+     "ledger": "d623f9cf9a6cf180859e34bcc4d37032f9597ce2159321af7e4c7c8720c29019",
+     "negative": true,
+     "snapshots": {
+      "after": {
+       "all": "d554ec68888a64143981add04a46b13a43497962bf4d6d7d3459039792607e99",
+       "controllers": 56,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 155193703,
+        "day": 830956,
+        "seed": 557973504,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "before": {
+       "all": "ea0fe452aa1d973f334c6d5b25b5199b04992cd50792cde8ba9102ed5a5e9b8d",
+       "controllers": 57,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 133279174,
+        "day": 830596,
+        "seed": 557973504,
+        "tick": 4,
+        "workers": 0
+       }
+      },
+      "prompt-1": {
+       "all": "30fcad3b9070da8b2c5b46764de72b06908e8139a65f2bc8004bd87dd75d7a85",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 134036201,
+        "day": 830607,
+        "seed": 557973504,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "prompt-2": {
+       "all": "0916209ecd408425811ba5afda25d556883bf6b41efc513ca18421f1236acd95",
+       "controllers": 58,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 135610793,
+        "day": 830623,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-3": {
+       "all": "46b36e43b5a10259d3a5ceab0911625a49d971bbc80dd7c10ac5af0c787bef24",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 136739129,
+        "day": 830642,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-4": {
+       "all": "6a9164555d145a873269925ac21d9ba74a91a43d8f73cf3395d71a0c2a096a88",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 142652779,
+        "day": 830742,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-5": {
+       "all": "79be1ee4beea0b0c0c49d2dbf15f71f91698218ce1811b834df05cc283e4e27b",
+       "controllers": 57,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 142711823,
+        "day": 830743,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-6": {
+       "all": "42ec8e7cfdd7f5684c836c97a0962e3cde1cb3a836f59cfa80b591f61d66be40",
+       "controllers": 56,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 150776114,
+        "day": 830880,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-7": {
+       "all": "e33292f3ca5e270a71ee6f4f6c5c2ea55efa1b0eb686acf96a35a6669d26e073",
+       "controllers": 56,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 154681597,
+        "day": 830947,
+        "seed": 557973504,
+        "tick": 2,
+        "workers": 0
+       }
+      }
+     }
+    }
+   }
+  },
+  "2311.01.01": {
+   "additional_profile_input": "d308bff9d7c5ddf35273a8345c9611ef6501a6ecc9621d8b1537ef6982f0bb53",
+   "camera": {},
+   "cross_mode_fleets": {
+    "autosave_2311.07.01": {
+     "archives": [
+      {
+       "fleet": "71af60dceaea391f13ea6efcce1a741470af340090105a8c425b067a409f488d",
+       "gamestate": "adbe489d0790af8b2d8bbb5a7ae3aae3295db919c498f68b941faa8746cbe561",
+       "occupied": 3211,
+       "order": "8c67c6ab34b930fbb3f07149a08ed683e018d59a214ea884f16fed20877d4b28",
+       "slots": 3354
+      },
+      {
+       "fleet": "71af60dceaea391f13ea6efcce1a741470af340090105a8c425b067a409f488d",
+       "gamestate": "adbe489d0790af8b2d8bbb5a7ae3aae3295db919c498f68b941faa8746cbe561",
+       "occupied": 3211,
+       "order": "8c67c6ab34b930fbb3f07149a08ed683e018d59a214ea884f16fed20877d4b28",
+       "slots": 3354
+      }
+     ],
+     "changes": [],
+     "differences": {
+      "counts": {
+       "both_empty": 143,
+       "both_live": 3211
+      },
+      "first": {
+       "both_empty": 113,
+       "both_live": 0
+      },
+      "union": 3354
+     }
+    },
+    "autosave_2312.01.01": {
+     "archives": [
+      {
+       "fleet": "e1288270c87e614ce8e69d19a696fc2decf6351ba9b5c2aaf2e2b113b9b2b49d",
+       "gamestate": "33c7f54196b72798bfc6643081b23c3c7962576f00919458909d3cb52dab54f3",
+       "occupied": 3200,
+       "order": "8c67c6ab34b930fbb3f07149a08ed683e018d59a214ea884f16fed20877d4b28",
+       "slots": 3354
+      },
+      {
+       "fleet": "7f6a30d633638d902bf51c58917ff4d0fe03479fcb64ae4e703501554a729220",
+       "gamestate": "c27cf2190f4103f1242fe53d3911432fad30340a2844083b1cb2a58647fdc5dd",
+       "occupied": 3200,
+       "order": "8c67c6ab34b930fbb3f07149a08ed683e018d59a214ea884f16fed20877d4b28",
+       "slots": 3354
+      }
+     ],
+     "changes": [
+      {
+       "ident": 654313263,
+       "new": [
+        11,
+        51382875
+       ],
+       "old": [
+        7,
+        51382875
+       ],
+       "only": true,
+       "slot": 1839
+      }
+     ],
+     "differences": {
+      "counts": {
+       "both_empty": 154,
+       "both_live": 3200,
+       "live_bytes": 1,
+       "next": 1
+      },
+      "first": {
+       "both_empty": 54,
+       "both_live": 0,
+       "live_bytes": 1839,
+       "next": 1839
+      },
+      "union": 3354
+     }
+    },
+    "ayaend": {
+     "archives": [
+      {
+       "fleet": "e1288270c87e614ce8e69d19a696fc2decf6351ba9b5c2aaf2e2b113b9b2b49d",
+       "gamestate": "33c7f54196b72798bfc6643081b23c3c7962576f00919458909d3cb52dab54f3",
+       "occupied": 3200,
+       "order": "8c67c6ab34b930fbb3f07149a08ed683e018d59a214ea884f16fed20877d4b28",
+       "slots": 3354
+      },
+      {
+       "fleet": "7f6a30d633638d902bf51c58917ff4d0fe03479fcb64ae4e703501554a729220",
+       "gamestate": "c27cf2190f4103f1242fe53d3911432fad30340a2844083b1cb2a58647fdc5dd",
+       "occupied": 3200,
+       "order": "8c67c6ab34b930fbb3f07149a08ed683e018d59a214ea884f16fed20877d4b28",
+       "slots": 3354
+      }
+     ],
+     "changes": [
+      {
+       "ident": 654313263,
+       "new": [
+        11,
+        51382875
+       ],
+       "old": [
+        7,
+        51382875
+       ],
+       "only": true,
+       "slot": 1839
+      }
+     ],
+     "differences": {
+      "counts": {
+       "both_empty": 154,
+       "both_live": 3200,
+       "live_bytes": 1,
+       "next": 1
+      },
+      "first": {
+       "both_empty": 54,
+       "both_live": 0,
+       "live_bytes": 1839,
+       "next": 1839
+      },
+      "union": 3354
+     }
+    },
+    "ayastart": {
+     "archives": [
+      {
+       "fleet": "109e964e2f8bacb2cef031dcbb080b7618048d056ca515c9f0707842146e3865",
+       "gamestate": "920c28bbbe366424bb71023d254e79221ef7ece715967b9df5e7a966bb672da9",
+       "occupied": 3205,
+       "order": "8c67c6ab34b930fbb3f07149a08ed683e018d59a214ea884f16fed20877d4b28",
+       "slots": 3354
+      },
+      {
+       "fleet": "109e964e2f8bacb2cef031dcbb080b7618048d056ca515c9f0707842146e3865",
+       "gamestate": "920c28bbbe366424bb71023d254e79221ef7ece715967b9df5e7a966bb672da9",
+       "occupied": 3205,
+       "order": "8c67c6ab34b930fbb3f07149a08ed683e018d59a214ea884f16fed20877d4b28",
+       "slots": 3354
+      }
+     ],
+     "changes": [],
+     "differences": {
+      "counts": {
+       "both_empty": 149,
+       "both_live": 3205
+      },
+      "first": {
+       "both_empty": 197,
+       "both_live": 0
+      },
+      "union": 3354
+     }
+    }
+   },
+   "joins": {
+    "A_Ap": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": false,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": false,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": false,
+     "inputs": true,
+     "operations": false,
+     "saves": {
+      "autosave_2311.07.01": {
+       "count": [
+        35846211,
+        35720681
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2312.01.01": {
+       "count": [
+        50661033,
+        50895679
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        50661033,
+        50895679
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        21567809,
+        21567809
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "A_J": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": true,
+     "inputs": true,
+     "operations": true,
+     "saves": {
+      "autosave_2311.07.01": {
+       "count": [
+        35846211,
+        35846211
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2312.01.01": {
+       "count": [
+        50661033,
+        50661033
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        50661033,
+        50661033
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        21567809,
+        21567809
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "A_R": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": true,
+     "inputs": true,
+     "operations": true,
+     "saves": {
+      "autosave_2311.07.01": {
+       "count": [
+        35846211,
+        35846211
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2312.01.01": {
+       "count": [
+        50661033,
+        50661033
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        50661033,
+        50661033
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        21567809,
+        21567809
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "Ap_R": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": false,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": false,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": false,
+     "inputs": true,
+     "operations": false,
+     "saves": {
+      "autosave_2311.07.01": {
+       "count": [
+        35720681,
+        35846211
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2312.01.01": {
+       "count": [
+        50895679,
+        50661033
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        50895679,
+        50661033
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        21567809,
+        21567809
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "J_Ap": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": false,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": false,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": false,
+     "inputs": true,
+     "operations": false,
+     "saves": {
+      "autosave_2311.07.01": {
+       "count": [
+        35846211,
+        35720681
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2312.01.01": {
+       "count": [
+        50661033,
+        50895679
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        50661033,
+        50895679
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        21567809,
+        21567809
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    },
+    "J_R": {
+     "anchors": [
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "before"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "prompt-1"
+      },
+      {
+       "aligned": true,
+       "equal": true,
+       "point": "after"
+      }
+     ],
+     "decisions": true,
+     "effects": true,
+     "inputs": true,
+     "operations": true,
+     "saves": {
+      "autosave_2311.07.01": {
+       "count": [
+        35846211,
+        35846211
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      },
+      "autosave_2312.01.01": {
+       "count": [
+        50661033,
+        50661033
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayaend": {
+       "count": [
+        50661033,
+        50661033
+       ],
+       "game": false,
+       "meta": true,
+       "same_position": true
+      },
+      "ayastart": {
+       "count": [
+        21567809,
+        21567809
+       ],
+       "game": true,
+       "meta": true,
+       "same_position": true
+      }
+     }
+    }
+   },
+   "rows": {
+    "A": {
+     "controls": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "ledger": "ae699e544f1f50d9f48dc4162c5555768234a8359541fead7e68876317411571",
+     "negative": false,
+     "snapshots": {
+      "after": {
+       "all": "97844bb9a30e0146907f1d8d695dae837b7024cb80cbda70bbcdec7a7d1244d6",
+       "controllers": 69,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 50661033,
+        "day": 832320,
+        "seed": 828326330,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "before": {
+       "all": "8b0b9ae52a474529a487738763cf767373a9991a2c5493d070cfd4f04f4274a5",
+       "controllers": 69,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 21567809,
+        "day": 831960,
+        "seed": 828326330,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-1": {
+       "all": "bbd68acce0c5890e5694b94820485513a9d28c8cc36c686558d39c24bb7bd349",
+       "controllers": 70,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 29152956,
+        "day": 832055,
+        "seed": 828326330,
+        "tick": 2,
+        "workers": 0
+       }
+      }
+     }
+    },
+    "Ap": {
+     "controls": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "ledger": "f89d0462263704e2e1fa5ded5114ae128fb31fdb0c7cc02c6c6e2180acdb6e71",
+     "negative": true,
+     "snapshots": {
+      "after": {
+       "all": "4dca3c0a75754990070c59a000313ca3986baf76cc4c13d6f59297b4d3c2ad33",
+       "controllers": 70,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 50895679,
+        "day": 832320,
+        "seed": 828326330,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "before": {
+       "all": "8b0b9ae52a474529a487738763cf767373a9991a2c5493d070cfd4f04f4274a5",
+       "controllers": 69,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 21567809,
+        "day": 831960,
+        "seed": 828326330,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-1": {
+       "all": "50e2707f40a6a629fd62106fc3180bfa2fb793b48a4d6078b00edd32194a5a98",
+       "controllers": 70,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 29023281,
+        "day": 832055,
+        "seed": 828326330,
+        "tick": 2,
+        "workers": 0
+       }
+      }
+     }
+    },
+    "J": {
+     "controls": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+     "image": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+     "ledger": "b28bf61f980b13d6683e6931840db97961294c0daceb9f9bdd8cb19a69c872d4",
+     "negative": false,
+     "snapshots": {
+      "after": {
+       "all": "97844bb9a30e0146907f1d8d695dae837b7024cb80cbda70bbcdec7a7d1244d6",
+       "controllers": 69,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 50661033,
+        "day": 832320,
+        "seed": 828326330,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "before": {
+       "all": "8b0b9ae52a474529a487738763cf767373a9991a2c5493d070cfd4f04f4274a5",
+       "controllers": 69,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 21567809,
+        "day": 831960,
+        "seed": 828326330,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-1": {
+       "all": "bbd68acce0c5890e5694b94820485513a9d28c8cc36c686558d39c24bb7bd349",
+       "controllers": 70,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 29152956,
+        "day": 832055,
+        "seed": 828326330,
+        "tick": 2,
+        "workers": 0
+       }
+      }
+     }
+    },
+    "R": {
+     "controls": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+     "image": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975",
+     "ledger": "8fed69c050fa639fe5d382b1bbcb19f5ad7869f868beb22c91bf60eb9fc14d76",
+     "negative": false,
+     "snapshots": {
+      "after": {
+       "all": "97844bb9a30e0146907f1d8d695dae837b7024cb80cbda70bbcdec7a7d1244d6",
+       "controllers": 69,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 50661033,
+        "day": 832320,
+        "seed": 828326330,
+        "tick": 0,
+        "workers": 0
+       }
+      },
+      "before": {
+       "all": "8b0b9ae52a474529a487738763cf767373a9991a2c5493d070cfd4f04f4274a5",
+       "controllers": 69,
+       "key": null,
+       "state": {
+        "ai": 1,
+        "count": 21567809,
+        "day": 831960,
+        "seed": 828326330,
+        "tick": 2,
+        "workers": 0
+       }
+      },
+      "prompt-1": {
+       "all": "bbd68acce0c5890e5694b94820485513a9d28c8cc36c686558d39c24bb7bd349",
+       "controllers": 70,
+       "key": "Return",
+       "state": {
+        "ai": 1,
+        "count": 29152956,
+        "day": 832055,
+        "seed": 828326330,
+        "tick": 2,
+        "workers": 0
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "sources": {
+  "cloud-profile.json": "3666a36822ecaa1ba1f05a0145dcff70c979fc1fe9048428bc66e39a07143275",
+  "cloud-v29cb.json": "4dbb089e456cd9816215674231d13fb25585c34fdae1c64416f13f86b01e6aaf",
+  "plan-32.zh-CN.md": "04632534c13d2932850ba4e4b396b46c8668bb7f70dc35f79b4519696edf751e",
+  "profile_controls.py": "b08763f60bfd404bfc772048431b00c9792a06550d91523dfd896e1b27826814"
+ }
+}

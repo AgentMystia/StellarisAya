@@ -1,0 +1,413 @@
+{
+ "frozen": "2ccbea43ff8ae6d177354bab94d2958f07e142e1a728010b7eed89a34440d51b",
+ "prediction": {
+  "admissible": false,
+  "first_only": {
+   "changed_contexts": 2,
+   "changed_query_values": [
+    0,
+    0
+   ],
+   "compatible": true,
+   "covered": 512,
+   "edges": 2,
+   "first": null,
+   "fixed": 983,
+   "full": true,
+   "partial_sha256": "003ec930208dc606cc2738af91df558018b745d2a140ca9e358672f42b50f3b2",
+   "repeated_across_contexts": 0,
+   "stats": {
+    "cells": 48,
+    "constraints": 106215,
+    "identical": 464,
+    "words": 48
+   },
+   "total": 512
+  },
+  "held_out": 3451,
+  "observations": [
+   "f01cf530dbf3303232003aeeafc6401ba7d49c256c59b9d89249520125f33f70",
+   "237f211678cd352b22acdcab27f998cbca6807575a23c156d7cbfc49ec8db04d"
+  ],
+  "plan": "eadd5844bb5fcbc2fb1ef70efbbd43b9782df13c01c974b5605ae6d372a6e8c0",
+  "prefix": {
+   "changed_contexts": 93,
+   "changed_query_values": [
+    51,
+    51
+   ],
+   "compatible": false,
+   "covered": 966,
+   "edges": 59,
+   "first": {
+    "forward": false,
+    "ordinal": 102,
+    "position": -1,
+    "reverse": false,
+    "start": 1801
+   },
+   "fixed": null,
+   "full": false,
+   "partial_sha256": null,
+   "repeated_across_contexts": 2,
+   "stats": {
+    "cells": 54,
+    "conflicts": 329,
+    "constraints": 155821,
+    "context": 58,
+    "identical": 756,
+    "keys": 162,
+    "words": 210
+   },
+   "total": 1024
+  }
+ },
+ "proof": {
+  "collision": [
+   "sat",
+   "ec3e636de290e4aca5fe1f6eaaada8907a330d22af7d44e03d8753e5ba76b8e6"
+  ],
+  "only_table": [
+   "sat",
+   "0c23bf047eda568c1cf13cca3161bb59c22b8ea8fbd030ef412ea004a99aa82d"
+  ],
+  "single": [
+   "unsat",
+   "27ed04a756818649f93fbb51e3ed92c6ec82c18c1e7cec71146c1e30372a08f0"
+  ]
+ },
+ "report": {
+  "2311.01.01": {
+   "combined": {
+    "changed_contexts": 128,
+    "changed_query_values": [
+     76,
+     76
+    ],
+    "compatible": false,
+    "covered": 1351,
+    "edges": 92,
+    "first": {
+     "forward": false,
+     "ordinal": 102,
+     "position": -1,
+     "reverse": false,
+     "start": 1801
+    },
+    "fixed": null,
+    "full": false,
+    "partial_sha256": null,
+    "repeated_across_contexts": 2,
+    "stats": {
+     "cells": 73,
+     "conflicts": 503,
+     "constraints": 221981,
+     "context": 185,
+     "identical": 884,
+     "keys": 417,
+     "words": 467
+    },
+    "total": 1536
+   },
+   "prefix": {
+    "changed_contexts": 93,
+    "changed_query_values": [
+     51,
+     51
+    ],
+    "compatible": false,
+    "covered": 966,
+    "edges": 59,
+    "first": {
+     "forward": false,
+     "ordinal": 102,
+     "position": -1,
+     "reverse": false,
+     "start": 1801
+    },
+    "fixed": null,
+    "full": false,
+    "partial_sha256": null,
+    "repeated_across_contexts": 2,
+    "stats": {
+     "cells": 54,
+     "conflicts": 329,
+     "constraints": 155821,
+     "context": 58,
+     "identical": 756,
+     "keys": 162,
+     "words": 210
+    },
+    "total": 1024
+   },
+   "segments": [
+    {
+     "changed_contexts": 2,
+     "changed_query_values": [
+      0,
+      0
+     ],
+     "compatible": true,
+     "covered": 512,
+     "edges": 2,
+     "first": null,
+     "fixed": 983,
+     "full": true,
+     "partial_sha256": "003ec930208dc606cc2738af91df558018b745d2a140ca9e358672f42b50f3b2",
+     "repeated_across_contexts": 0,
+     "stats": {
+      "cells": 48,
+      "constraints": 106215,
+      "identical": 464,
+      "words": 48
+     },
+     "total": 512
+    },
+    {
+     "changed_contexts": 93,
+     "changed_query_values": [
+      51,
+      51
+     ],
+     "compatible": false,
+     "covered": 454,
+     "edges": 59,
+     "first": {
+      "forward": false,
+      "ordinal": 102,
+      "position": -1,
+      "reverse": true,
+      "start": 1801
+     },
+     "fixed": null,
+     "full": false,
+     "partial_sha256": null,
+     "repeated_across_contexts": 2,
+     "stats": {
+      "cells": 6,
+      "conflicts": 284,
+      "constraints": 49606,
+      "context": 58,
+      "identical": 292,
+      "keys": 162,
+      "words": 162
+     },
+     "total": 512
+    },
+    {
+     "changed_contexts": 74,
+     "changed_query_values": [
+      30,
+      29
+     ],
+     "compatible": false,
+     "covered": 385,
+     "edges": 38,
+     "first": {
+      "forward": false,
+      "ordinal": 95,
+      "position": -1,
+      "reverse": true,
+      "start": 3451
+     },
+     "fixed": null,
+     "full": false,
+     "partial_sha256": null,
+     "repeated_across_contexts": 2,
+     "stats": {
+      "cells": 19,
+      "conflicts": 70,
+      "constraints": 66160,
+      "context": 127,
+      "identical": 128,
+      "keys": 255,
+      "words": 257
+     },
+     "total": 512
+    }
+   ],
+   "sources": [
+    "750a7d0780ab2b7cd87b0b0b215eb8554065d2b0a4c79b83ec272b94d485b42c",
+    "b92a0f9df6ce57064b86b8ca3245993fe2e21af159f4413e579320660583d909"
+   ],
+   "test": null
+  },
+  "2320.03.25": {
+   "combined": {
+    "changed_contexts": 64,
+    "changed_query_values": [
+     11,
+     8
+    ],
+    "compatible": false,
+    "covered": 867,
+    "edges": 18,
+    "first": {
+     "forward": false,
+     "ordinal": 24,
+     "position": -1,
+     "reverse": true,
+     "start": 31
+    },
+    "fixed": null,
+    "full": false,
+    "partial_sha256": null,
+    "repeated_across_contexts": 3,
+    "stats": {
+     "cells": 12,
+     "conflicts": 571,
+     "constraints": 150156,
+     "context": 668,
+     "identical": 723,
+     "keys": 143,
+     "position": 1,
+     "words": 144
+    },
+    "total": 1536
+   },
+   "prefix": {
+    "changed_contexts": 56,
+    "changed_query_values": [
+     7,
+     5
+    ],
+    "compatible": false,
+    "covered": 795,
+    "edges": 10,
+    "first": {
+     "forward": false,
+     "ordinal": 24,
+     "position": -1,
+     "reverse": true,
+     "start": 31
+    },
+    "fixed": null,
+    "full": false,
+    "partial_sha256": null,
+    "repeated_across_contexts": 3,
+    "stats": {
+     "cells": 6,
+     "conflicts": 563,
+     "constraints": 141825,
+     "context": 229,
+     "identical": 659,
+     "keys": 135,
+     "words": 136
+    },
+    "total": 1024
+   },
+   "segments": [
+    {
+     "changed_contexts": 56,
+     "changed_query_values": [
+      7,
+      5
+     ],
+     "compatible": false,
+     "covered": 283,
+     "edges": 10,
+     "first": {
+      "forward": false,
+      "ordinal": 24,
+      "position": -1,
+      "reverse": true,
+      "start": 31
+     },
+     "fixed": null,
+     "full": false,
+     "partial_sha256": null,
+     "repeated_across_contexts": 3,
+     "stats": {
+      "cells": 6,
+      "conflicts": 174,
+      "constraints": 60686,
+      "context": 229,
+      "identical": 147,
+      "keys": 135,
+      "words": 136
+     },
+     "total": 512
+    },
+    {
+     "changed_contexts": 0,
+     "changed_query_values": [
+      0,
+      0
+     ],
+     "compatible": true,
+     "covered": 512,
+     "edges": 0,
+     "first": null,
+     "fixed": 1013,
+     "full": true,
+     "partial_sha256": "9eb74aa50439601806a2cf3e96575f643e4257c7456450b93caf5b7a66f3fc1d",
+     "repeated_across_contexts": 0,
+     "stats": {
+      "constraints": 81139,
+      "identical": 512
+     },
+     "total": 512
+    },
+    {
+     "changed_contexts": 9,
+     "changed_query_values": [
+      4,
+      7
+     ],
+     "compatible": false,
+     "covered": 72,
+     "edges": 9,
+     "first": {
+      "forward": false,
+      "ordinal": 114,
+      "position": -1,
+      "reverse": true,
+      "start": 3451
+     },
+     "fixed": null,
+     "full": false,
+     "partial_sha256": null,
+     "repeated_across_contexts": 0,
+     "stats": {
+      "cells": 6,
+      "conflicts": 8,
+      "constraints": 8331,
+      "context": 439,
+      "identical": 64,
+      "keys": 8,
+      "position": 1,
+      "words": 8
+     },
+     "total": 512
+    }
+   ],
+   "sources": [
+    "0982c889acd1324d79f7832cb2d66511f421f9265af785ab9fe5f47fba4c6be1",
+    "0b410d8952f7c71e57d41d631d77bef52c00126712d3a764eae651b1a53694d3"
+   ],
+   "test": null
+  }
+ },
+ "witness": {
+  "cell": 254,
+  "executions": 8,
+  "length": 319,
+  "lookup": [
+   [
+    254,
+    -1
+   ],
+   [
+    -1,
+    254
+   ]
+  ],
+  "observed": [
+   -1,
+   -1
+  ],
+  "ordinal": 111,
+  "same_input": true,
+  "start": 431
+ }
+}

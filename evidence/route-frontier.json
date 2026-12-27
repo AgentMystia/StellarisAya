@@ -1,0 +1,95 @@
+{
+ "assignment": {
+  "alias": {
+   "query": "c0bfcfa457f0dee611ef7b3e7438dfe02c9f327820ef1955699371445c90d362",
+   "status": "unsat"
+  },
+  "at_zero": {
+   "query": "873ec7cedb9108657b61673d1128fe6b3129c5ce6ce3e12883a73f9476730394",
+   "status": "unsat"
+  },
+  "different_residue": {
+   "query": "6239a3d0b17c4940adf8a3f3199097a74eb9f2550588aa7556eefe8bf4dae9cf",
+   "status": "unsat"
+  },
+  "naive_wrap": {
+   "query": "8b500becf37908c91e98ffd9d0ff3dabc78fec0716689e8ed307f4fab914a68e",
+   "status": "sat"
+  },
+  "next": {
+   "query": "866bbb42e72495fd03657659d577f5f7d997f0e5c4a7ad5639e8eef01efcc6e4",
+   "status": "unsat"
+  },
+  "range": {
+   "query": "6fa5aedf1c564791ed05d2756e70527dda20f990acdd951b37c5c6f5bdb4c287",
+   "status": "unsat"
+  }
+ },
+ "each": {
+  "calls": 3210,
+  "code": "26d179ee12035bbc8c32ca6d60142049967f569fb18af1f62cd6ac9175da0ea0",
+  "log": "989a988fd8ee1eb9a6a12a3f89f3d7426b1d77b794d8a395e7b5c2698525bfc5"
+ },
+ "images": {
+  "product": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1"
+ },
+ "intervals": {
+  "0x191bd20": {
+   "body": "f1a3ec1c5d0e721a018dc7344aa6daf130314a0d29d99ee477eb168dee2c167e",
+   "end": "0x191d009"
+  },
+  "0x193b630": {
+   "body": "7bdea4a5ae462f825141763c4322ea016adfc8c998380b8a7c64c78287ab957c",
+   "end": "0x193bb07"
+  },
+  "0x193bb10": {
+   "body": "6c27213a7cc0e1a9a08532e0ecfd323dd5a4964c0dfb78100138fe638736e470",
+   "end": "0x193bce2"
+  },
+  "0x194c650": {
+   "body": "eb9e395b0eeaf6629bf65af8fcb7b79df4b6e1cfd2ec7b8842dd31fd845b40ac",
+   "end": "0x194c8fb"
+  },
+  "0x194f060": {
+   "body": "dec9bd7c4b212b19b788f52fec358e761d65d29d90238d20c000f377e87cf2c7",
+   "end": "0x194f0b3"
+  },
+  "0x194f0c0": {
+   "body": "9f70e23d5f54b272094a3d8313fdf4c8069bbc037afc2a9911c959f16d8c8241",
+   "end": "0x194ff44"
+  },
+  "0x1a8acf0": {
+   "body": "c376d95e1c388fdceb77fbb7c22fd6f79d74b761c632644dc8cf53a1caca66ff",
+   "end": "0x1a8b033"
+  },
+  "0x1a975e0": {
+   "body": "cf28a19f1faeab9bd9e787345ee7a47f4026ffcd04e6172f80c1572ee3b74198",
+   "end": "0x1a976ca"
+  }
+ },
+ "route": {
+  "known_nonzero": {
+   "expression": "155433315bb62aca81ce2443e441d3bade7c8f4bd49185dd9dbc4ce958339c88",
+   "status": "unsat"
+  },
+  "low_byte_any": {
+   "expression": "f13dfd395f0cefd74d8d03c0ec670fcdd125eb6dd0ec88f3b94ddc8c018497c9",
+   "status": "unsat"
+  },
+  "test_jle": {
+   "expression": "3671192c692dbe2cab9bc97880f238c2d9405f6ca16a8e15ea97d88d63cf2d25",
+   "status": "unsat"
+  },
+  "wrong_other_source": {
+   "expression": "b1f9134a1b709b55776997b4b8b7adaee0c1d106ecd6547d08206f5a69c7a605",
+   "status": "sat"
+  },
+  "wrong_unsigned": {
+   "expression": "93a2e1d11ba8b5bb027fd3848af5975c0c2d306ab7adba0d6b81863c7ad20508",
+   "status": "sat"
+  }
+ },
+ "scope": "matched inputs at the signed branch and the ordered assignment only",
+ "tested_inputs": 1070
+}

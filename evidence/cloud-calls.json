@@ -1,0 +1,923 @@
+{
+ "controls": {
+  "flag": [
+   31,
+   0
+  ],
+  "movement": [
+   91,
+   0
+  ],
+  "origin": "offline-stock.pGfELOWZ",
+  "rejected": {
+   "hit": "wrong first match",
+   "order": "out of order",
+   "register": "different live result",
+   "truncated": "missing window",
+   "vector": "stock did not predict live output"
+  }
+ },
+ "native": {
+  "calls": 3072,
+  "outputs": "8a35c74f71da4b6d1791fedb2e57b640f03e5b4891c16159b438795b10c22048",
+  "payload": "938f2eea2b3436a961baf11c03211e0a39a178955353e0ff97bff6290e444051",
+  "programs": {
+   "A": {
+    "checks": {
+     "offline-stock.ADIr9v27/1861": {
+      "calls": 256,
+      "check": 7859017465772165874,
+      "ns": 0,
+      "turn": 7
+     },
+     "offline-stock.ADIr9v27/3511": {
+      "calls": 256,
+      "check": 1712582166540187485,
+      "ns": 0,
+      "turn": 8
+     },
+     "offline-stock.ADIr9v27/491": {
+      "calls": 256,
+      "check": 18180639547460860682,
+      "ns": 0,
+      "turn": 6
+     },
+     "offline-stock.pGfELOWZ/1861": {
+      "calls": 256,
+      "check": 2362760422417283484,
+      "ns": 0,
+      "turn": 1
+     },
+     "offline-stock.pGfELOWZ/3511": {
+      "calls": 256,
+      "check": 1231460608151171471,
+      "ns": 0,
+      "turn": 2
+     },
+     "offline-stock.pGfELOWZ/91": {
+      "calls": 256,
+      "check": 11934263175220242468,
+      "ns": 0,
+      "turn": 0
+     },
+     "offline-v29cb.QkbbLZd5/1861": {
+      "calls": 256,
+      "check": 7859017465772165874,
+      "ns": 0,
+      "turn": 10
+     },
+     "offline-v29cb.QkbbLZd5/3511": {
+      "calls": 256,
+      "check": 1712582166540187485,
+      "ns": 0,
+      "turn": 11
+     },
+     "offline-v29cb.QkbbLZd5/491": {
+      "calls": 256,
+      "check": 18180639547460860682,
+      "ns": 0,
+      "turn": 9
+     },
+     "offline-v29cb.i2ojZu1o/1861": {
+      "calls": 256,
+      "check": 2362760422417283484,
+      "ns": 0,
+      "turn": 4
+     },
+     "offline-v29cb.i2ojZu1o/3511": {
+      "calls": 256,
+      "check": 1231460608151171471,
+      "ns": 0,
+      "turn": 5
+     },
+     "offline-v29cb.i2ojZu1o/91": {
+      "calls": 256,
+      "check": 11934263175220242468,
+      "ns": 0,
+      "turn": 3
+     }
+    },
+    "elf": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "fixture": "c5cd1bfe00a4e76bcd7ae9eb154ee0d972fdfe5ce05b134a9a20113f53373d1f"
+   },
+   "J": {
+    "checks": {
+     "offline-stock.ADIr9v27/1861": {
+      "calls": 256,
+      "check": 7859017465772165874,
+      "ns": 0,
+      "turn": 7
+     },
+     "offline-stock.ADIr9v27/3511": {
+      "calls": 256,
+      "check": 1712582166540187485,
+      "ns": 0,
+      "turn": 8
+     },
+     "offline-stock.ADIr9v27/491": {
+      "calls": 256,
+      "check": 18180639547460860682,
+      "ns": 0,
+      "turn": 6
+     },
+     "offline-stock.pGfELOWZ/1861": {
+      "calls": 256,
+      "check": 2362760422417283484,
+      "ns": 0,
+      "turn": 1
+     },
+     "offline-stock.pGfELOWZ/3511": {
+      "calls": 256,
+      "check": 1231460608151171471,
+      "ns": 0,
+      "turn": 2
+     },
+     "offline-stock.pGfELOWZ/91": {
+      "calls": 256,
+      "check": 11934263175220242468,
+      "ns": 0,
+      "turn": 0
+     },
+     "offline-v29cb.QkbbLZd5/1861": {
+      "calls": 256,
+      "check": 7859017465772165874,
+      "ns": 0,
+      "turn": 10
+     },
+     "offline-v29cb.QkbbLZd5/3511": {
+      "calls": 256,
+      "check": 1712582166540187485,
+      "ns": 0,
+      "turn": 11
+     },
+     "offline-v29cb.QkbbLZd5/491": {
+      "calls": 256,
+      "check": 18180639547460860682,
+      "ns": 0,
+      "turn": 9
+     },
+     "offline-v29cb.i2ojZu1o/1861": {
+      "calls": 256,
+      "check": 2362760422417283484,
+      "ns": 0,
+      "turn": 4
+     },
+     "offline-v29cb.i2ojZu1o/3511": {
+      "calls": 256,
+      "check": 1231460608151171471,
+      "ns": 0,
+      "turn": 5
+     },
+     "offline-v29cb.i2ojZu1o/91": {
+      "calls": 256,
+      "check": 11934263175220242468,
+      "ns": 0,
+      "turn": 3
+     }
+    },
+    "elf": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+    "fixture": "7997e6538c979d145f20c7df6a6914d4482fea970d3f7ccce26434252429a0c6"
+   }
+  }
+ },
+ "runs": {
+  "offline-stock.ADIr9v27": {
+   "date": "2311.01.01",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "ledger": "ae699e544f1f50d9f48dc4162c5555768234a8359541fead7e68876317411571",
+   "source": "750a7d0780ab2b7cd87b0b0b215eb8554065d2b0a4c79b83ec272b94d485b42c",
+   "windows": [
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 0,
+      "cross": 28,
+      "events": 116922,
+      "global_literal": 34,
+      "global_suffix": 0,
+      "hits": 22,
+      "literal": 401,
+      "long": 195,
+      "reads": 104350,
+      "scan_only": 1,
+      "suffix": 76,
+      "vtable_4735d20_2d95140": 34,
+      "vtable_4736450_2d7f280": 477,
+      "vtable_4737140_2d7f280": 1
+     },
+     "end": 491,
+     "exclusions": {},
+     "first": 431,
+     "histories": "fffc94cd62d4f14f8b0a6420d54f7cd05b227ec9ccfff6603599141965e1c512",
+     "kind": "flag",
+     "last": 431,
+     "missing": [],
+     "observed": 512,
+     "ordered": "acd1045b06de46ec3df07a747adc6ca94a5d9f75e5c8ec3543a59dab185310bd",
+     "records": "acd1045b06de46ec3df07a747adc6ca94a5d9f75e5c8ec3543a59dab185310bd",
+     "replayed": 512,
+     "start": 431
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 235,
+      "b": 21,
+      "c": 21,
+      "e": 235,
+      "events": 102568,
+      "system": 21
+     },
+     "end": 571,
+     "exclusions": {},
+     "first": 491,
+     "histories": "b7b88fafe4fc6124b8aa346f536bfb34ea619ca7ec6139a7ac1875684fff4fc7",
+     "kind": "motion",
+     "last": 491,
+     "missing": [],
+     "observed": 256,
+     "ordered": "2b61f712777d41c9c3eafc00ba29801ac34720bf7ed1dcf179002be989a494ed",
+     "records": "092d024f45946f410e05a1ed78531044c624f200db61fd253acf96726e7574b4",
+     "replayed": 256,
+     "start": 491
+    },
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 0,
+      "cross": 4,
+      "events": 65575,
+      "global_literal": 0,
+      "global_suffix": 0,
+      "hits": 34,
+      "literal": 202,
+      "long": 60,
+      "reads": 57250,
+      "scan_only": 226,
+      "suffix": 84,
+      "vtable_4736450_2d7f280": 286,
+      "vtable_47379d0_2d7f280": 226
+     },
+     "end": 1861,
+     "exclusions": {},
+     "first": 1801,
+     "histories": "55409de53b15f46acc47f9f17150897b3255be9efc6b789e97b4b65063d93f6f",
+     "kind": "flag",
+     "last": 1801,
+     "missing": [],
+     "observed": 512,
+     "ordered": "2d8655d0c71701f370a26d96e087ae24515e25c60392591f65d6dbbad2756ce8",
+     "records": "2d8655d0c71701f370a26d96e087ae24515e25c60392591f65d6dbbad2756ce8",
+     "replayed": 512,
+     "start": 1801
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 223,
+      "b": 33,
+      "c": 33,
+      "e": 223,
+      "events": 107859,
+      "system": 33
+     },
+     "end": 1941,
+     "exclusions": {},
+     "first": 1861,
+     "histories": "a50674e8e33cb2c158ec4f2b8b494bfb0fb91d9c7e7ade646027dad2892c43fd",
+     "kind": "motion",
+     "last": 1861,
+     "missing": [],
+     "observed": 256,
+     "ordered": "01b8d82b652a3c1e17d18bfbd6bce352ce5e1b7929a435625926f468a41f708b",
+     "records": "a8d12a7d1eec5c37a0f50ca11a10e8bac4a520a823099f7c9327e41db0a14ec4",
+     "replayed": 256,
+     "start": 1861
+    },
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 0,
+      "cross": 8,
+      "events": 94361,
+      "global_literal": 54,
+      "global_suffix": 0,
+      "hits": 13,
+      "literal": 279,
+      "long": 125,
+      "reads": 83964,
+      "scan_only": 96,
+      "suffix": 83,
+      "vtable_4735d20_2d95140": 54,
+      "vtable_4736450_2d7f280": 362,
+      "vtable_4737140_2d7f280": 1,
+      "vtable_4737410_2d96e10": 12,
+      "vtable_4737860_2d7f280": 16,
+      "vtable_47379d0_2d7f280": 41,
+      "vtable_4737cb0_2d7f280": 26
+     },
+     "end": 3511,
+     "exclusions": {},
+     "first": 3451,
+     "histories": "b58c73c09d06fe78f707475aee10acf8577bbee3177376b3bbe5be4acb14d33d",
+     "kind": "flag",
+     "last": 3451,
+     "missing": [],
+     "observed": 512,
+     "ordered": "0f812035870101915f8309a683579ee91adae52dff8c6cb0a3a7be9ed0a9b58f",
+     "records": "0f812035870101915f8309a683579ee91adae52dff8c6cb0a3a7be9ed0a9b58f",
+     "replayed": 512,
+     "start": 3451
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 227,
+      "b": 29,
+      "c": 29,
+      "e": 227,
+      "events": 106066,
+      "system": 29
+     },
+     "end": 3591,
+     "exclusions": {},
+     "first": 3511,
+     "histories": "37d7de2ad0606f3f7254b03defd6f6dd41fefab5b3ce3dec6b31db5aa1e94322",
+     "kind": "motion",
+     "last": 3511,
+     "missing": [],
+     "observed": 256,
+     "ordered": "072a400ec0c6866a3028ff2fdb19280dd427b116cf4b16a3168f5c4ff5545d99",
+     "records": "c157725fe231f2a58dc3fe3f0eb58602076d8ba412bb6c4c8c77c002a72e0144",
+     "replayed": 256,
+     "start": 3511
+    }
+   ]
+  },
+  "offline-stock.pGfELOWZ": {
+   "date": "2320.03.25",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "ledger": "16e1fd7acc2345d1062eceb499fff00834ec291739ddd6a92f90b84d7496c92d",
+   "source": "0982c889acd1324d79f7832cb2d66511f421f9265af785ab9fe5f47fba4c6be1",
+   "windows": [
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 1,
+      "cross": 8,
+      "events": 106023,
+      "global_literal": 0,
+      "global_suffix": 0,
+      "hits": 5,
+      "literal": 473,
+      "long": 45,
+      "reads": 93184,
+      "scan_only": 18,
+      "suffix": 21,
+      "vtable_4736000_2d7f280": 18,
+      "vtable_4736450_2d7f280": 494
+     },
+     "end": 91,
+     "exclusions": {},
+     "first": 31,
+     "histories": "67eb56135e46e467b84b9cc7344609e86f0bc94b46829ff23a9e8f50b4c62c9a",
+     "kind": "flag",
+     "last": 33,
+     "missing": [],
+     "observed": 512,
+     "ordered": "3f82b44ca9405879262858dbf503bfbddb9118dec43387bb83da384d99cb5062",
+     "records": "3f82b44ca9405879262858dbf503bfbddb9118dec43387bb83da384d99cb5062",
+     "replayed": 512,
+     "start": 31
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 221,
+      "b": 35,
+      "c": 35,
+      "e": 221,
+      "events": 108938,
+      "system": 35
+     },
+     "end": 171,
+     "exclusions": {},
+     "first": 91,
+     "histories": "93a3b9aa25a0f35b0f8d9fe41a792726570b8793e29f5a2bf0bea278594b07dc",
+     "kind": "motion",
+     "last": 91,
+     "missing": [],
+     "observed": 256,
+     "ordered": "7bbc92059f8f5758f558eacb921a3d3b139694ae5abeb3bf2059f55e20e24ea7",
+     "records": "b360ab9ae840df000b5e4b57bcea795379b968996cd5249ea22e0709f3bc691b",
+     "replayed": 256,
+     "start": 91
+    },
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 26,
+      "cross": 8,
+      "events": 88148,
+      "global_literal": 145,
+      "global_suffix": 0,
+      "hits": 170,
+      "literal": 314,
+      "long": 233,
+      "reads": 77316,
+      "scan_only": 50,
+      "suffix": 3,
+      "vtable_4735d20_2d95140": 145,
+      "vtable_4736000_2d7f280": 7,
+      "vtable_4736450_2d7f280": 317,
+      "vtable_4737140_2d7f280": 5,
+      "vtable_4737410_2d96e10": 35,
+      "vtable_4737e20_2d7f280": 3
+     },
+     "end": 1861,
+     "exclusions": {},
+     "first": 1801,
+     "histories": "63d4b79295ad646b7c2908a5b6b6b36cee032b4683aae32d538cbaa01d93ef8b",
+     "kind": "flag",
+     "last": 1803,
+     "missing": [],
+     "observed": 512,
+     "ordered": "2802fb6fa75523af802f574d90879d8ed6d3ea61638854ad071dab0ab4ca9324",
+     "records": "2802fb6fa75523af802f574d90879d8ed6d3ea61638854ad071dab0ab4ca9324",
+     "replayed": 512,
+     "start": 1801
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 250,
+      "b": 6,
+      "c": 6,
+      "e": 250,
+      "events": 96042,
+      "system": 6
+     },
+     "end": 1941,
+     "exclusions": {},
+     "first": 1861,
+     "histories": "63e8e803a1337a0125ff8066982dfd684c4660783073f6fc835c58cca20442f1",
+     "kind": "motion",
+     "last": 1861,
+     "missing": [],
+     "observed": 256,
+     "ordered": "09c32bacd997839be95453f49af185ae5393aca8989c0754f42d68ae9e2ddecc",
+     "records": "4faac8fcf31f1e08427e83707e3d8309ca94c2d51fb4070ce7867458c494662f",
+     "replayed": 256,
+     "start": 1861
+    },
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 0,
+      "cross": 95,
+      "events": 99129,
+      "global_literal": 71,
+      "global_suffix": 0,
+      "hits": 6,
+      "literal": 343,
+      "long": 251,
+      "reads": 88465,
+      "scan_only": 95,
+      "suffix": 3,
+      "vtable_4735d20_2d95140": 71,
+      "vtable_4736450_2d7f280": 346,
+      "vtable_4737140_2d7f280": 9,
+      "vtable_4737410_2d96e10": 68,
+      "vtable_4737e20_2d7f280": 18
+     },
+     "end": 3511,
+     "exclusions": {},
+     "first": 3451,
+     "histories": "7a8b9f8e07c283ae10031738b9633d2d76f38a6025ef7aca3fd5f7159768fe60",
+     "kind": "flag",
+     "last": 3453,
+     "missing": [],
+     "observed": 512,
+     "ordered": "a2d252c60e88e8893df25c116064308e18045e6d743013493ad05594877850d7",
+     "records": "a2d252c60e88e8893df25c116064308e18045e6d743013493ad05594877850d7",
+     "replayed": 512,
+     "start": 3451
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 254,
+      "b": 2,
+      "c": 2,
+      "e": 254,
+      "events": 94311,
+      "system": 2
+     },
+     "end": 3591,
+     "exclusions": {},
+     "first": 3511,
+     "histories": "0f72885f9b82dba3e07c3f8d5f1a063f9d600df48443644b0dbe87ef53b4f06d",
+     "kind": "motion",
+     "last": 3511,
+     "missing": [],
+     "observed": 256,
+     "ordered": "2ef30caa72add4a2958a869eef22ed5413c975566c64814d068fc6dbf92f9aac",
+     "records": "ed4171632d5059c01a2b66a9e0321e82940ca514ea6a58c37a65d34063544389",
+     "replayed": 256,
+     "start": 3511
+    }
+   ]
+  },
+  "offline-v29cb.QkbbLZd5": {
+   "date": "2311.01.01",
+   "image": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+   "ledger": "b28bf61f980b13d6683e6931840db97961294c0daceb9f9bdd8cb19a69c872d4",
+   "source": "b92a0f9df6ce57064b86b8ca3245993fe2e21af159f4413e579320660583d909",
+   "windows": [
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 0,
+      "cross": 40,
+      "events": 116922,
+      "global_literal": 34,
+      "global_suffix": 0,
+      "hits": 22,
+      "literal": 401,
+      "long": 195,
+      "reads": 104350,
+      "scan_only": 1,
+      "suffix": 76,
+      "vtable_4735d20_2d95140": 34,
+      "vtable_4736450_2d7f280": 477,
+      "vtable_4737140_2d7f280": 1
+     },
+     "end": 491,
+     "exclusions": {},
+     "first": 431,
+     "histories": "7f96777c4470f80c8e4553ae1ac0321c3534e5feee09605ffc5bc655db93d6b3",
+     "kind": "flag",
+     "last": 431,
+     "missing": [],
+     "observed": 512,
+     "ordered": "809b01a053a8decabe5b406d1a209eb0b7afc32188e2510a00b74a573ace4044",
+     "records": "809b01a053a8decabe5b406d1a209eb0b7afc32188e2510a00b74a573ace4044",
+     "replayed": 512,
+     "start": 431
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 235,
+      "b": 21,
+      "c": 21,
+      "e": 235,
+      "events": 102568,
+      "system": 21
+     },
+     "end": 571,
+     "exclusions": {},
+     "first": 491,
+     "histories": "b7b88fafe4fc6124b8aa346f536bfb34ea619ca7ec6139a7ac1875684fff4fc7",
+     "kind": "motion",
+     "last": 491,
+     "missing": [],
+     "observed": 256,
+     "ordered": "2b61f712777d41c9c3eafc00ba29801ac34720bf7ed1dcf179002be989a494ed",
+     "records": "092d024f45946f410e05a1ed78531044c624f200db61fd253acf96726e7574b4",
+     "replayed": 256,
+     "start": 491
+    },
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 0,
+      "cross": 8,
+      "events": 65413,
+      "global_literal": 0,
+      "global_suffix": 0,
+      "hits": 33,
+      "literal": 201,
+      "long": 59,
+      "reads": 57109,
+      "scan_only": 227,
+      "suffix": 84,
+      "vtable_4736450_2d7f280": 285,
+      "vtable_47379d0_2d7f280": 227
+     },
+     "end": 1861,
+     "exclusions": {},
+     "first": 1801,
+     "histories": "23eba9785aa10fc8513aa540ff201470d732a49c80f50978e9a93c31be1e5317",
+     "kind": "flag",
+     "last": 1801,
+     "missing": [],
+     "observed": 512,
+     "ordered": "1c0680e0cfcba39b596782930d42453006c496eef9c14a88e33c380ff6cb9ccf",
+     "records": "1c0680e0cfcba39b596782930d42453006c496eef9c14a88e33c380ff6cb9ccf",
+     "replayed": 512,
+     "start": 1801
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 223,
+      "b": 33,
+      "c": 33,
+      "e": 223,
+      "events": 107859,
+      "system": 33
+     },
+     "end": 1941,
+     "exclusions": {},
+     "first": 1861,
+     "histories": "a50674e8e33cb2c158ec4f2b8b494bfb0fb91d9c7e7ade646027dad2892c43fd",
+     "kind": "motion",
+     "last": 1861,
+     "missing": [],
+     "observed": 256,
+     "ordered": "01b8d82b652a3c1e17d18bfbd6bce352ce5e1b7929a435625926f468a41f708b",
+     "records": "a8d12a7d1eec5c37a0f50ca11a10e8bac4a520a823099f7c9327e41db0a14ec4",
+     "replayed": 256,
+     "start": 1861
+    },
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 0,
+      "cross": 16,
+      "events": 94461,
+      "global_literal": 54,
+      "global_suffix": 0,
+      "hits": 12,
+      "literal": 279,
+      "long": 124,
+      "reads": 84064,
+      "scan_only": 96,
+      "suffix": 83,
+      "vtable_4735d20_2d95140": 54,
+      "vtable_4736450_2d7f280": 362,
+      "vtable_4737140_2d7f280": 1,
+      "vtable_4737410_2d96e10": 12,
+      "vtable_4737860_2d7f280": 16,
+      "vtable_47379d0_2d7f280": 41,
+      "vtable_4737cb0_2d7f280": 26
+     },
+     "end": 3511,
+     "exclusions": {},
+     "first": 3451,
+     "histories": "7fed798467c51411c0fbd4f35d400aad321aa9c3760be9d4e571b4edfc451411",
+     "kind": "flag",
+     "last": 3451,
+     "missing": [],
+     "observed": 512,
+     "ordered": "0aab58e295961954be025a72c0d51a29ac40aca94c7886e71b38d9e29b1908ac",
+     "records": "0aab58e295961954be025a72c0d51a29ac40aca94c7886e71b38d9e29b1908ac",
+     "replayed": 512,
+     "start": 3451
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 227,
+      "b": 29,
+      "c": 29,
+      "e": 227,
+      "events": 106066,
+      "system": 29
+     },
+     "end": 3591,
+     "exclusions": {},
+     "first": 3511,
+     "histories": "37d7de2ad0606f3f7254b03defd6f6dd41fefab5b3ce3dec6b31db5aa1e94322",
+     "kind": "motion",
+     "last": 3511,
+     "missing": [],
+     "observed": 256,
+     "ordered": "072a400ec0c6866a3028ff2fdb19280dd427b116cf4b16a3168f5c4ff5545d99",
+     "records": "c157725fe231f2a58dc3fe3f0eb58602076d8ba412bb6c4c8c77c002a72e0144",
+     "replayed": 256,
+     "start": 3511
+    }
+   ]
+  },
+  "offline-v29cb.i2ojZu1o": {
+   "date": "2320.03.25",
+   "image": "e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2",
+   "ledger": "002674ec941f01bf7b37fdc63336f221ee0b7add8f9dc4b07f9cb964c4b7959b",
+   "source": "0b410d8952f7c71e57d41d631d77bef52c00126712d3a764eae651b1a53694d3",
+   "windows": [
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 1,
+      "cross": 6,
+      "events": 106125,
+      "global_literal": 0,
+      "global_suffix": 0,
+      "hits": 4,
+      "literal": 473,
+      "long": 44,
+      "reads": 93286,
+      "scan_only": 18,
+      "suffix": 21,
+      "vtable_4736000_2d7f280": 18,
+      "vtable_4736450_2d7f280": 494
+     },
+     "end": 91,
+     "exclusions": {},
+     "first": 31,
+     "histories": "372bc7ca5db66582b31089e3ddfa6f959f49eccf9c65fd2cc42c37622ef380c0",
+     "kind": "flag",
+     "last": 33,
+     "missing": [],
+     "observed": 512,
+     "ordered": "0cfb9499d5d0e61f70d0c02b997153d7e58b2526e990c9da81365f4499692764",
+     "records": "0cfb9499d5d0e61f70d0c02b997153d7e58b2526e990c9da81365f4499692764",
+     "replayed": 512,
+     "start": 31
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 221,
+      "b": 35,
+      "c": 35,
+      "e": 221,
+      "events": 108938,
+      "system": 35
+     },
+     "end": 171,
+     "exclusions": {},
+     "first": 91,
+     "histories": "93a3b9aa25a0f35b0f8d9fe41a792726570b8793e29f5a2bf0bea278594b07dc",
+     "kind": "motion",
+     "last": 91,
+     "missing": [],
+     "observed": 256,
+     "ordered": "7bbc92059f8f5758f558eacb921a3d3b139694ae5abeb3bf2059f55e20e24ea7",
+     "records": "b360ab9ae840df000b5e4b57bcea795379b968996cd5249ea22e0709f3bc691b",
+     "replayed": 256,
+     "start": 91
+    },
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 26,
+      "cross": 0,
+      "events": 88148,
+      "global_literal": 145,
+      "global_suffix": 0,
+      "hits": 170,
+      "literal": 314,
+      "long": 233,
+      "reads": 77316,
+      "scan_only": 50,
+      "suffix": 3,
+      "vtable_4735d20_2d95140": 145,
+      "vtable_4736000_2d7f280": 7,
+      "vtable_4736450_2d7f280": 317,
+      "vtable_4737140_2d7f280": 5,
+      "vtable_4737410_2d96e10": 35,
+      "vtable_4737e20_2d7f280": 3
+     },
+     "end": 1861,
+     "exclusions": {},
+     "first": 1801,
+     "histories": "bb43b61bd0685a9680ce32e9a5153a9a31a6418ca282dbc285ab0423fad6c72b",
+     "kind": "flag",
+     "last": 1803,
+     "missing": [],
+     "observed": 512,
+     "ordered": "0756c8d762698874249360354c0886dddb31e597d2ada062088095e19655bb29",
+     "records": "0756c8d762698874249360354c0886dddb31e597d2ada062088095e19655bb29",
+     "replayed": 512,
+     "start": 1801
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 250,
+      "b": 6,
+      "c": 6,
+      "e": 250,
+      "events": 96042,
+      "system": 6
+     },
+     "end": 1941,
+     "exclusions": {},
+     "first": 1861,
+     "histories": "63e8e803a1337a0125ff8066982dfd684c4660783073f6fc835c58cca20442f1",
+     "kind": "motion",
+     "last": 1861,
+     "missing": [],
+     "observed": 256,
+     "ordered": "09c32bacd997839be95453f49af185ae5393aca8989c0754f42d68ae9e2ddecc",
+     "records": "4faac8fcf31f1e08427e83707e3d8309ca94c2d51fb4070ce7867458c494662f",
+     "replayed": 256,
+     "start": 1861
+    },
+    {
+     "cap": 512,
+     "details": {
+      "beyond_byte": 1,
+      "cross": 16,
+      "events": 109782,
+      "global_literal": 5,
+      "global_suffix": 0,
+      "hits": 5,
+      "literal": 453,
+      "long": 307,
+      "reads": 97570,
+      "scan_only": 51,
+      "suffix": 3,
+      "vtable_4735d20_2d95140": 5,
+      "vtable_4736000_2d7f280": 12,
+      "vtable_4736450_2d7f280": 456,
+      "vtable_4737140_2d7f280": 4,
+      "vtable_4737410_2d96e10": 34,
+      "vtable_4737e20_2d7f280": 1
+     },
+     "end": 3511,
+     "exclusions": {},
+     "first": 3451,
+     "histories": "d584609dac8a69c6e5356b6d91d63e3f4db24b0bf2d73a5a8b2dc54530fe6807",
+     "kind": "flag",
+     "last": 3453,
+     "missing": [],
+     "observed": 512,
+     "ordered": "e7af374d6e3c06772f6e9cc5d7244350f7bc72bf0d0e2fd00bbe59cc2c8d2a3a",
+     "records": "e7af374d6e3c06772f6e9cc5d7244350f7bc72bf0d0e2fd00bbe59cc2c8d2a3a",
+     "replayed": 512,
+     "start": 3451
+    },
+    {
+     "cap": 256,
+     "details": {
+      "a": 254,
+      "b": 2,
+      "c": 2,
+      "e": 254,
+      "events": 94311,
+      "system": 2
+     },
+     "end": 3591,
+     "exclusions": {},
+     "first": 3511,
+     "histories": "0f72885f9b82dba3e07c3f8d5f1a063f9d600df48443644b0dbe87ef53b4f06d",
+     "kind": "motion",
+     "last": 3511,
+     "missing": [],
+     "observed": 256,
+     "ordered": "2ef30caa72add4a2958a869eef22ed5413c975566c64814d068fc6dbf92f9aac",
+     "records": "27782b941e598fc06bee570721eac4e1845b842982eb31c198537df2df03de99",
+     "replayed": 256,
+     "start": 3511
+    }
+   ]
+  }
+ },
+ "sources": {
+  "observed_calls.py": "81ea7d728c6401c1d4d3915bcb289c34df9c5dc33dd7482c61370339d01eb974",
+  "observed_country.py": "2151a32e7e009c21c8f2a363f7a2b63d0938103e61547be87d5407ee88976457",
+  "observed_motion.py": "5a11a2cb34148f433996825e9529a6f23838ca33a161b755daeb6f1e9c491c9e",
+  "plan-21.zh-CN.md": "26ca4db7bbe7120389da91e44f79672f25ca6d7350ddbad85fdb0599570031f7",
+  "plan-23.zh-CN.md": "c263a705098c278ddbf52f2cdb78ce2eed25ec286cae283010ef6c9bb00b1f9a",
+  "plan-24.zh-CN.md": "7dfcac165593fe8fe14c73a9972027cc405e0891dd4d78cb1d911bacc6bc912d",
+  "record_calls.py": "d33079a28636fea46e89e7b788386b0fb4058f8cc3decdd70051bba72e4a86c6",
+  "replay_calls.py": "2937cc2106f8174053b0f6860033f0ec47c3464f9e37e0fa30abe51036752354"
+ },
+ "total": {
+  "excluded": 0,
+  "flag_beyond_byte": 55,
+  "flag_cross": 237,
+  "flag_events": 1151009,
+  "flag_global_literal": 542,
+  "flag_global_suffix": 0,
+  "flag_hits": 496,
+  "flag_literal": 4133,
+  "flag_long": 1871,
+  "flag_observed": 6144,
+  "flag_reads": 1018224,
+  "flag_replayed": 6144,
+  "flag_scan_only": 929,
+  "flag_suffix": 540,
+  "flag_vtable_4735d20_2d95140": 542,
+  "flag_vtable_4736000_2d7f280": 62,
+  "flag_vtable_4736450_2d7f280": 4673,
+  "flag_vtable_4737140_2d7f280": 27,
+  "flag_vtable_4737410_2d96e10": 196,
+  "flag_vtable_4737860_2d7f280": 32,
+  "flag_vtable_47379d0_2d7f280": 535,
+  "flag_vtable_4737cb0_2d7f280": 52,
+  "flag_vtable_4737e20_2d7f280": 25,
+  "motion_a": 2820,
+  "motion_b": 252,
+  "motion_c": 252,
+  "motion_e": 2820,
+  "motion_events": 1231568,
+  "motion_observed": 3072,
+  "motion_replayed": 3072,
+  "motion_system": 252
+ }
+}
