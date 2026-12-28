@@ -4,6 +4,8 @@
 
 The player should spend less time doing the same work under the same rules. A change needs separate answers about observable behavior, end-to-end performance and readiness to become the default.
 
+The [v30d decision](v30d-release.zh-CN.md) gives priority to equivalence with stock. Two imposed interleavings produce the original behavior on v30d and different results on v9. This is the reason for changing the default. Report elapsed time against both references separately. The performance criteria following v17 below describe the earlier evaluation.
+
 ## Establish the reference
 
 Record the platform, game build, input and executable hashes, starting date and tick, AI and worker settings, selected objects, command sequence and timing boundary. Use a new process and an isolated copy of the save. The unmodified build supplies reference behavior. Compare with v13 to measure the v17 increment and with v9 to check for a release regression.

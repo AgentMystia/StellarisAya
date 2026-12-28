@@ -50,6 +50,21 @@ class Annual(unittest.TestCase):
     def test_fourth_root_and_angle(self):
         self.verify_group(load("v28m-control"),dict(M=angle_product.PRODUCT),"eq25s")
 
+    def test_v30d_full_dlc(self):
+        from benchmarks.guarded_years import L
+        actual = load("v30d-control")
+        self.verify_group(actual, {L.role:L.identity}, L.prefix+"s")
+        raw = load("v30d/raw")
+        self.assertEqual(raw["product"], L.identity)
+        for date, group in actual[L.role].items():
+            row = raw["years"][date[:4]]
+            self.assertEqual([row["reference"],row["trial"]], [run["tag"] for run in group["runs"]])
+            self.assertEqual(len(row["identical_saves"]), 3)
+            self.assertGreater(row["files"]["home/ticks.bin"]["bytes"], 0)
+        self.assertEqual(raw["poll"]["paused"],670358565)
+        self.assertEqual(raw["poll"]["polls"]["eq33s2310L"], [670358563])
+        self.assertEqual(raw["poll"]["polls"]["eq33s2310L"],raw["poll"]["polls"]["eq12pAO"])
+
     def test_carry_and_motion(self):
         from benchmarks.guarded_years import J
         proof=load("proof-v29cb")

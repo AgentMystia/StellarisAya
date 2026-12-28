@@ -1,0 +1,711 @@
+{
+ "april": [
+  {
+   "after": 16779690,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     1919703742
+    ],
+    [
+     26048991,
+     1410000
+    ],
+    [
+     26049012,
+     2820000
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2820000
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [
+    [
+     26048595,
+     0
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18360,
+     1
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_subterfuge_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [
+    [
+     26048595,
+     0
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18360,
+     1
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_domination_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     1451300969
+    ],
+    [
+     26048991,
+     1410000
+    ],
+    [
+     26049012,
+     2820000
+    ]
+   ],
+   "counter": 16779688,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2820000
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779688,
+   "calls": [
+    [
+     26048595,
+     0
+    ]
+   ],
+   "counter": 16779688,
+   "draws": 0,
+   "fields": [
+    [
+     18360,
+     1
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_subterfuge_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779688,
+   "calls": [
+    [
+     26048595,
+     0
+    ]
+   ],
+   "counter": 16779688,
+   "draws": 0,
+   "fields": [
+    [
+     18360,
+     1
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_domination_adopt",
+   "weight": 10000000
+  }
+ ],
+ "cases": 24,
+ "controls": [
+  {
+   "after": 16779690,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     1919703742
+    ],
+    [
+     26048991,
+     1410000
+    ],
+    [
+     26049012,
+     2820000
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2820000
+    ]
+   ],
+   "month": 0,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18361,
+     51
+    ]
+   ],
+   "month": 1,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18361,
+     51
+    ]
+   ],
+   "month": 2,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18361,
+     51
+    ]
+   ],
+   "month": 4,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18361,
+     51
+    ]
+   ],
+   "month": 5,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779690,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     1919703742
+    ],
+    [
+     26048991,
+     1410000
+    ],
+    [
+     26049012,
+     2820000
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2820000
+    ]
+   ],
+   "month": 6,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18361,
+     51
+    ]
+   ],
+   "month": 7,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18361,
+     51
+    ]
+   ],
+   "month": 8,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779690,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     1919703742
+    ],
+    [
+     26048991,
+     1410000
+    ],
+    [
+     26049012,
+     2820000
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2820000
+    ]
+   ],
+   "month": 9,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18361,
+     51
+    ]
+   ],
+   "month": 10,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18361,
+     51
+    ]
+   ],
+   "month": 11,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779690,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     1919703742
+    ],
+    [
+     26048991,
+     1000000
+    ],
+    [
+     26049012,
+     2000000
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2000000
+    ]
+   ],
+   "month": 3,
+   "size": 100,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779690,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     1919703742
+    ],
+    [
+     26048991,
+     1400000
+    ],
+    [
+     26049012,
+     2800000
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2800000
+    ]
+   ],
+   "month": 3,
+   "size": 140,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779690,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     1919703742
+    ],
+    [
+     26048991,
+     1420000
+    ],
+    [
+     26049012,
+     2840000
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2840000
+    ]
+   ],
+   "month": 3,
+   "size": 142,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  },
+  {
+   "after": 16779689,
+   "calls": [
+    [
+     26048595,
+     1
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18360,
+     1
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 0
+  },
+  {
+   "after": 16779689,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048991,
+     1410000
+    ],
+    [
+     26049012,
+     2820000
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 0,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2820000
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 999999
+  },
+  {
+   "after": 16779690,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     1919703742
+    ],
+    [
+     26048991,
+     1410000
+    ],
+    [
+     26049012,
+     2820000
+    ]
+   ],
+   "counter": 16779689,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2820000
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 1000000
+  },
+  {
+   "after": 0,
+   "calls": [
+    [
+     26048595,
+     1
+    ],
+    [
+     26048702,
+     2023309323
+    ],
+    [
+     26048991,
+     1410000
+    ],
+    [
+     26049012,
+     2820000
+    ]
+   ],
+   "counter": 4294967295,
+   "draws": 1,
+   "fields": [
+    [
+     18360,
+     1
+    ],
+    [
+     18361,
+     2820000
+    ]
+   ],
+   "month": 3,
+   "size": 141,
+   "tradition": "tr_discovery_adopt",
+   "weight": 10000000
+  }
+ ],
+ "history": {
+  "examples": {
+   "eq29wA1": {
+    "after_1134": 16779788,
+    "after_1794": 16781311,
+    "after_834": 16779038,
+    "before_1134": 16779689,
+    "tradition": "tr_discovery_adopt"
+   },
+   "eq29wA2": {
+    "after_1134": 16779787,
+    "after_1794": 16781310,
+    "after_834": 16779038,
+    "before_1134": 16779689,
+    "tradition": "tr_discovery_adopt"
+   },
+   "eq33wL": {
+    "after_1134": 16779786,
+    "after_1794": 16781309,
+    "after_834": 16779037,
+    "before_1134": 16779688,
+    "tradition": "tr_subterfuge_adopt"
+   }
+  },
+  "exceptions_to_98_plus_discovery": [
+   "eq29wA2",
+   "writerOpenV2"
+  ],
+  "groups": {
+   "other_candidates": {
+    "increments": {
+     "tr_discovery_adopt/98": 1,
+     "tr_discovery_adopt/99": 12,
+     "tr_domination_adopt/98": 1,
+     "tr_subterfuge_adopt/98": 11
+    },
+    "labels": {
+     "tr_discovery_adopt": 13,
+     "tr_domination_adopt": 1,
+     "tr_subterfuge_adopt": 11
+    }
+   },
+   "stock": {
+    "increments": {
+     "tr_discovery_adopt/98": 1,
+     "tr_discovery_adopt/99": 13,
+     "tr_domination_adopt/98": 1,
+     "tr_subterfuge_adopt/98": 9
+    },
+    "labels": {
+     "tr_discovery_adopt": 14,
+     "tr_domination_adopt": 1,
+     "tr_subterfuge_adopt": 9
+    }
+   },
+   "v30d": {
+    "increments": {
+     "tr_subterfuge_adopt/98": 1
+    },
+    "labels": {
+     "tr_subterfuge_adopt": 1
+    }
+   }
+  }
+ },
+ "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "product": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+ "script_checked": true
+}

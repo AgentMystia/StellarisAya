@@ -1,0 +1,116 @@
+{
+ "arithmetic": {
+  "proof": {
+   "branch": {
+    "query": "b0aa29e8e7e42a3d918f1480185ef6f02138c4af622ab3cee33ce699a54536eb",
+    "status": "unsat"
+   },
+   "equal_threshold": {
+    "query": "d13d30f820161a3b7cecff69cc2cca4952666b40731a40de8a3346bab142eaa0",
+    "status": "sat"
+   },
+   "low_product": {
+    "query": "c51929a295621829c113b93309d4b9d6b7a1eada0a86b97d4dc65be3d84ab2c1",
+    "status": "unsat"
+   },
+   "nonnegative_draw": {
+    "query": "6dabc983c78df130ae46eb15f3c0cb212a2ae778a5affbd2dab74b797f5d0ee0",
+    "status": "unsat"
+   },
+   "wrap": {
+    "query": "1d2d4273a6005a4794be0f485a8327e8f6b0a20bd26e0ea56a4078f273e2a705",
+    "status": "unsat"
+   },
+   "zero_score": {
+    "query": "b5ac323b6f38dccb5a384b1b19b51773c60d4c25d26a006924a7995aecdd9c62",
+    "status": "sat"
+   }
+  },
+  "regions": [
+   [
+    "0x1959ade",
+    "0x1959b0b"
+   ],
+   [
+    "0x1959bd8",
+    "0x1959bfe"
+   ]
+  ],
+  "rows": {
+   "A": {
+    "core": "6106882814524295347b6149672683632924ce82d61136e8aedc8639069d0c62",
+    "exits": {
+     "accepted": 813,
+     "digest": "75910b35c7ff28021dacca6c65099c7801d21cbf3f316f16dfc744dbfd5d412f",
+     "faults": 144,
+     "inputs": 1584
+    },
+    "fields": [
+     {
+      "address": "0x3497a10",
+      "advance": 1,
+      "maximum": 4294967295
+     },
+     {
+      "address": "0x3497a90",
+      "advance": 1,
+      "maximum": 2147483647
+     }
+    ],
+    "functions": 20,
+    "identity": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "positions": 397
+   },
+   "L": {
+    "core": "6106882814524295347b6149672683632924ce82d61136e8aedc8639069d0c62",
+    "exits": {
+     "accepted": 813,
+     "digest": "75910b35c7ff28021dacca6c65099c7801d21cbf3f316f16dfc744dbfd5d412f",
+     "faults": 144,
+     "inputs": 1584
+    },
+    "fields": [
+     {
+      "address": "0x3497a10",
+      "advance": 1,
+      "maximum": 4294967295
+     },
+     {
+      "address": "0x3497a90",
+      "advance": 1,
+      "maximum": 2147483647
+     }
+    ],
+    "functions": 20,
+    "identity": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+    "positions": 397
+   }
+  }
+ },
+ "inputs": {
+  "N": {
+   "accepted": 1,
+   "calls": 50,
+   "request_27": {
+    "counter": 1630623559,
+    "draw": 1502879012,
+    "next_count": 1630623560,
+    "passed": true,
+    "remainder": 12
+   },
+   "source": "061e19521f066c914494e26d22c22f6991addcab4187e0b1c52432ef25ad7ae1"
+  },
+  "O": {
+   "accepted": 0,
+   "calls": 53,
+   "request_27": {
+    "counter": 4104057386,
+    "draw": 895335799,
+    "next_count": 4104057387,
+    "passed": false,
+    "remainder": 799
+   },
+   "source": "d05f1808f4c23e740e17ed3a08f0325ed6b49c76af8838e3ada2a3e4ddb3d9b0"
+  }
+ }
+}

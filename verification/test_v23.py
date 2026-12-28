@@ -8,6 +8,7 @@ import unittest
 
 import aya
 from patcher import ORIGINAL, RELEASE, V21B, composed, inplace, refined
+from patcher.release import PRODUCT as DEFAULT_PRODUCT
 from . import linear_roots, distance, name_walk
 
 HERE=Path(__file__).resolve().parents[1]
@@ -124,7 +125,7 @@ class Composed(unittest.TestCase):
             self.assertEqual(stats["median_change_pct"]>0,key.endswith("/R"))
 
     def test_isolated_only(self):
-        self.assertEqual(aya._variant(False,False)[1],RELEASE)
+        self.assertEqual(aya._variant(False,False)[1],DEFAULT_PRODUCT)
         self.assertEqual(set(composed.IMAGES),set(composed.VERSIONS))
         with TemporaryDirectory() as d:
             for version in composed.IMAGES:

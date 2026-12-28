@@ -1,5 +1,7 @@
 # StellarisAya v9 performance
 
+These measurements belong to v9. See [v30d vs stock](v30d-stock.zh-CN.md) for the current default and [paired readings](v30d-stock.csv).
+
 [Project](../README.md) · [简体中文](README.zh-CN.md) · [Recalculate](simulation.py) · [Historical v8 results](v8.md)
 
 On the 2310.03.25 save, v9 was **13.07% faster** than the original. Compared with v8, running `one_year` directly after loading the game yielded a **5.04% gain** across four pairs. The original benchmark procedure with the selection made and then cleared gave **4.88%** across twelve pairs. The results fall on both sides of 5%.

@@ -4,6 +4,7 @@ from statistics import median
 
 from patcher import ORIGINAL,RELEASE,V25G
 from patcher.angle_product import PRODUCT as V28M
+from patcher.motion_local import PRODUCT as V30D
 
 
 @dataclass(frozen=True)
@@ -25,7 +26,8 @@ class Cohort:
 G=Cohort("v25g","G","eq11",V25G)
 M=Cohort("v28m","M","eq25",V28M)
 J=Cohort("v29cb","J","eq30","e66f201625692109bdfc388f864927c4ea5d2853f1474b8aa0958ac4900fe0e2")
-COHORTS={t.version:t for t in (G,M,J)}
+L=Cohort("v30d","L","eq33",V30D)
+COHORTS={t.version:t for t in (G,M,J,L)}
 ORDER=G.order
 PRODUCTS=G.products
 VISIBLE=("end","actions","decisions","effects","autosaves","game_log","errors")

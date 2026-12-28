@@ -6,7 +6,8 @@ from pathlib import Path
 import unittest
 
 import aya
-from patcher import ORIGINAL, RELEASE, V13, V17, V18, V19
+from patcher import ORIGINAL, V13, V17, V18, V19
+from patcher.release import PRODUCT as DEFAULT_PRODUCT
 from . import content_paths, contracts, ordered_reads, v17_evidence
 
 EVIDENCE = Path(__file__).resolve().parents[1] / "evidence"
@@ -18,7 +19,7 @@ def load(name):
 
 class OrderedFlags(unittest.TestCase):
     def test_distinct_build(self):
-        self.assertEqual(aya._variant(False, False)[1], RELEASE)
+        self.assertEqual(aya._variant(False, False)[1], DEFAULT_PRODUCT)
         self.assertEqual(aya._variant(False, "v19")[1], V19)
         self.assertEqual(contracts.simd_sites("v18") - contracts.simd_sites("v19"), {"flag"})
         self.assertEqual(len(contracts.simd_sites("v19")), 17)

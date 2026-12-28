@@ -1,0 +1,234 @@
+{
+ "projection_2307": {
+  "arithmetic": [
+   {
+    "needed_ms": 14949,
+    "needed_pct": 10.84503,
+    "remaining_ms": 4566.8472,
+    "stock_ms": 137842,
+    "sufficient": false,
+    "target_ms": 122893
+   },
+   {
+    "needed_ms": 14064,
+    "needed_pct": 10.26779,
+    "remaining_ms": 3747.3749,
+    "stock_ms": 136972,
+    "sufficient": false,
+    "target_ms": 122908
+   }
+  ],
+  "with_successor": [
+   {
+    "needed_ms": 14949,
+    "needed_pct": 10.84503,
+    "remaining_ms": 2913.8495,
+    "stock_ms": 137842,
+    "sufficient": false,
+    "target_ms": 122893
+   },
+   {
+    "needed_ms": 14064,
+    "needed_pct": 10.26779,
+    "remaining_ms": 2104.8103,
+    "stock_ms": 136972,
+    "sufficient": false,
+    "target_ms": 122908
+   }
+  ]
+ },
+ "remaining_families": {
+  "candidate": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+  "movement": [
+   {
+    "date": "2307.03.17",
+    "helper": 472,
+    "parent": 2973,
+    "pct": 1.25684,
+    "roots": {
+     "root_a": 2349,
+     "root_b": 178,
+     "root_c": 135,
+     "root_d": 0,
+     "root_d_seed": 0
+    },
+    "total": 274100
+   },
+   {
+    "date": "2311.01.01",
+    "helper": 629,
+    "parent": 4189,
+    "pct": 1.23918,
+    "roots": {
+     "root_a": 2821,
+     "root_b": 415,
+     "root_c": 408,
+     "root_d": 0,
+     "root_d_seed": 0
+    },
+    "total": 388806
+   }
+  ],
+  "paused": {
+   "input": "a4d94b74e3523a045460967b4c9379ab57fb9549b225193ce89ecb022775ae9a",
+   "main": 19854,
+   "sampled": {
+    "main": {
+     "edited": 0,
+     "helper": 0,
+     "parent": 0
+    },
+    "worker": {
+     "edited": 0,
+     "helper": 0,
+     "parent": 0
+    }
+   },
+   "total": 22195
+  },
+  "remaining": [
+   17743,
+   26517
+  ],
+  "top": [
+   {
+    "counts": [
+     1592,
+     2683
+    ],
+    "example": "0x1249a68",
+    "ops": "mov mov mov",
+    "sites": 165,
+    "smaller_pct": 0.58081
+   },
+   {
+    "counts": [
+     1472,
+     1947
+    ],
+    "example": "0x34aa332",
+    "ops": "imul imul shr or imul xor rol lea add add cmp",
+    "sites": 1,
+    "smaller_pct": 0.50076
+   },
+   {
+    "counts": [
+     775,
+     1125
+    ],
+    "example": "0x3497a1b",
+    "ops": "mov shr xor add mov shl xor imul mov shr xor imul mov shr xor add",
+    "sites": 1,
+    "smaller_pct": 0.28274
+   },
+   {
+    "counts": [
+     511,
+     889
+    ],
+    "example": "0xa2b48f",
+    "ops": "movsxd mov shl lea mov shl lea add cmp",
+    "sites": 10,
+    "smaller_pct": 0.18643
+   },
+   {
+    "counts": [
+     463,
+     721
+    ],
+    "example": "0xa2b2d7",
+    "ops": "movsxd lea lea cmp",
+    "sites": 17,
+    "smaller_pct": 0.16892
+   },
+   {
+    "counts": [
+     307,
+     510
+    ],
+    "example": "0xa2b3ba",
+    "ops": "sub mov mov mov",
+    "sites": 58,
+    "smaller_pct": 0.112
+   },
+   {
+    "counts": [
+     283,
+     485
+    ],
+    "example": "0xa2b6c9",
+    "ops": "movsxd mov shl add mov shl lea add cmp",
+    "sites": 5,
+    "smaller_pct": 0.10325
+   },
+   {
+    "counts": [
+     272,
+     583
+    ],
+    "example": "0x14bd050",
+    "ops": "xor shl add cmp mov",
+    "sites": 3,
+    "smaller_pct": 0.09923
+   },
+   {
+    "counts": [
+     692,
+     339
+    ],
+    "example": "0x119b300",
+    "ops": "mov cqo idiv add mov shr add sar cmp",
+    "sites": 17,
+    "smaller_pct": 0.08719
+   },
+   {
+    "counts": [
+     231,
+     785
+    ],
+    "example": "0x157ef68",
+    "ops": "mov sub lea cmp mov",
+    "sites": 10,
+    "smaller_pct": 0.08428
+   },
+   {
+    "counts": [
+     227,
+     446
+    ],
+    "example": "0xa2b120",
+    "ops": "mov mov lea lea lea",
+    "sites": 1,
+    "smaller_pct": 0.08282
+   },
+   {
+    "counts": [
+     218,
+     573
+    ],
+    "example": "0x1ca2b4e",
+    "ops": "xor mov mov shr mov shr movzx xor imul movzx xor imul movzx xor imul xor imul",
+    "sites": 1,
+    "smaller_pct": 0.07953
+   }
+  ]
+ },
+ "years": [
+  {
+   "arithmetic": 20645,
+   "date": "2307.03.17",
+   "pct": 7.53192,
+   "successor": 3287,
+   "total": 274100,
+   "with_successor_pct": 8.73112
+  },
+  {
+   "arithmetic": 30568,
+   "date": "2311.01.01",
+   "pct": 7.86202,
+   "successor": 4852,
+   "total": 388806,
+   "with_successor_pct": 9.10994
+  }
+ ]
+}

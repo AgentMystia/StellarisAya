@@ -8,11 +8,13 @@ import tempfile
 from pathlib import Path
 
 import patcher
-from patcher import AUDIT, ORIGINAL, PREVIOUS, RELEASE, ORDERED, V11, V11S, V12, V12U, V13, V17, install
+from patcher import AUDIT, ORIGINAL, PREVIOUS, ORDERED, V11, V11S, V12, V12U, V13, V17, install
+from patcher.release import PRODUCT as RELEASE, VERSION, V9
 
 ROOT = Path(__file__).resolve().parent
 PREVIOUS_OUTPUT = ROOT / "build" / "stellaris"
-OUTPUT = ROOT / "build" / "v9" / "stellaris"
+OUTPUT = ROOT / "build" / VERSION / "stellaris"
+V9_OUTPUT = ROOT / "build" / "v9" / "stellaris"
 ORDERED_OUTPUT = ROOT / "build" / "v10" / "stellaris"
 V11_OUTPUT = ROOT / "build" / "v11" / "stellaris"
 STACK_OUTPUT = ROOT / "build" / "v11s" / "stellaris"
@@ -35,11 +37,21 @@ def _variant(v10, v11):
                 "v19": (V19_OUTPUT, patcher.V19), "v20": (V20_OUTPUT, patcher.V20)}
     if v11 in variants:
         return *variants[v11], v11, False
-    if v11:
+    if v11 is True:
         return V11_OUTPUT, V11, True, False
     if v10:
         return ORDERED_OUTPUT, ORDERED, False, True
-    return OUTPUT, RELEASE, False, False
+    if v11 == "v9":
+        return V9_OUTPUT, V9, False, False
+    if v11 in (False, VERSION):
+        return OUTPUT, RELEASE, VERSION, False
+    raise ValueError(f"Unknown version {v11!r}.")
+
+
+def installed_versions():
+    return {ORIGINAL: "original", PREVIOUS: "previous patch (v8)", V9: "v9 patch",
+            RELEASE: f"{VERSION} patch", ORDERED: "ordered patch (v10)", V11: "v11 patch",
+            V13: "v13 patch", V17: "v17 patch"}
 
 
 def publish(candidate, *, v10=False, v11=False):
@@ -56,19 +68,46 @@ def publish(candidate, *, v10=False, v11=False):
 
 
 def original_source(source):
-    if install.identity(source)[0] in (PREVIOUS, RELEASE, ORDERED, V11, V13, V17):
+    digest = install.identity(source)[0]
+    if digest != ORIGINAL and digest in installed_versions():
         install.verify_backup(source, BACKUP, ORIGINAL)
         return BACKUP
     install.checked(source, ORIGINAL)
     return source
 
 
+def checked_release(source, folder):
+    """Share the complete native and integer checks across build, verify and research."""
+    from verification import motion_local
+
+    report, proof = motion_local.checked_build(source, folder)
+    install.checked(folder / "stellaris", RELEASE)
+    if report["stock"] != ORIGINAL or report["product"] != RELEASE:
+        raise ValueError("Unexpected image in release verification.")
+    print(f"Verified {VERSION} against stock, {report['period']['total']:,} native movement pairs,"
+          f" {report['period']['callers']['inputs']:,} angles, including native unwind checks.")
+    return report, proof
+
+
 def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=False, v11=False):
+    _, expected, is_v11, is_v10 = _variant(v10, v11)
+    source = original_source(source)
+    if is_v11 == VERSION:
+        with tempfile.TemporaryDirectory(prefix="aya-") as scratch:
+            folder = Path(scratch) / VERSION
+            report, _ = checked_release(source, folder)
+            candidate = folder / "stellaris"
+            if verify and count:
+                from verification.motion_local import random_roots
+                checked = random_roots(source.read_bytes(), candidate.read_bytes(), count, seed)
+                print(f"Matched {checked:,} extra root cases with seed {seed}.")
+            if not verify:
+                publish(candidate, v10=v10, v11=v11)
+            return report
+
     from patcher import build
     from verification import layout
 
-    _, expected, is_v11, is_v10 = _variant(v10, v11)
-    source = original_source(source)
     raw = source.read_bytes()
     with tempfile.TemporaryDirectory(prefix="aya-") as scratch:
         folder = Path(scratch)
@@ -80,7 +119,9 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
             )
         layout.verify(folder, raw, ordered=is_v10, v11=is_v11)
         if not verify:
-            publish(candidate, v10=is_v10, v11=is_v11)
+            # The legacy compiler uses two false flags for v9. Preserve the
+            # explicit CLI version when selecting the destination and hash.
+            publish(candidate, v10=v10, v11=v11)
             return
         from verification import blocks, negative, shadow
 
@@ -104,7 +145,7 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
             v10dir.mkdir()
             build.make(v9dir, raw)
             build.make(v10dir, raw, ordered=True)
-            install.checked(v9dir / "stellaris", RELEASE)
+            install.checked(v9dir / "stellaris", V9)
             install.checked(v10dir / "stellaris", ORDERED)
             previous = None
             current = is_v11 in patcher.CURRENT_BUILDS
@@ -154,7 +195,7 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
             baseline = folder / "baseline"
             baseline.mkdir()
             build.make(baseline, raw)
-            install.checked(baseline / "stellaris", RELEASE)
+            install.checked(baseline / "stellaris", V9)
             ordered_suite.verify(raw, (baseline / "stellaris").read_bytes(), candidate.read_bytes())
             print("Offline v10 verification passed.")
             return
@@ -168,24 +209,28 @@ def compile_and_check(source, verify, count, seed, native_unwind=False, *, v10=F
 
 
 def switch(action, target, *, v10=False, v11=False):
+    if action not in ("status", "install", "restore"):
+        raise ValueError("Unknown switch operation.")
     if v11 in ("v11s", "v12", "v12u", "v18", "v19", "v20", "v21b", "v22p", "v22q",
                "v23l", "v23d", "v23w", "v23s", "v24k", "v24e", "v24t",
                *patcher.ROOT_RESEARCH):
         raise ValueError(f"{v11} is for isolated trials only.")
     output, expected, _, _ = _variant(v10, v11)
     digest, st = install.identity(target)
+    known = installed_versions()
     if action == "status":
-        kind = {ORIGINAL: "original", PREVIOUS: "previous patch", RELEASE: "patched",
-                ORDERED: "ordered patch", V11: "v11 patch", V13: "v13 patch",
-                V17: "v17 patch"}.get(digest, "unknown")
+        kind = known.get(digest, "unknown")
         print(kind, digest, oct(st.st_mode & 0o777), target)
+        print("Default build", VERSION)
         if os.path.lexists(BACKUP):
             install.verify_backup(target, BACKUP, ORIGINAL)
             print("Verified backup", BACKUP)
+        elif digest != ORIGINAL and digest in known:
+            print("Original backup missing. Restore and upgrade require", BACKUP)
         return
-    if digest not in (ORIGINAL, PREVIOUS, RELEASE, ORDERED, V11, V13, V17):
+    if digest not in known:
         raise ValueError("Unrecognized installed file. No changes made.")
-    if target.resolve() in (BACKUP.resolve(), OUTPUT.resolve(), ORDERED_OUTPUT.resolve(),
+    if target.resolve() in (BACKUP.resolve(), OUTPUT.resolve(), V9_OUTPUT.resolve(), ORDERED_OUTPUT.resolve(),
                             V11_OUTPUT.resolve(), V13_OUTPUT.resolve(), V17_OUTPUT.resolve(),
                             PREVIOUS_OUTPUT.resolve()):
         raise ValueError("Specify the installed game executable.")
@@ -203,10 +248,12 @@ def switch(action, target, *, v10=False, v11=False):
 
 def research(source, variant, output):
     """Rebuild and check an isolated image. Do not touch installation paths."""
-    from patcher import composed, inplace
+    from patcher import composed, inplace, motion_local
     from verification import inplace_evidence
 
-    if variant in patcher.ROOT_RESEARCH:
+    if variant == motion_local.VERSION:
+        expected = motion_local.PRODUCT
+    elif variant in patcher.ROOT_RESEARCH:
         expected = patcher.ROOT_RESEARCH[variant]
     elif variant in composed.IMAGES:
         expected = composed.IMAGES[variant]
@@ -217,7 +264,11 @@ def research(source, variant, output):
     install.checked(source, ORIGINAL)
     with tempfile.TemporaryDirectory(prefix="aya-research-") as tmp:
         folder = Path(tmp)
-        if variant in patcher.ROOT_RESEARCH:
+        if variant == motion_local.VERSION:
+            folder = folder / "checked"
+            report, proof = checked_release(source, folder)
+            count = len(report["changed"])
+        elif variant in patcher.ROOT_RESEARCH:
             folder = folder / "checked"
             if variant in ("v25h","v25i"):
                 from verification import bridge_roots, page_roots
@@ -254,12 +305,12 @@ def research(source, variant, output):
 def main():
     if not __debug__:
         raise RuntimeError("Do not use Python optimization flags. Assertions are required.")
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=f"{__doc__} Default patch is {VERSION}.", allow_abbrev=False)
     commands = parser.add_subparsers(dest="command", required=True)
     lab = commands.add_parser("research", help="Rebuild and verify an experiment outside the installation")
     lab.add_argument("executable", type=Path, help="Unmodified Linux 27144646 executable")
     lab.add_argument("variant", choices=("v22p", "v22q", "v23l", "v23d", "v23w", "v23s",
-                                         "v24k", "v24e", "v24t", *patcher.ROOT_RESEARCH))
+                                         "v24k", "v24e", "v24t", *patcher.ROOT_RESEARCH, "v30d"))
     lab.add_argument("output", type=Path, help="New directory for the image, edit map and proof")
     for action, help_text in (
         ("build", "Build the selected patch without changing the input"),
@@ -268,10 +319,14 @@ def main():
         ("install", "Back up and atomically replace an original installation"),
         ("restore", "Restore the exact original from the verified backup"),
     ):
-        sub = commands.add_parser(action, help=help_text)
+        sub = commands.add_parser(action, help=help_text, allow_abbrev=False)
         sub.add_argument("executable", type=Path, help="Path to the Linux stellaris executable")
         if action in ("build", "verify", "install"):
             choice = sub.add_mutually_exclusive_group()
+            choice.add_argument("--v30d", dest="v11", action="store_const", const=VERSION, default=False,
+                                help="Select v30d (default).")
+            choice.add_argument("--v9", dest="v11", action="store_const", const="v9",
+                                help="Select the previous v9 build in build/v9/.")
             choice.add_argument("--v10", action="store_true", help="Select v10 in build/v10/.")
             choice.add_argument("--v11", action="store_true", help="Select v11 in build/v11/.")
             choice.add_argument("--v13", dest="v11", action="store_const", const="v13",
@@ -294,7 +349,7 @@ def main():
         if action == "verify":
             sub.add_argument(
                 "--native-unwind", action="store_true",
-                help="Also test the system unwinder with temporary C++ and signal fixtures",
+                help="Test the system unwinder with native fixtures (always on for v30d).",
             )
             sub.add_argument("--seed", type=int, default=462202612)
             sub.add_argument(

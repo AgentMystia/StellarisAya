@@ -3,7 +3,7 @@ from collections import Counter,defaultdict
 from hashlib import sha256
 from struct import unpack_from
 
-from patcher import ORIGINAL,V24T,angle_product
+from patcher import ORIGINAL,V24T,angle_product,motion_local
 from . import random_contract as contract,random_event_fixture as formula
 from .root_flow import require
 
@@ -14,7 +14,7 @@ MASK=2**32-1
 
 
 def functions(raw,image,sites,*,candidate=V24T):
-    require(candidate in (V24T,angle_product.PRODUCT) and sha256(raw).hexdigest()==ORIGINAL and
+    require(candidate in (V24T,angle_product.PRODUCT,motion_local.PRODUCT) and sha256(raw).hexdigest()==ORIGINAL and
             sha256(image).hexdigest()==candidate,"input identity")
     for a,b in ((BEGIN,0x3497ad4),(CALLER,0x34361c1)):
         require(raw[a:b]==image[a:b],"different word implementation")

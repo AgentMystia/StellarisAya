@@ -1,0 +1,3243 @@
+{
+ "comparisons": {
+  "play2310": {
+   "A1/A2": {
+    "first_day": 1
+   },
+   "A1/L1": {
+    "first_day": 2
+   },
+   "A2/L2": {
+    "first_day": 2
+   },
+   "L1/L2": {
+    "first_day": 1
+   }
+  },
+  "serialtime2200": {
+   "A1/A2": {
+    "changed_sections": [
+     "fleet"
+    ],
+    "first_archive": "autosave_2201.01.01",
+    "first_byte": 12377875,
+    "first_gamestate": "autosave_2201.01.01",
+    "first_meta": null,
+    "first_sections": [
+     "fleet",
+     "fleet"
+    ],
+    "history": [
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 8534975,
+      "tick": 0
+     },
+     {
+      "count": 8534975,
+      "tick": 0
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "A1/L1": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "A2/L2": {
+    "changed_sections": [
+     "fleet"
+    ],
+    "first_archive": "autosave_2201.01.01",
+    "first_byte": 12377875,
+    "first_gamestate": "autosave_2201.01.01",
+    "first_meta": null,
+    "first_sections": [
+     "fleet",
+     "fleet"
+    ],
+    "history": [
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 8534975,
+      "tick": 0
+     },
+     {
+      "count": 8534975,
+      "tick": 0
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "L1/L2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   }
+  },
+  "serialtime2274": {
+   "A1/A2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "A1/L1": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "A2/L2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "L1/L2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   }
+  },
+  "serialtime2307": {
+   "A1/A2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "A1/L1": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "A2/L2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "L1/L2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   }
+  },
+  "serialtime2310": {
+   "A1/L1": {
+    "changed_sections": [
+     "tick",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "deposit",
+     "war",
+     "debris",
+     "missile",
+     "last_diplo_action_id",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "espionage_operations",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "first_contacts",
+     "situations",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2310.07.01",
+    "first_byte": 800,
+    "first_gamestate": "autosave_2310.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "tick",
+     "tick"
+    ],
+    "history": [
+     "actions",
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 649994685,
+      "tick": 2
+     },
+     {
+      "count": 650008317,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   }
+  },
+  "sim2200": {
+   "A1/A2": {
+    "changed_sections": [
+     "tick",
+     "pop_groups",
+     "country",
+     "construction",
+     "ships",
+     "fleet",
+     "strike_craft",
+     "random_count"
+    ],
+    "first_archive": "autosave_2200.07.01",
+    "first_byte": 798,
+    "first_gamestate": "autosave_2200.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "tick",
+     "tick"
+    ],
+    "history": [
+     "endpoints",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 5270827,
+      "tick": 4
+     },
+     {
+      "count": 5267471,
+      "tick": 2
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "A1/L1": {
+    "changed_sections": [
+     "tick",
+     "pop_groups",
+     "pop_jobs",
+     "colony",
+     "country",
+     "construction",
+     "ships",
+     "fleet",
+     "strike_craft",
+     "random_count",
+     "situations"
+    ],
+    "first_archive": "autosave_2200.07.01",
+    "first_byte": 798,
+    "first_gamestate": "autosave_2200.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "tick",
+     "tick"
+    ],
+    "history": [
+     "endpoints",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 5270827,
+      "tick": 4
+     },
+     {
+      "count": 5267470,
+      "tick": 2
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "A2/L2": {
+    "changed_sections": [
+     "tick",
+     "country",
+     "ships",
+     "fleet",
+     "strike_craft",
+     "random_count"
+    ],
+    "first_archive": "autosave_2200.07.01",
+    "first_byte": 798,
+    "first_gamestate": "autosave_2200.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "tick",
+     "tick"
+    ],
+    "history": [
+     "endpoints",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 5267471,
+      "tick": 2
+     },
+     {
+      "count": 5270827,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "L1/L2": {
+    "changed_sections": [
+     "tick",
+     "pop_groups",
+     "pop_jobs",
+     "colony",
+     "country",
+     "construction",
+     "ships",
+     "fleet",
+     "strike_craft",
+     "random_count",
+     "situations"
+    ],
+    "first_archive": "autosave_2200.07.01",
+    "first_byte": 798,
+    "first_gamestate": "autosave_2200.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "tick",
+     "tick"
+    ],
+    "history": [
+     "endpoints",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 5267470,
+      "tick": 2
+     },
+     {
+      "count": 5270827,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   }
+  },
+  "sim2274": {
+   "A1/A2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_fleet",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_design",
+     "fired_event_ids",
+     "war",
+     "debris",
+     "missile",
+     "strike_craft",
+     "message#4",
+     "message#5",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "saved_event_target#112",
+     "ship_design",
+     "pop_factions",
+     "resolution",
+     "archaeological_sites",
+     "espionage_operations",
+     "agreements",
+     "random_count",
+     "galactic_community",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2274.07.01",
+    "first_byte": 45991,
+    "first_gamestate": "autosave_2274.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [
+     "message#6"
+    ],
+    "positions": [
+     {
+      "count": 1056148440,
+      "tick": 4
+     },
+     {
+      "count": 1056149479,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "A1/L1": {
+    "changed_sections": [
+     "spy_networks",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_fleet",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_design",
+     "fired_event_ids",
+     "war",
+     "debris",
+     "missile",
+     "strike_craft",
+     "ambient_object",
+     "last_created_ambient_object",
+     "message#4",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "last_event_id",
+     "open_player_event_selection_history",
+     "flags",
+     "saved_event_target#112",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "resolution",
+     "archaeological_sites",
+     "espionage_operations",
+     "agreements",
+     "random_count",
+     "galactic_community",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2274.07.01",
+    "first_byte": 186573,
+    "first_gamestate": "autosave_2274.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "spy_networks",
+     "spy_networks"
+    ],
+    "history": [
+     "actions",
+     "decisions",
+     "effects",
+     "endpoints",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [
+     "message#6"
+    ],
+    "positions": [
+     {
+      "count": 1056148440,
+      "tick": 4
+     },
+     {
+      "count": 1056148504,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "A2/L2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "exhibits",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "ideologies",
+     "country",
+     "construction",
+     "last_created_country",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_leader",
+     "last_created_design",
+     "army",
+     "deposit",
+     "fired_event_ids",
+     "war",
+     "debris",
+     "missile",
+     "strike_craft",
+     "message#5",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "saved_event_target#112",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "resolution",
+     "archaeological_sites",
+     "espionage_operations",
+     "agreements",
+     "used_species_names#34",
+     "used_species_portrait#34",
+     "random_count",
+     "galactic_community",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2274.07.01",
+    "first_byte": 45991,
+    "first_gamestate": "autosave_2274.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 1056149479,
+      "tick": 4
+     },
+     {
+      "count": 1056149957,
+      "tick": 4
+     }
+    ],
+    "right_only": [
+     "message#6"
+    ],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "L1/L2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "exhibits",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "ideologies",
+     "country",
+     "construction",
+     "last_created_country",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_fleet",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_design",
+     "army",
+     "deposit",
+     "fired_event_ids",
+     "war",
+     "debris",
+     "missile",
+     "strike_craft",
+     "ambient_object",
+     "last_created_ambient_object",
+     "message#4",
+     "message#5",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "last_event_id",
+     "open_player_event_selection_history",
+     "flags",
+     "saved_event_target#112",
+     "ship_design",
+     "pop_factions",
+     "resolution",
+     "archaeological_sites",
+     "espionage_operations",
+     "agreements",
+     "used_species_names#34",
+     "used_species_portrait#34",
+     "random_count",
+     "galactic_community",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2274.07.01",
+    "first_byte": 152545,
+    "first_gamestate": "autosave_2274.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "actions",
+     "decisions",
+     "effects",
+     "endpoints",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 1056148504,
+      "tick": 4
+     },
+     {
+      "count": 1056149957,
+      "tick": 4
+     }
+    ],
+    "right_only": [
+     "message#6"
+    ],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   }
+  },
+  "sim2307": {
+   "A1/A2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "focus_cards",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "ideologies",
+     "country",
+     "construction",
+     "federation",
+     "last_created_country",
+     "leaders",
+     "saved_leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_fleet",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_design",
+     "deposit",
+     "message#4",
+     "message#5",
+     "message#6",
+     "message#7",
+     "last_diplo_action_id",
+     "ship_design",
+     "pop_factions",
+     "buildings",
+     "resolution",
+     "espionage_operations",
+     "used_species_names#24",
+     "used_species_portrait#24",
+     "random_count",
+     "market",
+     "galactic_community",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2307.07.01",
+    "first_byte": 308487,
+    "first_gamestate": "autosave_2307.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "endpoints",
+     "error_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 140174728,
+      "tick": 4
+     },
+     {
+      "count": 140173741,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "A1/L1": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "focus_cards",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "ideologies",
+     "country",
+     "construction",
+     "federation",
+     "leaders",
+     "saved_leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_fleet",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_design",
+     "deposit",
+     "message#4",
+     "message#5",
+     "message#6",
+     "message#7",
+     "last_diplo_action_id",
+     "ship_design",
+     "pop_factions",
+     "buildings",
+     "espionage_operations",
+     "used_species_names#24",
+     "used_species_portrait#24",
+     "random_count",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2307.07.01",
+    "first_byte": 308509,
+    "first_gamestate": "autosave_2307.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "actions",
+     "decisions",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 140174728,
+      "tick": 4
+     },
+     {
+      "count": 140173871,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "A2/L2": {
+    "changed_sections": [
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "ships",
+     "fleet",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "message#5",
+     "last_diplo_action_id",
+     "ship_design",
+     "pop_factions",
+     "buildings",
+     "resolution",
+     "espionage_operations",
+     "random_count",
+     "market",
+     "galactic_community",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2307.07.01",
+    "first_byte": 470660,
+    "first_gamestate": "autosave_2307.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "last_created_species_ref",
+     "last_created_species_ref"
+    ],
+    "history": [
+     "actions",
+     "decisions",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 140173741,
+      "tick": 4
+     },
+     {
+      "count": 140173817,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "L1/L2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "ideologies",
+     "country",
+     "construction",
+     "federation",
+     "last_created_country",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "message#5",
+     "last_diplo_action_id",
+     "ship_design",
+     "pop_factions",
+     "buildings",
+     "resolution",
+     "espionage_operations",
+     "used_species_names#24",
+     "used_species_portrait#24",
+     "random_count",
+     "galactic_community",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2307.07.01",
+    "first_byte": 308487,
+    "first_gamestate": "autosave_2307.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "actions",
+     "decisions",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 140173871,
+      "tick": 4
+     },
+     {
+      "count": 140173817,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   }
+  },
+  "sim2310": {
+   "A1/A2": {
+    "changed_sections": [
+     "species_db",
+     "vivarium_critters",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "federation",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "war",
+     "debris",
+     "missile",
+     "ambient_object",
+     "last_notification_id",
+     "exiled_colony_names",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "resolution",
+     "espionage_operations",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2310.07.01",
+    "first_byte": 391034,
+    "first_gamestate": "autosave_2310.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 650011551,
+      "tick": 4
+     },
+     {
+      "count": 650010018,
+      "tick": 4
+     }
+    ],
+    "right_only": [
+     "message#5"
+    ],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "A1/L1": {
+    "changed_sections": [
+     "vivarium_critters",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "federation",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "deposit",
+     "war",
+     "debris",
+     "missile",
+     "ambient_object",
+     "message#4",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "districts",
+     "resolution",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2310.07.01",
+    "first_byte": 537705,
+    "first_gamestate": "autosave_2310.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "vivarium_critters",
+     "vivarium_critters"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 650011551,
+      "tick": 4
+     },
+     {
+      "count": 650013689,
+      "tick": 4
+     }
+    ],
+    "right_only": [
+     "message#5"
+    ],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "A2/L2": {
+    "changed_sections": [
+     "species_db",
+     "vivarium_critters",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "war",
+     "debris",
+     "missile",
+     "ambient_object",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "resolution",
+     "espionage_operations",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2310.07.01",
+    "first_byte": 390467,
+    "first_gamestate": "autosave_2310.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [
+     "message#5"
+    ],
+    "positions": [
+     {
+      "count": 650010018,
+      "tick": 4
+     },
+     {
+      "count": 650009287,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "L1/L2": {
+    "changed_sections": [
+     "species_db",
+     "vivarium_critters",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "deposit",
+     "war",
+     "debris",
+     "missile",
+     "ambient_object",
+     "message#4",
+     "last_notification_id",
+     "exiled_colony_names",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "districts",
+     "resolution",
+     "espionage_operations",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2310.07.01",
+    "first_byte": 390467,
+    "first_gamestate": "autosave_2310.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [
+     "message#5"
+    ],
+    "positions": [
+     {
+      "count": 650013689,
+      "tick": 4
+     },
+     {
+      "count": 650009287,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   }
+  },
+  "sim2311": {
+   "A1/A2": {
+    "changed_sections": [
+     "species_db",
+     "vivarium_critters",
+     "patron_relations",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "saved_leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_fleet",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "deposit",
+     "war",
+     "debris",
+     "missile",
+     "message",
+     "message#2",
+     "message#4",
+     "message#5",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "sectors",
+     "buildings",
+     "districts",
+     "zone_slots",
+     "zones",
+     "resolution",
+     "espionage_operations",
+     "used_border_color",
+     "used_symbols",
+     "used_species_names#17",
+     "used_species_portrait#17",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "council_positions",
+     "storm_influence_fields",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2311.07.01",
+    "first_byte": 394343,
+    "first_gamestate": "autosave_2311.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 35734947,
+      "tick": 4
+     },
+     {
+      "count": 35764149,
+      "tick": 4
+     }
+    ],
+    "right_only": [
+     "message#7"
+    ],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "A1/L1": {
+    "changed_sections": [
+     "species_db",
+     "vivarium_critters",
+     "patron_relations",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "saved_leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_design",
+     "army",
+     "deposit",
+     "war",
+     "debris",
+     "missile",
+     "ambient_object",
+     "last_created_ambient_object",
+     "message",
+     "message#2",
+     "message#4",
+     "message#6",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "exiled_colony_names",
+     "ship_design",
+     "pop_factions",
+     "last_created_pop_faction",
+     "megastructures",
+     "sectors",
+     "buildings",
+     "districts",
+     "zone_slots",
+     "zones",
+     "resolution",
+     "espionage_operations",
+     "used_border_color",
+     "used_symbols",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "situations",
+     "council_positions",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2311.07.01",
+    "first_byte": 394652,
+    "first_gamestate": "autosave_2311.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 35734947,
+      "tick": 4
+     },
+     {
+      "count": 35728295,
+      "tick": 4
+     }
+    ],
+    "right_only": [
+     "message#7"
+    ],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "A2/L2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "vivarium_critters",
+     "patron_relations",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_fleet",
+     "last_created_ship",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "war",
+     "debris",
+     "missile",
+     "message",
+     "message#2",
+     "message#5",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "exiled_colony_names",
+     "ship_design",
+     "pop_factions",
+     "last_created_pop_faction",
+     "megastructures",
+     "sectors",
+     "buildings",
+     "districts",
+     "zone_slots",
+     "zones",
+     "resolution",
+     "espionage_operations",
+     "used_border_color",
+     "used_symbols",
+     "used_species_names#17",
+     "used_species_portrait#17",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "storm_influence_fields",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2311.07.01",
+    "first_byte": 394297,
+    "first_gamestate": "autosave_2311.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [
+     "message#7"
+    ],
+    "positions": [
+     {
+      "count": 35764149,
+      "tick": 4
+     },
+     {
+      "count": 35733951,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "L1/L2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "vivarium_critters",
+     "patron_relations",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_fleet",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "deposit",
+     "war",
+     "debris",
+     "missile",
+     "ambient_object",
+     "last_created_ambient_object",
+     "message",
+     "message#2",
+     "message#4",
+     "message#5",
+     "message#6",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "buildings",
+     "districts",
+     "zone_slots",
+     "zones",
+     "resolution",
+     "espionage_operations",
+     "used_border_color",
+     "used_symbols",
+     "used_species_names#17",
+     "used_species_portrait#17",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2311.07.01",
+    "first_byte": 394297,
+    "first_gamestate": "autosave_2311.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [
+     "message#7"
+    ],
+    "positions": [
+     {
+      "count": 35728295,
+      "tick": 4
+     },
+     {
+      "count": 35733951,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   }
+  },
+  "sim2320": {
+   "A1/A2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "vivarium_critters",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "last_created_country",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "war",
+     "missile",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "exiled_colony_names",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "used_border_color",
+     "used_symbols",
+     "used_species_names#17",
+     "used_species_names#26",
+     "used_species_portrait#17",
+     "used_species_portrait#26",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "situations",
+     "council_positions",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2320.07.01",
+    "first_byte": 511230,
+    "first_gamestate": "autosave_2320.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "actions",
+     "decisions",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [
+     "message"
+    ],
+    "positions": [
+     {
+      "count": 948684867,
+      "tick": 4
+     },
+     {
+      "count": 948316694,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "A1/L1": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "vivarium_critters",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "last_created_country",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_design",
+     "army",
+     "war",
+     "missile",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "exiled_colony_names",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "used_border_color",
+     "used_symbols",
+     "used_species_names#17",
+     "used_species_names#26",
+     "used_species_portrait#17",
+     "used_species_portrait#26",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "situations",
+     "council_positions",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2320.07.01",
+    "first_byte": 138994,
+    "first_gamestate": "autosave_2320.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "actions",
+     "decisions",
+     "endpoints",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [
+     "message"
+    ],
+    "positions": [
+     {
+      "count": 948684867,
+      "tick": 4
+     },
+     {
+      "count": 948326455,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "A2/L2": {
+    "changed_sections": [
+     "species_db",
+     "vivarium_critters",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "last_created_country",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "war",
+     "debris",
+     "missile",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "buildings",
+     "zones",
+     "resolution",
+     "used_border_color",
+     "used_symbols",
+     "used_species_names#24",
+     "used_species_names#26",
+     "used_species_portrait#24",
+     "used_species_portrait#26",
+     "random_count",
+     "market",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2320.07.01",
+    "first_byte": 511230,
+    "first_gamestate": "autosave_2320.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "endpoints",
+     "error_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 948316694,
+      "tick": 4
+     },
+     {
+      "count": 948505339,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "L1/L2": {
+    "changed_sections": [
+     "species_db",
+     "vivarium_critters",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "last_created_country",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "war",
+     "debris",
+     "missile",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "buildings",
+     "zones",
+     "resolution",
+     "used_border_color",
+     "used_symbols",
+     "used_species_names#24",
+     "used_species_names#26",
+     "used_species_portrait#24",
+     "used_species_portrait#26",
+     "random_count",
+     "market",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2320.07.01",
+    "first_byte": 138994,
+    "first_gamestate": "autosave_2320.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "endpoints",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 948326455,
+      "tick": 4
+     },
+     {
+      "count": 948505339,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   }
+  },
+  "tasktime2307": {
+   "A1/A2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "A1/L1": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "A2/L2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   },
+   "L1/L2": {
+    "first_archive": null,
+    "first_gamestate": null,
+    "first_meta": null,
+    "history": [],
+    "same_gamestate": true
+   }
+  },
+  "year2310": {
+   "A1/A2": {
+    "changed_sections": [
+     "species_db",
+     "vivarium_critters",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "war",
+     "debris",
+     "missile",
+     "ambient_object",
+     "message#4",
+     "message#5",
+     "last_diplo_action_id",
+     "exiled_colony_names",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "buildings",
+     "resolution",
+     "espionage_operations",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2310.07.01",
+    "first_byte": 391171,
+    "first_gamestate": "autosave_2310.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "actions",
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 650011791,
+      "tick": 4
+     },
+     {
+      "count": 650012877,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "A1/L1": {
+    "changed_sections": [
+     "species_db",
+     "vivarium_critters",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "federation",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "army",
+     "war",
+     "debris",
+     "missile",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "resolution",
+     "espionage_operations",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2310.07.01",
+    "first_byte": 390467,
+    "first_gamestate": "autosave_2310.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [
+     "message#5"
+    ],
+    "positions": [
+     {
+      "count": 650011791,
+      "tick": 4
+     },
+     {
+      "count": 650013089,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   },
+   "A2/L2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "vivarium_critters",
+     "last_created_species_ref",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "last_created_country",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "last_created_design",
+     "army",
+     "war",
+     "debris",
+     "missile",
+     "last_diplo_action_id",
+     "exiled_colony_names",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "buildings",
+     "resolution",
+     "espionage_operations",
+     "used_species_names#26",
+     "used_species_portrait#26",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "galactic_community",
+     "first_contacts",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2310.07.01",
+    "first_byte": 391182,
+    "first_gamestate": "autosave_2310.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 650012877,
+      "tick": 4
+     },
+     {
+      "count": 650010117,
+      "tick": 4
+     }
+    ],
+    "right_only": [],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": true
+   },
+   "L1/L2": {
+    "changed_sections": [
+     "species_db",
+     "spy_networks",
+     "vivarium_critters",
+     "pop_groups",
+     "pop_jobs",
+     "galactic_object",
+     "starbase_mgr",
+     "colony",
+     "planets",
+     "astral_rifts",
+     "psionic_auras",
+     "ideologies",
+     "country",
+     "construction",
+     "federation",
+     "last_created_country",
+     "leaders",
+     "ships",
+     "fleet",
+     "fleet_template",
+     "last_created_ship",
+     "last_created_leader",
+     "last_created_army",
+     "army",
+     "war",
+     "debris",
+     "missile",
+     "ambient_object",
+     "message#4",
+     "last_diplo_action_id",
+     "last_notification_id",
+     "ship_design",
+     "pop_factions",
+     "megastructures",
+     "buildings",
+     "resolution",
+     "espionage_operations",
+     "used_species_names#26",
+     "used_species_portrait#26",
+     "random_count",
+     "market",
+     "slave_market_manager",
+     "first_contacts",
+     "situations",
+     "num_pops",
+     "num_sapient_pops",
+     "num_potential_followers"
+    ],
+    "first_archive": "autosave_2310.07.01",
+    "first_byte": 390467,
+    "first_gamestate": "autosave_2310.07.01",
+    "first_meta": null,
+    "first_sections": [
+     "species_db",
+     "species_db"
+    ],
+    "history": [
+     "actions",
+     "effects",
+     "endpoints",
+     "error_log",
+     "game_log",
+     "saves"
+    ],
+    "left_only": [],
+    "positions": [
+     {
+      "count": 650013089,
+      "tick": 4
+     },
+     {
+      "count": 650010117,
+      "tick": 4
+     }
+    ],
+    "right_only": [
+     "message#5"
+    ],
+    "same_gamestate": false,
+    "same_meta_at_first_gamestate": true,
+    "section_order_equal": false
+   }
+  }
+ },
+ "early_july": {
+  "eq34n2200A1": {
+   "item_id": 33554444,
+   "progress": 2,
+   "stock_examples": 2,
+   "tick": 4,
+   "tradition": "discovery"
+  },
+  "eq34n2200A2": {
+   "item_id": 33554444,
+   "progress": 1,
+   "stock_examples": 2,
+   "tick": 2,
+   "tradition": "subterfuge"
+  },
+  "eq34n2200L1": {
+   "item_id": null,
+   "progress": null,
+   "stock_examples": 6,
+   "tick": 2,
+   "tradition": "discovery"
+  },
+  "eq34n2200L2": {
+   "item_id": 33554444,
+   "progress": 1,
+   "stock_examples": 4,
+   "tick": 4,
+   "tradition": "discovery"
+  }
+ },
+ "error_sites": {
+  "serialtime2200": {
+   "gamestate.cpp:1885": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   }
+  },
+  "serialtime2274": {
+   "game_text.cpp:1315": {
+    "A1": 4,
+    "A2": 4,
+    "L1": 4,
+    "L2": 4
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   }
+  },
+  "serialtime2307": {
+   "eventtarget.cpp:4139": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "game_text.cpp:1315": {
+    "A1": 4,
+    "A2": 4,
+    "L1": 4,
+    "L2": 4
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   },
+   "gamestate.cpp:10192": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "trigger_impl.cpp:1225": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   }
+  },
+  "serialtime2310": {
+   "3dicon.cpp:546": {
+    "A1": 1,
+    "L1": 1
+   },
+   "effect_impl_pop.cpp:493": {
+    "A1": 1,
+    "L1": 1
+   },
+   "effect_impl_starbase.h:209": {
+    "A1": 0,
+    "L1": 1
+   },
+   "eventscope.cpp:3482": {
+    "A1": 3,
+    "L1": 3
+   },
+   "fleet.cpp:2780": {
+    "A1": 1,
+    "L1": 1
+   },
+   "galaxy_generator.cpp:632": {
+    "A1": 0,
+    "L1": 1
+   },
+   "game_text.cpp:1315": {
+    "A1": 3,
+    "L1": 3
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "L1": 2
+   },
+   "persistent.cpp:41": {
+    "A1": 1,
+    "L1": 1
+   },
+   "pop.cpp:4267": {
+    "A1": 2,
+    "L1": 2
+   },
+   "trigger_impl.cpp:1225": {
+    "A1": 97,
+    "L1": 109
+   },
+   "trigger_impl_species.cpp:442": {
+    "A1": 1,
+    "L1": 1
+   }
+  },
+  "sim2200": {
+   "gamestate.cpp:1885": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   }
+  },
+  "sim2274": {
+   "game_text.cpp:1315": {
+    "A1": 4,
+    "A2": 4,
+    "L1": 4,
+    "L2": 4
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   }
+  },
+  "sim2307": {
+   "effect_impl.cpp:22772": {
+    "A1": 0,
+    "A2": 0,
+    "L1": 1,
+    "L2": 0
+   },
+   "effect_impl_pop.cpp:673": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 0
+   },
+   "eventtarget.cpp:4139": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "game_text.cpp:1315": {
+    "A1": 4,
+    "A2": 4,
+    "L1": 4,
+    "L2": 4
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   },
+   "gamestate.cpp:10192": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "pop.cpp:1125": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 0
+   }
+  },
+  "sim2310": {
+   "3dicon.cpp:546": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "effect_impl_pop.cpp:493": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "eventscope.cpp:3482": {
+    "A1": 3,
+    "A2": 3,
+    "L1": 3,
+    "L2": 3
+   },
+   "fleet.cpp:2780": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "game_text.cpp:1315": {
+    "A1": 3,
+    "A2": 3,
+    "L1": 3,
+    "L2": 3
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   },
+   "persistent.cpp:41": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "pop.cpp:4267": {
+    "A1": 0,
+    "A2": 1,
+    "L1": 1,
+    "L2": 3
+   },
+   "trigger_impl.cpp:1225": {
+    "A1": 109,
+    "A2": 104,
+    "L1": 109,
+    "L2": 103
+   },
+   "trigger_impl_species.cpp:442": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   }
+  },
+  "sim2311": {
+   "3dicon.cpp:546": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "colony.cpp:7571": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 0,
+    "L2": 0
+   },
+   "effect_impl.cpp:23924": {
+    "A1": 0,
+    "A2": 1,
+    "L1": 0,
+    "L2": 0
+   },
+   "effect_impl_pop.cpp:493": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 0
+   },
+   "eventscope.cpp:3482": {
+    "A1": 3,
+    "A2": 3,
+    "L1": 3,
+    "L2": 3
+   },
+   "fleet.cpp:2780": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "game_text.cpp:1315": {
+    "A1": 3,
+    "A2": 3,
+    "L1": 3,
+    "L2": 3
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   },
+   "persistent.cpp:41": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "pop.cpp:4267": {
+    "A1": 1,
+    "A2": 0,
+    "L1": 1,
+    "L2": 0
+   },
+   "trigger_impl.cpp:1225": {
+    "A1": 108,
+    "A2": 108,
+    "L1": 108,
+    "L2": 108
+   },
+   "trigger_impl_species.cpp:442": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   }
+  },
+  "sim2320": {
+   "3dicon.cpp:546": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "effect_impl_pop.cpp:493": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "fleet.cpp:2780": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "game_text.cpp:1315": {
+    "A1": 3,
+    "A2": 3,
+    "L1": 3,
+    "L2": 3
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   },
+   "persistent.cpp:41": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "pop.cpp:4267": {
+    "A1": 0,
+    "A2": 2,
+    "L1": 0,
+    "L2": 0
+   }
+  },
+  "tasktime2307": {
+   "eventtarget.cpp:4139": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "game_text.cpp:1315": {
+    "A1": 4,
+    "A2": 4,
+    "L1": 4,
+    "L2": 4
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   },
+   "gamestate.cpp:10192": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   }
+  },
+  "year2310": {
+   "3dicon.cpp:546": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "effect_impl_pop.cpp:493": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "eventscope.cpp:3482": {
+    "A1": 3,
+    "A2": 3,
+    "L1": 3,
+    "L2": 3
+   },
+   "fleet.cpp:2780": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "game_text.cpp:1315": {
+    "A1": 3,
+    "A2": 3,
+    "L1": 3,
+    "L2": 3
+   },
+   "game_text.cpp:1568": {
+    "A1": 2,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   },
+   "persistent.cpp:41": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   },
+   "pop.cpp:4267": {
+    "A1": 1,
+    "A2": 2,
+    "L1": 2,
+    "L2": 2
+   },
+   "trigger_impl.cpp:1225": {
+    "A1": 103,
+    "A2": 91,
+    "L1": 103,
+    "L2": 111
+   },
+   "trigger_impl_species.cpp:442": {
+    "A1": 1,
+    "A2": 1,
+    "L1": 1,
+    "L2": 1
+   }
+  }
+ },
+ "events_2274": {
+  "eq11m2274A1": {
+   "events": [
+    {
+     "day": 818790,
+     "event": "preftl.2167",
+     "instance": 1246,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1248,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 819011,
+     "event": "espionage.1070",
+     "instance": 1249,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": null,
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386"
+  },
+  "eq11m2274A2": {
+   "events": [
+    {
+     "day": 818850,
+     "event": "preftl.2167",
+     "instance": 1246,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1248,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": null,
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386"
+  },
+  "eq25m2274A1": {
+   "events": [
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1247,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": null,
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386"
+  },
+  "eq25m2274A2": {
+   "events": [
+    {
+     "day": 818790,
+     "event": "preftl.2167",
+     "instance": 1246,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1248,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": null,
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386"
+  },
+  "eq26mA1": {
+   "events": [
+    {
+     "day": 818891,
+     "event": "espionage.1070",
+     "instance": 1247,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1248,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": "leader-effect",
+   "settings": "e6d824f4e6e341126ba3385a2139c0908816f290ee7f4c4e368b18a8f0f88237"
+  },
+  "eq26mA2": {
+   "events": [
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1247,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": "leader-effect",
+   "settings": "e6d824f4e6e341126ba3385a2139c0908816f290ee7f4c4e368b18a8f0f88237"
+  },
+  "eq26mA3": {
+   "events": [
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1247,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 818991,
+     "event": "cstorms.8000",
+     "instance": 1248,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": "leader-effect",
+   "settings": "e6d824f4e6e341126ba3385a2139c0908816f290ee7f4c4e368b18a8f0f88237"
+  },
+  "eq26mA4": {
+   "events": [
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1247,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": "leader-effect",
+   "settings": "e6d824f4e6e341126ba3385a2139c0908816f290ee7f4c4e368b18a8f0f88237"
+  },
+  "eq26mA5": {
+   "events": [
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1247,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": "leader-effect",
+   "settings": "e6d824f4e6e341126ba3385a2139c0908816f290ee7f4c4e368b18a8f0f88237"
+  },
+  "eq26mA6": {
+   "events": [
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1247,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 818991,
+     "event": "cstorms.8000",
+     "instance": 1248,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 819000,
+     "event": "preftl.2167",
+     "instance": 1249,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": "leader-effect",
+   "settings": "e6d824f4e6e341126ba3385a2139c0908816f290ee7f4c4e368b18a8f0f88237"
+  },
+  "eq34n2274A1": {
+   "events": [
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1247,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": null,
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386"
+  },
+  "eq34n2274A2": {
+   "events": [
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1247,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "observer": null,
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386"
+  },
+  "eq34n2274L1": {
+   "events": [
+    {
+     "day": 818790,
+     "event": "preftl.2167",
+     "instance": 1246,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1248,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    },
+    {
+     "day": 818991,
+     "event": "cstorms.8000",
+     "instance": 1249,
+     "option": 0,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+   "observer": null,
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386"
+  },
+  "eq34n2274L2": {
+   "events": [
+    {
+     "day": 818965,
+     "event": "marauder.50",
+     "instance": 1247,
+     "option": 1,
+     "response": "Return",
+     "tick": 2
+    }
+   ],
+   "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+   "observer": null,
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386"
+  }
+ },
+ "report": "21d9da660087d019f7321b7044f0078a751535c1d2730cafdb820f82d10dd3a3",
+ "route_predictions": {
+  "serialtime2200": {
+   "eq34s2200A1": {
+    "details": {
+     "2201.01.01": {
+      "offset": 12377875,
+      "order": 18,
+      "prefix": "3715de3a1b3a9f7887161a8c62544f4a6be0d3c82d2d029be74c257345f7b2eb",
+      "suffix": "0a3738223933911afed9ead654f93f4035b24ded8c7d2862934ad7ad2cfd4fe9"
+     },
+     "autosave_2201.01.01": {
+      "offset": 12377875,
+      "order": 18,
+      "prefix": "3715de3a1b3a9f7887161a8c62544f4a6be0d3c82d2d029be74c257345f7b2eb",
+      "suffix": "0a3738223933911afed9ead654f93f4035b24ded8c7d2862934ad7ad2cfd4fe9"
+     }
+    },
+    "matches": true,
+    "observed": 18,
+    "positive": false,
+    "predicted": 18
+   },
+   "eq34s2200A2": {
+    "details": {
+     "2201.01.01": {
+      "offset": 12377875,
+      "order": 19,
+      "prefix": "3715de3a1b3a9f7887161a8c62544f4a6be0d3c82d2d029be74c257345f7b2eb",
+      "suffix": "0a3738223933911afed9ead654f93f4035b24ded8c7d2862934ad7ad2cfd4fe9"
+     },
+     "autosave_2201.01.01": {
+      "offset": 12377875,
+      "order": 19,
+      "prefix": "3715de3a1b3a9f7887161a8c62544f4a6be0d3c82d2d029be74c257345f7b2eb",
+      "suffix": "0a3738223933911afed9ead654f93f4035b24ded8c7d2862934ad7ad2cfd4fe9"
+     }
+    },
+    "matches": true,
+    "observed": 19,
+    "positive": true,
+    "predicted": 19
+   },
+   "eq34s2200L1": {
+    "details": {
+     "2201.01.01": {
+      "offset": 12377875,
+      "order": 18,
+      "prefix": "3715de3a1b3a9f7887161a8c62544f4a6be0d3c82d2d029be74c257345f7b2eb",
+      "suffix": "0a3738223933911afed9ead654f93f4035b24ded8c7d2862934ad7ad2cfd4fe9"
+     },
+     "autosave_2201.01.01": {
+      "offset": 12377875,
+      "order": 18,
+      "prefix": "3715de3a1b3a9f7887161a8c62544f4a6be0d3c82d2d029be74c257345f7b2eb",
+      "suffix": "0a3738223933911afed9ead654f93f4035b24ded8c7d2862934ad7ad2cfd4fe9"
+     }
+    },
+    "matches": true,
+    "observed": 18,
+    "positive": false,
+    "predicted": 18
+   },
+   "eq34s2200L2": {
+    "details": {
+     "2201.01.01": {
+      "offset": 12377875,
+      "order": 18,
+      "prefix": "3715de3a1b3a9f7887161a8c62544f4a6be0d3c82d2d029be74c257345f7b2eb",
+      "suffix": "0a3738223933911afed9ead654f93f4035b24ded8c7d2862934ad7ad2cfd4fe9"
+     },
+     "autosave_2201.01.01": {
+      "offset": 12377875,
+      "order": 18,
+      "prefix": "3715de3a1b3a9f7887161a8c62544f4a6be0d3c82d2d029be74c257345f7b2eb",
+      "suffix": "0a3738223933911afed9ead654f93f4035b24ded8c7d2862934ad7ad2cfd4fe9"
+     }
+    },
+    "matches": true,
+    "observed": 18,
+    "positive": false,
+    "predicted": 18
+   }
+  }
+ }
+}

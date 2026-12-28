@@ -1,0 +1,4909 @@
+{
+ "annual_totals": {
+  "all": {
+   "elapsed_pct": -0.8010238641584344,
+   "higher": 4,
+   "lower": 19,
+   "pairs": 23,
+   "seconds_saved": 12.936999999999898,
+   "stock_s": 1615.058,
+   "v30d_s": 1602.121
+  },
+  "both_matched": {
+   "elapsed_pct": -1.1090392095648771,
+   "higher": 0,
+   "lower": 6,
+   "pairs": 6,
+   "seconds_saved": 6.572000000000003,
+   "stock_s": 592.585,
+   "v30d_s": 586.013
+  },
+  "matched": {
+   "elapsed_pct": -1.158825846732403,
+   "higher": 0,
+   "lower": 7,
+   "pairs": 7,
+   "seconds_saved": 7.000999999999976,
+   "stock_s": 604.146,
+   "v30d_s": 597.145
+  }
+ },
+ "content": {
+  "disabled": [],
+  "enabled": [
+   "Plantoids Species Pack",
+   "Leviathans Story Pack",
+   "Horizon Signal",
+   "Anniversary Portraits",
+   "Apocalypse",
+   "Distant Stars Story Pack",
+   "Megacorp",
+   "Ancient Relics Story Pack",
+   "Lithoids Species Pack",
+   "Federations",
+   "Necroids Species Pack",
+   "Nemesis",
+   "Aquatics Species Pack",
+   "Overlord",
+   "Toxoids Species Pack",
+   "First Contact Story Pack",
+   "Galactic Paragons",
+   "Astral Planes",
+   "The Machine Age",
+   "Cosmic Storms",
+   "Grand Archive",
+   "Rick The Cube Species Portrait",
+   "BioGenesis",
+   "Shadows of the Shroud",
+   "Infernals Species Pack",
+   "Stargazer Species Portrait",
+   "Nomads",
+   "Willpower",
+   "Vipra the Vapor Species Portrait"
+  ],
+  "unknown": [
+   "Arachnoid Portrait Pack",
+   "Utopia",
+   "Synthetic Dawn Story Pack",
+   "Humanoids Species Pack"
+  ]
+ },
+ "cutoff": {
+  "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+  "observed_ticks": 206,
+  "reason": "expedited delivery",
+  "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+  "tag": "eq34s2310L2"
+ },
+ "interrupted": [
+  {
+   "finish": {
+    "count": 644931484,
+    "date": 831714,
+    "days": 30,
+    "tick": 6,
+    "ticks": 300
+   },
+   "frames": {
+    "playing": 424,
+    "single": 171,
+    "system-full": 22,
+    "system-idle": 280
+   },
+   "history": {
+    "daily": [
+     642703770,
+     642779990,
+     642848548,
+     642932394,
+     643008556,
+     643082122,
+     643165692,
+     643234542,
+     643318417,
+     643387131,
+     643470738,
+     643546786,
+     643623090,
+     643691848,
+     643775510,
+     643851681,
+     643920381,
+     643996706,
+     644081113,
+     644157931,
+     644234101,
+     644310346,
+     644386867,
+     644456774,
+     644541510,
+     644618771,
+     644696236,
+     644766915,
+     644845619,
+     644931484
+    ],
+    "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+   },
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "metrics": {
+    "days30_s": 94.11031886699493,
+    "playing_ms": 221.58254716981133,
+    "playing_p95": 230.84999999999997,
+    "single_ms": 29.181286549707604,
+    "single_p95": 34.0,
+    "system_idle_ms": 17.821428571428573,
+    "system_idle_p95": 24.05000000000001,
+    "system_ms": 218.9090909090909,
+    "system_p95": 222.0
+   },
+   "reason": "unstable post-pause sample",
+   "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+   "selection": {
+    "playing": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e",
+    "system": "bd791c373db2ce9d3e07e6c83f70626f2d299cdc3b9ee120ed78dcdae7868d1f"
+   },
+   "tag": "eq34p2310A1"
+  }
+ ],
+ "plan": "0888fc88e3f81a51b748bae7e4faee9f64753d8822de7dc6ed1e12d827a10736",
+ "products": {
+  "A": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "L": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b"
+ },
+ "scenarios": {
+  "play2310": {
+   "date": "2310.03.25",
+   "mode": "play",
+   "runs": [
+    {
+     "after_pause": [
+      831715,
+      0,
+      644964204
+     ],
+     "finish": {
+      "count": 644932062,
+      "date": 831714,
+      "days": 30,
+      "tick": 6,
+      "ticks": 300
+     },
+     "frames": {
+      "playing": 402,
+      "single": 187,
+      "system-full": 22,
+      "system-idle": 322
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "daily": [
+       642703770,
+       642779988,
+       642855986,
+       642932402,
+       643008546,
+       643089547,
+       643165691,
+       643234611,
+       643318460,
+       643394648,
+       643470829,
+       643546895,
+       643623225,
+       643699443,
+       643768223,
+       643844408,
+       643928045,
+       643996942,
+       644073903,
+       644150727,
+       644234360,
+       644303155,
+       644387148,
+       644457155,
+       644541836,
+       644611744,
+       644696559,
+       644774960,
+       644853776,
+       644932062
+      ],
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "load_pct": 5.13,
+     "metrics": {
+      "days30_s": 86.31487083500542,
+      "playing_ms": 214.4452736318408,
+      "playing_p95": 222.0,
+      "single_ms": 26.550802139037433,
+      "single_p95": 32.0,
+      "system_idle_ms": 15.5,
+      "system_idle_p95": 17.0,
+      "system_ms": 210.45454545454547,
+      "system_p95": 213.0
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "playing": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e",
+      "system": "bd791c373db2ce9d3e07e6c83f70626f2d299cdc3b9ee120ed78dcdae7868d1f"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34p2310rA1"
+    },
+    {
+     "after_pause": [
+      831715,
+      0,
+      644963512
+     ],
+     "finish": {
+      "count": 644923841,
+      "date": 831714,
+      "days": 30,
+      "tick": 6,
+      "ticks": 300
+     },
+     "frames": {
+      "playing": 397,
+      "single": 191,
+      "system-full": 23,
+      "system-idle": 326
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "daily": [
+       642703770,
+       642779990,
+       642848548,
+       642932394,
+       643008556,
+       643089566,
+       643165692,
+       643242036,
+       643318417,
+       643394573,
+       643470738,
+       643546786,
+       643623090,
+       643691848,
+       643775510,
+       643851681,
+       643927824,
+       644004195,
+       644081126,
+       644157931,
+       644226643,
+       644310346,
+       644386848,
+       644456832,
+       644541468,
+       644618844,
+       644696181,
+       644774613,
+       644853314,
+       644923841
+      ],
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "load_pct": 0.25,
+     "metrics": {
+      "days30_s": 84.65028398400318,
+      "playing_ms": 213.0705289672544,
+      "playing_p95": 221.0,
+      "single_ms": 26.031413612565444,
+      "single_p95": 31.0,
+      "system_idle_ms": 15.319018404907975,
+      "system_idle_p95": 16.0,
+      "system_ms": 209.04347826086956,
+      "system_p95": 210.0
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "playing": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e",
+      "system": "bd791c373db2ce9d3e07e6c83f70626f2d299cdc3b9ee120ed78dcdae7868d1f"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34p2310rL1"
+    },
+    {
+     "after_pause": [
+      831715,
+      0,
+      644964204
+     ],
+     "finish": {
+      "count": 644924378,
+      "date": 831714,
+      "days": 30,
+      "tick": 6,
+      "ticks": 300
+     },
+     "frames": {
+      "playing": 426,
+      "single": 193,
+      "system-full": 22,
+      "system-idle": 277
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "daily": [
+       642696331,
+       642772546,
+       642855986,
+       642932402,
+       643001085,
+       643089547,
+       643158245,
+       643234611,
+       643318460,
+       643394648,
+       643470829,
+       643546895,
+       643623225,
+       643691991,
+       643768225,
+       643851874,
+       643920601,
+       644004415,
+       644081376,
+       644158175,
+       644234360,
+       644303155,
+       644379581,
+       644457044,
+       644541836,
+       644619202,
+       644696559,
+       644774960,
+       644853756,
+       644924378
+      ],
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "load_pct": 0.25,
+     "metrics": {
+      "days30_s": 93.59566535200429,
+      "playing_ms": 219.26291079812208,
+      "playing_p95": 228.75,
+      "single_ms": 25.844559585492227,
+      "single_p95": 31.0,
+      "system_idle_ms": 17.9927797833935,
+      "system_idle_p95": 23.0,
+      "system_ms": 213.63636363636363,
+      "system_p95": 216.0
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "playing": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e",
+      "system": "bd791c373db2ce9d3e07e6c83f70626f2d299cdc3b9ee120ed78dcdae7868d1f"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34p2310rL2"
+    },
+    {
+     "after_pause": [
+      831715,
+      0,
+      644964041
+     ],
+     "finish": {
+      "count": 644924645,
+      "date": 831714,
+      "days": 30,
+      "tick": 6,
+      "ticks": 300
+     },
+     "frames": {
+      "playing": 422,
+      "single": 171,
+      "system-full": 22,
+      "system-idle": 251
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "daily": [
+       642696331,
+       642772548,
+       642848546,
+       642932402,
+       643006953,
+       643089547,
+       643158245,
+       643234609,
+       643318448,
+       643387176,
+       643470799,
+       643539415,
+       643623187,
+       643699406,
+       643768179,
+       643851833,
+       643928005,
+       643996914,
+       644081303,
+       644158122,
+       644234332,
+       644303099,
+       644379533,
+       644456995,
+       644541767,
+       644619018,
+       644696523,
+       644767502,
+       644853727,
+       644924645
+      ],
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "load_pct": 6.48,
+     "metrics": {
+      "days30_s": 92.86284484100179,
+      "playing_ms": 219.77962085308056,
+      "playing_p95": 228.0,
+      "single_ms": 29.204678362573098,
+      "single_p95": 35.0,
+      "system_idle_ms": 19.860557768924302,
+      "system_idle_p95": 28.0,
+      "system_ms": 216.95454545454547,
+      "system_p95": 221.95
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "playing": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e",
+      "system": "bd791c373db2ce9d3e07e6c83f70626f2d299cdc3b9ee120ed78dcdae7868d1f"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34p2310rA2"
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "days30_s": {
+      "change_pct": -0.5696812147918118,
+      "direction": "different_history",
+      "elapsed_direction": "mixed",
+      "matched": 0,
+      "paired_pct": [
+       -1.9285052910339995,
+       0.7891428614503759
+      ],
+      "spread_pct": [
+       7.3089155995676895,
+       10.037121630336035
+      ],
+      "stock": 89.5888578380036,
+      "throughput_pct": null,
+      "v30d": 89.12297466800374,
+      "worst_stock": 92.86284484100179,
+      "worst_v30d": 93.59566535200429
+     },
+     "playing_ms": {
+      "change_pct": -0.4380869391986564,
+      "direction": "different_history",
+      "elapsed_direction": "mixed",
+      "matched": 0,
+      "paired_pct": [
+       -0.6410701627057258,
+       -0.23510371569158695
+      ],
+      "spread_pct": [
+       2.4569513581515783,
+       2.864632369972688
+      ],
+      "stock": 217.1124472424607,
+      "throughput_pct": null,
+      "v30d": 216.16671988268826,
+      "worst_stock": 219.77962085308056,
+      "worst_v30d": 219.26291079812208
+     },
+     "playing_p95": {
+      "change_pct": -0.060751541014691934,
+      "direction": "different_history",
+      "elapsed_direction": "mixed",
+      "matched": 0,
+      "paired_pct": [
+       -0.45045045045044585,
+       0.328947368421062
+      ],
+      "spread_pct": [
+       2.6666666666666665,
+       3.446359088382435
+      ],
+      "stock": 225.0,
+      "throughput_pct": null,
+      "v30d": 224.875,
+      "worst_stock": 228.0,
+      "worst_v30d": 228.75
+     },
+     "single_ms": {
+      "change_pct": -6.730809623810247,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -1.9562065347484725,
+       -11.50541271287202
+      ],
+      "spread_pct": [
+       9.519696358670986,
+       0.7203875534433849
+      ],
+      "stock": 27.877740250805267,
+      "throughput_pct": 7.49824950413932,
+      "v30d": 25.937986599028836,
+      "worst_stock": 29.204678362573098,
+      "worst_v30d": 26.031413612565444
+     },
+     "single_p95": {
+      "change_pct": -7.276785714285716,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -3.125,
+       -11.428571428571432
+      ],
+      "spread_pct": [
+       8.955223880597014,
+       0.0
+      ],
+      "stock": 33.5,
+      "throughput_pct": 8.064516129032262,
+      "v30d": 31.0,
+      "worst_stock": 35.0,
+      "worst_v30d": 31.0
+     },
+     "system_idle_ms": {
+      "change_pct": -5.286041029049294,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -1.1676231941420978,
+       -9.404458863956489
+      ],
+      "spread_pct": [
+       24.66339924511295,
+       16.052939342220824
+      ],
+      "stock": 17.68027888446215,
+      "throughput_pct": 5.781063003831333,
+      "v30d": 16.65589909415074,
+      "worst_stock": 19.860557768924302,
+      "worst_v30d": 17.9927797833935
+     },
+     "system_idle_p95": {
+      "change_pct": -11.869747899159666,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -5.882352941176472,
+       -17.85714285714286
+      ],
+      "spread_pct": [
+       48.888888888888886,
+       35.8974358974359
+      ],
+      "stock": 22.5,
+      "throughput_pct": 13.994565217391308,
+      "v30d": 19.5,
+      "worst_stock": 28.0,
+      "worst_v30d": 23.0
+     },
+     "system_ms": {
+      "change_pct": -1.099960952376411,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -0.6704854915954628,
+       -1.529436413157359
+      ],
+      "spread_pct": [
+       3.0415824736786132,
+       2.1732218668761303
+      ],
+      "stock": 213.70454545454547,
+      "throughput_pct": 1.1141014170450991,
+      "v30d": 211.3399209486166,
+      "worst_stock": 216.95454545454547,
+      "worst_v30d": 213.63636363636363
+     },
+     "system_p95": {
+      "change_pct": -2.04461733228839,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -1.4084507042253502,
+       -2.6807839603514294
+      ],
+      "spread_pct": [
+       4.115415565007467,
+       2.816901408450704
+      ],
+      "stock": 217.475,
+      "throughput_pct": 2.0916005291005235,
+      "v30d": 213.0,
+      "worst_stock": 221.95,
+      "worst_v30d": 216.0
+     }
+    },
+    "pairs": [
+     {
+      "different": [
+       "daily"
+      ],
+      "first_different_day": 2,
+      "labels": [
+       "A1",
+       "L1"
+      ]
+     },
+     {
+      "different": [
+       "daily"
+      ],
+      "first_different_day": 2,
+      "labels": [
+       "A2",
+       "L2"
+      ]
+     }
+    ],
+    "same_history": 0,
+    "within": {
+     "A": [
+      "daily"
+     ],
+     "L": [
+      "daily"
+     ]
+    }
+   }
+  },
+  "serialtime2200": {
+   "date": "2200.01.01",
+   "mode": "serialtime",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 61,
+       "date": "2201.01.01",
+       "global_count": 8534975,
+       "paused": "811a46be4c0ea1ea96aa9f7e6d5f28f68d76bace34cd4b20090123c95f539679"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "c27e7f9df86d43698d46f5b2f1182e006fda2758dbdbd96ea5dd614fcf81768f",
+      "error_log": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2201.01.01": "0dcb5e54923060014d1bda7d3408dbdd3cbfff871604256adf6aeacf35d5f772",
+       "autosave_2200.07.01": "147a02c9693ff3fb9b6e93b3ff83466bfbb98fa2169163048e6f496fa27647c3",
+       "autosave_2201.01.01": "0dcb5e54923060014d1bda7d3408dbdd3cbfff871604256adf6aeacf35d5f772"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 0,
+     "load_pct": 2.57,
+     "members": {
+      "2201.01.01": {
+       "gamestate": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      },
+      "autosave_2200.07.01": {
+       "gamestate": "2f2c95ded3f83dbe2e5cffede54974bf3d63a4cceac70db1cb614185a3a0c30f",
+       "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+      },
+      "autosave_2201.01.01": {
+       "gamestate": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      }
+     },
+     "metrics": {
+      "year_s": 11.561
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "db25aef1429d25b64fb0d1416357b511bb566979cde9125944851fa813a149b8",
+     "tag": "eq34s2200A1",
+     "year_seconds": [
+      11.561
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 61,
+       "date": "2201.01.01",
+       "global_count": 8534975,
+       "paused": "811a46be4c0ea1ea96aa9f7e6d5f28f68d76bace34cd4b20090123c95f539679"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "c27e7f9df86d43698d46f5b2f1182e006fda2758dbdbd96ea5dd614fcf81768f",
+      "error_log": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2201.01.01": "0dcb5e54923060014d1bda7d3408dbdd3cbfff871604256adf6aeacf35d5f772",
+       "autosave_2200.07.01": "147a02c9693ff3fb9b6e93b3ff83466bfbb98fa2169163048e6f496fa27647c3",
+       "autosave_2201.01.01": "0dcb5e54923060014d1bda7d3408dbdd3cbfff871604256adf6aeacf35d5f772"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 0,
+     "load_pct": 0.25,
+     "members": {
+      "2201.01.01": {
+       "gamestate": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      },
+      "autosave_2200.07.01": {
+       "gamestate": "2f2c95ded3f83dbe2e5cffede54974bf3d63a4cceac70db1cb614185a3a0c30f",
+       "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+      },
+      "autosave_2201.01.01": {
+       "gamestate": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      }
+     },
+     "metrics": {
+      "year_s": 11.132
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "db25aef1429d25b64fb0d1416357b511bb566979cde9125944851fa813a149b8",
+     "tag": "eq34s2200L1",
+     "year_seconds": [
+      11.132
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 61,
+       "date": "2201.01.01",
+       "global_count": 8534975,
+       "paused": "811a46be4c0ea1ea96aa9f7e6d5f28f68d76bace34cd4b20090123c95f539679"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "c27e7f9df86d43698d46f5b2f1182e006fda2758dbdbd96ea5dd614fcf81768f",
+      "error_log": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2201.01.01": "0dcb5e54923060014d1bda7d3408dbdd3cbfff871604256adf6aeacf35d5f772",
+       "autosave_2200.07.01": "147a02c9693ff3fb9b6e93b3ff83466bfbb98fa2169163048e6f496fa27647c3",
+       "autosave_2201.01.01": "0dcb5e54923060014d1bda7d3408dbdd3cbfff871604256adf6aeacf35d5f772"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 0,
+     "load_pct": 0.25,
+     "members": {
+      "2201.01.01": {
+       "gamestate": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      },
+      "autosave_2200.07.01": {
+       "gamestate": "2f2c95ded3f83dbe2e5cffede54974bf3d63a4cceac70db1cb614185a3a0c30f",
+       "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+      },
+      "autosave_2201.01.01": {
+       "gamestate": "d45a3552b08d610bffc65fb83537e16d3500bbbae2623957292794e7ea33b0e5",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      }
+     },
+     "metrics": {
+      "year_s": 11.077
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "db25aef1429d25b64fb0d1416357b511bb566979cde9125944851fa813a149b8",
+     "tag": "eq34s2200L2",
+     "year_seconds": [
+      11.077
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 61,
+       "date": "2201.01.01",
+       "global_count": 8534975,
+       "paused": "811a46be4c0ea1ea96aa9f7e6d5f28f68d76bace34cd4b20090123c95f539679"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "c27e7f9df86d43698d46f5b2f1182e006fda2758dbdbd96ea5dd614fcf81768f",
+      "error_log": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2201.01.01": "82e0015f92c140fd2323ba5e92cce3ee72bfe1fff10e7d4cfdab7c107f343aec",
+       "autosave_2200.07.01": "147a02c9693ff3fb9b6e93b3ff83466bfbb98fa2169163048e6f496fa27647c3",
+       "autosave_2201.01.01": "82e0015f92c140fd2323ba5e92cce3ee72bfe1fff10e7d4cfdab7c107f343aec"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 0,
+     "load_pct": 0.25,
+     "members": {
+      "2201.01.01": {
+       "gamestate": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      },
+      "autosave_2200.07.01": {
+       "gamestate": "2f2c95ded3f83dbe2e5cffede54974bf3d63a4cceac70db1cb614185a3a0c30f",
+       "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+      },
+      "autosave_2201.01.01": {
+       "gamestate": "175cb3b81de7ad8e53ac47256955621949e0e47b659c84bbf597809f34da008a",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      }
+     },
+     "metrics": {
+      "year_s": 11.523
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "db25aef1429d25b64fb0d1416357b511bb566979cde9125944851fa813a149b8",
+     "tag": "eq34s2200A2",
+     "year_seconds": [
+      11.523
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": -3.790635747493143,
+      "direction": "different_history",
+      "elapsed_direction": "faster",
+      "matched": 1,
+      "paired_pct": [
+       -3.7107516650808803,
+       -3.8705198299054056
+      ],
+      "spread_pct": [
+       0.3292323687402552,
+       0.49529470034670375
+      ],
+      "stock": 11.542,
+      "throughput_pct": null,
+      "v30d": 11.1045,
+      "worst_stock": 11.561,
+      "worst_v30d": 11.132
+     }
+    },
+    "pairs": [
+     {
+      "different": [],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [
+       "2201.01.01",
+       "autosave_2200.07.01",
+       "autosave_2201.01.01"
+      ],
+      "same_members": {
+       "gamestate": [
+        "2201.01.01",
+        "autosave_2200.07.01",
+        "autosave_2201.01.01"
+       ],
+       "meta": [
+        "2201.01.01",
+        "autosave_2200.07.01",
+        "autosave_2201.01.01"
+       ]
+      },
+      "same_years": [
+       1
+      ]
+     },
+     {
+      "different": [
+       "saves"
+      ],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [
+       "autosave_2200.07.01"
+      ],
+      "same_members": {
+       "gamestate": [
+        "autosave_2200.07.01"
+       ],
+       "meta": [
+        "2201.01.01",
+        "autosave_2200.07.01",
+        "autosave_2201.01.01"
+       ]
+      },
+      "same_years": [
+       1
+      ]
+     }
+    ],
+    "same_history": 1,
+    "within": {
+     "A": [
+      "saves"
+     ],
+     "L": []
+    }
+   }
+  },
+  "serialtime2274": {
+   "date": "2274.03.07",
+   "mode": "serialtime",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 60,
+       "date": "2275.03.07",
+       "global_count": 1069321608,
+       "paused": "08358bc34342e58f8fc2199b2333638756dcd8d452e9abe9ea5be27eaea6a6e0"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "39ca814ad4c8809e76b95dcae5efed300f6479f263f40eda38ee774e94cbb90a",
+      "decisions": "def28c147aebd747dda3fe0d396dd5891ffb0e6aebc372f42070ac8c1e2a874b",
+      "effects": "763a58430e1ecc3a2ed822f2da1dacad36827499e95500a394f5dc1cdf5740a1",
+      "endpoints": "6cf113bff036d8bd5f5eb35d8a1b1580e471e3bce03e8d98930dafc56172a6d8",
+      "error_log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+      "game_log": "52ac79c44cddf8723f3e1fd118f85b048b685e88d49c7a76e530f147e7ef81d9",
+      "saves": {
+       "2275.03.07": "8c036bf8cc87609bf745d32245e13831fb000de0d4a414c5bc87eebfd6e6478c",
+       "autosave_2274.07.01": "d8cf46d3e49411f188952a1358295ad4779c2bca0e1aa97ee5890d66a5df3992",
+       "autosave_2275.01.01": "87c7365ee9380bed05e8dc42b612eaa4a13d7bc6840dab609d7296c759987292"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.49,
+     "members": {
+      "2275.03.07": {
+       "gamestate": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+       "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+      },
+      "autosave_2274.07.01": {
+       "gamestate": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22",
+       "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+      },
+      "autosave_2275.01.01": {
+       "gamestate": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539",
+       "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+      }
+     },
+     "metrics": {
+      "year_s": 83.573
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+     "tag": "eq34s2274A1",
+     "year_seconds": [
+      83.573
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 60,
+       "date": "2275.03.07",
+       "global_count": 1069321608,
+       "paused": "08358bc34342e58f8fc2199b2333638756dcd8d452e9abe9ea5be27eaea6a6e0"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "39ca814ad4c8809e76b95dcae5efed300f6479f263f40eda38ee774e94cbb90a",
+      "decisions": "def28c147aebd747dda3fe0d396dd5891ffb0e6aebc372f42070ac8c1e2a874b",
+      "effects": "763a58430e1ecc3a2ed822f2da1dacad36827499e95500a394f5dc1cdf5740a1",
+      "endpoints": "6cf113bff036d8bd5f5eb35d8a1b1580e471e3bce03e8d98930dafc56172a6d8",
+      "error_log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+      "game_log": "52ac79c44cddf8723f3e1fd118f85b048b685e88d49c7a76e530f147e7ef81d9",
+      "saves": {
+       "2275.03.07": "8c036bf8cc87609bf745d32245e13831fb000de0d4a414c5bc87eebfd6e6478c",
+       "autosave_2274.07.01": "d8cf46d3e49411f188952a1358295ad4779c2bca0e1aa97ee5890d66a5df3992",
+       "autosave_2275.01.01": "87c7365ee9380bed05e8dc42b612eaa4a13d7bc6840dab609d7296c759987292"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 0.37,
+     "members": {
+      "2275.03.07": {
+       "gamestate": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+       "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+      },
+      "autosave_2274.07.01": {
+       "gamestate": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22",
+       "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+      },
+      "autosave_2275.01.01": {
+       "gamestate": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539",
+       "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+      }
+     },
+     "metrics": {
+      "year_s": 81.781
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+     "tag": "eq34s2274L1",
+     "year_seconds": [
+      81.781
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 60,
+       "date": "2275.03.07",
+       "global_count": 1069321608,
+       "paused": "08358bc34342e58f8fc2199b2333638756dcd8d452e9abe9ea5be27eaea6a6e0"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "39ca814ad4c8809e76b95dcae5efed300f6479f263f40eda38ee774e94cbb90a",
+      "decisions": "def28c147aebd747dda3fe0d396dd5891ffb0e6aebc372f42070ac8c1e2a874b",
+      "effects": "763a58430e1ecc3a2ed822f2da1dacad36827499e95500a394f5dc1cdf5740a1",
+      "endpoints": "6cf113bff036d8bd5f5eb35d8a1b1580e471e3bce03e8d98930dafc56172a6d8",
+      "error_log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+      "game_log": "52ac79c44cddf8723f3e1fd118f85b048b685e88d49c7a76e530f147e7ef81d9",
+      "saves": {
+       "2275.03.07": "8c036bf8cc87609bf745d32245e13831fb000de0d4a414c5bc87eebfd6e6478c",
+       "autosave_2274.07.01": "d8cf46d3e49411f188952a1358295ad4779c2bca0e1aa97ee5890d66a5df3992",
+       "autosave_2275.01.01": "87c7365ee9380bed05e8dc42b612eaa4a13d7bc6840dab609d7296c759987292"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 0.25,
+     "members": {
+      "2275.03.07": {
+       "gamestate": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+       "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+      },
+      "autosave_2274.07.01": {
+       "gamestate": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22",
+       "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+      },
+      "autosave_2275.01.01": {
+       "gamestate": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539",
+       "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+      }
+     },
+     "metrics": {
+      "year_s": 81.855
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+     "tag": "eq34s2274L2",
+     "year_seconds": [
+      81.855
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 60,
+       "date": "2275.03.07",
+       "global_count": 1069321608,
+       "paused": "08358bc34342e58f8fc2199b2333638756dcd8d452e9abe9ea5be27eaea6a6e0"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "39ca814ad4c8809e76b95dcae5efed300f6479f263f40eda38ee774e94cbb90a",
+      "decisions": "def28c147aebd747dda3fe0d396dd5891ffb0e6aebc372f42070ac8c1e2a874b",
+      "effects": "763a58430e1ecc3a2ed822f2da1dacad36827499e95500a394f5dc1cdf5740a1",
+      "endpoints": "6cf113bff036d8bd5f5eb35d8a1b1580e471e3bce03e8d98930dafc56172a6d8",
+      "error_log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+      "game_log": "52ac79c44cddf8723f3e1fd118f85b048b685e88d49c7a76e530f147e7ef81d9",
+      "saves": {
+       "2275.03.07": "8c036bf8cc87609bf745d32245e13831fb000de0d4a414c5bc87eebfd6e6478c",
+       "autosave_2274.07.01": "d8cf46d3e49411f188952a1358295ad4779c2bca0e1aa97ee5890d66a5df3992",
+       "autosave_2275.01.01": "87c7365ee9380bed05e8dc42b612eaa4a13d7bc6840dab609d7296c759987292"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.24,
+     "members": {
+      "2275.03.07": {
+       "gamestate": "47e4ee50b2799c3bd6f765d5adc9b0d7786a68db286efd6c239e65f1ea4787d0",
+       "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+      },
+      "autosave_2274.07.01": {
+       "gamestate": "8e0a90c2783073cc08cd294707737abb3aeacabdb47ae5603a51092075532b22",
+       "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+      },
+      "autosave_2275.01.01": {
+       "gamestate": "aea30baf1add02d0021f611f4cc6e674b5e2bad4a0f91e67f93f078934902539",
+       "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+      }
+     },
+     "metrics": {
+      "year_s": 83.983
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+     "tag": "eq34s2274A2",
+     "year_seconds": [
+      83.983
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": -2.3390396604431594,
+      "direction": "faster",
+      "elapsed_direction": "faster",
+      "matched": 2,
+      "paired_pct": [
+       -2.1442331853588903,
+       -2.533846135527429
+      ],
+      "spread_pct": [
+       0.4893886223113596,
+       0.09044464543254303
+      ],
+      "stock": 83.77799999999999,
+      "throughput_pct": 2.395468512202492,
+      "v30d": 81.81800000000001,
+      "worst_stock": 83.983,
+      "worst_v30d": 81.855
+     }
+    },
+    "pairs": [
+     {
+      "different": [],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [
+       "2275.03.07",
+       "autosave_2274.07.01",
+       "autosave_2275.01.01"
+      ],
+      "same_members": {
+       "gamestate": [
+        "2275.03.07",
+        "autosave_2274.07.01",
+        "autosave_2275.01.01"
+       ],
+       "meta": [
+        "2275.03.07",
+        "autosave_2274.07.01",
+        "autosave_2275.01.01"
+       ]
+      },
+      "same_years": [
+       1
+      ]
+     },
+     {
+      "different": [],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [
+       "2275.03.07",
+       "autosave_2274.07.01",
+       "autosave_2275.01.01"
+      ],
+      "same_members": {
+       "gamestate": [
+        "2275.03.07",
+        "autosave_2274.07.01",
+        "autosave_2275.01.01"
+       ],
+       "meta": [
+        "2275.03.07",
+        "autosave_2274.07.01",
+        "autosave_2275.01.01"
+       ]
+      },
+      "same_years": [
+       1
+      ]
+     }
+    ],
+    "same_history": 2,
+    "within": {
+     "A": [],
+     "L": []
+    }
+   }
+  },
+  "serialtime2307": {
+   "date": "2307.03.17",
+   "mode": "serialtime",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 155193703,
+       "paused": "c0caeb747c69102e32ade4b10fae2641035199b917865394b9ba2b1a2adabb03"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "97ad834666db5fea4611a1810b33670a0e510d17db6f3fe6ee90609921943291",
+      "decisions": "162bcb537c254110e44c10db0e26e911bfcf618554e9350a6b081abf82b5af6b",
+      "effects": "b7240c3e2e7a9bf364be50e23db096baab7d030573b1bfa75886d06e5d43030f",
+      "endpoints": "823120b125f0470314056aa5c9a1fb30c64f59c421ef6d62d61b6fdb7397a778",
+      "error_log": "0c5991d697d4b4b952ca34edc02d70dee09ed0b7c739bd2b8c80144559ab2cd3",
+      "game_log": "7ccc34a339483429ad967d190f7a30e020bde25fdb056cdadc3b6d780341ec48",
+      "saves": {
+       "2308.03.17": "9d36c31153a0657996d1d8b40e2e321d3f488c720fdc158619997c2621b8f665",
+       "autosave_2307.07.01": "b96833259b189ff2cf7d1786c1f056add4da2aef097939c83d3425ac15c47234",
+       "autosave_2308.01.01": "d98e43855b7bcf539ddbe0a987e01910969628302d7920fbb44825f122c1256e"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 7,
+     "load_pct": 0.37,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "fa9f8c6d5204803e0bd78cbb7f53e022e5b38ee379e585a7cab0c9b843d06167",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "96ead8553dbc8fccb4596246633ed2d53dd66153afd9a61b06f3ba7b4869cb42",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "1ddc0ab9fec6528c665ec3675106243f499fa67f2c281255ede9016b8cec5bed",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 147.948
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq33y2307A1",
+     "year_seconds": [
+      147.948
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 155193703,
+       "paused": "c0caeb747c69102e32ade4b10fae2641035199b917865394b9ba2b1a2adabb03"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "97ad834666db5fea4611a1810b33670a0e510d17db6f3fe6ee90609921943291",
+      "decisions": "162bcb537c254110e44c10db0e26e911bfcf618554e9350a6b081abf82b5af6b",
+      "effects": "b7240c3e2e7a9bf364be50e23db096baab7d030573b1bfa75886d06e5d43030f",
+      "endpoints": "823120b125f0470314056aa5c9a1fb30c64f59c421ef6d62d61b6fdb7397a778",
+      "error_log": "0c5991d697d4b4b952ca34edc02d70dee09ed0b7c739bd2b8c80144559ab2cd3",
+      "game_log": "7ccc34a339483429ad967d190f7a30e020bde25fdb056cdadc3b6d780341ec48",
+      "saves": {
+       "2308.03.17": "9d36c31153a0657996d1d8b40e2e321d3f488c720fdc158619997c2621b8f665",
+       "autosave_2307.07.01": "b96833259b189ff2cf7d1786c1f056add4da2aef097939c83d3425ac15c47234",
+       "autosave_2308.01.01": "d98e43855b7bcf539ddbe0a987e01910969628302d7920fbb44825f122c1256e"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 7,
+     "load_pct": 0.37,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "fa9f8c6d5204803e0bd78cbb7f53e022e5b38ee379e585a7cab0c9b843d06167",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "96ead8553dbc8fccb4596246633ed2d53dd66153afd9a61b06f3ba7b4869cb42",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "1ddc0ab9fec6528c665ec3675106243f499fa67f2c281255ede9016b8cec5bed",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 147.494
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq33y2307L1",
+     "year_seconds": [
+      147.494
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 155193703,
+       "paused": "c0caeb747c69102e32ade4b10fae2641035199b917865394b9ba2b1a2adabb03"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "97ad834666db5fea4611a1810b33670a0e510d17db6f3fe6ee90609921943291",
+      "decisions": "162bcb537c254110e44c10db0e26e911bfcf618554e9350a6b081abf82b5af6b",
+      "effects": "b7240c3e2e7a9bf364be50e23db096baab7d030573b1bfa75886d06e5d43030f",
+      "endpoints": "823120b125f0470314056aa5c9a1fb30c64f59c421ef6d62d61b6fdb7397a778",
+      "error_log": "0c5991d697d4b4b952ca34edc02d70dee09ed0b7c739bd2b8c80144559ab2cd3",
+      "game_log": "7ccc34a339483429ad967d190f7a30e020bde25fdb056cdadc3b6d780341ec48",
+      "saves": {
+       "2308.03.17": "9d36c31153a0657996d1d8b40e2e321d3f488c720fdc158619997c2621b8f665",
+       "autosave_2307.07.01": "b96833259b189ff2cf7d1786c1f056add4da2aef097939c83d3425ac15c47234",
+       "autosave_2308.01.01": "d98e43855b7bcf539ddbe0a987e01910969628302d7920fbb44825f122c1256e"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 7,
+     "load_pct": 0.12,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "fa9f8c6d5204803e0bd78cbb7f53e022e5b38ee379e585a7cab0c9b843d06167",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "96ead8553dbc8fccb4596246633ed2d53dd66153afd9a61b06f3ba7b4869cb42",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "1ddc0ab9fec6528c665ec3675106243f499fa67f2c281255ede9016b8cec5bed",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 146.184
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq33y2307L2",
+     "year_seconds": [
+      146.184
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 155193703,
+       "paused": "c0caeb747c69102e32ade4b10fae2641035199b917865394b9ba2b1a2adabb03"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "97ad834666db5fea4611a1810b33670a0e510d17db6f3fe6ee90609921943291",
+      "decisions": "162bcb537c254110e44c10db0e26e911bfcf618554e9350a6b081abf82b5af6b",
+      "effects": "b7240c3e2e7a9bf364be50e23db096baab7d030573b1bfa75886d06e5d43030f",
+      "endpoints": "823120b125f0470314056aa5c9a1fb30c64f59c421ef6d62d61b6fdb7397a778",
+      "error_log": "0c5991d697d4b4b952ca34edc02d70dee09ed0b7c739bd2b8c80144559ab2cd3",
+      "game_log": "7ccc34a339483429ad967d190f7a30e020bde25fdb056cdadc3b6d780341ec48",
+      "saves": {
+       "2308.03.17": "9d36c31153a0657996d1d8b40e2e321d3f488c720fdc158619997c2621b8f665",
+       "autosave_2307.07.01": "b96833259b189ff2cf7d1786c1f056add4da2aef097939c83d3425ac15c47234",
+       "autosave_2308.01.01": "d98e43855b7bcf539ddbe0a987e01910969628302d7920fbb44825f122c1256e"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 7,
+     "load_pct": 0.12,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "fa9f8c6d5204803e0bd78cbb7f53e022e5b38ee379e585a7cab0c9b843d06167",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "96ead8553dbc8fccb4596246633ed2d53dd66153afd9a61b06f3ba7b4869cb42",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "1ddc0ab9fec6528c665ec3675106243f499fa67f2c281255ede9016b8cec5bed",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 147.421
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq33y2307A2",
+     "year_seconds": [
+      147.421
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": -0.572979027307785,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -0.3068645740395337,
+       -0.8390934805760364
+      ],
+      "spread_pct": [
+       0.35684178095874325,
+       0.8921335612473541
+      ],
+      "stock": 147.6845,
+      "throughput_pct": 0.5770014845609128,
+      "v30d": 146.839,
+      "worst_stock": 147.948,
+      "worst_v30d": 147.494
+     }
+    },
+    "pairs": [
+     {
+      "different": [],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [
+       "2308.03.17",
+       "autosave_2307.07.01",
+       "autosave_2308.01.01"
+      ],
+      "same_members": {
+       "gamestate": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ],
+       "meta": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ]
+      },
+      "same_years": [
+       1
+      ]
+     },
+     {
+      "different": [],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [
+       "2308.03.17",
+       "autosave_2307.07.01",
+       "autosave_2308.01.01"
+      ],
+      "same_members": {
+       "gamestate": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ],
+       "meta": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ]
+      },
+      "same_years": [
+       1
+      ]
+     }
+    ],
+    "same_history": 2,
+    "within": {
+     "A": [],
+     "L": []
+    }
+   }
+  },
+  "serialtime2310": {
+   "date": "2310.03.25",
+   "mode": "serialtime",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2311.03.25",
+       "global_count": 670358565,
+       "paused": "a608c354171280a5a51f362fcf646594ab1e93d281a3fa20a9475654bab5bb9e"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "c464ae0bd5fe1e0941dbb19e3fb8e3e87b5ff3303d1929b592ca4e86bd99e359",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "d96968c16f37010a90b9e4de0fb020140b3f79d5957ed265bbe2f681d382789a",
+      "endpoints": "b93cadd7091bc1841f87182ccc1a0a446167b34f9195a69960b7e37adcd7b03f",
+      "error_log": "0b98197af04baff0b7bc1fbab765cf485c47ee6bc6a21fa62bf4d0fdcee64a87",
+      "game_log": "7229c052ad0f6b51e902f0669d10ff0ed9bd5591c3a1fa7478d6813c5861f7a1",
+      "saves": {
+       "2311.03.25": "2a43fccf920728ea8278b3100fab92876ce160f0e5a184c388ed0efcb960f8ec",
+       "autosave_2310.07.01": "65ce18b51da3df181e5655665ac3e14a6e9ca9975ad4db4986552c8757c22336",
+       "autosave_2311.01.01": "f41b7d95dded84d3641ef993d81f438a09abeaebaf7d575dcf01ca2fa5604174"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.37,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "05316ff36769436507cf66e119d3dc54f1d3ebf3cdc868d783a515edcdd93b6f",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "6dbcb1877934c5293a96ad0098fb991166412a10bea39e5bb0a46e9ad02418dd",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "3afd67cb4ab80258e159b8517420799420aed8deeddac296dae8859266c0df48",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "year_s": 196.042
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34s2310A1",
+     "year_seconds": [
+      196.042
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2311.03.25",
+       "global_count": 670331416,
+       "paused": "a2cac8fdbb01d3223df85f595a523eaba648efc6ffb98fa06837db4e3751f639"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "53fbfc41cbe2f1e0eb5f52b216d60c25f9901c06bff770d5a7c5104ed0653c3d",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "094445cb7e5d8887ed450ef1ecb56596e839a323816a8c6258e983aadc0c08dd",
+      "endpoints": "d12e0529288855f42b2122e334a084756e74820ed037b503f92b8136478006c8",
+      "error_log": "c9d25cf10784f449c7f2518661c145decf11846e530ade7574aebe2e41de1a5a",
+      "game_log": "f13c5ab94088465c2e99d6a57e5fdd5292ec292fa3df69cffb9bf3bbce6f819d",
+      "saves": {
+       "2311.03.25": "3a2b574ec5f56b33093d7cbeab3f1f190a6be5ed983112b06e08db3acd7666e7",
+       "autosave_2310.07.01": "f43b22cc9ddc469dcba81af08b9cf5d1986b045cbcfb6fa357152d37bb5a77df",
+       "autosave_2311.01.01": "da5c5dab98c6c662616524bbaefa13a0689e2889c77ef868d6551642bdce0c7b"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 0.37,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "b9e6cdfdda5f71d9f3cc136a753c5b257ba20148a233327dde9b040879170fb6",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "365030a1b349b0dcb7de354bbc63b57d93c7cf464f0c8dab012f917c267a7123",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "e59fd26d736028afe6bd0bfad5943c92dfa2413577e4317926af70417020d623",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "year_s": 195.909
+     },
+     "options": {
+      "ai": 1,
+      "workers": 0
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34s2310L1",
+     "year_seconds": [
+      195.909
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": -0.06784260515604323,
+      "direction": "different_history",
+      "elapsed_direction": "single",
+      "matched": 0,
+      "paired_pct": [
+       -0.06784260515604323
+      ],
+      "spread_pct": null,
+      "stock": 196.042,
+      "throughput_pct": null,
+      "v30d": 195.909,
+      "worst_stock": 196.042,
+      "worst_v30d": 195.909
+     }
+    },
+    "pairs": [
+     {
+      "different": [
+       "actions",
+       "effects",
+       "endpoints",
+       "error_log",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2311.03.25",
+        "autosave_2310.07.01",
+        "autosave_2311.01.01"
+       ]
+      },
+      "same_years": []
+     }
+    ],
+    "same_history": 0,
+    "within": {}
+   }
+  },
+  "sim2200": {
+   "date": "2200.01.01",
+   "mode": "sim",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 61,
+       "date": "2201.01.01",
+       "global_count": 8534407,
+       "paused": "658c78dd1ac78067b9a7e53310fe589feac0827570bd5f3145733f8faad8e606"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "94d6bcaefd8f2b5e5dafc1fccad8173a24e0663f90fd909ee5ba23e07b3d94e9",
+      "error_log": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2201.01.01": "d68dce52c5803e0bcd87406350faced3d0a04e3be57167d1aa0bf83f9f2e94c3",
+       "autosave_2200.07.01": "14cd0d4740c58531b96e6f6efb27b07d17a6dc20dcaa12b79c96dda4b403dbfa",
+       "autosave_2201.01.01": "d68dce52c5803e0bcd87406350faced3d0a04e3be57167d1aa0bf83f9f2e94c3"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 0,
+     "load_pct": 2.24,
+     "members": {
+      "2201.01.01": {
+       "gamestate": "1b1e3939a1d634001e87913846677235453e0f61904442814bd53975b2562af7",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      },
+      "autosave_2200.07.01": {
+       "gamestate": "90f5563cd9015d0a8a0215b82cecc2daea86e498ac043b1bae736f5b2fd59235",
+       "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+      },
+      "autosave_2201.01.01": {
+       "gamestate": "1b1e3939a1d634001e87913846677235453e0f61904442814bd53975b2562af7",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      }
+     },
+     "metrics": {
+      "year_s": 6.849
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "db25aef1429d25b64fb0d1416357b511bb566979cde9125944851fa813a149b8",
+     "tag": "eq34n2200A1",
+     "year_seconds": [
+      6.849
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 61,
+       "date": "2201.01.01",
+       "global_count": 8535218,
+       "paused": "0ff1d7b5ffacf2d926516cbe99058e170c0aafcf7d94ef947209430a7a919a9a"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "7c22ee4849ed18fe3bfe36d38e9de8fb3f5b2d7084cfed7035ff47f328296068",
+      "error_log": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2201.01.01": "89edb5d22eb8ab58cb5839f571144fae5de5f61697606da5b601278d183f57ce",
+       "autosave_2200.07.01": "a4445e69a10e3eaaf6f80f673af07cf0752030e0619ffb80560b1c1cc30d0e70",
+       "autosave_2201.01.01": "89edb5d22eb8ab58cb5839f571144fae5de5f61697606da5b601278d183f57ce"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 0,
+     "load_pct": 2.11,
+     "members": {
+      "2201.01.01": {
+       "gamestate": "63a9b08fc9cdca9938a8922245106f75cd0f9955c78c676f0b110d7a80984d57",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      },
+      "autosave_2200.07.01": {
+       "gamestate": "b966662adf50b841a66b01080fc53c0f8e3d0f0dba00ea9406940991e68da9a4",
+       "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+      },
+      "autosave_2201.01.01": {
+       "gamestate": "63a9b08fc9cdca9938a8922245106f75cd0f9955c78c676f0b110d7a80984d57",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      }
+     },
+     "metrics": {
+      "year_s": 6.474
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "db25aef1429d25b64fb0d1416357b511bb566979cde9125944851fa813a149b8",
+     "tag": "eq34n2200L1",
+     "year_seconds": [
+      6.474
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 61,
+       "date": "2201.01.01",
+       "global_count": 8534377,
+       "paused": "4395f8f17e9e4b67baa003eb4e923687ff78b47c5174e78ab89ee5251bab93ff"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "ba1bea160056d5c71e33cac988c98d2253057bcd3dc7dbf32f5de75bacb237e2",
+      "error_log": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2201.01.01": "ed97c85fe5cf0b0adaea55abfc427aa8af3e18490572cc626f09d44159e8f786",
+       "autosave_2200.07.01": "c6b1def4576d1ee9215d08755110b14ac03e27815ca7a1e9b23f2782ff0900ca",
+       "autosave_2201.01.01": "ed97c85fe5cf0b0adaea55abfc427aa8af3e18490572cc626f09d44159e8f786"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 0,
+     "load_pct": 2.36,
+     "members": {
+      "2201.01.01": {
+       "gamestate": "dbaab9bf3d0fcb09b217ec18a4db64d1a5b8de97213baf82a6632929171fe2a6",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      },
+      "autosave_2200.07.01": {
+       "gamestate": "f8d9adb3f3fe4a9ba0388c027e3020f7aee9ef0e3fe6a1201a6715e9cc904c75",
+       "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+      },
+      "autosave_2201.01.01": {
+       "gamestate": "dbaab9bf3d0fcb09b217ec18a4db64d1a5b8de97213baf82a6632929171fe2a6",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      }
+     },
+     "metrics": {
+      "year_s": 6.246
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "db25aef1429d25b64fb0d1416357b511bb566979cde9125944851fa813a149b8",
+     "tag": "eq34n2200L2",
+     "year_seconds": [
+      6.246
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 61,
+       "date": "2201.01.01",
+       "global_count": 8534500,
+       "paused": "3e4e0c157e2fe7713689378ee5af499ca071668863539da714ba610de488fb65"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "a0f8d84c6ac8e9451d0bd6c485b725fc58ec9383279977e732da197372ab9991",
+      "error_log": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2201.01.01": "6056fc1e2661c718ed611cdee2f2aea658a8302aefd47798f6ab51bccfa30fda",
+       "autosave_2200.07.01": "2f3556efddf34984ab622c4b5fcd0176f5f8e852832ef6002ddc22a0bd49c8ea",
+       "autosave_2201.01.01": "6056fc1e2661c718ed611cdee2f2aea658a8302aefd47798f6ab51bccfa30fda"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 0,
+     "load_pct": 1.87,
+     "members": {
+      "2201.01.01": {
+       "gamestate": "9240fbb9c2543a43a2e84b0f0ba356a90a010c1acffb5b4375bddd6916a7b626",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      },
+      "autosave_2200.07.01": {
+       "gamestate": "9e7f1a5df3382f07664cfc9316ebb3f2ca7f1fa504d518d6e3fa279b3c7a4949",
+       "meta": "3337bbca8401608a9c57c5f8eacaad9d3ef787c37fa57f1db86ce4f25ff6f5e2"
+      },
+      "autosave_2201.01.01": {
+       "gamestate": "9240fbb9c2543a43a2e84b0f0ba356a90a010c1acffb5b4375bddd6916a7b626",
+       "meta": "541a2784747bf931eac67ee8c060fff0c279247667cfcd033787531a71bbbdbc"
+      }
+     },
+     "metrics": {
+      "year_s": 5.796
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "db25aef1429d25b64fb0d1416357b511bb566979cde9125944851fa813a149b8",
+     "tag": "eq34n2200A2",
+     "year_seconds": [
+      5.796
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": 1.1443616468469422,
+      "direction": "different_history",
+      "elapsed_direction": "mixed",
+      "matched": 0,
+      "paired_pct": [
+       -5.475251861585628,
+       7.763975155279512
+      ],
+      "spread_pct": [
+       16.654804270462634,
+       3.5849056603773546
+      ],
+      "stock": 6.3225,
+      "throughput_pct": null,
+      "v30d": 6.36,
+      "worst_stock": 6.849,
+      "worst_v30d": 6.474
+     }
+    },
+    "pairs": [
+     {
+      "different": [
+       "endpoints",
+       "saves"
+      ],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2201.01.01",
+        "autosave_2200.07.01",
+        "autosave_2201.01.01"
+       ]
+      },
+      "same_years": []
+     },
+     {
+      "different": [
+       "endpoints",
+       "saves"
+      ],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2201.01.01",
+        "autosave_2200.07.01",
+        "autosave_2201.01.01"
+       ]
+      },
+      "same_years": []
+     }
+    ],
+    "same_history": 0,
+    "within": {
+     "A": [
+      "endpoints",
+      "saves"
+     ],
+     "L": [
+      "endpoints",
+      "saves"
+     ]
+    }
+   }
+  },
+  "sim2274": {
+   "date": "2274.03.07",
+   "mode": "sim",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 61,
+       "date": "2275.03.07",
+       "global_count": 1069462828,
+       "paused": "a83da5cefebfe9bb1750403e547516c90eec4dc92609dda94fddaa779fed3c45"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "39ca814ad4c8809e76b95dcae5efed300f6479f263f40eda38ee774e94cbb90a",
+      "decisions": "def28c147aebd747dda3fe0d396dd5891ffb0e6aebc372f42070ac8c1e2a874b",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "a714de1c941a80d41069460aec59a631395eceb17c05f507a98dd6e564d613fd",
+      "error_log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+      "game_log": "c88fb92b701eee5c2500aa4d86c52f1193aeedf318c69dc5a85d4176f3aaea2d",
+      "saves": {
+       "2275.03.07": "26c274f6e432774dcff8561a053d5bb1201c49ac85f14d812e54b7b91c213f19",
+       "autosave_2274.07.01": "0224cf133e8da99c35d7c296ba8adc7da7a950ac20eb540b62024c18d88c497c",
+       "autosave_2275.01.01": "2f1ca637acc30bea6814f0ebefc74d48ea8fb60eea57e914e64b4e3fda938494"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 5.84,
+     "members": {
+      "2275.03.07": {
+       "gamestate": "e23ed949d588621154fb795ceba89b3203f651520fd80670b47c5b0147b9b671",
+       "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+      },
+      "autosave_2274.07.01": {
+       "gamestate": "4bafd81dc65a8c922de2ee83c7ecd7e8f991a65526b18a39d032e1e4bc15cc8a",
+       "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+      },
+      "autosave_2275.01.01": {
+       "gamestate": "7b1a6a72f1cc9c51fae8aa8125188156b234957a39ad8ba7e2f9f9c38e32f5e5",
+       "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+      }
+     },
+     "metrics": {
+      "year_s": 38.795
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+     "tag": "eq34n2274A1",
+     "year_seconds": [
+      38.795
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 60,
+       "date": "2275.03.07",
+       "global_count": 1069428031,
+       "paused": "c475e78523e20ebad9d5ce01d530d6de7017e6a73d43fe472817126f26ce19e4"
+      }
+     ],
+     "decision_count": 3,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "1811ab99bde211c953d012e4aa2fe659fb96cdf4373efce72af0e7719f2ee5ab",
+      "decisions": "ebb76daeca729f1c38483841d23efd98c180505f2b6fe58cc60e76a9274aa3b9",
+      "effects": "54ecf9ee03cffbee803631827c00962cddc7b9dba8f4e1bad9954e8db13f70ae",
+      "endpoints": "f939633a5fd2ac08219dc6461858c82f5d23af52f908d6f9d6a781f3db3e5069",
+      "error_log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+      "game_log": "495d3fa3371e313b61e9e657c92fbd9cd80773987b2b84b5a5abd37211512339",
+      "saves": {
+       "2275.03.07": "db1f40bfd608e773a7ac4ad164455ac869e3d1819d491d8a2aaffd8cca6c0181",
+       "autosave_2274.07.01": "e7730634b38db933d5db7f059ef517eb00868d7106f35e7d4ce3dd1988c03209",
+       "autosave_2275.01.01": "d19ee035391796785621e5ccfeac21a8a4124d9b2211815c774113648069e75b"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 3,
+     "load_pct": 1.87,
+     "members": {
+      "2275.03.07": {
+       "gamestate": "76163be174a0ac4ba5f0f78b58b8df2ed72cf66a22bfb478ed1349d444f8d845",
+       "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+      },
+      "autosave_2274.07.01": {
+       "gamestate": "124b9e052d89a64cf4dfef019007a5ba277157a63958586ed2dac13268e1c073",
+       "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+      },
+      "autosave_2275.01.01": {
+       "gamestate": "414170cf4817ac6caa71c6317d2fe07e4266d9500f8a78c6333252856768b895",
+       "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+      }
+     },
+     "metrics": {
+      "year_s": 40.935
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+     "tag": "eq34n2274L1",
+     "year_seconds": [
+      40.935
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 60,
+       "date": "2275.03.07",
+       "global_count": 1069324432,
+       "paused": "8c3e16e99150a7590d40f626cfef0bd5bfbe2ba6f9ee455ddfd19af1bc068ff9"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "39ca814ad4c8809e76b95dcae5efed300f6479f263f40eda38ee774e94cbb90a",
+      "decisions": "def28c147aebd747dda3fe0d396dd5891ffb0e6aebc372f42070ac8c1e2a874b",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "f2c0a535e8ba8d19dc5e9adee6ed8e21c77f7fa38b168a4d0ad8168b29f245c2",
+      "error_log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+      "game_log": "c88fb92b701eee5c2500aa4d86c52f1193aeedf318c69dc5a85d4176f3aaea2d",
+      "saves": {
+       "2275.03.07": "6e62211c7aad2734d45cdfd577079e15f22c91cde0823a8421ae70b48abda0b1",
+       "autosave_2274.07.01": "56f0d66b5190660a0197f787fca9c1001e55416c42c109ac5968677b4cc4f229",
+       "autosave_2275.01.01": "757341f8a0a50ec4abc8369d13a8915311cdc46bc4922a96f01c3d1c1826c344"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 1.99,
+     "members": {
+      "2275.03.07": {
+       "gamestate": "93d58098fdeb7966db24a2d61d8b8b2211760601d681de4d6d824c7a90e203c5",
+       "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+      },
+      "autosave_2274.07.01": {
+       "gamestate": "73b6166a52c3ef8e4728848d48738fedfba5d50074b5851a28e816166206a589",
+       "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+      },
+      "autosave_2275.01.01": {
+       "gamestate": "5c41919efe8287f29aa30e3a180ec6cd11346b4c783031698f49f4065efab8d0",
+       "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+      }
+     },
+     "metrics": {
+      "year_s": 33.81
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+     "tag": "eq34n2274L2",
+     "year_seconds": [
+      33.81
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 60,
+       "date": "2275.03.07",
+       "global_count": 1069322774,
+       "paused": "d759916e6d15386d1d18a34b7bbf62ab0c700759441be92dafddb1a157ca6bbb"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "39ca814ad4c8809e76b95dcae5efed300f6479f263f40eda38ee774e94cbb90a",
+      "decisions": "def28c147aebd747dda3fe0d396dd5891ffb0e6aebc372f42070ac8c1e2a874b",
+      "effects": "5c72987c89c23f6b3fd3bfb0bc94b20cba1b6fc587f769ae9f9a3dbf16a03460",
+      "endpoints": "b01688f05883d2766b7c796b9bf811978068c231f5f45c29cd3c9815f4b8ce09",
+      "error_log": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9",
+      "game_log": "4ad6023c459f1a76a5f210ded7fa5fd67b6b83e45d748c5291710a0b07681813",
+      "saves": {
+       "2275.03.07": "d66ec6ea06200648d97375a350b870d7948884bf55927a235c2286e47344c320",
+       "autosave_2274.07.01": "20113d9226a1fc9b125de63a87c1fac774ebfcf971d336e322c7b4cb90dc222a",
+       "autosave_2275.01.01": "adb722f49d1d83fe80692ebe67aa11a2fed13c72662c9ab4690ea5ae9a6ffae5"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.12,
+     "members": {
+      "2275.03.07": {
+       "gamestate": "f1d7735eccd248119cf1d59ea21b25a44603e2dcd37a0c8bd9d4f5d8efa54a85",
+       "meta": "ef2d428df457ba86417eb64aeea3fa9326bdfebd5e33da7f50a96038dbf64523"
+      },
+      "autosave_2274.07.01": {
+       "gamestate": "63df84db4e4c69d96a2d95ab12b6064b87e00d9c0494172b59d074121a253a32",
+       "meta": "0949feca489f766106a101643eca437a2bed38fb3be91c9cb636bc315acbb790"
+      },
+      "autosave_2275.01.01": {
+       "gamestate": "e454260c19443971ca1f1442368be7803b289d6a7d192a5a9867982f4fa2ba95",
+       "meta": "3443bf21f7c305bc5b266566fd764e07f482d10da55819fb4d40ae3ac026465b"
+      }
+     },
+     "metrics": {
+      "year_s": 34.135
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "e56c53e0645849b200558e570979b1cedbbce081599a02a28bf8122e95ecec9f",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "dbb3fad3fe4c5fb92f1b737d074abad4dd4384757d7c7dbd2d886571b0cba0d5",
+     "tag": "eq34n2274A2",
+     "year_seconds": [
+      34.135
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": 2.2820364083211087,
+      "direction": "different_history",
+      "elapsed_direction": "mixed",
+      "matched": 0,
+      "paired_pct": [
+       5.516174764789272,
+       -0.952101948147055
+      ],
+      "spread_pct": [
+       12.779377485259847,
+       19.0648203893237
+      ],
+      "stock": 36.465,
+      "throughput_pct": null,
+      "v30d": 37.3725,
+      "worst_stock": 38.795,
+      "worst_v30d": 40.935
+     }
+    },
+    "pairs": [
+     {
+      "different": [
+       "actions",
+       "decisions",
+       "effects",
+       "endpoints",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2275.03.07",
+        "autosave_2274.07.01",
+        "autosave_2275.01.01"
+       ]
+      },
+      "same_years": []
+     },
+     {
+      "different": [
+       "effects",
+       "endpoints",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2275.03.07",
+        "autosave_2274.07.01",
+        "autosave_2275.01.01"
+       ]
+      },
+      "same_years": []
+     }
+    ],
+    "same_history": 0,
+    "within": {
+     "A": [
+      "effects",
+      "endpoints",
+      "game_log",
+      "saves"
+     ],
+     "L": [
+      "actions",
+      "decisions",
+      "effects",
+      "endpoints",
+      "game_log",
+      "saves"
+     ]
+    }
+   }
+  },
+  "sim2307": {
+   "date": "2307.03.17",
+   "mode": "sim",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 155173784,
+       "paused": "0e9d223f2633403ee94cacb2c3e0d47a940da5e2ce2f89d1c76815d7d21761c0"
+      }
+     ],
+     "decision_count": 6,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "6ea5c11aebb606911413574b91be7b9f7889b055f222d94860b9f128fe08539b",
+      "decisions": "a87dc2dcf3a758478163f6983323bd743b70a163afc4c8ebee990d1a10caf65f",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "114029edfa2fbd40bf46381813aa8dc8d3b32a4fe2e444c5f33f64c91253b49e",
+      "error_log": "51e761d99f10c84885cf635ff9d8b291b8623adbaf374ee43af8b25cafd9c7df",
+      "game_log": "4329553fd67ffa757a845baca71091fd1dc12e09f57b6cb0cdcacf66d2bcaf49",
+      "saves": {
+       "2308.03.17": "7c8fd9864ac24d6ebb074526cfbc9628c0c4a2b090fa5cd3d6986fc8ac746cbe",
+       "autosave_2307.07.01": "b12d80453c7644538b092160ea2e8df73d5ba75e2dda6157cd06d88c67428925",
+       "autosave_2308.01.01": "664215aed7ac5b547c6a937c85c5d13f46482bb9ea777adc0086c0d6ba4a2fe9"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 6,
+     "load_pct": 0.25,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "59bf5e5b51bcefaf61d8613c9dd20ebd6bd8b1f9011e6b29f13b5d4850402010",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "bb8d7a91a33e726441d140a273c45c6bb37dbe22ce1f18ef6a8cfc28e46276b9",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "716f3358df21e416152b525bd82709b5ae1ac36587cb157cb8b1d4e3ccfaa212",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 71.675
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq34n2307A1",
+     "year_seconds": [
+      71.675
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 155195049,
+       "paused": "297af757bd0f42ed80560541bdc70fe6a440d48df94006e01ad13f81d85e9077"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "979959a73a62d80add6f3b62f70d753e8701362a8b2a54d0716d7994d1acf8d5",
+      "decisions": "86aa9a7d37311e7f7b37eede60c5fe132498d7fb5f453dc0868839b1984d9523",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "07a2a3118edd5e15982c331b6523b4c77b53f64858b9a7424c313b8c3be90742",
+      "error_log": "a033544bcef4244ab8f02ae00d57d0be149e5aae3435a92932a8ce904a05b3d2",
+      "game_log": "fc1bc06621bb57c673c01b1bd1ccc093d46c72b2d6b95d339797738929b19d9f",
+      "saves": {
+       "2308.03.17": "f0471caabb6dcf7a717917e22f153ff9ec03c69ac05ce13ca9932a7e5f32efb3",
+       "autosave_2307.07.01": "a94b635a8d4c5484508f83e1deabf6e740ae168f135eadc8606226a14b3ad188",
+       "autosave_2308.01.01": "1a21a1ef19c16c32caeb5974a838474ba2c34d60156a8d729b02cb5494910ca3"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 7,
+     "load_pct": 0.12,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "ab77e941e6af086b63a75c630abadd4e9619377e6c4d5a597c0885954eafff24",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "5bec86a4826bb0aec0b015dbbf7d1e334e7befbceb05ef11114cdb69d884705f",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "e7c34c81f832e136c3b2dc60826d813087284b63606b3a18412efb889ddaae4a",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 72.789
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq34n2307L1",
+     "year_seconds": [
+      72.789
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 155170805,
+       "paused": "7106f12df23402882bfc7af74cbb971dcf960f25e8ae2980a865c2233e446b79"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "8990b9778b253811747d06a40337cd96f822a67959cfd39f442c415ba1992939",
+      "decisions": "6d4df3f11c30a1511d4ce3ce5d4dab89f6b5d74f04abe2f5ee68cb70e70d1948",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "bc7268723dce6d886852df93859d33c44cc8e887186d365514db59a5ad2a22ef",
+      "error_log": "5a41b8d0c25b02e7da5ab2d1d42079b8b544766a2f634e6f4613c3e58806d8e5",
+      "game_log": "7411010c7a461bb9ef17fed6c7bdb605442c65fb240bcb5f3ddfa690db3b18b9",
+      "saves": {
+       "2308.03.17": "c8a43b8b69c8e335994dde590731de2b46453ed2efdfa26d5b33f8fdf561d029",
+       "autosave_2307.07.01": "f48834f86bf1dfcd36dde44221327684741e1cf6f15a103d6129b1e97cfcf915",
+       "autosave_2308.01.01": "506339c1d681f58dc9d1fbd4b26ad4f3b8d4fa2ce1562b748afc06d85f531e4d"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 7,
+     "load_pct": 0.37,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "111eecf0875de98d67ab2f69c032a780ba02de5f5f564b3c011f4152eed6cd80",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "74859986b1dff9015f51eafd290cb74615ac677f4026c30dc077bf807ec1e77d",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "53d76d3d2001b0edeba7b5a1906ec394b8e403d773db65c5e448194cec445ce8",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 73.046
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq34n2307L2",
+     "year_seconds": [
+      73.046
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 155141851,
+       "paused": "4d4a989f3fa473be890d259904cbf82cf67884afb7052fb4745a1ce3fead885a"
+      }
+     ],
+     "decision_count": 6,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "6ea5c11aebb606911413574b91be7b9f7889b055f222d94860b9f128fe08539b",
+      "decisions": "a87dc2dcf3a758478163f6983323bd743b70a163afc4c8ebee990d1a10caf65f",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "ea1d874f5e8c7a90517510e4e1764cac929f718043017faa678e71a3a08c96ea",
+      "error_log": "e5e67a5b45d6cee5ef9c032796fc186931bcaa2b388bc52e904ab0b2c8f76b56",
+      "game_log": "4329553fd67ffa757a845baca71091fd1dc12e09f57b6cb0cdcacf66d2bcaf49",
+      "saves": {
+       "2308.03.17": "2c243b8e8e1d0b757395278518c045f324b7ec98b4f4e7aade6df9692de1d9d0",
+       "autosave_2307.07.01": "9a396836057d0a2e8bae53240bc135a7712ff791269b1e37ecd5f0a8954cd38d",
+       "autosave_2308.01.01": "d0f18614953ba504b4389cb9d932a5bea076c414771da711763e6477a5fb90c2"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 6,
+     "load_pct": 0.49,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "000aca341aa74014a00aa44cea2715e1a8634e921bbcfe3f697460dd77a88c61",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "8d3234dae55c13767e8f92e07aa28f6697ca0c3164f878a4fcfb1aba3676d534",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "c1c90794121c7ce1f9ba447f85b411794611426b9f44e8671c8b812e3076f23a",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 71.639
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq34n2307A2",
+     "year_seconds": [
+      71.639
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": 1.759125947014517,
+      "direction": "different_history",
+      "elapsed_direction": "slower",
+      "matched": 0,
+      "paired_pct": [
+       1.554237879316367,
+       1.9640140147126672
+      ],
+      "spread_pct": [
+       0.05023933460792577,
+       0.3524531148215517
+      ],
+      "stock": 71.657,
+      "throughput_pct": null,
+      "v30d": 72.9175,
+      "worst_stock": 71.675,
+      "worst_v30d": 73.046
+     }
+    },
+    "pairs": [
+     {
+      "different": [
+       "actions",
+       "decisions",
+       "endpoints",
+       "error_log",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ]
+      },
+      "same_years": []
+     },
+     {
+      "different": [
+       "actions",
+       "decisions",
+       "endpoints",
+       "error_log",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ]
+      },
+      "same_years": []
+     }
+    ],
+    "same_history": 0,
+    "within": {
+     "A": [
+      "endpoints",
+      "error_log",
+      "saves"
+     ],
+     "L": [
+      "actions",
+      "decisions",
+      "endpoints",
+      "error_log",
+      "game_log",
+      "saves"
+     ]
+    }
+   }
+  },
+  "sim2310": {
+   "date": "2310.03.25",
+   "mode": "sim",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2311.03.25",
+       "global_count": 670393809,
+       "paused": "ad3340dd7824dd9a31b61c56d1cffd5977b088382ec7c3996a2aeabddcc5c8a0"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "53fbfc41cbe2f1e0eb5f52b216d60c25f9901c06bff770d5a7c5104ed0653c3d",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "5b94b38b047ac371bc0d07528396f1651d458d85c95f46bb02bb41343e22d212",
+      "endpoints": "47c10e0931d5dbda04dfa59bdd311fd5253d47e7e0f4a47fbf15cfbc497839a8",
+      "error_log": "9e0030258ad75712843a8bd3548e554073286435cbe4200104ae7d423b9c3c39",
+      "game_log": "0d898fbd13509e39b40431c6abe394ee1f19e510c9d078eb3486088c14c4f8cc",
+      "saves": {
+       "2311.03.25": "758da066d6c9e21324dc02af23663e1ff672b402a635253ab2ab5377871144cd",
+       "autosave_2310.07.01": "226bdb5ed2b39009b796390e40b28d8d661af12cfef168759381dcf8445256cb",
+       "autosave_2311.01.01": "ef85f777f2a4478ee1c3bcb6ac1a22e6722fbf73a48e038e39971a2929dc8987"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.25,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "eb4ee4f91ab4773b860cb82b96ad02d33b86c3895d4453feef971674934e40fe",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "4b2af992d1d2f4d7971d1fad974fd97ed845ff449403e379edb96e0eb3825156",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "1ddd9b7daa54763f56e69b6964c593260fa0cc831b9435ac572b0f2b9f6cba12",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "year_s": 68.217
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34n2310A1",
+     "year_seconds": [
+      68.217
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2311.03.25",
+       "global_count": 670558817,
+       "paused": "cd4172b163458abe06cd2d05d4b6de47c92047c150c3c98d1aec3928ec3a144b"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "53fbfc41cbe2f1e0eb5f52b216d60c25f9901c06bff770d5a7c5104ed0653c3d",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "b3636eb5668611b6b94f5593890248b8c4bd15a06d993a126378c673d4a73a47",
+      "endpoints": "afa8047bbbd1d10d663226d9b9f3550e18ca0f02f83f3c31ad3b620661c16385",
+      "error_log": "b0e0e6f56b9237d7f1cc2290fd1854b556f14982ebd3bb1fa190143db551e6ae",
+      "game_log": "cf78fb3d65a733cdf4b7a86a97ece882242d6d7a1e808ae99745ce3a9176af6c",
+      "saves": {
+       "2311.03.25": "2862f6249b5a7e7e2650378500d575ea3ea84c87a12a1d423134b29a21b524e6",
+       "autosave_2310.07.01": "b93bf0fc6bb41d2915a5a49dff7517b1f1da11197b60198fdd44481617ef2209",
+       "autosave_2311.01.01": "a219dc57408bc94f1cda1d3903e2d68320f894371d12043eaabfb37d700c0b4d"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 0.49,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "e43a29fd183f40749ab2a667f5c9ba0e40a0f5f516ce1a326dd7abcf44aba2ee",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "7dd15a9cdc6cedf2211ee47de129698cad02871a7a90491cf1103c942285f256",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "615407342c7ff16626d0c489e59b3d05c02c40371d6df731caf5ea7daa063df1",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "year_s": 67.818
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34n2310L1",
+     "year_seconds": [
+      67.818
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2311.03.25",
+       "global_count": 670539053,
+       "paused": "96d761772bd74f8964afd5e4c21a2a2b931fc9370c3ac6b96ac2efe704457c34"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "53fbfc41cbe2f1e0eb5f52b216d60c25f9901c06bff770d5a7c5104ed0653c3d",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "094445cb7e5d8887ed450ef1ecb56596e839a323816a8c6258e983aadc0c08dd",
+      "endpoints": "9864ed10456c9df7b326d949a321c32616a97eaf32038cbf2125cb7d31faeacd",
+      "error_log": "53ef0816f5b6d09c96344754d8e170d7ff80966d16a716adddd0f2a0cfc0e689",
+      "game_log": "f13c5ab94088465c2e99d6a57e5fdd5292ec292fa3df69cffb9bf3bbce6f819d",
+      "saves": {
+       "2311.03.25": "0045a397eb75637753fea7066cc5f575fc377e6954033a4fbd5db2797f4db2aa",
+       "autosave_2310.07.01": "6485dc78a36e2d4d2ab831e9dab00ad537f06457198b0436ef6b9527081bf30e",
+       "autosave_2311.01.01": "bb07f9f69fad6a354a4a44dd0420945ab665e69611f433ac02600c55f1548ee8"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 0.12,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "59854251cbb4462c2636d661fed472add356bef2349f71fbcc0d0bd4e1934d83",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "9bb364a67019ad0a805c3f0f03762529cbfd108ce8cb55afa9e7c4718b1088a5",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "a125e962c87335df3ce0c9b2b6ad2d72b2ead04a84ec73b4d60d6c074bd68e8a",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "year_s": 67.585
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34n2310L2",
+     "year_seconds": [
+      67.585
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2311.03.25",
+       "global_count": 670316597,
+       "paused": "9b9ff1a82a8cafd97f24c9aec3305bc425bc8ade6fd2304ad6676c3d879239d0"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "53fbfc41cbe2f1e0eb5f52b216d60c25f9901c06bff770d5a7c5104ed0653c3d",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "07ece9e9985906cbaaeda860d148ff25355be8626bbcfe833f152c61649f8c41",
+      "endpoints": "9f041982f5130d861013f6564a8b1ab954cca6e4dc5dba223963183e2257d8d7",
+      "error_log": "cd91ccb7d10eaa9fe68be3ce446fa696e87f235316ab8e17069cffc2243be3b7",
+      "game_log": "e3bd9345ab0331e96d5253390c6b12c3d5caffce703659a1d01c5770a3b50994",
+      "saves": {
+       "2311.03.25": "851bb298330f7982d506ecfdc4c2f6e582f9e8a19cebf7f28a340a817ee0ec4d",
+       "autosave_2310.07.01": "c0fd780ad9253cbf93f0e007258f45bb1606af2db393733cc437c996195ee53b",
+       "autosave_2311.01.01": "3f49654ba21c4679cb2afb70a46808e996a9207c5e002754161aa04cc7a0b086"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.25,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "593ac6368e1206b02b2746338b5d7eac38210972efbe949171b31c16472c1ffd",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "6419bdc0a6a2968ab89896faefee398da6d34005ca3bdc514d0df0c1c096e58e",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "35d85ce643bb6835c75f32ca67034b29a820ab807a635a4280a4af7b4fe1f0aa",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "year_s": 67.895
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34n2310A2",
+     "year_seconds": [
+      67.895
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": -0.520742785050482,
+      "direction": "different_history",
+      "elapsed_direction": "faster",
+      "matched": 0,
+      "paired_pct": [
+       -0.5848981925326568,
+       -0.45658737756830714
+      ],
+      "spread_pct": [
+       0.4731397672505036,
+       0.3441578103882545
+      ],
+      "stock": 68.056,
+      "throughput_pct": null,
+      "v30d": 67.7015,
+      "worst_stock": 68.217,
+      "worst_v30d": 67.818
+     }
+    },
+    "pairs": [
+     {
+      "different": [
+       "effects",
+       "endpoints",
+       "error_log",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2311.03.25",
+        "autosave_2310.07.01",
+        "autosave_2311.01.01"
+       ]
+      },
+      "same_years": []
+     },
+     {
+      "different": [
+       "effects",
+       "endpoints",
+       "error_log",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2311.03.25",
+        "autosave_2310.07.01",
+        "autosave_2311.01.01"
+       ]
+      },
+      "same_years": []
+     }
+    ],
+    "same_history": 0,
+    "within": {
+     "A": [
+      "effects",
+      "endpoints",
+      "error_log",
+      "game_log",
+      "saves"
+     ],
+     "L": [
+      "effects",
+      "endpoints",
+      "error_log",
+      "game_log",
+      "saves"
+     ]
+    }
+   }
+  },
+  "sim2311": {
+   "date": "2311.01.01",
+   "mode": "sim",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 69,
+       "date": "2312.01.01",
+       "global_count": 50563098,
+       "paused": "7e9839e3c1aef341ccbc9b3d7d018d4424a4edb35f4a41570a2c4254bc61c5f7"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+      "decisions": "5d7ee992159a47712e7c329d307c5a6bd55b6d910aaed675b009cc622c8b76b0",
+      "effects": "9c5daaf608b474911988ca23b7fa10942240b15ebbc0192e7e2bb75a69fb81b0",
+      "endpoints": "8820c682fe62d32c4c13fd818aeed8db78b8e4ed9943a58df1aebfd70bd08df5",
+      "error_log": "aa01daa1253d82844c52fdb75181a2c12d28c08b14bb93bdc61ea93202fe0794",
+      "game_log": "98a7138bd766ae14de1f1c15f7f89bd569730dd38ed2e5d8c3b62c50d0328b4b",
+      "saves": {
+       "2312.01.01": "ce8dd98339cb5363f574ebba81dde0d35a4759a6bd50d3abadd07aac693b862f",
+       "autosave_2311.07.01": "30ed91d4ef8352a4ed1046cbe1d2f35cd04547cf6341c0f0ddef4cdb3fa617c5",
+       "autosave_2312.01.01": "ce8dd98339cb5363f574ebba81dde0d35a4759a6bd50d3abadd07aac693b862f"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.24,
+     "members": {
+      "2312.01.01": {
+       "gamestate": "4733fcc69056737ff59ec61e8fb5cdcf62183e7becc2916e4792b04c6c4b542e",
+       "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      },
+      "autosave_2311.07.01": {
+       "gamestate": "692aaef140861bd991757d6324a52929d75f0336d7eade8a4d58136c6ac0cb37",
+       "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+      },
+      "autosave_2312.01.01": {
+       "gamestate": "4733fcc69056737ff59ec61e8fb5cdcf62183e7becc2916e4792b04c6c4b542e",
+       "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      }
+     },
+     "metrics": {
+      "year_s": 71.986
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "0cf6bfd5e3b31df9e3be0be6f7019f9968d888ea872a35f6a6ed26595c9eeaa3",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "238dd5d03d8f852eca23adea84c8b4f8871f553ff9e99fea6add848d8ce403f2",
+     "tag": "eq34n2311A1",
+     "year_seconds": [
+      71.986
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 70,
+       "date": "2312.01.01",
+       "global_count": 50517611,
+       "paused": "4e13c0dad7993d296beb8b14be77d6c6a4890e6df96c7117be404c485d08ed8e"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+      "decisions": "5d7ee992159a47712e7c329d307c5a6bd55b6d910aaed675b009cc622c8b76b0",
+      "effects": "bd912cab79bf904950abd2f5e55209635a7de9f10d67720b6b35207d008ed131",
+      "endpoints": "84dc767536589cafdb2e8e135e7053dcf6fe8ace84d230603391efd31367e95f",
+      "error_log": "7968ab8e5a045216ade66d8eb692622f5cae67c4898b743e26cec38853bfc85d",
+      "game_log": "b76d4fcf72ee216127a1a93f233e0da9d276f8f235f122b2ce628e7720218162",
+      "saves": {
+       "2312.01.01": "12330c009929ff423efe1bcefb28afa62bf43bac05aebabb0fcc285ef609823d",
+       "autosave_2311.07.01": "ef1fbb63905a6a20dcceee3dbd14ec385f8218a6dce47ca02329df61fcf43c02",
+       "autosave_2312.01.01": "12330c009929ff423efe1bcefb28afa62bf43bac05aebabb0fcc285ef609823d"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 0.37,
+     "members": {
+      "2312.01.01": {
+       "gamestate": "07fd6cce700d48de1e23f3d38aae7a1aa9f4cc235f01c40dea65861c4d8681f8",
+       "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      },
+      "autosave_2311.07.01": {
+       "gamestate": "fc14cd05372e54ed83d88abb2acad3c31a6f1f85063b0748654395baa85c3524",
+       "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+      },
+      "autosave_2312.01.01": {
+       "gamestate": "07fd6cce700d48de1e23f3d38aae7a1aa9f4cc235f01c40dea65861c4d8681f8",
+       "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      }
+     },
+     "metrics": {
+      "year_s": 70.876
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "0cf6bfd5e3b31df9e3be0be6f7019f9968d888ea872a35f6a6ed26595c9eeaa3",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "238dd5d03d8f852eca23adea84c8b4f8871f553ff9e99fea6add848d8ce403f2",
+     "tag": "eq34n2311L1",
+     "year_seconds": [
+      70.876
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 71,
+       "date": "2312.01.01",
+       "global_count": 50375629,
+       "paused": "41f2a9499c3b972c70b5c64204449a0c2a62aa9d1ae08b0bc832d0d56cd74c17"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+      "decisions": "5d7ee992159a47712e7c329d307c5a6bd55b6d910aaed675b009cc622c8b76b0",
+      "effects": "fe65d8c63ebebce77381f5e340292f0e400d936297cc2e96704c7567305cad97",
+      "endpoints": "65624b306b7a344b9ea02b5e630ce3208e110b5b6fb41af4b0254821853be667",
+      "error_log": "eea52883c1d0b1d11e7e096501d3d33a7f0f2799211186eb721dfcaa317bc17c",
+      "game_log": "48defd230dc75284765d5f67ca77f78a9504e1cb4f5cae2e2538565c36fbfd29",
+      "saves": {
+       "2312.01.01": "09cf49924fc890c17d5a584362abb9f72724823078636337085cd3fd4e1d1382",
+       "autosave_2311.07.01": "7554d3bd4aae5fb841c9d0b0cf7e3eaa2b4ffbb0ebb64b5f3e628dcb8edd0902",
+       "autosave_2312.01.01": "09cf49924fc890c17d5a584362abb9f72724823078636337085cd3fd4e1d1382"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 0.24,
+     "members": {
+      "2312.01.01": {
+       "gamestate": "aed9d6371c5339215a6467756b811fdfd266663d75d4f824e154f49c9d523a72",
+       "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      },
+      "autosave_2311.07.01": {
+       "gamestate": "15dc0a22766ed05c20b354c1bde3a20593040de1c8562b4519958ca2acdcf9fc",
+       "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+      },
+      "autosave_2312.01.01": {
+       "gamestate": "aed9d6371c5339215a6467756b811fdfd266663d75d4f824e154f49c9d523a72",
+       "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      }
+     },
+     "metrics": {
+      "year_s": 71.488
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "0cf6bfd5e3b31df9e3be0be6f7019f9968d888ea872a35f6a6ed26595c9eeaa3",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "238dd5d03d8f852eca23adea84c8b4f8871f553ff9e99fea6add848d8ce403f2",
+     "tag": "eq34n2311L2",
+     "year_seconds": [
+      71.488
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 69,
+       "date": "2312.01.01",
+       "global_count": 50359096,
+       "paused": "0b74ee5e18821e4d0560bb6f6baf00e5cdf59842d73e5fe61b3a51803888b339"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "5c183944559d3fc2601222e3d3b96f5dc93847ecedcccf788b097ef59e1e8b39",
+      "decisions": "5d7ee992159a47712e7c329d307c5a6bd55b6d910aaed675b009cc622c8b76b0",
+      "effects": "3d64cef07342fe654563694c32a23596d16d069e9ef72b9cc1474b43b69d8367",
+      "endpoints": "6543cd0ea34a222ccca6f8138f4cdb266d736f029853f8c933a9179d1038c72c",
+      "error_log": "a8eb251bc49561711086d6b859809633d231d00d20db57e626d51860b96c9686",
+      "game_log": "5af5109db93a173e834becb14e3587869e267c45fcb0dd3cebd226628bd5a949",
+      "saves": {
+       "2312.01.01": "5cd8109c99ad1488f47b2ce195025f33596caa9c7eeba8e9e975185107d4678a",
+       "autosave_2311.07.01": "6496b7635d8821ba4bdae42c68a4e13b44a5a51ea33cdd6fd54a804c8cad6ca0",
+       "autosave_2312.01.01": "5cd8109c99ad1488f47b2ce195025f33596caa9c7eeba8e9e975185107d4678a"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.24,
+     "members": {
+      "2312.01.01": {
+       "gamestate": "8ba92dde12f2f928ceaf1badb2799c1dae033e80d05a942c69310ea90861f45d",
+       "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      },
+      "autosave_2311.07.01": {
+       "gamestate": "56b5dce6d0e82514d76296f0c18932f64608ccfd7b7ada889ae6dc520e740dbf",
+       "meta": "7a9cb0280421e98dbba74616d194316b274dd54479327efe528b9fcff1518f65"
+      },
+      "autosave_2312.01.01": {
+       "gamestate": "8ba92dde12f2f928ceaf1badb2799c1dae033e80d05a942c69310ea90861f45d",
+       "meta": "ea849b84eb45f468f8d2d52fdcee1f0c55c5d976c0fac986e6020d7b20e041f9"
+      }
+     },
+     "metrics": {
+      "year_s": 71.873
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "0cf6bfd5e3b31df9e3be0be6f7019f9968d888ea872a35f6a6ed26595c9eeaa3",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "238dd5d03d8f852eca23adea84c8b4f8871f553ff9e99fea6add848d8ce403f2",
+     "tag": "eq34n2311A2",
+     "year_seconds": [
+      71.873
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": -1.038816786458313,
+      "direction": "different_history",
+      "elapsed_direction": "faster",
+      "matched": 0,
+      "paired_pct": [
+       -1.5419664934848476,
+       -0.5356670794317786
+      ],
+      "spread_pct": [
+       0.15709826983365593,
+       0.8597679188558831
+      ],
+      "stock": 71.9295,
+      "throughput_pct": null,
+      "v30d": 71.182,
+      "worst_stock": 71.986,
+      "worst_v30d": 71.488
+     }
+    },
+    "pairs": [
+     {
+      "different": [
+       "effects",
+       "endpoints",
+       "error_log",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2312.01.01",
+        "autosave_2311.07.01",
+        "autosave_2312.01.01"
+       ]
+      },
+      "same_years": []
+     },
+     {
+      "different": [
+       "effects",
+       "endpoints",
+       "error_log",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2312.01.01",
+        "autosave_2311.07.01",
+        "autosave_2312.01.01"
+       ]
+      },
+      "same_years": []
+     }
+    ],
+    "same_history": 0,
+    "within": {
+     "A": [
+      "effects",
+      "endpoints",
+      "error_log",
+      "game_log",
+      "saves"
+     ],
+     "L": [
+      "effects",
+      "endpoints",
+      "error_log",
+      "game_log",
+      "saves"
+     ]
+    }
+   }
+  },
+  "sim2320": {
+   "date": "2320.03.25",
+   "mode": "sim",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2321.03.25",
+       "global_count": 971670705,
+       "paused": "e862fec9c7cd97785d628c891458372174857335e33924fd691caaf949340b99"
+      }
+     ],
+     "decision_count": 1,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "eaf8e6b2d593501236469dc20e6a2cbddacefa559463bf6fb4295bc36696ca90",
+      "decisions": "3d821eaab99f28742e6e85d2f10294d290ff6a98585953e66bba3682b83ef351",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "9aceae9152840ae7fdb45d7bcd4bd2b3ec07f511a83ed5a548cbe91f268c1769",
+      "error_log": "c5e5745451c4b5bdf44dacd1e67cd55ad4e7766873200dda1c307df948831a44",
+      "game_log": "2005420b845ee783b2a11f7a0aa5c8aa1ad56a8d7a4d955500c49abb40370919",
+      "saves": {
+       "2321.03.25": "1869af65c4b7099efcd6ad3a10c3593570c362670bfc9ca2b25c2f60c998ce3a",
+       "autosave_2320.07.01": "7740268c40e6872aa89331d2ac2de655a3c49668a2f9c5d04ef1dbff10dcfe67",
+       "autosave_2321.01.01": "64798f7d6a523e4aaec84e76d3c0898526f1b736f4b8b16c894834a4f23ffbcb"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.37,
+     "members": {
+      "2321.03.25": {
+       "gamestate": "a95dccca902d4204b1ee5d97fbc3ca683b40e398ab3a182d636fe20780c4b91d",
+       "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+      },
+      "autosave_2320.07.01": {
+       "gamestate": "0bc5535b876b5584553e1d33e4d136452fe85b42fcab932d378aa2aeff399132",
+       "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+      },
+      "autosave_2321.01.01": {
+       "gamestate": "1a541685873122707667dbee5b4dc8a16f3f625a7f3713e08e9db69864f007e8",
+       "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+      }
+     },
+     "metrics": {
+      "year_s": 81.686
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+     "tag": "eq34n2320A1",
+     "year_seconds": [
+      81.686
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2321.03.25",
+       "global_count": 971524387,
+       "paused": "c1b95745ce9461deb56f3adf7405283fd6129abd2fb702b8bd21148b1c0c6af2"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "a20f4e74c3ee4e08d7ddf0b5ce48dfd22991b48a9713c46fd843d70ab57de225",
+      "error_log": "c5e5745451c4b5bdf44dacd1e67cd55ad4e7766873200dda1c307df948831a44",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2321.03.25": "2912facbf560064278601708b7d10a5638f1cfb6cf56a7886bef3d830aaed67e",
+       "autosave_2320.07.01": "8d07ffe8a874c3705d5659648612ea176965b4c152d7e23df48beabca82066e3",
+       "autosave_2321.01.01": "5b5c4b41084d24ca717df6a7ac564e3e44871a17ae65615e5329e2d86c23a450"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 0,
+     "load_pct": 0.37,
+     "members": {
+      "2321.03.25": {
+       "gamestate": "91e8072a9d7ad92c55f7c6b5faa698e3b728932ac7e788ea929659dc8b473e64",
+       "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+      },
+      "autosave_2320.07.01": {
+       "gamestate": "da59d721a5bde82c3221fcde4adc7a029b50ca2efa1e427ca0f53d57888f17f7",
+       "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+      },
+      "autosave_2321.01.01": {
+       "gamestate": "d3a498184fbcaee787eed54c63734b4570e638b6029fb6e361a9e4f77f0e8674",
+       "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+      }
+     },
+     "metrics": {
+      "year_s": 75.5
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+     "tag": "eq34n2320L1",
+     "year_seconds": [
+      75.5
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2321.03.25",
+       "global_count": 971395927,
+       "paused": "c2917c719e49cc1d7217196f3058b44362bb5563b26e4ef7e6173f99946c7756"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "1a75e8c884f4bcd26401236bf19bf287e0e877a91cf16afd054ae864dadf9ce5",
+      "error_log": "c5e5745451c4b5bdf44dacd1e67cd55ad4e7766873200dda1c307df948831a44",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2321.03.25": "e08ee945c77e40508b9201b8c8539cb496598675cd38edf1f928939e6137bd6e",
+       "autosave_2320.07.01": "4c49dfe3bd0c861c0cd075df0c98f33dd580ad88edd6158910e574e9c84503bc",
+       "autosave_2321.01.01": "9b70767814e6170fabd83053a2b3f335b9f1ab6060513d69f06866851ec9fd94"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 0,
+     "load_pct": 0.12,
+     "members": {
+      "2321.03.25": {
+       "gamestate": "445a3dd40347f3711e8d6fcf35962bddba4443495aeb22ee74b1bc50eaf280a6",
+       "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+      },
+      "autosave_2320.07.01": {
+       "gamestate": "951c8630cd10ffeb141fd3db74503d6923ec6c7b4c8f3c09bab74a13ed84a183",
+       "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+      },
+      "autosave_2321.01.01": {
+       "gamestate": "d2bed75b61c8353c23d05908be92c2a966bbb7a7be681f12c943459c67d46e72",
+       "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+      }
+     },
+     "metrics": {
+      "year_s": 75.345
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+     "tag": "eq34n2320L2",
+     "year_seconds": [
+      75.345
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2321.03.25",
+       "global_count": 971319477,
+       "paused": "d2cc9066cd791a3d1d3a090422f9e754c701f66b66c135cf0585ad66a889cc1c"
+      }
+     ],
+     "decision_count": 0,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "decisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "a6d42aa9ec1f0f820d906119dbe2c30afc8a74092df4314fbe67c5a254eb1b2a",
+      "error_log": "f0540ce0c5b355cfa3fc73dec3a9d69af4ab5199db3360dc7fc68c520eddf0f4",
+      "game_log": "699fc53dc087c9afa998ba75c67cdfd96db15af46c0378105805c00e96ea8299",
+      "saves": {
+       "2321.03.25": "3712bcc062dcd3d6173c209f15832f41fa2bdfc4d8fdbbe71af7baaa62e5d2dd",
+       "autosave_2320.07.01": "530b3ef55835be819b72dddb81e6f944ac85b6bbc9d895901b40ca7b28b5bc52",
+       "autosave_2321.01.01": "636afb7ba7c665709daf4d7ae5624b242d8e0d4ce500a0bcdf6cb2245df4034b"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 0,
+     "load_pct": 0.25,
+     "members": {
+      "2321.03.25": {
+       "gamestate": "177e13cc644195ffbae7bcbc67730b7e281137b22f527f363b6b16ac61b37494",
+       "meta": "a1465eb5bb8bb302ce87c661b02c8d5826f3b1574e623ebe81e94c139ef7de11"
+      },
+      "autosave_2320.07.01": {
+       "gamestate": "8ab480f2b7147373d4854d02ed6e76a1ed4cfb8d4b020fc47445b73d7d1e0a17",
+       "meta": "4558a5ae70dc8f05836680f9019b1fe96a5b050ae76354d50f112b4349d28ec5"
+      },
+      "autosave_2321.01.01": {
+       "gamestate": "dd36905681f5c0dba10e05a744c8455f31cfc670a9787c36e1df803179c202c6",
+       "meta": "72832662731fd62c165227e340a868848542ae78a670d885f23f35d56bd19c94"
+      }
+     },
+     "metrics": {
+      "year_s": 75.384
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "df607dedb84fef9114b7f973918d1a5afecc6e02afd35bfc1ace69a4d26fcca1",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "aeaec6e79f0edcee5f89f85999d7c99fcea9601e61d3b6c379d5501ef42aa5d8",
+     "tag": "eq34n2320A2",
+     "year_seconds": [
+      75.384
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": -3.812318112665114,
+      "direction": "different_history",
+      "elapsed_direction": "mixed",
+      "matched": 0,
+      "paired_pct": [
+       -7.572901109125196,
+       -0.051735116205031684
+      ],
+      "spread_pct": [
+       8.024447698478395,
+       0.20550896615731531
+      ],
+      "stock": 78.535,
+      "throughput_pct": null,
+      "v30d": 75.4225,
+      "worst_stock": 81.686,
+      "worst_v30d": 75.5
+     }
+    },
+    "pairs": [
+     {
+      "different": [
+       "actions",
+       "decisions",
+       "endpoints",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2321.03.25",
+        "autosave_2320.07.01",
+        "autosave_2321.01.01"
+       ]
+      },
+      "same_years": []
+     },
+     {
+      "different": [
+       "endpoints",
+       "error_log",
+       "saves"
+      ],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2321.03.25",
+        "autosave_2320.07.01",
+        "autosave_2321.01.01"
+       ]
+      },
+      "same_years": []
+     }
+    ],
+    "same_history": 0,
+    "within": {
+     "A": [
+      "actions",
+      "decisions",
+      "endpoints",
+      "error_log",
+      "game_log",
+      "saves"
+     ],
+     "L": [
+      "endpoints",
+      "saves"
+     ]
+    }
+   }
+  },
+  "tasktime2307": {
+   "date": "2307.03.17",
+   "mode": "tasktime",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 154862316,
+       "paused": "16f2256ffbee662e957cd9dd9864f4c64906308c81d43c59682ac909e4a15256"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "16cccdf8816001a19252a16098756e8b2c41a567ed190786bcb364af3bd64a24",
+      "decisions": "d04bc9352c82809dd02cfd35fa416ac50eb2d1d47dcd49c91311e9ad27ee41e5",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "4db1540daebad7913a195f167976adde6fc83a47ccb056b7c9200e34ef31485a",
+      "error_log": "5a41b8d0c25b02e7da5ab2d1d42079b8b544766a2f634e6f4613c3e58806d8e5",
+      "game_log": "2f04e76f7f606186152e926f272ab7b320a41468767734c03b4f4680ab1bf7aa",
+      "saves": {
+       "2308.03.17": "5b44811da44c29d25e23968d547a7e1e2debcbcf475b3696a6472691cd59ed93",
+       "autosave_2307.07.01": "37491426f6bdd221688d6b8fa97b09dbda03f699c4ba58e528e0db7903e0dc1c",
+       "autosave_2308.01.01": "37edb48f4cd571dea782459280a7deed49ce7aa3771786d9553ee19d3acf37a2"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 7,
+     "load_pct": 0.37,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "97919443b82005bff666985de7e00a87dac8709fbca341da2a68179ece27a33a",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "9a0ee4f111a2a95fddeab8151b09b6d6576bbd986e8bb0adf0683a011d1e3f91",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "e02d2027c9aceacc15d568c481bd919db7173b653226d3e24c06457f3d7b58e9",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 64.97
+     },
+     "options": {
+      "ai": 0,
+      "workers": 1
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq34t2307A1",
+     "year_seconds": [
+      64.97
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 154862316,
+       "paused": "16f2256ffbee662e957cd9dd9864f4c64906308c81d43c59682ac909e4a15256"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "16cccdf8816001a19252a16098756e8b2c41a567ed190786bcb364af3bd64a24",
+      "decisions": "d04bc9352c82809dd02cfd35fa416ac50eb2d1d47dcd49c91311e9ad27ee41e5",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "4db1540daebad7913a195f167976adde6fc83a47ccb056b7c9200e34ef31485a",
+      "error_log": "5a41b8d0c25b02e7da5ab2d1d42079b8b544766a2f634e6f4613c3e58806d8e5",
+      "game_log": "2f04e76f7f606186152e926f272ab7b320a41468767734c03b4f4680ab1bf7aa",
+      "saves": {
+       "2308.03.17": "5b44811da44c29d25e23968d547a7e1e2debcbcf475b3696a6472691cd59ed93",
+       "autosave_2307.07.01": "37491426f6bdd221688d6b8fa97b09dbda03f699c4ba58e528e0db7903e0dc1c",
+       "autosave_2308.01.01": "37edb48f4cd571dea782459280a7deed49ce7aa3771786d9553ee19d3acf37a2"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 7,
+     "load_pct": 0.25,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "97919443b82005bff666985de7e00a87dac8709fbca341da2a68179ece27a33a",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "9a0ee4f111a2a95fddeab8151b09b6d6576bbd986e8bb0adf0683a011d1e3f91",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "e02d2027c9aceacc15d568c481bd919db7173b653226d3e24c06457f3d7b58e9",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 64.383
+     },
+     "options": {
+      "ai": 0,
+      "workers": 1
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq34t2307L1",
+     "year_seconds": [
+      64.383
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 154862316,
+       "paused": "16f2256ffbee662e957cd9dd9864f4c64906308c81d43c59682ac909e4a15256"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "16cccdf8816001a19252a16098756e8b2c41a567ed190786bcb364af3bd64a24",
+      "decisions": "d04bc9352c82809dd02cfd35fa416ac50eb2d1d47dcd49c91311e9ad27ee41e5",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "4db1540daebad7913a195f167976adde6fc83a47ccb056b7c9200e34ef31485a",
+      "error_log": "5a41b8d0c25b02e7da5ab2d1d42079b8b544766a2f634e6f4613c3e58806d8e5",
+      "game_log": "2f04e76f7f606186152e926f272ab7b320a41468767734c03b4f4680ab1bf7aa",
+      "saves": {
+       "2308.03.17": "5b44811da44c29d25e23968d547a7e1e2debcbcf475b3696a6472691cd59ed93",
+       "autosave_2307.07.01": "37491426f6bdd221688d6b8fa97b09dbda03f699c4ba58e528e0db7903e0dc1c",
+       "autosave_2308.01.01": "37edb48f4cd571dea782459280a7deed49ce7aa3771786d9553ee19d3acf37a2"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 7,
+     "load_pct": 0.49,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "97919443b82005bff666985de7e00a87dac8709fbca341da2a68179ece27a33a",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "9a0ee4f111a2a95fddeab8151b09b6d6576bbd986e8bb0adf0683a011d1e3f91",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "e02d2027c9aceacc15d568c481bd919db7173b653226d3e24c06457f3d7b58e9",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 64.316
+     },
+     "options": {
+      "ai": 0,
+      "workers": 1
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq34t2307L2",
+     "year_seconds": [
+      64.316
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 56,
+       "date": "2308.03.17",
+       "global_count": 154862316,
+       "paused": "16f2256ffbee662e957cd9dd9864f4c64906308c81d43c59682ac909e4a15256"
+      }
+     ],
+     "decision_count": 7,
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "16cccdf8816001a19252a16098756e8b2c41a567ed190786bcb364af3bd64a24",
+      "decisions": "d04bc9352c82809dd02cfd35fa416ac50eb2d1d47dcd49c91311e9ad27ee41e5",
+      "effects": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "endpoints": "4db1540daebad7913a195f167976adde6fc83a47ccb056b7c9200e34ef31485a",
+      "error_log": "5a41b8d0c25b02e7da5ab2d1d42079b8b544766a2f634e6f4613c3e58806d8e5",
+      "game_log": "2f04e76f7f606186152e926f272ab7b320a41468767734c03b4f4680ab1bf7aa",
+      "saves": {
+       "2308.03.17": "5b44811da44c29d25e23968d547a7e1e2debcbcf475b3696a6472691cd59ed93",
+       "autosave_2307.07.01": "37491426f6bdd221688d6b8fa97b09dbda03f699c4ba58e528e0db7903e0dc1c",
+       "autosave_2308.01.01": "37edb48f4cd571dea782459280a7deed49ce7aa3771786d9553ee19d3acf37a2"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 7,
+     "load_pct": 0.25,
+     "members": {
+      "2308.03.17": {
+       "gamestate": "97919443b82005bff666985de7e00a87dac8709fbca341da2a68179ece27a33a",
+       "meta": "e109adef336e63dc63cb0cc1642d2ffc80b98264cbbf5840204aaa1adb0caf6b"
+      },
+      "autosave_2307.07.01": {
+       "gamestate": "9a0ee4f111a2a95fddeab8151b09b6d6576bbd986e8bb0adf0683a011d1e3f91",
+       "meta": "b4b5de17f1750294fc2b279c0919c96360062354b2cd148ef52a2e192d5cc4be"
+      },
+      "autosave_2308.01.01": {
+       "gamestate": "e02d2027c9aceacc15d568c481bd919db7173b653226d3e24c06457f3d7b58e9",
+       "meta": "6211a68d7a3c201030a882b142d5e65b3df6c32421e18bffd114b10eda6b5f2f"
+      }
+     },
+     "metrics": {
+      "year_s": 64.69
+     },
+     "options": {
+      "ai": 0,
+      "workers": 1
+     },
+     "save": "f1731c2d5b9835339638521c5e901471dd86e36762d6afca18965690dd41964b",
+     "selection": {},
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "eacfe0e321a5513eb69da310a32a29b4ec4a9633c4b19b5cb185fd48a72f293a",
+     "tag": "eq34t2307A2",
+     "year_seconds": [
+      64.69
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "year_s": {
+      "change_pct": -0.7408179139150095,
+      "direction": "faster",
+      "elapsed_direction": "faster",
+      "matched": 2,
+      "paired_pct": [
+       -0.9034939202709036,
+       -0.5781419075591154
+      ],
+      "spread_pct": [
+       0.431898812278268,
+       0.1041189131228573
+      ],
+      "stock": 64.83,
+      "throughput_pct": 0.7466175912606232,
+      "v30d": 64.3495,
+      "worst_stock": 64.97,
+      "worst_v30d": 64.383
+     }
+    },
+    "pairs": [
+     {
+      "different": [],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [
+       "2308.03.17",
+       "autosave_2307.07.01",
+       "autosave_2308.01.01"
+      ],
+      "same_members": {
+       "gamestate": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ],
+       "meta": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ]
+      },
+      "same_years": [
+       1
+      ]
+     },
+     {
+      "different": [],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [
+       "2308.03.17",
+       "autosave_2307.07.01",
+       "autosave_2308.01.01"
+      ],
+      "same_members": {
+       "gamestate": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ],
+       "meta": [
+        "2308.03.17",
+        "autosave_2307.07.01",
+        "autosave_2308.01.01"
+       ]
+      },
+      "same_years": [
+       1
+      ]
+     }
+    ],
+    "same_history": 2,
+    "within": {
+     "A": [],
+     "L": []
+    }
+   }
+  },
+  "ui2310": {
+   "date": "2310.03.25",
+   "mode": "ui",
+   "runs": [
+    {
+     "drag_ms": [
+      459,
+      455,
+      455
+     ],
+     "frames": {
+      "full": 86,
+      "idle": 478
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "load_pct": 0.49,
+     "metrics": {
+      "drag_peak_ms": 455,
+      "full_ms": 203.0581395348837,
+      "full_p95": 206.75,
+      "idle_ms": 12.53347280334728,
+      "worst_drag_ms": 459
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "galaxy": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq33uA1"
+    },
+    {
+     "drag_ms": [
+      441,
+      449,
+      453
+     ],
+     "frames": {
+      "full": 87,
+      "idle": 477
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "load_pct": 0.24,
+     "metrics": {
+      "drag_peak_ms": 449,
+      "full_ms": 202.6206896551724,
+      "full_p95": 205.0,
+      "idle_ms": 12.536687631027254,
+      "worst_drag_ms": 453
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "galaxy": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq33uL1"
+    },
+    {
+     "drag_ms": [
+      455,
+      459,
+      448
+     ],
+     "frames": {
+      "full": 87,
+      "idle": 478
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "load_pct": 0.25,
+     "metrics": {
+      "drag_peak_ms": 455,
+      "full_ms": 202.48275862068965,
+      "full_p95": 205.0,
+      "idle_ms": 12.52510460251046,
+      "worst_drag_ms": 459
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "galaxy": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq33uL2"
+    },
+    {
+     "drag_ms": [
+      464,
+      449,
+      451
+     ],
+     "frames": {
+      "full": 87,
+      "idle": 478
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891"
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "load_pct": 0.25,
+     "metrics": {
+      "drag_peak_ms": 451,
+      "full_ms": 202.16091954022988,
+      "full_p95": 206.0,
+      "idle_ms": 12.539748953974895,
+      "worst_drag_ms": 464
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "galaxy": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq33uA2"
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "drag_peak_ms": {
+      "change_pct": -0.21588167929631474,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -1.318681318681314,
+       0.8869179600886845
+      ],
+      "spread_pct": [
+       0.8830022075055187,
+       1.3274336283185841
+      ],
+      "stock": 453.0,
+      "throughput_pct": 0.22859100810103117,
+      "v30d": 452.0,
+      "worst_stock": 455,
+      "worst_v30d": 455
+     },
+     "full_ms": {
+      "change_pct": -0.028115698828629077,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -0.21543085183056698,
+       0.15919945417330883
+      ],
+      "spread_pct": [
+       0.4428320803575581,
+       0.0680966973101819
+      ],
+      "stock": 202.6095295375568,
+      "throughput_pct": 0.028474772990133568,
+      "v30d": 202.55172413793105,
+      "worst_stock": 203.0581395348837,
+      "worst_v30d": 202.6206896551724
+     },
+     "full_p95": {
+      "change_pct": -0.6659348915838026,
+      "direction": "faster",
+      "elapsed_direction": "faster",
+      "matched": 2,
+      "paired_pct": [
+       -0.8464328899637219,
+       -0.4854368932038833
+      ],
+      "spread_pct": [
+       0.3634161114476075,
+       0.0
+      ],
+      "stock": 206.375,
+      "throughput_pct": 0.6707317073170738,
+      "v30d": 205.0,
+      "worst_stock": 206.75,
+      "worst_v30d": 205.0
+     },
+     "idle_ms": {
+      "change_pct": -0.04556675734825877,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       0.025649935420268832,
+       -0.11678345011678637
+      ],
+      "spread_pct": [
+       0.050062578222777945,
+       0.09243575566230844
+      ],
+      "stock": 12.536610878661087,
+      "throughput_pct": 0.045638317701673925,
+      "v30d": 12.530896116768858,
+      "worst_stock": 12.539748953974895,
+      "worst_v30d": 12.536687631027254
+     },
+     "worst_drag_ms": {
+      "change_pct": -1.192387874690104,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -1.3071895424836555,
+       -1.0775862068965525
+      ],
+      "spread_pct": [
+       1.0834236186348862,
+       1.3157894736842106
+      ],
+      "stock": 461.5,
+      "throughput_pct": 1.206913964997336,
+      "v30d": 456.0,
+      "worst_stock": 464,
+      "worst_v30d": 459
+     }
+    },
+    "pairs": [
+     {
+      "different": [],
+      "labels": [
+       "A1",
+       "L1"
+      ]
+     },
+     {
+      "different": [],
+      "labels": [
+       "A2",
+       "L2"
+      ]
+     }
+    ],
+    "same_history": 2,
+    "within": {
+     "A": [],
+     "L": []
+    }
+   }
+  },
+  "year2310": {
+   "date": "2310.03.25",
+   "mode": "year",
+   "runs": [
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2311.03.25",
+       "global_count": 670370465,
+       "paused": "dca9b721c75badacf55eea9bb56587ecd828142e03f58bf0d46e204804929f6a"
+      }
+     ],
+     "decision_count": 1,
+     "drag_ms": [
+      462,
+      451,
+      450
+     ],
+     "frames": {
+      "full": 87,
+      "idle": 478
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "c464ae0bd5fe1e0941dbb19e3fb8e3e87b5ff3303d1929b592ca4e86bd99e359",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "2255692224e4b9ab18eea90e03b0be0b94f754f410f51f9c29b1e4f23dc49531",
+      "endpoints": "88e3faee4609a4810eca2fea86352b6e09a5b585ecd8b6b435118013f5857b5d",
+      "error_log": "c53dbb7e3c59c7154c05bc8296c37517a969c406b1ad5bda1a70a36e82131f2a",
+      "game_log": "77b65e88965e4a3afbbff010f1c4c71e32f3422f8fb64b1006644f033b9ff56b",
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+      "saves": {
+       "2311.03.25": "f2899bdac58d6cd2a9e4d086e2664eb9f65063467a2444d13fa0a87b8dbff88e",
+       "autosave_2310.07.01": "363e365a009a09b052e0d2debc8ac65f5c5c30ca6d67b6ba9f970e4c021f79df",
+       "autosave_2311.01.01": "24f826ecffc77053c7e12b05b0b13af0ce20c1e476fd398f39c20668f06a9ba1"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.37,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "6a34eb445466e0557db6b496e796dd61b8cb8b3a63ec988011a6b1116a94ffad",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "405b708e9a83fc333021ffbfa024df4a2f56d3ce1d99dcca57053e0f45221d23",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "18ed9258ac61fce33adb1fcb0d7c87cec0b38fb5dfb11df89a50272dac1afcfe",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "drag_peak_ms": 451,
+      "full_ms": 202.72413793103448,
+      "full_p95": 206.0,
+      "idle_ms": 12.527196652719665,
+      "worst_drag_ms": 462,
+      "year_s": 69.264
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "galaxy": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34y2310A1",
+     "year_seconds": [
+      69.264
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 70,
+       "date": "2311.03.25",
+       "global_count": 670739632,
+       "paused": "67a5a002439ae9a8d2c4a7582422bd58436c6884918988bcf8211b5fffd86c6a"
+      }
+     ],
+     "decision_count": 1,
+     "drag_ms": [
+      453,
+      449,
+      450
+     ],
+     "frames": {
+      "full": 86,
+      "idle": 477
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "c464ae0bd5fe1e0941dbb19e3fb8e3e87b5ff3303d1929b592ca4e86bd99e359",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "f3a3484149247be086cb33439ab984dd0b3b82eae998ee2446c36af91b484ff9",
+      "endpoints": "50629693b6982810fc907dfd8dcb8f08933301c91a503f3086192d45837c16ad",
+      "error_log": "5a4c65c44466a79950ce17dcd141e768a07ae318e5237172de24bfeef064593a",
+      "game_log": "cfc28f80c6ee884a84e462cf2a48ffe113ec86ad028db086b6ab388a13bc5a23",
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+      "saves": {
+       "2311.03.25": "42ba8d87904184f7e25ebc270ef3cbc3ca41514be7fda0beedd8b38c0c78a164",
+       "autosave_2310.07.01": "bcf5a4bc9f148b5a0c1deabbe4a39c4faa5bd460e6b75c053b40fe9367dd7823",
+       "autosave_2311.01.01": "4dc9403d92dbf372ac21d2c779e18408318d1097aedd05143e0a8ff352317966"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 0.49,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "5452f12f23b44d62e76c6ee3b1dea4ec6af4c5f1b31ba8418eb2cfe5d7bb66b5",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "ed55c38d78704af58f27f3c24794dcd8e81457ce9d90c9c775334e7e313baf3a",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "93a637587740676c4b7f53a55928b4d02c25ed17c594e77cad35209e9a808186",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "drag_peak_ms": 450,
+      "full_ms": 203.69767441860466,
+      "full_p95": 207.0,
+      "idle_ms": 12.536687631027254,
+      "worst_drag_ms": 453,
+      "year_s": 67.955
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "galaxy": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34y2310L1",
+     "year_seconds": [
+      67.955
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2311.03.25",
+       "global_count": 670514167,
+       "paused": "2537e12c9ec7c37072bba671104b9feb32c10b45a5a35138da18f1e9b6b74512"
+      }
+     ],
+     "decision_count": 1,
+     "drag_ms": [
+      458,
+      448,
+      447
+     ],
+     "frames": {
+      "full": 87,
+      "idle": 478
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "53fbfc41cbe2f1e0eb5f52b216d60c25f9901c06bff770d5a7c5104ed0653c3d",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "5774e33d9e0404f7a7e2dcc7dfdb6a6172e6333b5a34879e22338bbd2e688b3e",
+      "endpoints": "95a26678aa2a00b3523995e70102c814f5ddd7e4e04ce44b24b8616b460e73cf",
+      "error_log": "55eeae0b5435a386fd2d9f7789eff44e002eb593a6fd2b1fbd08c520e7f147a8",
+      "game_log": "0c6074a24e3809067903d31f193f378d3f1da3487bccb9a2fa450eaa70e09659",
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+      "saves": {
+       "2311.03.25": "1aacc477bbb29391e9ebdb4a9a3eb5e0c41883328f029ba95f7ca9b38059e145",
+       "autosave_2310.07.01": "0221886c3023c8e74818c6463746743d5a8490152bddf51ea1b215ed14c7ed58",
+       "autosave_2311.01.01": "fcc0fbb478d8e4c7361d3edfa36a6a9761b4101e8ea1f30d3326aa5976bc5799"
+      }
+     },
+     "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+     "input_count": 1,
+     "load_pct": 0.37,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "f80bcc8f57bf0105be08bd9f4a6ee94b8b90e5b7a32f130acadaf3b8ca09d638",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "61c3bfcd49b856a0014a47515598de1d70f83b51be7e2421bf7283e5a84c9925",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "8dfdeb488b39787cde9fab568c166a0ad7160c587dba918b271f10f5620327ac",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "drag_peak_ms": 448,
+      "full_ms": 203.17241379310346,
+      "full_p95": 206.0,
+      "idle_ms": 12.53765690376569,
+      "worst_drag_ms": 458,
+      "year_s": 68.123
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "galaxy": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34y2310L2",
+     "year_seconds": [
+      68.123
+     ]
+    },
+    {
+     "annual": [
+      {
+       "controller_count": 68,
+       "date": "2311.03.25",
+       "global_count": 670552198,
+       "paused": "8ab65f5eb951817bb597f2594939740967aca2265f60dcf468cf2fb92d39486c"
+      }
+     ],
+     "decision_count": 1,
+     "drag_ms": [
+      457,
+      449,
+      458
+     ],
+     "frames": {
+      "full": 86,
+      "idle": 478
+     },
+     "gpu_pct": [
+      0
+     ],
+     "history": {
+      "actions": "53fbfc41cbe2f1e0eb5f52b216d60c25f9901c06bff770d5a7c5104ed0653c3d",
+      "decisions": "172ebff7991af1a9866d2a529b867073de06f011a3a5e83d46cc829d79b6ca05",
+      "effects": "c2193eab026aa4c2ee0c826bd605c9a5c29f17238926b5e7b2ad505fc35afeee",
+      "endpoints": "411681ee4d70cfe6d3c498f35b99565b684667103162d2bf71427c1a6b237637",
+      "error_log": "a48022c2c29f36ee3cd15294a30e9949b8c70191e27411ad7fd5f07b7a324058",
+      "game_log": "4fa218243f918c277ef563f7b67717e0dabfdc76b1d811a4ac051453149372a1",
+      "paused": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+      "saves": {
+       "2311.03.25": "62eeb3c3b89e559078d21bd09cc1a9f1d79a66ce52d6beaaef0d908d50e09a25",
+       "autosave_2310.07.01": "77a93adeab50a16a9ed1f2dbf81a0a525c7aa2f31229242652498bf936bd988e",
+       "autosave_2311.01.01": "d1d254b74bde2bb2d1452d25b3e824ed50e793db65d9b71bc381795c30a8731b"
+      }
+     },
+     "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+     "input_count": 1,
+     "load_pct": 0.37,
+     "members": {
+      "2311.03.25": {
+       "gamestate": "1994f0d4a785566e069b1587cb22e94447721b63be36cf9b078eb23111b00512",
+       "meta": "124a35af311c2f02fd18f4998f75b2c9614174fbf278962a26b030d9ce54b290"
+      },
+      "autosave_2310.07.01": {
+       "gamestate": "14228633deaf53317f07a71f31782507a471878c4419b518e55035509bb7401d",
+       "meta": "036860d3516b691a6a7dda8a167ec8c8208a346b04520a092d0aa5bde213182d"
+      },
+      "autosave_2311.01.01": {
+       "gamestate": "2d7eb0e0c990f307c5d64bcfaec79044d70ebae424ea67a77c5d957e0b6fa39c",
+       "meta": "262e32bc43cb5a80eaca5dde5512ecea523b9a47ad101347763bf67d2f6eabe2"
+      }
+     },
+     "metrics": {
+      "drag_peak_ms": 457,
+      "full_ms": 203.46511627906978,
+      "full_p95": 206.0,
+      "idle_ms": 12.52510460251046,
+      "worst_drag_ms": 458,
+      "year_s": 68.153
+     },
+     "options": {
+      "ai": 1,
+      "workers": 1
+     },
+     "save": "4b76853457f0a8b520b30bb8cd829871d0becee67974984ca9dc9cd701314d40",
+     "selection": {
+      "galaxy": "67025a4e8f3bd031afb05124b0c6614f1a1511cbcb9c9978b414b9d29e54d51e"
+     },
+     "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+     "start": "d60364252c8eef347b034b38e8e93457db711bd7a19756ff68cb1bae0a4d9891",
+     "tag": "eq34y2310A2",
+     "year_seconds": [
+      68.153
+     ]
+    }
+   ],
+   "summary": {
+    "metrics": {
+     "drag_peak_ms": {
+      "change_pct": -1.0955474583590086,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -0.22172949002217113,
+       -1.969365426695846
+      ],
+      "spread_pct": [
+       1.3215859030837005,
+       0.44543429844098
+      ],
+      "stock": 454.0,
+      "throughput_pct": 1.1155753968253967,
+      "v30d": 449.0,
+      "worst_stock": 457,
+      "worst_v30d": 450
+     },
+     "full_ms": {
+      "change_pct": 0.1681842061739658,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       0.48022721788629763,
+       -0.14385880553836605
+      ],
+      "spread_pct": [
+       0.36484389498498265,
+       0.25819574390924177
+      ],
+      "stock": 203.09462710505213,
+      "throughput_pct": -0.1669330004064884,
+      "v30d": 203.43504410585405,
+      "worst_stock": 203.46511627906978,
+      "worst_v30d": 203.69767441860466
+     },
+     "full_p95": {
+      "change_pct": 0.24271844660194164,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       0.4854368932038833,
+       0.0
+      ],
+      "spread_pct": [
+       0.0,
+       0.48426150121065376
+      ],
+      "stock": 206.0,
+      "throughput_pct": -0.24154589371980784,
+      "v30d": 206.5,
+      "worst_stock": 206.0,
+      "worst_v30d": 207.0
+     },
+     "idle_ms": {
+      "change_pct": 0.08799006181027247,
+      "direction": "slower",
+      "elapsed_direction": "slower",
+      "matched": 2,
+      "paired_pct": [
+       0.07576298649010216,
+       0.10021713713044278
+      ],
+      "spread_pct": [
+       0.016701461377870385,
+       0.007731191035449633
+      ],
+      "stock": 12.526150627615063,
+      "throughput_pct": -0.08791121629045384,
+      "v30d": 12.537172267396471,
+      "worst_stock": 12.527196652719665,
+      "worst_v30d": 12.53765690376569
+     },
+     "worst_drag_ms": {
+      "change_pct": -0.9740259740259716,
+      "direction": "mixed",
+      "elapsed_direction": "mixed",
+      "matched": 2,
+      "paired_pct": [
+       -1.9480519480519431,
+       0.0
+      ],
+      "spread_pct": [
+       0.8695652173913043,
+       1.0976948408342482
+      ],
+      "stock": 460.0,
+      "throughput_pct": 0.9933774834437137,
+      "v30d": 455.5,
+      "worst_stock": 462,
+      "worst_v30d": 458
+     },
+     "year_s": {
+      "change_pct": -0.9669446225338829,
+      "direction": "different_history",
+      "elapsed_direction": "mixed",
+      "matched": 0,
+      "paired_pct": [
+       -1.8898706398706389,
+       -0.04401860519712697
+      ],
+      "spread_pct": [
+       1.6169760655522825,
+       0.24691720924764674
+      ],
+      "stock": 68.7085,
+      "throughput_pct": null,
+      "v30d": 68.039,
+      "worst_stock": 69.264,
+      "worst_v30d": 68.123
+     }
+    },
+    "pairs": [
+     {
+      "different": [
+       "effects",
+       "endpoints",
+       "error_log",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A1",
+       "L1"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2311.03.25",
+        "autosave_2310.07.01",
+        "autosave_2311.01.01"
+       ]
+      },
+      "same_years": []
+     },
+     {
+      "different": [
+       "effects",
+       "endpoints",
+       "error_log",
+       "game_log",
+       "saves"
+      ],
+      "labels": [
+       "A2",
+       "L2"
+      ],
+      "same_files": [],
+      "same_members": {
+       "gamestate": [],
+       "meta": [
+        "2311.03.25",
+        "autosave_2310.07.01",
+        "autosave_2311.01.01"
+       ]
+      },
+      "same_years": []
+     }
+    ],
+    "same_history": 0,
+    "within": {
+     "A": [
+      "actions",
+      "effects",
+      "endpoints",
+      "error_log",
+      "game_log",
+      "saves"
+     ],
+     "L": [
+      "actions",
+      "effects",
+      "endpoints",
+      "error_log",
+      "game_log",
+      "saves"
+     ]
+    }
+   }
+  }
+ }
+}

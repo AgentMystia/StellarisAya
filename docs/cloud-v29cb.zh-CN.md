@@ -1,6 +1,6 @@
 # v29cb 在同一离线配置下的受控年度
 
-[环境与退出](runtime-scope.zh-CN.md) · [逐进程回执](../evidence/cloud-v29cb.json) · [年度核查](../verification/cloud_history.py) · [寻路预期](../verification/cloud_routes.py) · [云端复现入口](../HANDOFF.md#离线复现入口)
+[环境与退出](runtime-scope.zh-CN.md) · [逐进程回执](../evidence/cloud-v29cb.json) · [年度核查](../verification/cloud_history.py) · [寻路预期](../verification/cloud_routes.py) · [离线复核](offline-replay.zh-CN.md)
 
 A 是原版 4.6.2（9281）Linux 主程序，J 是本地构建的 v29cb。两边从同一份原始文件各自加载，外部配置相同。只在这一组离线服务应答、摄像机、图形控制和执行方式下做比较。不能把加载到相同的 DLC 列表视作两个平台环境等价。
 

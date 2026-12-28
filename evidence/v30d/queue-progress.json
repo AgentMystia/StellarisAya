@@ -1,0 +1,150 @@
+{
+  "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+  "v30d": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+  "unit": 100000,
+  "seed": 1898371333,
+  "item": 33554444,
+  "planet": 9,
+  "queue": 35,
+  "owner": 16777225,
+  "days": {
+    "175": {
+      "counter": 5179804,
+      "after": 5179805,
+      "draw": 1205373224,
+      "updates": 5,
+      "progress": 500000,
+      "done": 0,
+      "command_tick": 1754,
+      "update_ticks": [
+        1760,
+        1770,
+        1780,
+        1790,
+        1800
+      ]
+    },
+    "176": {
+      "counter": 5197673,
+      "after": 5197674,
+      "draw": 534950656,
+      "updates": 4,
+      "progress": 400000,
+      "done": 0,
+      "command_tick": 1764,
+      "update_ticks": [
+        1770,
+        1780,
+        1790,
+        1800
+      ]
+    },
+    "177": {
+      "counter": 5215552,
+      "after": 5215553,
+      "draw": 798845369,
+      "updates": 3,
+      "progress": 300000,
+      "done": 0,
+      "command_tick": 1774,
+      "update_ticks": [
+        1780,
+        1790,
+        1800
+      ]
+    },
+    "178": {
+      "counter": 5233425,
+      "after": 5233426,
+      "draw": 1721808307,
+      "updates": 2,
+      "progress": 200000,
+      "done": 0,
+      "command_tick": 1784,
+      "update_ticks": [
+        1790,
+        1800
+      ]
+    },
+    "179": {
+      "counter": 5251296,
+      "after": 5251297,
+      "draw": 1218627140,
+      "updates": 1,
+      "progress": 100000,
+      "done": 0,
+      "command_tick": 1794,
+      "update_ticks": [
+        1800
+      ]
+    }
+  },
+  "controls": {
+    "counter177_two_days": {
+      "counter": 5215552,
+      "after": 5215553,
+      "draw": 798845369,
+      "updates": 2,
+      "progress": 200000,
+      "done": 0
+    },
+    "counter178_three_days": {
+      "counter": 5233425,
+      "after": 5233426,
+      "draw": 1721808307,
+      "updates": 3,
+      "progress": 300000,
+      "done": 0
+    },
+    "disabled": {
+      "counter": 5215552,
+      "after": 5215553,
+      "draw": 798845369,
+      "updates": 3,
+      "progress": 0,
+      "done": 0
+    },
+    "no_slot": {
+      "counter": 5215552,
+      "after": 5215553,
+      "draw": 798845369,
+      "updates": 3,
+      "progress": 0,
+      "done": 0
+    },
+    "faster": {
+      "counter": 5215552,
+      "after": 5215553,
+      "draw": 798845369,
+      "updates": 3,
+      "progress": 375000,
+      "done": 0
+    },
+    "slower": {
+      "counter": 5215552,
+      "after": 5215553,
+      "draw": 798845369,
+      "updates": 3,
+      "progress": 225000,
+      "done": 0
+    },
+    "complete": {
+      "counter": 5215552,
+      "after": 5215553,
+      "draw": 798845369,
+      "updates": 90,
+      "progress": 9000000,
+      "done": 1
+    },
+    "wrap": {
+      "counter": 4294967295,
+      "after": 0,
+      "draw": 403180985,
+      "updates": 3,
+      "progress": 300000,
+      "done": 0
+    }
+  },
+  "unique_pcs": 805,
+  "trace_sha256": "636aab4018799b08aab378f244333e6ab9d78c84e07edef681f6989ce2ce917e"
+}

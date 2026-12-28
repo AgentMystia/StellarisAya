@@ -76,9 +76,9 @@ class Draw:
         return out
 
 
-def executions(raw,image,previous):
+def executions(raw,image,previous,*,candidate=angle_product.PRODUCT):
     linked=stores.functions(raw,image,{int(k,16) for k in previous["linked"]["calls"]},
-                            candidate=angle_product.PRODUCT)
+                            candidate=candidate)
     require(linked==previous["linked"],"unverified sites")
     draws=[Draw(x,linked["calls"]) for x in (raw,image)]
     models=[init.Context(x) for x in (raw,image)]
@@ -105,7 +105,7 @@ def executions(raw,image,previous):
                 initialized+=1
         require(local is not None,"no seed receivers")
         positions.append([k+1,value,*local])
-    return dict(original=ORIGINAL,product=angle_product.PRODUCT,linked=linked,start=start,stream=stream,
+    return dict(original=ORIGINAL,product=candidate,linked=linked,start=start,stream=stream,
                 calls=draws_checked,local=initialized,positions=positions,registers=digest(registers),
                 distinct=[len({p[i] for p in positions}) for i in (1,2,3)])
 

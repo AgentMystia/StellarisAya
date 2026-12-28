@@ -34,7 +34,8 @@ def exceptions(folder,stock,trial,*,config=product):
         args=[]
         regions={}
         for name,a,b in (("coord",SITE[1],SITE[-1]),("aux",build.CODE,build.CODE+config.PLAN.width)):
-            if name=="aux" and identity==ORIGINAL:
+            # An in-place trial has no out-of-line instructions.
+            if name=="aux" and (identity==ORIGINAL or a==b):
                 continue
             args.append(f"-Wl,--section-start=.{name}={a&-4096:#x}")
             asm.extend([f'.section .{name},"ax",@progbits',f".org {a%4096},0xcc"])

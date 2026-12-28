@@ -1,0 +1,287 @@
+{
+ "poll": {
+  "day": 832044,
+  "paused": 670358565,
+  "polls": {
+   "eq03s2310A": [],
+   "eq12pAO": [
+    670358563
+   ],
+   "eq33s2310L": [
+    670358563
+   ],
+   "stable252310original": [
+    670358563
+   ],
+   "wall25y2310": []
+  },
+  "tick": 0
+ },
+ "product": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+ "years": {
+  "2200": {
+   "files": {
+    "complete.json": {
+     "bytes": 171,
+     "sha256": "1009d1332a754460234030fb069b9be285914a85d6105d9d3ec881bd105200f6"
+    },
+    "home/ticks.bin": {
+     "bytes": 7168192,
+     "sha256": "0a5126b8ca649ad75c15b967df507d64fe4309cea375f730eafdbb63d8ad4bdf"
+    },
+    "options00.json": {
+     "bytes": 24,
+     "sha256": "f752dbe639c835c03726e94efc6ac481f5e2c80cd65a06573ec735099fd72253"
+    },
+    "options01.json": {
+     "bytes": 24,
+     "sha256": "f752dbe639c835c03726e94efc6ac481f5e2c80cd65a06573ec735099fd72253"
+    },
+    "year00.json": {
+     "bytes": 1879,
+     "sha256": "fb2f1aa32202d476c9bfde24feb08bfbb874824037269199479a59a573f5b91b"
+    },
+    "year01.json": {
+     "bytes": 9827,
+     "sha256": "87267a23ad6b71115a500862c2f1fe853f24e7bd5d939fc1bbbd838b437a2800"
+    }
+   },
+   "identical_saves": {
+    "2201.01.01.sav": {
+     "bytes": 1199700,
+     "sha256": "82e0015f92c140fd2323ba5e92cce3ee72bfe1fff10e7d4cfdab7c107f343aec"
+    },
+    "autosave_2200.07.01.sav": {
+     "bytes": 1233009,
+     "sha256": "76a1c72db5485ec651ef4943d3a05e17e3ad45e0a63a2c5b832fe6fc3ded19ca"
+    },
+    "autosave_2201.01.01.sav": {
+     "bytes": 1199700,
+     "sha256": "82e0015f92c140fd2323ba5e92cce3ee72bfe1fff10e7d4cfdab7c107f343aec"
+    }
+   },
+   "logs": {
+    "error.log": {
+     "elapsed": [],
+     "equal_raw": false,
+     "lines": 1,
+     "without_times": "056247cf232abef72c108e1b817a6ca63a8776e5660061ca4c705041158eb115"
+    },
+    "game.log": {
+     "elapsed": [
+      "13.735",
+      "19.202"
+     ],
+     "equal_raw": false,
+     "lines": 4,
+     "without_times": "3a3d48ea6b7d80cc1a5d2d53d84cad3b62b567482e42172bfeb876041bbe31aa"
+    }
+   },
+   "reference": "eq03s2200A",
+   "trial": "eq33s2200L"
+  },
+  "2274": {
+   "files": {
+    "complete.json": {
+     "bytes": 174,
+     "sha256": "55d72f74fbd4dd273ceea16039d150e2b7d7ae4e66eb7ab06c91b9d4e1440155"
+    },
+    "home/ticks.bin": {
+     "bytes": 7082716,
+     "sha256": "5d89c00bd97bbd4088c438cfef5b7f1b1b797c7e0b5329ff0d2c79ecb1bee069"
+    },
+    "input.log": {
+     "bytes": 16,
+     "sha256": "259fd7de76bfd94d0791e7d9a73c13b3c73fd74820ae5e7b9e9fa07c83d915f9"
+    },
+    "options00.json": {
+     "bytes": 24,
+     "sha256": "f752dbe639c835c03726e94efc6ac481f5e2c80cd65a06573ec735099fd72253"
+    },
+    "options01.json": {
+     "bytes": 24,
+     "sha256": "f752dbe639c835c03726e94efc6ac481f5e2c80cd65a06573ec735099fd72253"
+    },
+    "year00.json": {
+     "bytes": 9756,
+     "sha256": "81bc9690a61613a51c8b46a64eb4a48681ba9feb1b6fdcaa7341f6622207e41f"
+    },
+    "year01.json": {
+     "bytes": 9587,
+     "sha256": "46ee5f7fe278f9a73ba4e5cde5c5b20ee44ea6a65d802b807ce890c7a1737335"
+    }
+   },
+   "identical_saves": {
+    "2275.03.07.sav": {
+     "bytes": 3586046,
+     "sha256": "8c036bf8cc87609bf745d32245e13831fb000de0d4a414c5bc87eebfd6e6478c"
+    },
+    "autosave_2274.07.01.sav": {
+     "bytes": 3617669,
+     "sha256": "7f9f86b0190759a4e9358ec0fccdbe0697cd60337e5136e7971255724a9d63c4"
+    },
+    "autosave_2275.01.01.sav": {
+     "bytes": 3585655,
+     "sha256": "f41e570525aec85ac0cc9cf54f4b5651d74f5f5027500c8dc076645ff6c59a74"
+    }
+   },
+   "logs": {
+    "error.log": {
+     "elapsed": [],
+     "equal_raw": false,
+     "lines": 6,
+     "without_times": "590128693e8a4e1e179d9e38ced60114faebad0704aaa90a05d2454ae52ceca9"
+    },
+    "game.log": {
+     "elapsed": [
+      "80.144",
+      "94.814"
+     ],
+     "equal_raw": false,
+     "lines": 8,
+     "without_times": "a7fd0443e5479437ba29a95d1b8f50e347b778651b7ef336997e77eaf74808e2"
+    }
+   },
+   "reference": "eq03s2274A",
+   "trial": "eq33s2274L"
+  },
+  "2310": {
+   "files": {
+    "complete.json": {
+     "bytes": 173,
+     "sha256": "fea0702c263937ee78fd478dc55ff3f1b987cfb09732558dd61b068dc3e92546"
+    },
+    "home/foreign.tsv": {
+     "bytes": 1610,
+     "sha256": "0c1219af5ed1936ab7b56630c92ce2d228057fb931f9de707d1434e520ae4599"
+    },
+    "home/seconds.bin": {
+     "bytes": 424,
+     "sha256": "d05f1808f4c23e740e17ed3a08f0325ed6b49c76af8838e3ada2a3e4ddb3d9b0"
+    },
+    "home/shuffle.bin": {
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "home/ticks.bin": {
+     "bytes": 7859612,
+     "sha256": "a9e308be2f9277ca82d97fd838da47f30385f094245368c6dd324c1261ea28b6"
+    },
+    "input.log": {
+     "bytes": 16,
+     "sha256": "54841651bfc3fce022399a763f752f9af903f014dd27ff7baa926cd01a76106f"
+    },
+    "options00.json": {
+     "bytes": 24,
+     "sha256": "f752dbe639c835c03726e94efc6ac481f5e2c80cd65a06573ec735099fd72253"
+    },
+    "options01.json": {
+     "bytes": 24,
+     "sha256": "f752dbe639c835c03726e94efc6ac481f5e2c80cd65a06573ec735099fd72253"
+    },
+    "year00.json": {
+     "bytes": 11006,
+     "sha256": "cd027d2668034ce50d7faeeb68331405f78960983c4824846e262d7d34b47fe9"
+    },
+    "year01.json": {
+     "bytes": 11011,
+     "sha256": "78e227b6109873e51951952ed630d5ca1d6f35fdbae288a856249eeedd9e5edb"
+    }
+   },
+   "identical_saves": {
+    "2311.03.25.sav": {
+     "bytes": 6012384,
+     "sha256": "2a43fccf920728ea8278b3100fab92876ce160f0e5a184c388ed0efcb960f8ec"
+    },
+    "autosave_2310.07.01.sav": {
+     "bytes": 5934536,
+     "sha256": "65ce18b51da3df181e5655665ac3e14a6e9ca9975ad4db4986552c8757c22336"
+    },
+    "autosave_2311.01.01.sav": {
+     "bytes": 6011907,
+     "sha256": "172fe0593967f95a9cd697bf1df6c6cf1573428ce8f2cee71ce607e53eca1675"
+    }
+   },
+   "logs": {
+    "error.log": {
+     "elapsed": [],
+     "equal_raw": false,
+     "lines": 2686,
+     "without_times": "0b98197af04baff0b7bc1fbab765cf485c47ee6bc6a21fa62bf4d0fdcee64a87"
+    },
+    "game.log": {
+     "elapsed": [
+      "184.296",
+      "220.925"
+     ],
+     "equal_raw": false,
+     "lines": 10,
+     "without_times": "ba4063be37642155c7b038a8048fd2047e9f799049fdcc559049697b5c32a8cd"
+    }
+   },
+   "reference": "eq03s2310A",
+   "trial": "eq33s2310L"
+  },
+  "2320": {
+   "files": {
+    "complete.json": {
+     "bytes": 173,
+     "sha256": "b1f9f7c0d33f6d5deb395e03b6617ec595dff0c116c8d994f6db669e345adc39"
+    },
+    "home/ticks.bin": {
+     "bytes": 8032988,
+     "sha256": "cda4954880b93edcbcdf24118eebcd3e4cc9aba6f8cb2f645f5c5c5b3a536245"
+    },
+    "options00.json": {
+     "bytes": 24,
+     "sha256": "f752dbe639c835c03726e94efc6ac481f5e2c80cd65a06573ec735099fd72253"
+    },
+    "options01.json": {
+     "bytes": 24,
+     "sha256": "f752dbe639c835c03726e94efc6ac481f5e2c80cd65a06573ec735099fd72253"
+    },
+    "year00.json": {
+     "bytes": 11177,
+     "sha256": "5710dc0fd2d2825632724188212be4bbc37e35a7a3cc26e843b906f41c2cc10f"
+    },
+    "year01.json": {
+     "bytes": 11012,
+     "sha256": "02d15ce464ea096e035a8878a2e27806d7a080030487d399de375555642c29b5"
+    }
+   },
+   "identical_saves": {
+    "2321.03.25.sav": {
+     "bytes": 6588970,
+     "sha256": "2df8d8c62ec3fd0976851190bcf4fb405923534fd1438c736b7bcb5ba6498db1"
+    },
+    "autosave_2320.07.01.sav": {
+     "bytes": 6759456,
+     "sha256": "b85b4a394695cce8b2e20ab33fe56146f4f9e8fb7d4751aaa263e2ca0b154da1"
+    },
+    "autosave_2321.01.01.sav": {
+     "bytes": 6688661,
+     "sha256": "ddb05de3413f5ed907c1e028862beced14f5fd747ab0d15a966223b27e50a8e0"
+    }
+   },
+   "logs": {
+    "error.log": {
+     "elapsed": [],
+     "equal_raw": false,
+     "lines": 11,
+     "without_times": "8058717480094a2a991eb82f75c08571d9bcc9356c85c6b4bcdce3abd6810aae"
+    },
+    "game.log": {
+     "elapsed": [
+      "210.104",
+      "239.415"
+     ],
+     "equal_raw": false,
+     "lines": 5,
+     "without_times": "47c6a7afca06b1d008501911d337e4178c746a8ae1458908b0e7ab451744362b"
+    }
+   },
+   "reference": "eq03s2320A",
+   "trial": "eq33s2320L"
+  }
+ }
+}

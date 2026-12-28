@@ -6,7 +6,8 @@ import tempfile
 import unittest
 
 import aya
-from patcher import ORIGINAL, RELEASE, V22P, V22Q, inplace
+from patcher import ORIGINAL, V22P, V22Q, inplace
+from patcher.release import PRODUCT as DEFAULT_PRODUCT
 from . import compact_roots, inplace_closure, inplace_evidence
 
 
@@ -78,7 +79,7 @@ class FixedBuilds(unittest.TestCase):
                                         row["trade_input"]["source_settings"]["settings.txt"])
 
     def test_isolation(self):
-        self.assertEqual(aya._variant(False, False)[1], RELEASE)
+        self.assertEqual(aya._variant(False, False)[1], DEFAULT_PRODUCT)
         self.assertEqual({k:v[0] for k,v in inplace.VARIANTS.items()}, {"v22p":V22P, "v22q":V22Q})
         with tempfile.TemporaryDirectory() as dir_name:
             d = Path(dir_name)

@@ -6,6 +6,7 @@ import unittest
 
 import aya
 from patcher import ORIGINAL, RELEASE, V13, V19, V20, build
+from patcher.release import PRODUCT as DEFAULT_PRODUCT
 from . import contracts, ordered_reads, serial_vectors, v17_evidence
 
 EVIDENCE = Path(__file__).resolve().parents[1] / "evidence"
@@ -18,7 +19,7 @@ def load(name):
 class FourWay(unittest.TestCase):
     def test_group_sizes(self):
         self.assertEqual(aya._variant(False, "v20")[1], V20)
-        self.assertEqual(aya._variant(False, False)[1], RELEASE)
+        self.assertEqual(aya._variant(False, False)[1], DEFAULT_PRODUCT)
         self.assertNotIn(V20, (V13, V19, RELEASE))
         report = load("v20-scans.json")
         self.assertEqual(set(report["scalar"]), set(build.PRECISE_SCANS))

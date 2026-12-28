@@ -1,0 +1,187 @@
+{
+  "images": {
+    "original": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "v30d": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b"
+  },
+  "stream": 16777224,
+  "assumed_scores": {
+    "tr_adaptability_adopt": 1250000,
+    "tr_aptitude_adopt": 250000,
+    "tr_diplomacy_adopt": 250000,
+    "tr_discovery_adopt": 10000000,
+    "tr_domination_adopt": 1000000,
+    "tr_expansion_adopt": 10000000,
+    "tr_logistics_adopt": 2000000,
+    "tr_prosperity_adopt": 2000000,
+    "tr_statecraft_adopt": 250000,
+    "tr_subterfuge_adopt": 500000,
+    "tr_supremacy_adopt": 1000000,
+    "tr_synchronicity_adopt": 1000000,
+    "tr_unyielding_adopt": 500000
+  },
+  "checked_files": true,
+  "boundary_draws": 1858,
+  "minister_cases": 24,
+  "matched_outcomes": [
+    {
+      "stock": 50000000,
+      "budget": 50000000,
+      "private_draws": 1,
+      "paid": true,
+      "balance": 20000000,
+      "global_draws": 1
+    },
+    {
+      "stock": 30000000,
+      "budget": 30000000,
+      "private_draws": 1,
+      "paid": true,
+      "balance": 0,
+      "global_draws": 1
+    },
+    {
+      "stock": 29999999,
+      "budget": 50000000,
+      "private_draws": 1,
+      "paid": false,
+      "balance": 29999999,
+      "global_draws": 0
+    },
+    {
+      "stock": 50000000,
+      "budget": 29999999,
+      "private_draws": 0,
+      "paid": false,
+      "balance": 50000000,
+      "global_draws": 0
+    }
+  ],
+  "draws": {
+    "16779032": [
+      1835733921,
+      5733921,
+      "tr_discovery_adopt"
+    ],
+    "16779033": [
+      852642558,
+      12642558,
+      "tr_domination_adopt"
+    ],
+    "16779034": [
+      1511708916,
+      11708916,
+      "tr_discovery_adopt"
+    ],
+    "16779035": [
+      1137223936,
+      27223936,
+      "tr_subterfuge_adopt"
+    ],
+    "16779036": [
+      1767025283,
+      27025283,
+      "tr_subterfuge_adopt"
+    ],
+    "16779037": [
+      1382430242,
+      2430242,
+      "tr_discovery_adopt"
+    ]
+  },
+  "history": {
+    "opening": "9635d174d5cf7e0821067fb30cc0cdc5407b806ade3a3cdd5458eef2f7aa4fe6",
+    "prior_predictions_sha256": "f14ab5b5ce1ba911f7e9660155dc41c3fd4d25f00f4fc33333250e1a17169817",
+    "days_tested": 179,
+    "v30d": {
+      "cases": 1,
+      "labels": {
+        "tr_subterfuge_adopt": 1
+      }
+    },
+    "stock": {
+      "cases": 24,
+      "labels": {
+        "tr_domination_adopt": 1,
+        "tr_discovery_adopt": 14,
+        "tr_subterfuge_adopt": 9
+      },
+      "tested_per_direction": 4073,
+      "forward": [
+        [
+          834,
+          45
+        ]
+      ],
+      "backward": [
+        [
+          834,
+          0
+        ]
+      ]
+    },
+    "other_candidates": {
+      "cases": 25,
+      "labels": {
+        "tr_discovery_adopt": 13,
+        "tr_subterfuge_adopt": 11,
+        "tr_domination_adopt": 1
+      },
+      "tested_per_direction": 4071,
+      "forward": [],
+      "backward": [
+        [
+          834,
+          0
+        ]
+      ]
+    },
+    "combined": {
+      "cases": 50,
+      "labels": {
+        "tr_domination_adopt": 2,
+        "tr_discovery_adopt": 27,
+        "tr_subterfuge_adopt": 21
+      },
+      "tested_per_direction": 4071,
+      "forward": [],
+      "backward": [
+        [
+          834,
+          0
+        ]
+      ]
+    },
+    "examples": {
+      "eq13wA2": [
+        16778991,
+        16779037,
+        "tr_subterfuge_adopt"
+      ],
+      "eq33wL": [
+        16778991,
+        16779037,
+        "tr_subterfuge_adopt"
+      ],
+      "eq29wA1": [
+        16778992,
+        16779038,
+        "tr_discovery_adopt"
+      ],
+      "eq29wA2": [
+        16778992,
+        16779038,
+        "tr_discovery_adopt"
+      ],
+      "eq08wT1": [
+        16778990,
+        16779035,
+        "tr_discovery_adopt"
+      ],
+      "writerOpenV5": [
+        16778989,
+        16779034,
+        "tr_domination_adopt"
+      ]
+    }
+  }
+}

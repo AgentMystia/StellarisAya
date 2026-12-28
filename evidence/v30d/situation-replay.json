@@ -1,0 +1,218 @@
+{
+ "replay": {
+  "archive_bytes": [
+   4285413,
+   4285413
+  ],
+  "loaded_count": 150780632,
+  "runs": {
+   "A": {
+    "error_log": "07d7de8546de15dfa8f208854e574524ec75d69540bcf44e8a1623473cbd48f5",
+    "global_count": 151930370,
+    "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "messages": [
+     "ab997f83b92f2e95e60e7e75790deead4dc33f07a1ad04be59c55509b636ce48"
+    ],
+    "paused": "6273ba767e58eacc6a95cc1586e29c40f3fff8e69637a409dc1fec4eb196ecce",
+    "result": {
+     "date": "2308.01.11",
+     "flight": true,
+     "pending": null,
+     "sha256": "4192c06e9fa05838b71d1a2ba8b7483a64e45f086ab3553602f18371fba344c8",
+     "situation": {
+      "item": 83886081,
+      "monthly": "0",
+      "owner": 234881051,
+      "progress": "0"
+     },
+     "tick": 2
+    },
+    "tag": "eq34event2308A"
+   },
+   "L": {
+    "error_log": "07d7de8546de15dfa8f208854e574524ec75d69540bcf44e8a1623473cbd48f5",
+    "global_count": 151930370,
+    "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+    "messages": [
+     "ab997f83b92f2e95e60e7e75790deead4dc33f07a1ad04be59c55509b636ce48"
+    ],
+    "paused": "6273ba767e58eacc6a95cc1586e29c40f3fff8e69637a409dc1fec4eb196ecce",
+    "result": {
+     "date": "2308.01.11",
+     "flight": true,
+     "pending": null,
+     "sha256": "4192c06e9fa05838b71d1a2ba8b7483a64e45f086ab3553602f18371fba344c8",
+     "situation": {
+      "item": 83886081,
+      "monthly": "0",
+      "owner": 234881051,
+      "progress": "0"
+     },
+     "tick": 2
+    },
+    "tag": "eq34event2308L"
+   }
+  },
+  "same_archive": true,
+  "same_event": true,
+  "same_situation": true,
+  "saved_count": 150778756,
+  "source": "1a21a1ef19c16c32caeb5974a838474ba2c34d60156a8d729b02cb5494910ca3",
+  "start": "504ce614967fcf5843cb01f9abb7860eae411c3fe8d2fd6ec01671431b969560"
+ },
+ "rules": {
+  "amount": -384,
+  "delayed": "fircon.2630",
+  "effect_line": 6440,
+  "log_line": 41,
+  "sources": {
+   "common/situations/03_AI_empire_situations.txt": "2248b54a06ef48fa041370d67cb4f4e40381193a74ceff4c1bf0152126ddfa69",
+   "events/first_contact_dlc_events.txt": "579d0c72c4970ed3b0b58ee9a437530c664c88407aa7781bb23ee55c9e30a303"
+  }
+ },
+ "sources": {
+  "A1": {
+   "anniversary": {
+    "date": "2308.03.17",
+    "flight": false,
+    "pending": null,
+    "sha256": "7c8fd9864ac24d6ebb074526cfbc9628c0c4a2b090fa5cd3d6986fc8ac746cbe",
+    "situation": {
+     "item": 83886119,
+     "monthly": "4.5",
+     "owner": 234881051,
+     "progress": "370.125"
+    },
+    "tick": 0
+   },
+   "error_log": "51e761d99f10c84885cf635ff9d8b291b8623adbaf374ee43af8b25cafd9c7df",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "january": {
+    "date": "2308.01.01",
+    "flight": false,
+    "pending": null,
+    "sha256": "664215aed7ac5b547c6a937c85c5d13f46482bb9ea777adc0086c0d6ba4a2fe9",
+    "situation": {
+     "item": 83886119,
+     "monthly": "1.125",
+     "owner": 234881051,
+     "progress": "364.5"
+    },
+    "tick": 2
+   },
+   "messages": [],
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq34n2307A1"
+  },
+  "A2": {
+   "anniversary": {
+    "date": "2308.03.17",
+    "flight": false,
+    "pending": null,
+    "sha256": "2c243b8e8e1d0b757395278518c045f324b7ec98b4f4e7aade6df9692de1d9d0",
+    "situation": {
+     "item": 83886119,
+     "monthly": "1.125",
+     "owner": 234881051,
+     "progress": "373.5"
+    },
+    "tick": 0
+   },
+   "error_log": "e5e67a5b45d6cee5ef9c032796fc186931bcaa2b388bc52e904ab0b2c8f76b56",
+   "image": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "january": {
+    "date": "2308.01.01",
+    "flight": false,
+    "pending": null,
+    "sha256": "d0f18614953ba504b4389cb9d932a5bea076c414771da711763e6477a5fb90c2",
+    "situation": {
+     "item": 83886119,
+     "monthly": "4.5",
+     "owner": 234881051,
+     "progress": "367.875"
+    },
+    "tick": 2
+   },
+   "messages": [],
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq34n2307A2"
+  },
+  "L1": {
+   "anniversary": {
+    "date": "2308.03.17",
+    "flight": true,
+    "pending": null,
+    "sha256": "f0471caabb6dcf7a717917e22f153ff9ec03c69ac05ce13ca9932a7e5f32efb3",
+    "situation": {
+     "item": 167772181,
+     "monthly": "4.5",
+     "owner": 234881051,
+     "progress": "9"
+    },
+    "tick": 0
+   },
+   "error_log": "a033544bcef4244ab8f02ae00d57d0be149e5aae3435a92932a8ce904a05b3d2",
+   "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+   "january": {
+    "date": "2308.01.01",
+    "flight": true,
+    "pending": {
+     "countries": [
+      16777222,
+      16777222
+     ],
+     "days": 4,
+     "fleet": 83888902,
+     "owner": 234881051
+    },
+    "sha256": "1a21a1ef19c16c32caeb5974a838474ba2c34d60156a8d729b02cb5494910ca3",
+    "situation": {
+     "item": 83886119,
+     "monthly": "4.5",
+     "owner": 234881051,
+     "progress": "361.125"
+    },
+    "tick": 2
+   },
+   "messages": [
+    "ab997f83b92f2e95e60e7e75790deead4dc33f07a1ad04be59c55509b636ce48"
+   ],
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq34n2307L1"
+  },
+  "L2": {
+   "anniversary": {
+    "date": "2308.03.17",
+    "flight": false,
+    "pending": null,
+    "sha256": "c8a43b8b69c8e335994dde590731de2b46453ed2efdfa26d5b33f8fdf561d029",
+    "situation": {
+     "item": 83886119,
+     "monthly": "4.5",
+     "owner": 234881051,
+     "progress": "376.875"
+    },
+    "tick": 0
+   },
+   "error_log": "5a41b8d0c25b02e7da5ab2d1d42079b8b544766a2f634e6f4613c3e58806d8e5",
+   "image": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+   "january": {
+    "date": "2308.01.01",
+    "flight": false,
+    "pending": null,
+    "sha256": "506339c1d681f58dc9d1fbd4b26ad4f3b8d4fa2ce1562b748afc06d85f531e4d",
+    "situation": {
+     "item": 83886119,
+     "monthly": "4.5",
+     "owner": 234881051,
+     "progress": "367.875"
+    },
+    "tick": 2
+   },
+   "messages": [],
+   "settings": "cb5bbef2fadba2e9c7da92df6bcfec143d914a280448812f9c1dbf0ffbe8c386",
+   "tag": "eq34n2307L2"
+  }
+ },
+ "unclamped": "-22.875"
+}

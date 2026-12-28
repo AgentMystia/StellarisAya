@@ -7,7 +7,7 @@ from struct import pack,unpack
 
 import unicorn as uc
 
-from patcher import ORIGINAL,V23S,V24E,angle_product
+from patcher import ORIGINAL,V23S,V24E,angle_product,motion_local
 from . import fixed_predicates, random_contract, random_event_fixture as fixture
 from .blocks import B,REG,SP
 from .root_flow import require
@@ -126,12 +126,13 @@ def identify(image):
 
 
 def audit(paths):
-    require(set(paths) in (set("AES"),set("AM")),"trade cohort")
+    require(set(paths) in (set("AES"),set("AM"),set("AL")),"trade cohort")
     raw=paths["A"].read_bytes()
     require(sha256(raw).hexdigest()==ORIGINAL,"expected original")
     spec=proof()
     matrix={}
-    for key,identity in (("A",ORIGINAL),("E",V24E),("S",V23S),("M",angle_product.PRODUCT)):
+    for key,identity in (("A",ORIGINAL),("E",V24E),("S",V23S),("M",angle_product.PRODUCT),
+                         ("L",motion_local.PRODUCT)):
         if key not in paths:
             continue
         image=paths[key].read_bytes()

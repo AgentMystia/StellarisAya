@@ -6,7 +6,8 @@ from tempfile import TemporaryDirectory
 import unittest
 
 import aya
-from patcher import ORIGINAL, RELEASE, ROOT_RESEARCH, V25H, V25I, V25G, V25RA, V26B, bridge_roots, page_roots
+from patcher import ORIGINAL, ROOT_RESEARCH, V25H, V25I, V25G, V25RA, V26B, bridge_roots, page_roots
+from patcher.release import PRODUCT as DEFAULT_PRODUCT
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -63,7 +64,7 @@ class Repacked(unittest.TestCase):
 
     def test_iteration_only(self):
         self.assertEqual((bridge_roots.EXPECTED,page_roots.EXPECTED),(V25H,V25I))
-        self.assertEqual(aya._variant(False,False)[1],RELEASE)
+        self.assertEqual(aya._variant(False,False)[1],DEFAULT_PRODUCT)
         with TemporaryDirectory() as tmp:
             for key,code in (("v25h",V25H),("v25i",V25I),("v25g",V25G),("v25ra",V25RA),("v26b",V26B)):
                 self.assertEqual(ROOT_RESEARCH[key],code)

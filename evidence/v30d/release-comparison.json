@@ -1,0 +1,459 @@
+{
+  "conditions": {
+    "marker": {
+      "amount": 5000,
+      "marker_pc": "0xa380f9",
+      "parser_pc": "0xa25bef",
+      "row": 284,
+      "schedule": "Publish the second same-value store, if issued, before or after the parser sets bit 8. Invoke the diagnostic on a constructed list and stop before logging.",
+      "token": "0x3847"
+    },
+    "names": {
+      "initial_result": 13,
+      "key": "foo",
+      "member": 0,
+      "published_at": "0x1076247",
+      "rows": [
+        "foo",
+        "bar"
+      ],
+      "schedule": "Set the membership count at the common validity check. Each event named owner is a read of that count.",
+      "stop": "0x107627b"
+    },
+    "scope": "ELF instructions in Unicorn with synthetic objects and modeled imports. The schedules are imposed. No joint gameplay reachability, timing or full-release equivalence is inferred from these examples."
+  },
+  "coordinate_control": {
+    "compared": "General registers, instruction pointer, EFLAGS and exception number at each loop exit or #DE in Unicorn. No data reads or writes.",
+    "division_pcs": {
+      "root_a": "0x1c2c715",
+      "root_b": "0x1c2bb85",
+      "root_c": "0x1c2cc85",
+      "root_d": "0x1c2ba15"
+    },
+    "exceptions_per_elf": 456,
+    "fault_words": 57,
+    "initial_flags": [
+      "0x202",
+      "0xad7"
+    ],
+    "normal_per_elf": 80,
+    "normal_words": [
+      "0x0",
+      "0x1",
+      "0x2",
+      "0x3",
+      "0x30c30",
+      "0x30c31",
+      "0x2526d2240",
+      "0x2540be400",
+      "0x7fffffffffffffff",
+      "0x8000000000000000"
+    ]
+  },
+  "edits": {
+    "v30d": {
+      "appended_file_bytes": 0,
+      "other_changed_bytes": {},
+      "seed_checks": {
+        "lower bound": "unsat",
+        "ordered nonterminal steps": "unsat",
+        "product and branch flags": "unsat",
+        "signed half": "unsat",
+        "square identity": "unsat",
+        "upper bound and width": "unsat"
+      },
+      "site_bytes_changed": 341,
+      "sites": {
+        "root_a": 65,
+        "root_b": 66,
+        "root_c": 69,
+        "root_d": 46,
+        "root_d_seed": 8,
+        "wave": 87
+      },
+      "wave_quotients_checked": 5
+    },
+    "v9": {
+      "appended_file_bytes": 17984872,
+      "coordinate_loops": {
+        "loops": 3,
+        "original_instructions": 1930,
+        "redirects": {
+          "0x1c2bb68": "0x5910e80",
+          "0x1c2c703": "0x5910e40",
+          "0x1c2cc61": "0x5910ec0"
+        },
+        "release_instructions": 1930
+      },
+      "other_changed_bytes": {
+        "elf_header": 9,
+        "extended_text": 1908,
+        "program_headers": 229
+      },
+      "site_bytes_changed": 367,
+      "sites": {
+        "and_child": 6,
+        "append": 8,
+        "cap_179": 7,
+        "cap_dd": 7,
+        "cap_de": 7,
+        "cap_fc": 7,
+        "combine": 5,
+        "cost_1": 9,
+        "cost_2": 5,
+        "cost_3": 9,
+        "cost_4": 10,
+        "cost_5": 5,
+        "econ_category": 5,
+        "econ_resource": 5,
+        "extract": 9,
+        "filter": 9,
+        "flag": 6,
+        "link": 9,
+        "mark_merge": 11,
+        "mark_scale": 11,
+        "merge_append": 5,
+        "or_head": 7,
+        "or_next": 8,
+        "rarity": 119,
+        "release_hint": 7,
+        "retain": 15,
+        "root_a": 6,
+        "root_b": 6,
+        "root_c": 6,
+        "scale": 9,
+        "ship_a": 5,
+        "ship_b": 5,
+        "update_hint": 8,
+        "validate": 6,
+        "visibility": 5
+      }
+    }
+  },
+  "layout": {
+    "stock": {
+      "file_bytes": 75410520,
+      "loads": [
+        {
+          "address": "0x0",
+          "file_bytes": 8386024,
+          "flags": 4,
+          "memory_bytes": 8386024,
+          "offset": "0x0"
+        },
+        {
+          "address": "0x800000",
+          "file_bytes": 50501217,
+          "flags": 5,
+          "memory_bytes": 50501217,
+          "offset": "0x800000"
+        },
+        {
+          "address": "0x382a000",
+          "file_bytes": 13349632,
+          "flags": 4,
+          "memory_bytes": 13349632,
+          "offset": "0x382a000"
+        },
+        {
+          "address": "0x44e6878",
+          "file_bytes": 3164688,
+          "flags": 6,
+          "memory_bytes": 17991232,
+          "offset": "0x44e5878"
+        }
+      ],
+      "unwind_entries": 147531
+    },
+    "v30d": {
+      "file_bytes": 75410520,
+      "loads": [
+        {
+          "address": "0x0",
+          "file_bytes": 8386024,
+          "flags": 4,
+          "memory_bytes": 8386024,
+          "offset": "0x0"
+        },
+        {
+          "address": "0x800000",
+          "file_bytes": 50501217,
+          "flags": 5,
+          "memory_bytes": 50501217,
+          "offset": "0x800000"
+        },
+        {
+          "address": "0x382a000",
+          "file_bytes": 13349632,
+          "flags": 4,
+          "memory_bytes": 13349632,
+          "offset": "0x382a000"
+        },
+        {
+          "address": "0x44e6878",
+          "file_bytes": 3164688,
+          "flags": 6,
+          "memory_bytes": 17991232,
+          "offset": "0x44e5878"
+        }
+      ],
+      "unwind_entries": 147531
+    },
+    "v9": {
+      "file_bytes": 93395392,
+      "loads": [
+        {
+          "address": "0x0",
+          "file_bytes": 8386888,
+          "flags": 4,
+          "memory_bytes": 8386888,
+          "offset": "0x0"
+        },
+        {
+          "address": "0x800000",
+          "file_bytes": 50503424,
+          "flags": 5,
+          "memory_bytes": 50503424,
+          "offset": "0x800000"
+        },
+        {
+          "address": "0x382a000",
+          "file_bytes": 13349632,
+          "flags": 4,
+          "memory_bytes": 13349632,
+          "offset": "0x382a000"
+        },
+        {
+          "address": "0x44e6878",
+          "file_bytes": 3164688,
+          "flags": 6,
+          "memory_bytes": 17991232,
+          "offset": "0x44e5878"
+        },
+        {
+          "address": "0x57d0000",
+          "file_bytes": 1181756,
+          "flags": 4,
+          "memory_bytes": 1181756,
+          "offset": "0x47eb000"
+        },
+        {
+          "address": "0x5910000",
+          "file_bytes": 3937,
+          "flags": 5,
+          "memory_bytes": 3937,
+          "offset": "0x5910000"
+        }
+      ],
+      "unwind_entries": 147565
+    }
+  },
+  "observed": {
+    "stock": {
+      "marker": {
+        "after": {
+          "diagnostic": "0x27446dd",
+          "leaf": 2,
+          "word": "0x20000002"
+        },
+        "before": {
+          "diagnostic": "0x27447e1",
+          "leaf": 0,
+          "word": "0x20000102"
+        },
+        "writes": 1
+      },
+      "names": {
+        "0_to_0": {
+          "again": 1,
+          "bcmp": [
+            3
+          ],
+          "events": [
+            "publish",
+            "owner"
+          ],
+          "result": 13,
+          "return_word": "0x1076263",
+          "winner": "first"
+        },
+        "0_to_1": {
+          "again": 0,
+          "bcmp": [
+            3
+          ],
+          "events": [
+            "publish",
+            "owner"
+          ],
+          "result": 2,
+          "return_word": "0x1076263",
+          "winner": "first"
+        },
+        "1_to_0": {
+          "again": 1,
+          "bcmp": [
+            3
+          ],
+          "events": [
+            "publish",
+            "owner"
+          ],
+          "result": 13,
+          "return_word": "0x1076263",
+          "winner": "first"
+        },
+        "1_to_1": {
+          "again": 0,
+          "bcmp": [
+            3
+          ],
+          "events": [
+            "publish",
+            "owner"
+          ],
+          "result": 2,
+          "return_word": "0x1076263",
+          "winner": "first"
+        }
+      }
+    },
+    "v30d": {
+      "marker": {
+        "after": {
+          "diagnostic": "0x27446dd",
+          "leaf": 2,
+          "word": "0x20000002"
+        },
+        "before": {
+          "diagnostic": "0x27447e1",
+          "leaf": 0,
+          "word": "0x20000102"
+        },
+        "writes": 1
+      },
+      "names": {
+        "0_to_0": {
+          "again": 1,
+          "bcmp": [
+            3
+          ],
+          "events": [
+            "publish",
+            "owner"
+          ],
+          "result": 13,
+          "return_word": "0x1076263",
+          "winner": "first"
+        },
+        "0_to_1": {
+          "again": 0,
+          "bcmp": [
+            3
+          ],
+          "events": [
+            "publish",
+            "owner"
+          ],
+          "result": 2,
+          "return_word": "0x1076263",
+          "winner": "first"
+        },
+        "1_to_0": {
+          "again": 1,
+          "bcmp": [
+            3
+          ],
+          "events": [
+            "publish",
+            "owner"
+          ],
+          "result": 13,
+          "return_word": "0x1076263",
+          "winner": "first"
+        },
+        "1_to_1": {
+          "again": 0,
+          "bcmp": [
+            3
+          ],
+          "events": [
+            "publish",
+            "owner"
+          ],
+          "result": 2,
+          "return_word": "0x1076263",
+          "winner": "first"
+        }
+      }
+    },
+    "v9": {
+      "marker": {
+        "after": {
+          "diagnostic": "0x27447e1",
+          "leaf": 0,
+          "word": "0x20000102"
+        },
+        "before": {
+          "diagnostic": "0x27447e1",
+          "leaf": 0,
+          "word": "0x20000102"
+        },
+        "writes": 0
+      },
+      "names": {
+        "0_to_0": {
+          "again": 1,
+          "bcmp": [],
+          "events": [
+            "owner",
+            "publish"
+          ],
+          "result": 13,
+          "return_word": "0x1076250",
+          "winner": "null"
+        },
+        "0_to_1": {
+          "again": 1,
+          "bcmp": [],
+          "events": [
+            "owner",
+            "publish"
+          ],
+          "result": 13,
+          "return_word": "0x1076250",
+          "winner": "null"
+        },
+        "1_to_0": {
+          "again": 1,
+          "bcmp": [],
+          "events": [
+            "owner",
+            "publish",
+            "owner"
+          ],
+          "result": 13,
+          "return_word": "0x1076263",
+          "winner": "first"
+        },
+        "1_to_1": {
+          "again": 0,
+          "bcmp": [],
+          "events": [
+            "owner",
+            "publish",
+            "owner"
+          ],
+          "result": 2,
+          "return_word": "0x1076263",
+          "winner": "first"
+        }
+      }
+    }
+  },
+  "sha256": {
+    "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+    "v30d": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+    "v9": "da7ea1a6d57ea4445460715e658d37223ba274bb50411cc158884547ebde5975"
+  }
+}

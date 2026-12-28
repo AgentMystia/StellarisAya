@@ -1,0 +1,65 @@
+{
+ "assignments": [
+  {
+   "schedules": 5151086740800,
+   "target": "eq29wA1",
+   "work": "eq29wA1"
+  },
+  {
+   "schedules": 5151086740800,
+   "target": "eq29wA2",
+   "work": "eq29wA1"
+  },
+  {
+   "schedules": 5151086740800,
+   "target": "eq33wL",
+   "work": "eq29wA1"
+  },
+  {
+   "schedules": 5151086740800,
+   "target": "eq29wA1",
+   "work": "eq29wA2"
+  },
+  {
+   "schedules": 5151086740800,
+   "target": "eq29wA2",
+   "work": "eq29wA2"
+  },
+  {
+   "schedules": 5151086740800,
+   "target": "eq33wL",
+   "work": "eq29wA2"
+  },
+  {
+   "schedules": 5151086740800,
+   "target": "eq29wA1",
+   "work": "eq33wL"
+  },
+  {
+   "schedules": 5151086740800,
+   "target": "eq29wA2",
+   "work": "eq33wL"
+  },
+  {
+   "schedules": 5151086740800,
+   "target": "eq33wL",
+   "work": "eq33wL"
+  }
+ ],
+ "programs": "56b04343674b93ec503c726f643d8f56c6e37c9582f22a334f89562f6f1070a8",
+ "replay": {
+  "eq29wA1": {
+   "steps": 171,
+   "trace": "281eb50960f1999f2cfe4879dae03ca012007af52b38494eba42eb65e018dcf5"
+  },
+  "eq29wA2": {
+   "steps": 171,
+   "trace": "95bba61b662417340f00dbcf97aa4dcd8036e379afd41acc888ca74ab7e3faf2"
+  },
+  "eq33wL": {
+   "steps": 171,
+   "trace": "6b407cbe3da82b88f9fb4a639e5b1dd9aedf2d944a2daefff06c7d9be8b90753"
+  }
+ },
+ "workers": 10
+}

@@ -9,7 +9,7 @@ from struct import pack,unpack
 
 import unicorn as uc
 
-from patcher import ORIGINAL,V23S,V24E,angle_product
+from patcher import ORIGINAL,V23S,V24E,angle_product,motion_local
 from . import random_contract,random_event_fixture
 from .blocks import B,REG,SP,HEAP
 from .root_flow import require
@@ -43,7 +43,8 @@ def calculate(seconds,source,target,modulus,threshold):
 class Decision:
     def __init__(self,image):
         self.identity=sha256(image).hexdigest()
-        require(self.identity in (ORIGINAL,V24E,V23S,angle_product.PRODUCT),"unplanned trade product")
+        require(self.identity in (ORIGINAL,V24E,V23S,angle_product.PRODUCT,motion_local.PRODUCT),
+                "unplanned trade product")
         expect=random_contract.expect
         require(expect(image,BEGIN,"lea rbx, [rsp + 0x78]","mov rdi, rbx","mov esi, 1",
                        "call 0x348d110","xor edi, edi")==CLOCK,"clock context")

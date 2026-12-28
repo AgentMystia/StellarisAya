@@ -5,13 +5,14 @@ from pathlib import Path
 import unittest
 
 import aya
-from patcher import ORIGINAL, RELEASE, V17, V18
+from patcher import ORIGINAL, V17, V18
+from patcher.release import PRODUCT as DEFAULT_PRODUCT
 from . import ordered_delta, v17, v17_evidence
 
 
 class SinglePass(unittest.TestCase):
     def test_experiment_keeps_default(self):
-        self.assertEqual(aya._variant(False, False)[1], RELEASE)
+        self.assertEqual(aya._variant(False, False)[1], DEFAULT_PRODUCT)
         self.assertEqual(aya._variant(False, "v17")[1], V17)
         self.assertEqual(aya._variant(False, "v18")[1], V18)
         self.assertEqual(ordered_delta.candidate_hash("v18"), V18)

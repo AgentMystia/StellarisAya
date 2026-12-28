@@ -1,0 +1,200 @@
+{
+ "callers": {
+  "inputs": 2513276,
+  "negative": 1253951,
+  "positive": 1259322,
+  "quarter": 157081,
+  "sites": 6,
+  "zero": 3
+ },
+ "cases": {
+  "A": {
+   "count": 628401,
+   "field": 17,
+   "first": -314200,
+   "outputs": "1166ed1f16c8d9816110d56b3305287c05682caf9a52607d01a5d72c793e18cb",
+   "stimulus": "e791612b3bf74f32246e677d50ed411261711babf7e9d9e2fb46a0da2a6e6031"
+  },
+  "B1": {
+   "count": 628319,
+   "field": 8,
+   "first": 0,
+   "outputs": "cb5533c6fd286cc5599becba77a56b1efc3ed82b0fd586da2829b298abe1bce8",
+   "stimulus": "2aba065850c3fa1f8d181d35d0a629e04d714399d556995523e747373cf1d7dd"
+  },
+  "B14": {
+   "count": 628319,
+   "field": 8,
+   "first": 0,
+   "outputs": "1d4eed3b0adeb59a62b272049b03ac532ade5bc9da06c692491cd48c337bd287",
+   "stimulus": "25d40d1e9993f6565b7c4f086aa1d68c8fc720588abb57cc72207eb359f55fc4"
+  },
+  "B19": {
+   "count": 628319,
+   "field": 8,
+   "first": 0,
+   "outputs": "bcd3ffa48c3759c8905f32eb29f04a4749bfb84ad376fe379f8eac604f74c9ae",
+   "stimulus": "e568a6ca285f83bb156aa332e2ac53428f7e89e705f50f7ee07dccad19412936"
+  },
+  "B6": {
+   "count": 628319,
+   "field": 8,
+   "first": 0,
+   "outputs": "8d394913dd696120e5770bdf3c9584b79527e783ca3354065d20265439032bbd",
+   "stimulus": "92a735181521995f394d0049e7e54900f8ade962120a229a754b3ff5ddce2e5d"
+  },
+  "D": {
+   "count": 628401,
+   "field": 9,
+   "first": -314200,
+   "outputs": "d544f1a8fd0fc21c04ba6727a91bfad1466d4932c8736b4736059ead0b25ab57",
+   "stimulus": "5ba84d6cdc063d7153658cfa2243b3d6436764efa9ea66d6a26306534c54f219"
+  },
+  "wrap1": {
+   "count": 157080,
+   "field": 8,
+   "first": 9223372036854618728,
+   "outputs": "8e9a56128254892a1b8ea582907f132935ba6e419938503ffd6b27b4087d80f4",
+   "stimulus": "5e7391ca143176e159a6a11e600794a74ffaae6c77967ed2756099dfc199bc1b"
+  },
+  "wrap14": {
+   "count": 157080,
+   "field": 8,
+   "first": 9223372036854618728,
+   "outputs": "2d0a0e596c08404f27c29538931a526d0bca6b06730424e968718a5cb51e216e",
+   "stimulus": "3cf9a0becf423502a8ad7cec19dde7358bc3cfcb07c57ee03c97c6ca0321db2a"
+  },
+  "wrap19": {
+   "count": 157080,
+   "field": 8,
+   "first": 9223372036854618728,
+   "outputs": "b61b71740956cced641cec3e03ffc83c4902f798112d61a04d5cc788ea38cbbd",
+   "stimulus": "a4d8de7061f64d0a12435c9f6c136d8b205118db2df54d00d39694a338931a74"
+  },
+  "wrap6": {
+   "count": 157080,
+   "field": 8,
+   "first": 9223372036854618728,
+   "outputs": "e0ae69fad3724e55df17a24865cccdead7fde243e319e5e8dc19356c1d43acac",
+   "stimulus": "71f9846d0e9361ecc3d02f0a1a94a0eec4d541320da83a2b1d8d254d3a0f3ceb"
+  }
+ },
+ "programs": {
+  "stock": {
+   "binary_sha256": "439a500381b5a0ca3726feb55a61d17cf0fb8da5ab74a3ed136612b3f3ee0226",
+   "image_sha256": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+   "runner_sha256": "564583d7414d1f38270dc6325b00ac64efc8b28ccaf76ec2495ed1c3e1bfa0cc",
+   "spans": [
+    [
+     10320768,
+     10320776,
+     5
+    ],
+    [
+     20695184,
+     20695300,
+     5
+    ],
+    [
+     20697216,
+     20697275,
+     5
+    ],
+    [
+     29537744,
+     29538384,
+     5
+    ],
+    [
+     29538384,
+     29545356,
+     5
+    ],
+    [
+     55123968,
+     55128064,
+     5
+    ],
+    [
+     61829120,
+     61833216,
+     4
+    ]
+   ]
+  },
+  "trial": {
+   "binary_sha256": "3a686808f14cf7b70e2ac0368eca96765e3c20d4a68217721b88ab65e3259096",
+   "image_sha256": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+   "runner_sha256": "564583d7414d1f38270dc6325b00ac64efc8b28ccaf76ec2495ed1c3e1bfa0cc",
+   "spans": [
+    [
+     10320768,
+     10320776,
+     5
+    ],
+    [
+     20695184,
+     20695300,
+     5
+    ],
+    [
+     20697216,
+     20697275,
+     5
+    ],
+    [
+     29537744,
+     29538384,
+     5
+    ],
+    [
+     29538384,
+     29545356,
+     5
+    ],
+    [
+     55123968,
+     55128064,
+     5
+    ],
+    [
+     61829120,
+     61833216,
+     4
+    ]
+   ]
+  }
+ },
+ "stable": {
+  "witnesses": {
+   "20/1": {
+    "angle": 39253,
+    "n": 10011403945
+   },
+   "20/2": {
+    "angle": 0,
+    "n": 10090805209
+   },
+   "20/3": {
+    "angle": 9223372036854637478,
+    "n": 10238808917
+   },
+   "21/2": {
+    "angle": 7375,
+    "n": 10064904970
+   },
+   "21/3": {
+    "angle": 9223372036854629132,
+    "n": 10174555145
+   }
+  },
+  "words": {
+   "20/1": 640728264885565960,
+   "20/2": 17803843251474208238,
+   "20/3": 452,
+   "21/2": 2172557349776938,
+   "21/3": 28
+  }
+ },
+ "total": 4398398
+}

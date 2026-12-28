@@ -5,6 +5,7 @@ from contextlib import redirect_stdout
 from io import StringIO
 import tempfile
 import unittest
+import sys
 from pathlib import Path
 from unittest.mock import patch
 
@@ -61,10 +62,109 @@ class TestSwap(unittest.TestCase):
                 aya.switch("restore", self.installed)
                 self.expect_original()
 
-    def test_default_stays_at_v9(self):
+    def test_default_v30d_keeps_v9_as_an_explicit_choice(self):
+        self.assertEqual(aya.VERSION, "v30d")
+        self.assertEqual(aya.OUTPUT, aya.ROOT/"build/v30d/stellaris")
+        self.assertEqual(aya.V9_OUTPUT, aya.ROOT/"build/v9/stellaris")
+        self.assertEqual(aya.V9, aya.patcher.RELEASE)
+        self.assertNotEqual(aya.RELEASE, aya.V9)
         self.assertEqual(aya._variant(False, False)[:2], (aya.OUTPUT, aya.RELEASE))
+        self.assertEqual(aya._variant(False, "v30d"), aya._variant(False, False))
+        self.assertEqual(aya._variant(False, "v9")[:2], (aya.V9_OUTPUT, aya.V9))
         with self.assertRaises(ValueError):
             aya._variant(True, True)
+        with self.assertRaises(ValueError):
+            aya._variant(False, "v9-typo")
+
+    def test_cli_defaults_and_explicit_selections(self):
+        for action in ("build","verify","install"):
+            for flags,output in (([],aya.OUTPUT),(["--v30d"],aya.OUTPUT),(["--v9"],aya.V9_OUTPUT),
+                                 (["--v10"],aya.ORDERED_OUTPUT),(["--v11"],aya.V11_OUTPUT),
+                                 (["--v13"],aya.V13_OUTPUT),(["--v17"],aya.V17_OUTPUT)):
+                target = "switch" if action=="install" else "compile_and_check"
+                args = ["aya.py",action,str(self.installed),*flags]
+                with self.subTest(args=args), patch.object(sys,"argv",args), patch.object(aya,target) as f:
+                    aya.main()
+                    f.assert_called_once()
+                    options = f.call_args.kwargs
+                    self.assertEqual(aya._variant(options["v10"],options["v11"])[0],output)
+
+    def test_legacy_switch_in_both_directions(self):
+        old = self.directory / "old"
+        old.write_bytes(b"v9")
+        old_digest = hashlib.sha256(old.read_bytes()).hexdigest()
+        with patch.multiple(aya, OUTPUT=self.image, RELEASE=self.sha, V9_OUTPUT=old, V9=old_digest,
+                            ORIGINAL=self.orig, BACKUP=self.backup), redirect_stdout(StringIO()) as log:
+            inode = self.backup.stat().st_ino
+            for version, data in (("v9",b"v9"),(False,b"candidate"),("v9",b"v9"),("v30d",b"candidate")):
+                with patch.object(sys,"argv",["aya.py","install",str(self.installed)]
+                                             + (["--"+version] if version else [])):
+                    aya.main()
+                self.assertEqual(aya.original_source(self.installed),self.backup)
+                self.assertEqual(self.installed.read_bytes(),data)
+                self.assertEqual(self.backup.stat().st_ino,inode)
+                aya.switch("status", self.installed)
+            self.assertIn("v30d patch",log.getvalue())
+            self.assertIn("v9 patch",log.getvalue())
+            old.unlink()
+            self.image.unlink()
+            aya.switch("restore", self.installed)
+            self.expect_original()
+
+    def test_build_and_verify_require_the_same_proof(self):
+        with patch.multiple(aya, OUTPUT=self.image, RELEASE=self.sha, ORIGINAL=self.orig,
+                            BACKUP=self.backup), redirect_stdout(StringIO()):
+            self.image.unlink()
+            with patch.object(aya,"checked_release",side_effect=ValueError("failed proof")):
+                for verify in (True, False):
+                    with self.assertRaisesRegex(ValueError,"failed proof"):
+                        aya.compile_and_check(self.installed,verify,0,1)
+                    self.assertFalse(self.image.exists())
+            self.expect_original()
+
+    def test_v9_legacy_compiler_publishes_to_the_explicit_directory(self):
+        old = self.image.parent/"v9"/"stellaris"
+        default = self.image.read_bytes()
+        def legacy(folder, raw, *, ordered, v11):
+            self.assertFalse(ordered or v11)
+            (folder/"stellaris").write_bytes(b"old")
+        with patch.multiple(aya,OUTPUT=self.image,V9_OUTPUT=old,ORIGINAL=self.orig,
+                            RELEASE=self.sha,V9=hashlib.sha256(b"old").hexdigest(),
+                            BACKUP=self.backup), patch("patcher.build.make",side_effect=legacy), \
+                patch("verification.layout.verify"), redirect_stdout(StringIO()):
+            aya.compile_and_check(self.installed,False,0,1,v11="v9")
+        self.assertEqual(old.read_bytes(),b"old")
+        self.assertEqual(self.image.read_bytes(),default)
+        self.expect_original()
+
+    def test_verified_release_is_only_published_on_build(self):
+        def release(source, folder):
+            self.assertEqual(source,self.installed)
+            folder.mkdir()
+            (folder/"stellaris").write_bytes(b"candidate")
+            return {},b"verified"
+        old = self.image.parent/"v9"/"stellaris"
+        self.image.unlink()
+        with patch.multiple(aya,OUTPUT=self.image,V9_OUTPUT=old,ORIGINAL=self.orig,
+                            RELEASE=self.sha,BACKUP=self.backup,checked_release=release), \
+                patch("verification.motion_local.random_roots",return_value=28) as roots, \
+                redirect_stdout(StringIO()):
+            with patch.object(sys,"argv",["aya.py","verify",str(self.installed),
+                                         "--count","7","--seed","123"]):
+                aya.main()
+            roots.assert_called_once_with(b"original",b"candidate",7,123)
+            self.assertFalse(self.image.exists())
+            aya.compile_and_check(self.installed,False,0,0)
+            self.assertEqual(self.image.read_bytes(),b"candidate")
+            self.assertFalse(old.exists())
+            roots.assert_called_once()
+        self.expect_original()
+
+    def test_status_distinguishes_a_missing_backup(self):
+        self.backup.unlink()
+        self.installed.write_bytes(b"candidate")
+        self.assertIn("backup missing",self.command("status"))
+        self.assertFalse(self.backup.exists())
 
     def test_v13_install_and_rollback(self):
         with patch.multiple(aya, ORIGINAL=self.orig, V13=self.sha, V13_OUTPUT=self.image,
@@ -153,7 +253,7 @@ class TestSwap(unittest.TestCase):
         previous = self.directory / "build" / "stellaris"
         previous.parent.mkdir()
         previous.write_bytes(b"v8")
-        current = previous.parent / "v9" / "stellaris"
+        current = previous.parent / "v30d" / "stellaris"
         with patch.multiple(aya, OUTPUT=current, PREVIOUS_OUTPUT=previous, RELEASE=self.sha), \
                 redirect_stdout(StringIO()):
             aya.publish(self.image)

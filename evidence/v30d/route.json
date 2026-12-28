@@ -1,0 +1,93 @@
+{
+ "stock": "b9ff7e827915ac048ed02a2837980c1b04df959a773563e71fbf9c564688efb1",
+ "product": "e7b433908371c028d6359438e69cfcc7c34709a94abaa5de57e12e536faab75b",
+ "cases": [
+  {
+   "systems": 3,
+   "input": "0x11112200",
+   "query": "0x11112205",
+   "path": [
+    46,
+    29,
+    506
+   ],
+   "order": [
+    16777225,
+    352,
+    "0x45d1ad8",
+    1
+   ],
+   "steps": 3943,
+   "calls": 62,
+   "reads": 2
+  },
+  {
+   "systems": 3,
+   "input": "0x91112200",
+   "query": "0x91112205",
+   "path": [],
+   "order": null,
+   "steps": 2548,
+   "calls": 39,
+   "reads": 1
+  },
+  {
+   "systems": 11,
+   "input": "0x11112200",
+   "query": "0x11112206",
+   "path": [
+    46,
+    29,
+    506
+   ],
+   "order": [
+    16777225,
+    352,
+    "0x45d1ad8",
+    1
+   ],
+   "steps": 9900,
+   "calls": 128,
+   "reads": 10
+  },
+  {
+   "systems": 11,
+   "input": "0x91112200",
+   "query": "0x91112206",
+   "path": [],
+   "order": null,
+   "steps": 8062,
+   "calls": 105,
+   "reads": 9
+  },
+  {
+   "systems": 15,
+   "input": "0x11112200",
+   "query": "0x11112207",
+   "path": [
+    46,
+    29,
+    506
+   ],
+   "order": [
+    16777225,
+    352,
+    "0x45d1ad8",
+    1
+   ],
+   "steps": 13510,
+   "calls": 162,
+   "reads": 14
+  },
+  {
+   "systems": 15,
+   "input": "0x91112200",
+   "query": "0x91112207",
+   "path": [],
+   "order": null,
+   "steps": 11580,
+   "calls": 139,
+   "reads": 13
+  }
+ ]
+}
